@@ -54,7 +54,6 @@ Scholarly Apparatus
    :hidden:
    :caption: Scholarly Apparatus
 
-   bibliography
    people/index
    glossary
    scan-inventory
