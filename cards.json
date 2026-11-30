@@ -43,6 +43,797 @@
         "pdf-parsing-guide"
       ]
     },
+    "bibliography/brocard-1881": {
+      "id": "bibliography/brocard-1881",
+      "docname": "bibliography/brocard-1881",
+      "type": "reference",
+      "title": "Étude d’un nouveau cercle du plan du triangle, Association Française pour l’Avancement des Sciences, Congrès d’Alger (1881)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/brocard-1881.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Brocard, Henri (1845–1922) Locus / Key: AFAS Alger (1881)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Étude d’un nouveau cercle du plan du triangle, Association Française pour l’Avancement des Sciences, Congrès d’Alger (1881)",
+      "facets": {
+        "author": "Brocard, Henri",
+        "year": "1845",
+        "year_sort": 1845,
+        "year_display": "1845",
+        "edition_year": "1922"
+      },
+      "bib": {
+        "citation_key": "brocard_1881"
+      },
+      "labels": [
+        "cite-brocard-1881"
+      ]
+    },
+    "bibliography/casey-sequel-1892": {
+      "id": "bibliography/casey-sequel-1892",
+      "docname": "bibliography/casey-sequel-1892",
+      "type": "reference",
+      "title": "A Sequel to the First Six Books of the Elements of Euclid (6th ed., Dublin: Hodges, Figgis & Co., 1892)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/casey-sequel-1892.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Casey, John (1820–1891) Locus / Key: 6th ed. (1892)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Casey, John",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1892",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "casey_sequel_1892"
+      },
+      "labels": [
+        "cite-casey-sequel-1892"
+      ]
+    },
+    "bibliography/ceva-1678": {
+      "id": "bibliography/ceva-1678",
+      "docname": "bibliography/ceva-1678",
+      "type": "reference",
+      "title": "De lineis rectis se invicem secantibus statica constructio (Milan, 1678)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/ceva-1678.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Ceva, Giovanni (1647–1734) Locus / Key: Milan (1678)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "De lineis rectis se invicem secantibus statica constructio (Milan, 1678)",
+      "facets": {
+        "author": "Ceva, Giovanni",
+        "year": "1647",
+        "year_sort": 1647,
+        "year_display": "1647",
+        "edition_year": "1734"
+      },
+      "bib": {
+        "citation_key": "ceva_1678"
+      },
+      "labels": [
+        "cite-ceva-1678"
+      ]
+    },
+    "bibliography/chl": {
+      "id": "bibliography/chl",
+      "docname": "bibliography/chl",
+      "type": "reference",
+      "title": "Traité de géométrie supérieure (2nd ed., Paris: Gauthier-Villars, 1880)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/chl.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Chasles, Michel (1793–1880) Locus / Key: p. 295 (A. Books: Chl.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Traité de géométrie supérieure (2nd ed., Paris: Gauthier-Villars, 1880)",
+      "facets": {
+        "author": "Chasles, Michel",
+        "year": "1793",
+        "year_sort": 1793,
+        "year_display": "1793",
+        "edition_year": "1880"
+      },
+      "bib": {
+        "citation_key": "chl"
+      },
+      "labels": [
+        "cite-chl"
+      ]
+    },
+    "bibliography/cn": {
+      "id": "bibliography/cn",
+      "docname": "bibliography/cn",
+      "type": "reference",
+      "title": "Théorèmes et problèmes de géométrie élémentaire (6th ed., Paris: Dunod, 1879)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/cn.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Catalan, Eugène Charles (1814–1894) Locus / Key: p. 295 (A. Books: Cn.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Théorèmes et problèmes de géométrie élémentaire (6th ed., Paris: Dunod, 1879)",
+      "facets": {
+        "author": "Catalan, Eugène Charles",
+        "year": "1814",
+        "year_sort": 1814,
+        "year_display": "1814",
+        "edition_year": "1894"
+      },
+      "bib": {
+        "citation_key": "cn"
+      },
+      "labels": [
+        "cite-cn"
+      ]
+    },
+    "bibliography/court-1925": {
+      "id": "bibliography/court-1925",
+      "docname": "bibliography/court-1925",
+      "type": "reference",
+      "title": "College Geometry: A Second Course in Plane Geometry for Colleges and Normal Schools (Richmond, VA: Johnson Publishing Co., 1925)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/court-1925.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Altshiller-Court, Nathan (1881–1968) Locus / Key: 1st ed. (1925)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "College Geometry: A Second Course in Plane Geometry for Colleges and Normal Schools (Richmond, VA: Johnson Publishing Co., 1925)",
+      "facets": {
+        "author": "Altshiller-Court, Nathan",
+        "year": "1881",
+        "year_sort": 1881,
+        "year_display": "1881",
+        "edition_year": "1968"
+      },
+      "bib": {
+        "citation_key": "court_1925"
+      },
+      "labels": [
+        "cite-court-1925"
+      ]
+    },
+    "bibliography/court-1952": {
+      "id": "bibliography/court-1952",
+      "docname": "bibliography/court-1952",
+      "type": "reference",
+      "title": "College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle (2nd ed., rev. and enlarged, New York",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/court-1952.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Altshiller-Court, Nathan (1881–1968) Locus / Key: 2nd ed. (1952 / Dover 2007)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle (2nd ed., rev. and enlarged, New York",
+      "facets": {
+        "author": "Altshiller-Court, Nathan",
+        "year": "1881",
+        "year_sort": 1881,
+        "year_display": "1881",
+        "edition_year": "2007"
+      },
+      "bib": {
+        "citation_key": "court_1952"
+      },
+      "labels": [
+        "cite-court-1952"
+      ]
+    },
+    "bibliography/crt": {
+      "id": "bibliography/crt",
+      "docname": "bibliography/crt",
+      "type": "reference",
+      "title": "Modern Pure Solid Geometry (New York: Macmillan, 1935)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/crt.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Altshiller-Court, Nathan (1881–1968) Locus / Key: p. 295 (A. Books: Crt.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Modern Pure Solid Geometry (New York: Macmillan, 1935)",
+      "facets": {
+        "author": "Altshiller-Court, Nathan",
+        "year": "1881",
+        "year_sort": 1881,
+        "year_display": "1881",
+        "edition_year": "1968"
+      },
+      "bib": {
+        "citation_key": "crt"
+      },
+      "labels": [
+        "cite-crt"
+      ]
+    },
+    "bibliography/ech": {
+      "id": "bibliography/ech",
+      "docname": "bibliography/ech",
+      "type": "reference",
+      "title": "Some Properties of Symmetric and Anti-Symmetric Determinants and Rational Functions / University of Virginia Geometric",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/ech.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Echols, William Holding (1859–1934) Locus / Key: p. 295 (A. Books: Ech.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Some Properties of Symmetric and Anti-Symmetric Determinants and Rational Functions / University of Virginia Geometric",
+      "facets": {
+        "author": "Echols, William Holding",
+        "year": "1859",
+        "year_sort": 1859,
+        "year_display": "1859",
+        "edition_year": "1934"
+      },
+      "bib": {
+        "citation_key": "ech"
+      },
+      "labels": [
+        "cite-ech"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements (2nd ed., Cambridge University Press, 1926; GEOMETOR Digital Edition: geometor/euclid",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/euclid-elements.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Euclid of Alexandria (trans. Sir Thomas L. Heath) Locus / Key: Books I–VI",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria (trans. Sir Thomas L. Heath)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/euler-1765": {
+      "id": "bibliography/euler-1765",
+      "docname": "bibliography/euler-1765",
+      "type": "reference",
+      "title": "Solutio facilis problematum quorumdam geometricorum difficillimorum, Novi Commentarii Academiae Scientiarum Petropolitanae 11",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/euler-1765.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Euler, Leonhard (1707–1783) Locus / Key: Novi Comm. Petrop. XI (1765)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Solutio facilis problematum quorumdam geometricorum difficillimorum, Novi Commentarii Academiae Scientiarum Petropolitanae 11",
+      "facets": {
+        "author": "Euler, Leonhard",
+        "year": "1707",
+        "year_sort": 1707,
+        "year_display": "1707",
+        "edition_year": "1783"
+      },
+      "bib": {
+        "citation_key": "euler_1765"
+      },
+      "labels": [
+        "cite-euler-1765"
+      ]
+    },
+    "bibliography/feuerbach-1822": {
+      "id": "bibliography/feuerbach-1822",
+      "docname": "bibliography/feuerbach-1822",
+      "type": "reference",
+      "title": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks und mehrerer durch sie bestimmten Linien und Figuren",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/feuerbach-1822.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Feuerbach, Karl Wilhelm (1800–1834) Locus / Key: Nuremberg (1822)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks und mehrerer durch sie bestimmten Linien und Figuren",
+      "facets": {
+        "author": "Feuerbach, Karl Wilhelm",
+        "year": "1800",
+        "year_sort": 1800,
+        "year_display": "1800",
+        "edition_year": "1834"
+      },
+      "bib": {
+        "citation_key": "feuerbach_1822"
+      },
+      "labels": [
+        "cite-feuerbach-1822"
+      ]
+    },
+    "bibliography/gy": {
+      "id": "bibliography/gy",
+      "docname": "bibliography/gy",
+      "type": "reference",
+      "title": "The Modern Geometry of the Triangle (2nd ed., London: Francis Hodgson, 1913)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/gy.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Gallatly, William (c. 1850 – c. 1928) Locus / Key: p. 295 (A. Books: Gy.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "The Modern Geometry of the Triangle (2nd ed., London: Francis Hodgson, 1913)",
+      "facets": {
+        "author": "Gallatly, William",
+        "year": "1850",
+        "year_sort": 1850,
+        "year_display": "1850",
+        "edition_year": "1928"
+      },
+      "bib": {
+        "citation_key": "gy"
+      },
+      "labels": [
+        "cite-gy"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Works cited and referenced inside the original treatises (through 1968).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/kimberling-etc": {
+      "id": "bibliography/kimberling-etc",
+      "docname": "bibliography/kimberling-etc",
+      "type": "reference",
+      "title": "Encyclopedia of Triangle Centers (ETC), University of Evansville (GEOMETOR Project: geometor/etc)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/kimberling-etc.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Kimberling, Clark (b. 1942) Locus / Key: X(1)–X(n)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers (ETC), University of Evansville (GEOMETOR Project: geometor/etc)",
+      "facets": {
+        "author": "Kimberling, Clark",
+        "year": "1942",
+        "year_sort": 1942,
+        "year_display": "1942"
+      },
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
+      ]
+    },
+    "bibliography/lemoine-1873": {
+      "id": "bibliography/lemoine-1873",
+      "docname": "bibliography/lemoine-1873",
+      "type": "reference",
+      "title": "Note sur un point remarquable du plan du triangle, Association Française pour l’Avancement des Sciences, Congrès de Lyon",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/lemoine-1873.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Lemoine, Émile (1840–1912) Locus / Key: AFAS Lyon (1873)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Note sur un point remarquable du plan du triangle, Association Française pour l’Avancement des Sciences, Congrès de Lyon",
+      "facets": {
+        "author": "Lemoine, Émile",
+        "year": "1840",
+        "year_sort": 1840,
+        "year_display": "1840",
+        "edition_year": "1912"
+      },
+      "bib": {
+        "citation_key": "lemoine_1873"
+      },
+      "labels": [
+        "cite-lemoine-1873"
+      ]
+    },
+    "bibliography/lhr": {
+      "id": "bibliography/lhr",
+      "docname": "bibliography/lhr",
+      "type": "reference",
+      "title": "Éléments d’analyse géométrique et d’analyse algébrique appliquées à la recherche des lieux géométriques (Paris & Geneva, 1809)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/lhr.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: L’Huilier, Simon Antoine Jean (1750–1840) Locus / Key: p. 295 (A. Books: LHr.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Éléments d’analyse géométrique et d’analyse algébrique appliquées à la recherche des lieux géométriques (Paris & Geneva, 1809)",
+      "facets": {
+        "author": "L’Huilier, Simon Antoine Jean",
+        "year": "1750",
+        "year_sort": 1750,
+        "year_display": "1750",
+        "edition_year": "1840"
+      },
+      "bib": {
+        "citation_key": "lhr"
+      },
+      "labels": [
+        "cite-lhr"
+      ]
+    },
+    "bibliography/pappus-collection-vii": {
+      "id": "bibliography/pappus-collection-vii",
+      "docname": "bibliography/pappus-collection-vii",
+      "type": "reference",
+      "title": "Mathematical Collection (Συναγωγή), Book VII: On the Domain of Analysis (GEOMETOR Project: geometor/pappus)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/pappus-collection-vii.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Pappus of Alexandria (c. 290 – c. 350 CE) Locus / Key: Book VII (Treasury of Analysis)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Mathematical Collection (Συναγωγή), Book VII: On the Domain of Analysis (GEOMETOR Project: geometor/pappus)",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "350",
+        "year_sort": 350,
+        "year_label": "ca. 350 CE",
+        "year_display": "ca. 350 CE"
+      },
+      "bib": {
+        "citation_key": "pappus_collection_vii"
+      },
+      "labels": [
+        "cite-pappus-collection-vii"
+      ]
+    },
+    "bibliography/per-bull": {
+      "id": "bibliography/per-bull",
+      "docname": "bibliography/per-bull",
+      "type": "reference",
+      "title": "Bulletin des sciences mathématiques et astronomiques (Darboux, Paris)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-bull.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Société Mathématique de France / American Mathematical Society Locus / Key: p. 295 (B. Periodicals: Bull.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Bulletin des sciences mathématiques et astronomiques (Darboux, Paris)",
+      "facets": {
+        "author": "Société Mathématique de France / American Mathematical Society"
+      },
+      "bib": {
+        "citation_key": "per_bull"
+      },
+      "labels": [
+        "cite-per-bull"
+      ]
+    },
+    "bibliography/per-edinb": {
+      "id": "bibliography/per-edinb",
+      "docname": "bibliography/per-edinb",
+      "type": "reference",
+      "title": "Proceedings of the Edinburgh Mathematical Society (Edinburgh, founded 1883)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-edinb.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Edinburgh Mathematical Society Locus / Key: p. 295 (B. Periodicals: Edinb.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Proceedings of the Edinburgh Mathematical Society (Edinburgh, founded 1883)",
+      "facets": {
+        "author": "Edinburgh Mathematical Society",
+        "year": "1883",
+        "year_sort": 1883,
+        "year_display": "1883"
+      },
+      "bib": {
+        "citation_key": "per_edinb"
+      },
+      "labels": [
+        "cite-per-edinb"
+      ]
+    },
+    "bibliography/per-et": {
+      "id": "bibliography/per-et",
+      "docname": "bibliography/per-et",
+      "type": "reference",
+      "title": "Mathematical Questions and Solutions from the ‘Educational Times’ (London, 1864–1918)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-et.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Educational Times (W. J. C. Miller, ed.) Locus / Key: p. 295 (B. Periodicals: ET.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Mathematical Questions and Solutions from the ‘Educational Times’ (London, 1864–1918)",
+      "facets": {
+        "author": "Educational Times (W. J. C. Miller, ed.)",
+        "year": "1864",
+        "year_sort": 1864,
+        "year_display": "1864",
+        "edition_year": "1918"
+      },
+      "bib": {
+        "citation_key": "per_et"
+      },
+      "labels": [
+        "cite-per-et"
+      ]
+    },
+    "bibliography/per-gam": {
+      "id": "bibliography/per-gam",
+      "docname": "bibliography/per-gam",
+      "type": "reference",
+      "title": "Annales de mathématiques pures et appliquées (‘Annales de Gergonne’, Nîmes, Vols. 1–22, 1810–1832)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-gam.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Gergonne, Joseph Diaz (ed.) Locus / Key: p. 295 (B. Periodicals: GAM.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Annales de mathématiques pures et appliquées (‘Annales de Gergonne’, Nîmes, Vols. 1–22, 1810–1832)",
+      "facets": {
+        "author": "Gergonne, Joseph Diaz (ed.)",
+        "year": "1810",
+        "year_sort": 1810,
+        "year_display": "1810",
+        "edition_year": "1832"
+      },
+      "bib": {
+        "citation_key": "per_gam"
+      },
+      "labels": [
+        "cite-per-gam"
+      ]
+    },
+    "bibliography/per-jme": {
+      "id": "bibliography/per-jme",
+      "docname": "bibliography/per-jme",
+      "type": "reference",
+      "title": "Journal de mathématiques élémentaires (Paris, Vuibert / Delagrave, founded 1877)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-jme.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Bourget, J. & Koehler / de Longchamps, G. (eds.) Locus / Key: p. 295 (B. Periodicals: JME.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Journal de mathématiques élémentaires (Paris, Vuibert / Delagrave, founded 1877)",
+      "facets": {
+        "author": "Bourget, J. & Koehler / de Longchamps, G. (eds.)",
+        "year": "1877",
+        "year_sort": 1877,
+        "year_display": "1877"
+      },
+      "bib": {
+        "citation_key": "per_jme"
+      },
+      "labels": [
+        "cite-per-jme"
+      ]
+    },
+    "bibliography/per-jms": {
+      "id": "bibliography/per-jms",
+      "docname": "bibliography/per-jms",
+      "type": "reference",
+      "title": "Journal de mathématiques spéciales (Paris, founded 1882)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-jms.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Bourget, J. & de Longchamps, G. (eds.) Locus / Key: p. 295 (B. Periodicals: JMS.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Journal de mathématiques spéciales (Paris, founded 1882)",
+      "facets": {
+        "author": "Bourget, J. & de Longchamps, G. (eds.)",
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882"
+      },
+      "bib": {
+        "citation_key": "per_jms"
+      },
+      "labels": [
+        "cite-per-jms"
+      ]
+    },
+    "bibliography/per-mathesis": {
+      "id": "bibliography/per-mathesis",
+      "docname": "bibliography/per-mathesis",
+      "type": "reference",
+      "title": "Mathesis: Recueil mathématique à l’usage des écoles spéciales et des établissements d’instruction moyenne (Ghent & Brussels",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-mathesis.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Mansion, Paul & Neuberg, Joseph (eds.) Locus / Key: p. 295 (B. Periodicals: Mathesis.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Mathesis: Recueil mathématique à l’usage des écoles spéciales et des établissements d’instruction moyenne (Ghent & Brussels",
+      "facets": {
+        "author": "Mansion, Paul & Neuberg, Joseph (eds.)",
+        "year": "1881",
+        "year_sort": 1881,
+        "year_display": "1881"
+      },
+      "bib": {
+        "citation_key": "per_mathesis"
+      },
+      "labels": [
+        "cite-per-mathesis"
+      ]
+    },
+    "bibliography/per-monthly": {
+      "id": "bibliography/per-monthly",
+      "docname": "bibliography/per-monthly",
+      "type": "reference",
+      "title": "The American Mathematical Monthly (founded 1894 by B. F. Finkel)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-monthly.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Mathematical Association of America Locus / Key: p. 296 (B. Periodicals: Monthly.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "The American Mathematical Monthly (founded 1894 by B. F. Finkel)",
+      "facets": {
+        "author": "Mathematical Association of America",
+        "year": "1894",
+        "year_sort": 1894,
+        "year_display": "1894"
+      },
+      "bib": {
+        "citation_key": "per_monthly"
+      },
+      "labels": [
+        "cite-per-monthly"
+      ]
+    },
+    "bibliography/per-na": {
+      "id": "bibliography/per-na",
+      "docname": "bibliography/per-na",
+      "type": "reference",
+      "title": "Nouvelles annales de mathématiques (Paris, 1842–1927)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-na.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Terquem, Olry & Gerono, Camille-Christophe (eds.) Locus / Key: p. 296 (B. Periodicals: NA.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Nouvelles annales de mathématiques (Paris, 1842–1927)",
+      "facets": {
+        "author": "Terquem, Olry & Gerono, Camille-Christophe (eds.)",
+        "year": "1842",
+        "year_sort": 1842,
+        "year_display": "1842",
+        "edition_year": "1927"
+      },
+      "bib": {
+        "citation_key": "per_na"
+      },
+      "labels": [
+        "cite-per-na"
+      ]
+    },
+    "bibliography/per-nc": {
+      "id": "bibliography/per-nc",
+      "docname": "bibliography/per-nc",
+      "type": "reference",
+      "title": "Nouvelle correspondance mathématique (Brussels, Vols. 1–6, 1874–1880; predecessor to Mathesis)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/per-nc.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Catalan, Eugène & Mansion, Paul (eds.) Locus / Key: p. 296 (B. Periodicals: NC.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Nouvelle correspondance mathématique (Brussels, Vols. 1–6, 1874–1880; predecessor to Mathesis)",
+      "facets": {
+        "author": "Catalan, Eugène & Mansion, Paul (eds.)",
+        "year": "1874",
+        "year_sort": 1874,
+        "year_display": "1874",
+        "edition_year": "1880"
+      },
+      "bib": {
+        "citation_key": "per_nc"
+      },
+      "labels": [
+        "cite-per-nc"
+      ]
+    },
+    "bibliography/pt": {
+      "id": "bibliography/pt",
+      "docname": "bibliography/pt",
+      "type": "reference",
+      "title": "Methods and Theories for the Solution of Problems of Geometrical Constructions (Copenhagen, 1866; London: Sampson Low, 1879)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/pt.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Petersen, Julius (1839–1910) Locus / Key: p. 295 (A. Books: Pt.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Methods and Theories for the Solution of Problems of Geometrical Constructions (Copenhagen, 1866; London: Sampson Low, 1879)",
+      "facets": {
+        "author": "Petersen, Julius",
+        "year": "1839",
+        "year_sort": 1839,
+        "year_display": "1839",
+        "edition_year": "1910"
+      },
+      "bib": {
+        "citation_key": "pt"
+      },
+      "labels": [
+        "cite-pt"
+      ]
+    },
+    "bibliography/rouche": {
+      "id": "bibliography/rouche",
+      "docname": "bibliography/rouche",
+      "type": "reference",
+      "title": "Traité de géométrie, Première Partie: Géométrie plane (7th ed., Paris: Gauthier-Villars, 1900)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/rouche.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Rouché, Eugène & Comberousse, Charles de (with J. Neuberg) Locus / Key: p. 295 (A. Books: Rouché.)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Traité de géométrie, Première Partie: Géométrie plane (7th ed., Paris: Gauthier-Villars, 1900)",
+      "facets": {
+        "author": "Rouché, Eugène & Comberousse, Charles de (with J. Neuberg)",
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900"
+      },
+      "bib": {
+        "citation_key": "rouche"
+      },
+      "labels": [
+        "cite-rouche"
+      ]
+    },
+    "bibliography/simson-loci-plani-1749": {
+      "id": "bibliography/simson-loci-plani-1749",
+      "docname": "bibliography/simson-loci-plani-1749",
+      "type": "reference",
+      "title": "Apollonii Pergaei Locorum Planorum Libri II, restituti a Roberto Simson (Glasgow: Foulis, 1749)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/simson-loci-plani-1749.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Simson, Robert (1687–1768) Locus / Key: Book II (1749)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Apollonii Pergaei Locorum Planorum Libri II, restituti a Roberto Simson (Glasgow: Foulis, 1749)",
+      "facets": {
+        "author": "Simson, Robert",
+        "year": "1687",
+        "year_sort": 1687,
+        "year_display": "1687",
+        "edition_year": "1768"
+      },
+      "bib": {
+        "citation_key": "simson_loci_plani_1749"
+      },
+      "labels": [
+        "cite-simson-loci-plani-1749"
+      ]
+    },
+    "bibliography/stewart-1746": {
+      "id": "bibliography/stewart-1746",
+      "docname": "bibliography/stewart-1746",
+      "type": "reference",
+      "title": "Some General Theorems of Considerable Use in the Higher Parts of Mathematics (Edinburgh, 1746)",
+      "url": "https://geometor.github.io/altshiller-court/bibliography/stewart-1746.html",
+      "kicker": "GEOMETOR • altshiller-court",
+      "description": "Author / Editor: Stewart, Matthew (1717–1785) Locus / Key: Prop. 2 (1746)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
+      "image_alt": "Some General Theorems of Considerable Use in the Higher Parts of Mathematics (Edinburgh, 1746)",
+      "facets": {
+        "author": "Stewart, Matthew",
+        "year": "1717",
+        "year_sort": 1717,
+        "year_display": "1717",
+        "edition_year": "1785"
+      },
+      "bib": {
+        "citation_key": "stewart_1746"
+      },
+      "labels": [
+        "cite-stewart-1746"
+      ]
+    },
     "college_geometry/back-index/commentary": {
       "id": "college_geometry/back-index/commentary",
       "docname": "college_geometry/back-index/commentary",
@@ -118,52 +909,6 @@
       },
       "labels": [
         "back-index-index-subject-index"
-      ]
-    },
-    "college_geometry/bibliography": {
-      "id": "college_geometry/bibliography",
-      "docname": "college_geometry/bibliography",
-      "type": "section",
-      "title": "Systematic Bibliography",
-      "url": "https://geometor.github.io/altshiller-court/college_geometry/bibliography.html",
-      "kicker": "GEOMETOR • altshiller-court",
-      "description": "Every :cite: reference in the Book Codex resolves to its canonical bibliographic anchor below.",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
-      "image_alt": "Systematic Bibliography",
-      "labels": [
-        "bibliography",
-        "cite-brocard-1881",
-        "cite-casey-sequel-1892",
-        "cite-ceva-1678",
-        "cite-chl",
-        "cite-cn",
-        "cite-court-1925",
-        "cite-court-1952",
-        "cite-crt",
-        "cite-ech",
-        "cite-euclid-elements",
-        "cite-euler-1765",
-        "cite-feuerbach-1822",
-        "cite-gy",
-        "cite-kimberling-etc",
-        "cite-lemoine-1873",
-        "cite-lhr",
-        "cite-pappus-collection-vii",
-        "cite-per-bull",
-        "cite-per-edinb",
-        "cite-per-et",
-        "cite-per-gam",
-        "cite-per-jme",
-        "cite-per-jms",
-        "cite-per-mathesis",
-        "cite-per-monthly",
-        "cite-per-na",
-        "cite-per-nc",
-        "cite-pt",
-        "cite-rouche",
-        "cite-simson-loci-plani-1749",
-        "cite-stewart-1746"
       ]
     },
     "college_geometry/ch01-geometric-constructions/a-preliminaries/001-notation/commentary": {
@@ -6649,43 +7394,43 @@
     "about-index": "about/index",
     "about-altshiller-court": "about/index",
     "pdf-parsing-guide": "about/pdf-parsing-guide",
+    "cite-brocard-1881": "bibliography/brocard-1881",
+    "cite-casey-sequel-1892": "bibliography/casey-sequel-1892",
+    "cite-ceva-1678": "bibliography/ceva-1678",
+    "cite-chl": "bibliography/chl",
+    "cite-cn": "bibliography/cn",
+    "cite-court-1925": "bibliography/court-1925",
+    "cite-court-1952": "bibliography/court-1952",
+    "cite-crt": "bibliography/crt",
+    "cite-ech": "bibliography/ech",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-euler-1765": "bibliography/euler-1765",
+    "cite-feuerbach-1822": "bibliography/feuerbach-1822",
+    "cite-gy": "bibliography/gy",
+    "bibliography": "bibliography/index",
+    "cite-kimberling-etc": "bibliography/kimberling-etc",
+    "cite-lemoine-1873": "bibliography/lemoine-1873",
+    "cite-lhr": "bibliography/lhr",
+    "cite-pappus-collection-vii": "bibliography/pappus-collection-vii",
+    "cite-per-bull": "bibliography/per-bull",
+    "cite-per-edinb": "bibliography/per-edinb",
+    "cite-per-et": "bibliography/per-et",
+    "cite-per-gam": "bibliography/per-gam",
+    "cite-per-jme": "bibliography/per-jme",
+    "cite-per-jms": "bibliography/per-jms",
+    "cite-per-mathesis": "bibliography/per-mathesis",
+    "cite-per-monthly": "bibliography/per-monthly",
+    "cite-per-na": "bibliography/per-na",
+    "cite-per-nc": "bibliography/per-nc",
+    "cite-pt": "bibliography/pt",
+    "cite-rouche": "bibliography/rouche",
+    "cite-simson-loci-plani-1749": "bibliography/simson-loci-plani-1749",
+    "cite-stewart-1746": "bibliography/stewart-1746",
     "back-index-commentary": "college_geometry/back-index/commentary",
     "back-index-endmatter-blank-leaf-and-dover-back-cover": "college_geometry/back-index/endmatter-blank-leaf-and-dover-back-cover/index",
     "back-index": "college_geometry/back-index/index",
     "back-index-en": "college_geometry/back-index/index",
     "back-index-index-subject-index": "college_geometry/back-index/index-subject-index/index",
-    "bibliography": "college_geometry/bibliography",
-    "cite-brocard-1881": "college_geometry/bibliography",
-    "cite-casey-sequel-1892": "college_geometry/bibliography",
-    "cite-ceva-1678": "college_geometry/bibliography",
-    "cite-chl": "college_geometry/bibliography",
-    "cite-cn": "college_geometry/bibliography",
-    "cite-court-1925": "college_geometry/bibliography",
-    "cite-court-1952": "college_geometry/bibliography",
-    "cite-crt": "college_geometry/bibliography",
-    "cite-ech": "college_geometry/bibliography",
-    "cite-euclid-elements": "college_geometry/bibliography",
-    "cite-euler-1765": "college_geometry/bibliography",
-    "cite-feuerbach-1822": "college_geometry/bibliography",
-    "cite-gy": "college_geometry/bibliography",
-    "cite-kimberling-etc": "college_geometry/bibliography",
-    "cite-lemoine-1873": "college_geometry/bibliography",
-    "cite-lhr": "college_geometry/bibliography",
-    "cite-pappus-collection-vii": "college_geometry/bibliography",
-    "cite-per-bull": "college_geometry/bibliography",
-    "cite-per-edinb": "college_geometry/bibliography",
-    "cite-per-et": "college_geometry/bibliography",
-    "cite-per-gam": "college_geometry/bibliography",
-    "cite-per-jme": "college_geometry/bibliography",
-    "cite-per-jms": "college_geometry/bibliography",
-    "cite-per-mathesis": "college_geometry/bibliography",
-    "cite-per-monthly": "college_geometry/bibliography",
-    "cite-per-na": "college_geometry/bibliography",
-    "cite-per-nc": "college_geometry/bibliography",
-    "cite-pt": "college_geometry/bibliography",
-    "cite-rouche": "college_geometry/bibliography",
-    "cite-simson-loci-plani-1749": "college_geometry/bibliography",
-    "cite-stewart-1746": "college_geometry/bibliography",
     "ch01-art-001-commentary": "college_geometry/ch01-geometric-constructions/a-preliminaries/001-notation/commentary",
     "ch01-art-001": "college_geometry/ch01-geometric-constructions/a-preliminaries/001-notation/index",
     "ch01-art-002-commentary": "college_geometry/ch01-geometric-constructions/a-preliminaries/002-basic-constructions/commentary",

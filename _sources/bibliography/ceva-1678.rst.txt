@@ -1,0 +1,19 @@
+:type: reference
+:author: Ceva, Giovanni
+:year: 1647
+:edition_year: 1734
+:card_ref: ceva:de_lineis_rectis/index
+:citation_key: ceva_1678
+:description: Author / Editor: Ceva, Giovanni (1647–1734) Locus / Key: Milan (1678) *
+
+.. _cite-ceva-1678:
+
+De lineis rectis se invicem secantibus statica constructio (Milan, 1678)
+========================================================================
+
+* **Author / Editor**: :person:`Ceva, Giovanni (1647–1734) <ceva>`
+* **Locus / Key**: Milan (1678)
+
+.. citation-formats::
+
+.. backlinks::

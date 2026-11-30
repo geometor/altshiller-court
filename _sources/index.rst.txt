@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <college_geometry/people/index>` — Biographical register of 67 geometers and scholars cited across the treatise
-      * :doc:`Bibliography <college_geometry/bibliography>` — Systematic bibliography and periodical key (31 entries)
+      * :doc:`Bibliography </bibliography/index>` — Systematic bibliography and periodical key (31 entries)
       * :doc:`Technical Glossary <college_geometry/glossary>` & :doc:`Scan Inventory <college_geometry/scan-inventory>` — Synthetic geometry terms and folio audit
 
    .. container:: home-col
@@ -71,7 +71,7 @@ Reference & Project
 
    college_geometry/index
    college_geometry/people/index
-   college_geometry/bibliography
+   bibliography/index
    usage/index
    about/index
    modules/index
