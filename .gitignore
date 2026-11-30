@@ -41,3 +41,4 @@ docsrc/modules/api/
 # Source PDFs (scans are tracked)
 *.pdf
 
+docsrc/_static/social/*.png.sha
