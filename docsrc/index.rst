@@ -17,25 +17,9 @@ Nathan Altshiller-Court
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: college_geometry/ch03-properties-of-the-triangle/hero.svg
-         :alt: Triangle ABC with circumcircle, Euler line O-G-N-H, nine-point circle, incircle, and Feuerbach point
-         :target: college_geometry/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Second Edition · 1952 (Dover 2007) · 10 Chapters · 699 Articles
-
-      **College Geometry** — *An Introduction to the Modern Geometry of the Triangle and the Circle*, spanning geometric constructions, similitude and homothecy, triangle and quadrilateral properties, the Simson line, transversals, harmonic division, coaxial circles, inversion, and symmedian geometry across **334 scanned folios**.
-
-      .. container:: home-actions
-
-         * :doc:`Open College Geometry → <college_geometry/index>`
-         * :doc:`Chapter I: Constructions → <college_geometry/ch01-geometric-constructions/index>`
-         * :doc:`Chapter III: Triangle Properties → <college_geometry/ch03-properties-of-the-triangle/index>`
+.. card:: college_geometry/index
+   :layout: hero
+   :highlights: Chapter I: Constructions <college_geometry/ch01-geometric-constructions/index>, Chapter III: Triangle Properties <college_geometry/ch03-properties-of-the-triangle/index>
 
 Key Features
 ------------

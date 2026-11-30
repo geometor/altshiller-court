@@ -11,6 +11,9 @@
 :publisher: Barnes & Noble, Inc., New York (1952) • Dover Publications, Inc., Mineola, New York (2007)
 :location: New York / Mineola
 :year: 1952
+:kicker: Second Edition · 1952 (Dover 2007) · 10 Chapters · 699 Articles
+:description: An Introduction to the Modern Geometry of the Triangle and the Circle, spanning geometric constructions, similitude.
+:card_image: college_geometry/ch03-properties-of-the-triangle/hero.svg
 
 .. _altshiller-court-index:
 .. _college-geometry-index:
