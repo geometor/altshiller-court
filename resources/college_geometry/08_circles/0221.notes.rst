@@ -1,0 +1,20 @@
+Folio 0221 (Page 202) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``202`` | ``CIRCLES`` | ``[Ch. VIII, §§ 441–446``
+- **Continuity**: Opens at the top of page 202 with the summary sentence of ``§ 441`` (begun on folio ``0220``, p. 201), covers ``§§ 442–445``, and breaks mid-sentence at the bottom inside ``§ 446(b)`` (``"lies outside the circles of the pencil; hence"`` -> continues on folio ``0222``, p. 203). Forward-references ``Fig. 114`` (printed on p. 203).
+- **Articles Covered**:
+  - ``§ 441`` (concluding summary).
+  - ``§ 442. Theorem`` (Direct ``(a)`` and converse ``(b)`` equal-power characterization of the radical axis of a coaxal pencil).
+  - ``§ 443. Theorem`` (Collinearity of centers of a coaxal pencil).
+  - ``§ 444. Definition`` (*line of centers* of a coaxal pencil).
+  - ``§ 445. Discussion`` (Classification into ``(a)`` *intersecting* pencil with *basic points* :math:`E, F`, ``(b)`` *nonintersecting* pencil, and ``(c)`` tangent pencil at :math:`T`, plus *Note* restricting subsequent theorems to types ``(a)`` and ``(b)``; cites ``§§ 414 a, 442 b``).
+  - ``§ 446. Problem`` (Drawing a circle of a coaxal pencil with given center :math:`M \in c`: part ``(a)`` intersecting case with trace :math:`O = r \cap c`, and opening of part ``(b)`` nonintersecting case citing ``Fig. 114``).
+- **Figures**: None printed on this page (``Fig. 114`` appears on p. 203).
+- **Diplomatic & Orthographic Notes**:
+  - In ``§ 445(a)``, the printed text cites ``(§ 442 b)`` (strictly ``§ 442 a`` asserts equal power along the radical axis); the original citation is preserved.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving all definitions, symbols (:math:`A, M, r, c, O, E, F, T`), cross-references, and exact page-break truncation to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``pen-cil`` -> ``pencil`` (``§ 445(a)``)
+  - ``tan-gent`` -> ``tangent`` (``§ 445(c)``)
+- **Verification Status**: ``ok``

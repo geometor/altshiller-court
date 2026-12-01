@@ -13,9 +13,6 @@
 § 16. Exercises (1–2)
 =====================
 
-.. folio:: 0041
-   :page: 22
-
 Construct a triangle, given:
 
 1. :math:`2p, A, B`.
@@ -28,4 +25,5 @@ See :ref:`Commentary on § 16. Exercises (1–2) <ch01-art-016-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

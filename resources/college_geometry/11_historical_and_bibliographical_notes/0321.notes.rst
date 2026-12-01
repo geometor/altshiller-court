@@ -1,0 +1,9 @@
+Folio 0321 (Page 302) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Historical attributions and bibliographical citations encoded in structured scholarly RST lists from visual inspection of ``0321.png``.
+- **Running header**: ``302    HISTORICAL AND BIBLIOGRAPHICAL NOTES``
+- **Folio continuity**: Continues Article Notes from p. 301 covering §§ 343–410; § 410 breaks mid-sentence after ``first considered by Louis`` onto p. 303 (folio ``0322``).
+- **Entries**: §§ 343, 344, 345, 346–347, 348, 351–352, 353, 354, 355, 358, 360, 362, 363, 368, 372, 373–392, 386–387, 393–395, 397, 398, 400–401, 402/404, 405–407, 409, 410 (start).
+- **Typographic notes**: Preserves original French spelling in Desargues's title (``événemens``, ``cone``) and ``Gaspar Monge`` (without final ``d``) in §§ 405–407.

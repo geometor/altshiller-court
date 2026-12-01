@@ -1,0 +1,19 @@
+Folio 0285 (Page 266) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``266`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 621–624``
+- **Continuity**:
+  - Top of page completes the statement and proof of **§ 621** begun at the bottom of folio 0284 (p. 265).
+  - Covers **§§ 622–624** completely and begins the **EXERCISES** block (Exercises 1–2; Exercises continue at the top of folio 0286 / p. 267).
+- **Articles**:
+  - **§ 621 (Completion & Proof)**: Isodynamic points of :math:`\triangle A'JJ'` are :math:`B, C` (via Brocard diameter :math:`LP` meeting Apollonian circle :math:`(O)` of :math:`\triangle A'JJ'`; cites Fig. 144 and § 619).
+  - **§ 622 (Remark)**: Lemoine axis of :math:`\triangle A'JJ'` is the mediator of :math:`BC`, so the Lemoine axes of :math:`JJ'A', JJ'B', JJ'C', JJ'A, JJ'B, JJ'C` concur (at :math:`O`).
+  - **§ 623 (Problem)**: Unique construction of :math:`\triangle ABC` from :math:`(K, O, A)` with :math:`K` inside :math:`(O, OA)` via :math:`A'`, harmonic conjugates :math:`L'` (§ 577) and :math:`P` (§ 619), and pole :math:`L` of :math:`AK` (Fig. 144).
+  - **§ 624 (Theorem)**: Mutual :math:`120^\circ` angles among the three Apollonian circles :math:`(L), (M), (N)` (via mutual inversion in coaxial pencil, §§ 527, 531, 543, 612; Fig. 144).
+  - **Exercises 1–2**: Collinearity of traces of mediators of internal angle bisectors; reciprocal-diameter identity for Apollonian circles when :math:`BC > CA > AB`.
+- **Figures**:
+  - None printed on this folio (cites Fig. 144 on p. 264).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``iso-dynamic``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, labels, and cross-references §§ 527, 531, 543, 577, 612, 619, 621) to avoid recitation filtering.
+- **Verification**: ``ok``

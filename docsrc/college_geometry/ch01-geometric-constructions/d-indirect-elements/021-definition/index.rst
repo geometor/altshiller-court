@@ -13,9 +13,6 @@
 § 21. Definition
 ================
 
-.. folio:: 0045
-   :page: 26
-
 The right triangle :math:`BGH` involves the elements:
 
 .. math::
@@ -31,4 +28,5 @@ See :ref:`Commentary on § 21. Definition <ch01-art-021-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,11 @@
+Folio 0109 (Page 90) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``90    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 164–168``
+- **Folio continuity**: Begins cleanly at § 164, presents §§ 164–167 and Fig. 61 completely, and introduces the enunciation of § 168 at the bottom of the page; the proof of § 168 continues on p. 91.
+- **Articles**: §§ 164, 165, 166, 167, 168 (enunciation).
+- **Figures**:
+  - **Fig. 61**: Triangle :math:`ABC` with horizontal base line :math:`X_c B X X_a C X_b`, internal angle bisector :math:`A I I_a`, external angle bisector :math:`I_c A I_b`, dashed vertical perpendiculars :math:`I_c X_c`, :math:`I X`, :math:`I_a X_a J`, and :math:`I_b J' X_b`, and dashed horizontal parallels :math:`IJ` and :math:`I_c J'` forming right triangles :math:`J I I_a` and :math:`I_b I_c J'`.
+- **Hyphenations resolved**: ``tri- / angle`` → ``triangle`` (in § 168).
+- **Mathematical notes**: Proves :math:`Y_b Y_c = Z_b Z_c = a` (§ 164), suggests cataloging the 15 segments among the six points on :math:`BC` (§ 165), derives the right-triangle data :math:`(b - c, B - C, r_a + r)` (§ 166) and :math:`(b + c, B - C, r_b - r_c)` (§ 167), and states the area ratio :math:`\triangle ABC : \triangle XYZ = 2R : r` (§ 168).

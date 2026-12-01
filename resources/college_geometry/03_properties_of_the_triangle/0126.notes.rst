@@ -1,0 +1,11 @@
+Folio 0126 (Page 107) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 215–219]    THE NINE-POINT CIRCLE    107``
+- **Folio continuity**: Concludes the proof of Feuerbach's Theorem (§ 215) from p. 106, presents §§ 216–218 and Fig. 71 completely, and begins § 219, breaking after the displayed equation :math:`\angle B'NC' = 2 B'A'C' = 2 A;` which continues on p. 108.
+- **Articles**: §§ 215 (continued), 216, 217, 218, 219 (begins).
+- **Figures**:
+  - **Fig. 71**: Triangle :math:`ABC` with horizontal base :math:`BC`, medial triangle :math:`A'B'C'` inscribed in the nine-point circle :math:`(N)`, and dashed radii :math:`NB'` and :math:`NC'` from nine-point center :math:`N`.
+- **Hyphenations resolved**: ``per- / pendicular`` → ``perpendicular`` (§ 217), ``re- / spect`` → ``respect`` (§ 218), ``ver- / tices`` → ``vertices`` (§ 218); compound hyphen ``nine- / point`` retained as ``nine-point`` (§ 219).
+- **Mathematical notes**: Defines the Feuerbach points :math:`K` and :math:`K_a, K_b, K_c` (§§ 216–217) and solves two construction problems involving the nine-point center :math:`N` (§§ 218–219).

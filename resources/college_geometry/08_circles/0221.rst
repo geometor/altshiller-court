@@ -1,0 +1,37 @@
+:folio: 0221
+:page: 202
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 202
+:language: en
+:status: ok
+
+In summary: *A coaxal pencil of circles is determined either by one circle and the radical axis, or by two circles.*
+
+**442. Theorem.** *(a) Every point on the radical axis of a coaxal pencil of circles has the same power with respect to all circles in the pencil.*
+
+*(b) Conversely, if a point has equal powers with respect to the circles of a coaxal pencil, it lies on the radical axis of the pencil.*
+
+**443. Theorem.** *The centers of all circles belonging to a coaxal pencil are collinear.*
+
+Let :math:`A` be the center of one circle in the pencil and :math:`M` the center of any other circle in the pencil. Because the line :math:`AM` is perpendicular to the radical axis :math:`r`, every center :math:`M` lies on the perpendicular dropped from :math:`A` to :math:`r`.
+
+**444. Definition.** The straight line containing the centers of all circles of a coaxal pencil is called the *line of centers* of the pencil.
+
+**445. Discussion.** (a) When the radical axis :math:`r` intersects one circle of the pencil in two points :math:`E, F`, every circle in the pencil passes through :math:`E` and :math:`F`: the power of :math:`E` (or :math:`F`) with respect to that circle is zero (§ 414 a), so it must vanish for every circle of the pencil (§ 442 b).
+
+The common points :math:`E, F` are called the *basic points* of the pencil, and the pencil is called *intersecting* (or of the intersecting type).
+
+(b) When :math:`r` does not intersect one circle of the pencil, it intersects none of them, and the pencil is called *nonintersecting* (or of the nonintersecting type).
+
+(c) When :math:`r` is tangent to one circle of the pencil at a point :math:`T`, every circle of the pencil is tangent to :math:`r` at :math:`T`, yielding a coaxal pencil of tangent circles.
+
+*Note.* Throughout the remainder of this discussion, statements about coaxal pencils apply to types (a) and (b) only.
+
+**446. Problem.** *Construct a circle belonging to a given coaxal pencil with a given point as center.*
+
+The given center :math:`M` is assumed to lie on the line of centers :math:`c` of the pencil; otherwise no solution exists.
+
+(a) For an intersecting coaxal pencil, the required circle :math:`(M)` has radius equal to the distance from :math:`M` to either basic point :math:`E` or :math:`F`. This radius attains its minimum when :math:`M` coincides with the intersection :math:`O` of the radical axis :math:`r` with :math:`c`, in which case :math:`EF` is a diameter. The problem admits a unique solution for every position of :math:`M` on :math:`c`.
+
+(b) For a nonintersecting coaxal pencil (Fig. 114), the radical axis :math:`r`—and consequently the point :math:`O`—lies outside all circles of the pencil; hence

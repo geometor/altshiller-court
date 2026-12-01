@@ -1,0 +1,27 @@
+:folio: 0064
+:page: 45
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 45
+:language: en
+:status: ok
+
+The parallelograms :math:`DEFG` and :math:`D'E'F'G'` are homothetic with homothetic center :math:`A = (DD', EE')`; consequently :math:`A, F, F'` are collinear and :math:`A, G, G'` are collinear. Once the auxiliary parallelogram
+
+*(Fig. 32)*
+
+:math:`D'E'F'G'` is constructed, the lines :math:`AF'` and :math:`AG'` intersect :math:`BC` at the vertices :math:`F` and :math:`G` of the required parallelogram :math:`DEFG`, from which the construction is easily finished.
+
+For convenience, the base :math:`BC` of :math:`\triangle ABC` itself may be chosen as the side :math:`D'E'` of :math:`D'E'F'G'`.
+
+**Exercises**
+
+1. Inscribe in a given triangle a triangle whose sides are parallel to the internal angle bisectors of the given triangle. (Two solutions.)
+2. Inscribe in a given triangle a triangle whose sides are perpendicular to the sides of the given triangle. (Two solutions.)
+3. Inscribe a square in a given triangle.
+4. Inscribe in a given triangle a rectangle similar to a given rectangle.
+5. Inscribe in a given triangle a parallelogram given the ratio of its sides and the angle between its diagonals.
+6. Given :math:`\triangle ABC`, construct a square having two vertices on :math:`BA` and :math:`CA` produced, and its other two vertices on side :math:`BC`.
+7. Inscribe in a given semicircle a rectangle similar to a given rectangle.
+8. Inscribe a square in a given circular sector. Consider two cases: (i) one vertex lies on the arc; (ii) two vertices lie on the arc.
+9. Construct a square having two vertices on a given straight line and the remaining two vertices on a given circle.

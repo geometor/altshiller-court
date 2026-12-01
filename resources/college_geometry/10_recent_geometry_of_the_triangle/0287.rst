@@ -1,0 +1,43 @@
+:folio: 0287
+:page: 268
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 268
+:language: en
+:status: ok
+
+**629. Corollary.** *For two points on a pair of isogonal lines, the product of their distances to one side of the angle equals the product of their distances to the other side.*
+
+Indeed, by § 628,
+
+.. math::
+
+   MP \cdot NS = MQ \cdot NR.
+
+**630. Converse Theorem.** *If the distances from two points to the two sides of a given angle are inversely proportional, those points lie on two isogonal conjugate lines.*
+
+By hypothesis (Fig. 145),
+
+.. math::
+
+   MP : MQ = NR : NS,
+
+and the angles :math:`\angle PMQ` and :math:`\angle RNS` are each supplementary to :math:`\angle A`; consequently :math:`\triangle MPQ` and :math:`\triangle NRS` are similar, so :math:`\angle QPM = \angle NRS`.
+
+Now from the two cyclic quadrilaterals :math:`APMQ` and :math:`ARNS` we obtain
+
+.. math::
+
+   \angle QAM = \angle QPM, \qquad \angle NAS = \angle NRS,
+
+which proves the theorem (§ 625).
+
+**631. Theorem.** *The four orthogonal projections onto the sides of an angle of two points lying on a pair of isogonal conjugate lines are concyclic.*
+
+Indeed, formula (a) of § 628 yields
+
+.. math::
+
+   AQ \cdot AR = AP \cdot AS,
+
+whence the four points :math:`P, Q, R, S` lie on a circle.

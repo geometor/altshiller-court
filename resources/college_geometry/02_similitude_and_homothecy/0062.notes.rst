@@ -1,0 +1,10 @@
+Folio 0062 (Page 43) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes § 43 from folio ``0061`` (p. 42), presents § 44, and begins Exercises 1–8; continues onto folio ``0063`` (p. 44). Running header: ``Ch. II, §§ 43, 44]   HOMOTHECY   43``.
+- **Articles present**: §§ 43 (conclusion), 44 (*Problem*: construct :math:`\triangle ABC` given :math:`A, a + b, a + c`), and *Exercises* 1–8.
+- **Figures**:
+  - **Fig. 30** (in § 44): Triangle :math:`ADE` with apex :math:`A` at top and horizontal base :math:`DE`, divided by secant :math:`BC` joining :math:`B` on :math:`AD` and :math:`C` on :math:`AE`.
+- **Hyphenations resolved**: ``correspond-ing`` → ``corresponding``; ``homolo-gous`` → ``homologous``; ``inter-cepted`` → ``intercepted``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

@@ -1,0 +1,29 @@
+Folio 0144 (Page 125) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0143 (Page 124, §§ 240–241, Fig. 74)
+- **Current Folio** (``0144.rst``): Page ``125``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0145 (Page 126)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. IV, §§ 241–245] / THE GENERAL QUADRILATERAL / 125``
+- **Article Numbers**: Closing questions of § 241; §§ 242, 243, 244, and start of § 245 (part (a), whose proof continues onto p. 126).
+- **Cross-References on Page**: Fig. 74, Fig. 75; §§ 88, 240, 242, 244.
+- **Hyphenations Resolved**: ``one-half`` (retained compound), ``re-spective`` → ``respective``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every proportion (:math:`PC' : PD = PD' : PC = 1 : 3`, :math:`C'D' : CD = 1 : 3`), point label, and reference.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 75** (centered in lower half of page, between the enunciation and proof of § 244): Convex quadrilateral :math:`ABCD` (solid outline) with solid diagonals :math:`AC, BD` and side midpoints :math:`P` (on :math:`AB`), :math:`Q` (on :math:`BC`), :math:`R` (on :math:`CD`), :math:`S` (on :math:`DA`). Dashed lines show the sub-triangle medians :math:`PC, PD, QA, QD, RA, RB, SB, SC` and the bimedians :math:`PR, QS` intersecting at centroid :math:`J`. The four triangle centroids :math:`A'` (of :math:`\triangle BCD`), :math:`B'` (of :math:`\triangle CDA`), :math:`C'` (of :math:`\triangle DAB`), and :math:`D'` (of :math:`\triangle ABC`) form an inner solid quadrilateral :math:`A'B'C'D'` homothetic to :math:`ABCD` (ratio :math:`-1 : 3` from :math:`J`). Point :math:`S'` is labeled at the intersection of :math:`A'D'` with bimedian :math:`QS`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0144.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

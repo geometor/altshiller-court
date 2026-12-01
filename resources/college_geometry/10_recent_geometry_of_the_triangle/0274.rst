@@ -1,0 +1,25 @@
+:folio: 0274
+:page: 255
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 255
+:language: en
+:status: ok
+
+**584. Corollary.** Because :math:`YX'` and :math:`ZX'` are parallel to :math:`KZ` and :math:`KY`, respectively, they are perpendicular to :math:`AB` and :math:`AC`. Consequently :math:`X'` is the orthocenter of :math:`\triangle AYZ`, so :math:`AX'` is perpendicular to :math:`YZ`; that is, :math:`AX'` is the median of :math:`\triangle ABC` issued from :math:`A` (§ 568).
+
+Moreover, letting :math:`I` be the midpoint of :math:`YZ`, we have
+
+.. math::
+
+   KX' = 2\,KI = KX,
+
+from which it follows that *the reflection, across the Lemoine point, of the projection of the Lemoine point onto any side of a triangle lies on the median corresponding to that side*.
+
+**585. Problem.** *Construct a triangle given, in position, two of its vertices and its Lemoine point.*
+
+*First Solution.* Let :math:`X` be the orthogonal projection of the given symmedian point :math:`K` (Fig. 140) onto the segment joining the two given vertices :math:`B, C`. Both the midpoint :math:`A'` of :math:`BC` and the reflection :math:`X'` of :math:`X` across :math:`K` lie on the median from :math:`A` of the desired :math:`\triangle ABC` (§ 584).
+
+The line connecting the projections :math:`Y, Z` of :math:`K` onto :math:`AC` and :math:`AB` is perpendicular to :math:`AX'A'` (§ 565) and passes through the midpoint :math:`I` of :math:`KX'` (§ 584). Therefore :math:`Z` is obtained as an intersection of the perpendicular drawn from :math:`I` to :math:`A'X'` with the circle having :math:`KB` as diameter. The intersection of :math:`A'X'` and :math:`BZ` then yields the third vertex :math:`A`. Depending on the data, the problem may have two, one, or no solutions.
+
+*Second Solution.* Let :math:`B, C` be the given vertices, :math:`K` the given symmedian point of the required triangle :math:`ABC`, and :math:`G` its centroid.

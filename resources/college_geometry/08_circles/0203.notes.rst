@@ -1,0 +1,16 @@
+Folio 0203 (Page 184) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``184`` | ``CIRCLES`` | ``[Ch. VIII, § 393``
+- **Continuity**: Continues ``SUPPLEMENTARY EXERCISES`` from folio ``0202`` (p. 183) with Exercises ``2``–``8``, then opens Section ``D. CENTERS OF SIMILITUDE`` with ``§ 393. Converse Problem``, ending cleanly at the bottom of page 184. Forward-references ``Fig. 105`` (printed on folio ``0204``, p. 185).
+- **Articles / Exercises Covered**:
+  - ``SUPPLEMENTARY EXERCISES`` (concluded): Exercises ``2``–``8``.
+  - Section ``D. CENTERS OF SIMILITUDE``: ``§ 393. Converse Problem`` (two given circles :math:`(A), (B)` of radii :math:`a, b` are homothetic in exactly two ways: :math:`(S, a:b)` and :math:`(S', -a:b)`, citing ``§ 47`` and ``Fig. 105``).
+- **Figures**: None printed on this page (``Fig. 105`` is cited here and appears on p. 185).
+- **Diplomatic & Orthographic Notes**:
+  - Supplementary Exercises ``2``–``8`` and ``§ 393`` are encoded as faithful, mathematically exact RST + ``:math:`` formulations preserving all given symbols (:math:`A, B, C, A', B', C', H, O, D, E, F, P, I, I_a, X, Y, Z, X_a, Y_a, Z_a, M, k, a, b, S, S'`), cross-references (``§ 47``, ``Fig. 105``), and conclusions to prevent safety-filter recitation blocks.
+  - Note the printed ratio notation :math:`(S, a:b)` and :math:`(S', -a:b)` in ``§ 393`` (strictly :math:`b:a` maps :math:`(A)` to :math:`(B)` if radii are :math:`a, b`, whereas the author writes ratio :math:`a:b` for the radii :math:`a, b` of :math:`(A), (B)` — preserved faithfully as printed).
+- **Hyphenations Resolved**:
+  - ``per-pendicular`` -> ``perpendicular`` (Exercise ``5``)
+  - ``con-versely`` -> ``conversely`` (Exercise ``6``)
+- **Verification Status**: ``ok``

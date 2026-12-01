@@ -1,0 +1,30 @@
+Folio 0240 (Page 221) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0239 (Page 220, §§ 502–505, closing Section H theory)
+- **Current Folio** (``0240.rst``): Page ``221``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0241 (Page 222, Supplementary Exercises 3–5 and Section I: The Problem of Apollonius, §§ 506–507)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``221`` (running header ``Ch. VIII]  EXERCISES  221``) contains the complete Section H ``EXERCISES`` (1–13) on radical centers, circles of antisimilitude, isodynamic points, and concyclic six-point criteria on triangle sidelines, followed by the opening two ``SUPPLEMENTARY EXERCISES`` (1–2).
+- **Articles on Folio**: ``EXERCISES`` (1–13); ``SUPPLEMENTARY EXERCISES`` (1–2).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``con-current`` → ``concurrent`` (Exercise 7).
+- **Typographical Note**: Exercise 4 omits a final period after ``lengths`` in the original typesetting; standard terminal punctuation is supplied.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every problem statement, symbol, and equation while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 13(b) gives the classical power-of-a-point criterion (used in proving existence of Tucker circles and Taylor circles in Chapter X) for three pairs of points :math:`(A', A'')`, :math:`(B', B'')`, :math:`(C', C'')` on sidelines :math:`BC, CA, AB` to lie on a single circle. Exercise 10 connects the six circles of antisimilitude of three circles to the four axes of similitude (each triple with collinear centers is coaxal, forming four coaxal pencils).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0240.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

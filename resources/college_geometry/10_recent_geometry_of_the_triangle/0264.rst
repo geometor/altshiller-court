@@ -1,0 +1,39 @@
+:folio: 0264
+:page: 245
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Poles and Polars with Respect to a Triangle — p. 245 (§§ 547–551)
+:language: en
+:status: ok
+
+In both (a) and (b), the harmonic-conjugate construction yields, in both magnitude and sign:
+
+.. math::
+
+   \frac{BL'}{L'C} = -\frac{BL}{LC}, \qquad \frac{CM'}{M'A} = -\frac{CM}{MA}, \qquad \frac{AN'}{N'B} = -\frac{AN}{NB}.
+
+Multiplying these three equations gives:
+
+.. math::
+
+   \text{(F)} \qquad -\frac{BL' \cdot CM' \cdot AN'}{L'C \cdot M'A \cdot N'B} = \frac{BL \cdot CM \cdot AN}{LC \cdot MA \cdot NB}.
+
+In case (a), Ceva's theorem makes the right-hand side of (F) equal to :math:`1`, whence Menelaus' theorem implies that :math:`L', M', N'` are collinear. In case (b), Menelaus' theorem makes the left-hand side of (F) equal to :math:`1`, whence Ceva's theorem implies that :math:`AL, BM, CN` are concurrent.
+
+**548. Definitions.** The line :math:`p = L'M'N'` (§ 547) is called the *trilinear polar*, or *harmonic line*, of the point :math:`P` with respect to triangle :math:`ABC`, and :math:`P` is called the *trilinear pole*, or *harmonic pole*, of the line :math:`p` with respect to :math:`ABC`.
+
+**549. Theorem.** *The trilinear polar of a point with respect to a triangle is the axis of perspectivity of the triangle and the cevian triangle of that point.*
+
+In Fig. 133, we have the two harmonic ranges:
+
+.. math::
+
+   (ABNN') = -1, \qquad (ACMM') = -1,
+
+sharing the common point :math:`A`. Consequently (§ 357) the lines :math:`BC`, :math:`MN`, and :math:`M'N'` are concurrent, meaning :math:`L'` lies on :math:`MN`. Analogously :math:`M'` lies on :math:`LN` and :math:`N'` lies on :math:`LM`, proving the theorem.
+
+**550. Remark.** Given triangle :math:`ABC` and point :math:`P`, Theorem § 549 provides a simple construction of the trilinear polar :math:`p` of :math:`P` using straightedge alone.
+
+**551. Theorem.** *The trilinear polar of a point with respect to a triangle is also its trilinear polar with respect to the cevian triangle of that point.*
+
+From the harmonic pencil :math:`A(BCLL') = -1` (Fig. 133), the point :math:`L'` is the harmonic conjugate with respect to :math:`M, N` of the intersection :math:`D` of line :math:`APL` with line :math:`L'MN` (§ 353). Hence :math:`L'` lies on the trilinear polar of :math:`P` for triangle :math:`LMN`, and similarly for :math:`M'` and :math:`N'`.

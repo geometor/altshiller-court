@@ -1,0 +1,11 @@
+Folio 0057 (Page 38) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Opens Section B (*Homothecy*) of Chapter II; follows Section A exercises on folio ``0056`` (p. 37) and continues § 32 onto folio ``0058`` (p. 39). Running header: ``38   SIMILITUDE AND HOMOTHECY   [Ch. II, §§ 31, 32``.
+- **Articles present**: §§ 31 (*Definition* of homothetic / similarly placed polygons), 32 (*Theorem* on concurrency of joins of corresponding vertices, proof begun).
+- **Figures**:
+  - **Fig. 25** (in § 32): Two open homothetic polygonal chains :math:`ABCD` and :math:`A'B'C'D'` with :math:`AB \parallel A'B'`, :math:`BC \parallel B'C'`, :math:`CD \parallel C'D'`, and concurrent lines :math:`AA'`, :math:`BB'`, :math:`CC'` meeting at apex :math:`S` (with :math:`S'` labeled immediately adjacent to :math:`S`).
+- **Hyphenations resolved**: ``homo-thetic`` → ``homothetic``; ``homo-thetic`` (in § 32 statement) → ``homothetic``; ``correspond-ing`` → ``corresponding``.
+- **Notation verified**: Uses identity/intersection notation :math:`S \equiv (AA', BB')`. Note in the displayed equation :math:`SB' : (SB - SB') = S'B' : (S'B - S'B')`, the scan treats unsigned lengths with :math:`B'` below :math:`B` in the diagram (or equivalently :math:`SB' - SB` in sign). We preserve the scan's exact displayed algebra.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

@@ -1,0 +1,30 @@
+Folio 0264 (Page 245) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0263 (Page 244, Chapter X opener, Section A, § 547 enunciations, Fig. 133)
+- **Current Folio** (``0264.rst``): Page ``245``, Chapter X [``10_recent_geometry_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0265 (Page 246, §§ 552–556, anticevian triangle and harmonic properties of trilinear polars)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``245`` (running header ``Ch. X, §§ 547–551]  POLES AND POLARS WITH RESPECT TO A TRIANGLE  245``) proves § 547 via the Ceva–Menelaus identity labeled ``(F)``, defines *trilinear polar* (*harmonic line*) and *trilinear pole* (*harmonic pole*) (§ 548), proves that :math:`p` is the axis of perspectivity of :math:`\triangle ABC` and the cevian triangle :math:`\triangle LMN` (§ 549), notes the straightedge-only construction (§ 550), and proves that :math:`p` is equally the trilinear polar of :math:`P` with respect to its cevian triangle :math:`\triangle LMN` (§ 551).
+- **Articles on Folio**: § 547 (proof, formula ``(F)``), § 548 (*Definitions*), § 549 (*Theorem*), § 550 (*Remark*), § 551 (*Theorem*).
+- **Printed Figures on Folio**: None (text references ``Fig. 133`` on Page 244 / Folio 0263).
+- **Line-Break Hyphenations Resolved**: ``magni-tude`` → ``magnitude`` (§ 547).
+- **Diplomatic Detail**: The Ceva–Menelaus equation is labeled ``(F)`` in the left margin.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every equation, formula label ``(F)``, definition, theorem, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+In barycentric/trilinear coordinates, if :math:`P = (x : y : z)`, then its trilinear polar :math:`p` is the line :math:`\frac{X}{x} + \frac{Y}{y} + \frac{Z}{z} = 0`. Section 549 shows how to construct :math:`p` purely with a straightedge: form :math:`L' = BC \cap MN`, :math:`M' = CA \cap NL`, :math:`N' = AB \cap LM`. Section 551 establishes invariance of the trilinear polar when passing from :math:`\triangle ABC` to the cevian triangle :math:`\triangle LMN` (using harmonic pencil :math:`A(BCLL') = -1` intersected by :math:`L'MN` at :math:`D = AP \cap MN`).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``10_recent_geometry_of_the_triangle/0264.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

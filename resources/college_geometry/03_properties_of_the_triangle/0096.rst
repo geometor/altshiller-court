@@ -1,0 +1,39 @@
+:folio: 0096
+:page: 77
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 77
+:language: en
+:status: ok
+
+**§ 123. Theorem.** *The four tritangent centers of a triangle lie on six circles that pass through pairs of vertices of the triangle and have as centers the midpoints of the arcs subtended by the corresponding sides on the circumcircle* (Fig. 52).
+
+**§ 124. Corollary.** *Given the six midpoints of the arcs subtended by the sides of a triangle on its circumcircle, the four tritangent centers can be constructed with compass alone.*
+
+**§ 125. Theorem.** *When a variable triangle has a fixed base and a fixed circumcircle, its four tritangent centers trace two fixed circles passing through the two fixed vertices and centered at the endpoints of the circumdiameter perpendicular to the fixed side.*
+
+Indeed, once the circumcircle :math:`(O)` and side :math:`BC` of :math:`\triangle ABC` are fixed, both circles :math:`(II_a)` and :math:`(I_bI_c)` (§ 122) are completely determined independently of vertex :math:`A`.
+
+**§ 126. Theorem.** *The midpoints of the six segments joining the four tritangent centers of a triangle are concyclic, lying on the circumcircle of the triangle* (Fig. 52).
+
+**§ 127. Theorem.** *The product of the distances from a vertex of a triangle to the two tritangent centers collinear with it equals the product of the two sides meeting at that vertex.*
+
+Let side :math:`AB` meet circle :math:`(II_a)` again at :math:`B'`. By power of a point:
+
+.. math::
+
+   AI \cdot AI_a = AB \cdot AB'.
+
+Since lines :math:`AB` and :math:`AC` make equal angles with the diameter :math:`AII_a` of :math:`(II_a)`, symmetry gives :math:`AB' = AC`, whence:
+
+.. math::
+
+   AI \cdot AI_a = AB \cdot AC.
+
+The same argument applies to all other pairs of tritangent centers.
+
+**§ 128. Observation.** The two tritangent centers lying on an internal bisector of a triangle fall on the same side of the vertex, whereas the two tritangent centers on an external bisector fall on opposite sides of the vertex.
+
+**§ 129. Problem.** *Construct a triangle given its base, the internal angle bisector of the opposite angle, and the sum of the two lateral sides* (:math:`a, t_a, b + c = s`).
+
+Since :math:`s` and :math:`a` are known, their ratio :math:`s : a` is known. Divide the given segment :math:`AU = t_a` internally and externally in the ratio :math:`s : a` to obtain :math:`I` and :math:`I_a` (§ 121). In the circle :math:`(II_a)` with diameter :math:`II_a`, draw a chord :math:`BC` of given length :math:`a` passing through :math:`U` (§ 11, locus 8). Then :math:`\triangle ABC` is the desired triangle. The problem admits two solutions.

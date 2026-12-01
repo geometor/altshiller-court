@@ -1,0 +1,53 @@
+:folio: 0108
+:page: 89
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 89
+:language: en
+:status: ok
+
+**161. Corollary.** *We have:*
+
+.. math::
+
+   X X_a = BC - BX - CX_a = a - 2(p - b) = b - c.
+
+Similarly:
+
+.. math::
+
+   Y Y_b = a - c, \quad Z Z_c = a - b.
+
+**162. Theorem.** :math:`Z Z_a = Y Y_a = a.` (Fig. 59.)
+
+We have:
+
+.. math::
+
+   Z Z_a = BZ + BZ_a = p - b + p - c = 2p - (b + c);
+
+hence the proposition.
+
+Similarly for the other sides of the triangle.
+
+**163. Theorem.** *The two points of contact of a side of a triangle with the two excircles relative to the other two sides are two isotomic points.*
+
+*The distance between these two points of contact is equal to the sum of the other two sides.*
+
+We have (Fig. 60):
+
+.. math::
+
+   BX_c = CX_c - CB = p - a, \quad CX_b = BX_b - BC = p - a;
+
+hence the points :math:`X_b, X_c` are isotomic.
+
+.. math::
+
+   X_b X_c = X_b C + BC + BX_c = (p - a) + a + (p - a) = b + c,
+
+which proves the second part of the proposition.
+
+Similarly for the other sides of :math:`ABC`.
+
+.. FIG. 60 — Triangle ABC with sides produced, external angle bisector I_c A I_b, and dashed radii from excenters I_c and I_b to contact points X_c, Y_c, Z_c and X_b, Y_b, Z_b

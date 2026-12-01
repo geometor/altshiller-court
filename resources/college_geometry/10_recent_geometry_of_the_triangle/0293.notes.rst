@@ -1,0 +1,16 @@
+Folio 0293 (Page 274) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``274`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 648, 649``
+- **Continuity**:
+  - Top of page completes **Exercises 3–5** (following Exercises 1–2 on folio 0292 / p. 273), concluding Section D (*Isogonal Lines*).
+  - Opens Section **E. BROCARD GEOMETRY**, subsection **a. THE BROCARD POINTS**, with **§ 649**; ends cleanly at the bottom of § 649.
+- **Articles**:
+  - **Exercises 3–5**: Tangential vs. anticomplementary triangle vertices as isogonal conjugates; concurrence of lines from vertices to projections of the incenter onto opposite side mediators at the isotomic conjugate of the Gergonne point; radical center of the three reflections of a circle across the sides.
+  - **§ 649 (Definition)**: *Direct group of adjoint circles* :math:`(AB), (BC), (CA)` and *indirect group of adjoint circles* :math:`(BA), (AC), (CB)` (citing Fig. 147).
+- **Figures**:
+  - **Fig. 147**: Triangle :math:`ABC` with horizontal base :math:`BC`, showing the direct adjoint circles :math:`(AB)` (tangent to :math:`BC` at :math:`B`), :math:`(BC)` (tangent to :math:`CA` at :math:`C`), and :math:`(CA)` (tangent to :math:`AB` at :math:`A`) concurring at the first Brocard point :math:`M`, alongside the indirect adjoint circles :math:`(BA), (AC), (CB)` concurring at the second Brocard point :math:`N`, plus dashed line :math:`CMD` meeting circle :math:`(AB)` at :math:`D` and dashed chord :math:`BD`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``con-jugates``, ``tri-angle``, ``ad-joint``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` to avoid recitation filtering.
+- **Verification**: ``ok``

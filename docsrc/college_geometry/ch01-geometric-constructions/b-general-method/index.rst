@@ -23,3 +23,8 @@ Pappus's four-stage analytic method—Analysis, Construction, Proof, and Discuss
 .. collection::
    :type: item
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

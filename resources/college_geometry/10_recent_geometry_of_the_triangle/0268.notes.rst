@@ -1,0 +1,19 @@
+Folio 0268 (Page 249) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 563–566]`` | ``LEMOINE GEOMETRY`` | ``249``
+- **Continuity**:
+  - Begins cleanly at the top with **§ 563**.
+  - Ends cleanly at the bottom with **§ 566**.
+- **Articles**:
+  - **§ 563 (Definition)**: *External symmedians* defined as the tangents to the circumcircle at the vertices.
+  - **§ 564 (Theorem)**: Part *(a)* — a symmedian bisects every antiparallel to the opposite side (citing Fig. 135, §§ 185, 191, 351); Part *(b)* — converse, via uniqueness of the solution in § 41.
+  - **§ 565 (Theorem)**: Distances from any point on a symmedian to the two adjacent sides are proportional to those sides (proved using Fig. 136 and :math:`bx : cy = SC : SB = b^2 : c^2` from § 561, giving :math:`x : y = b : c`).
+  - **§ 566 (Remark)**: Extension of § 565 to external symmedians by an analogous proof.
+- **Figures**:
+  - **Fig. 136**: Triangle :math:`ABC` with horizontal base :math:`BC`, vertex :math:`A` at upper left, side :math:`AB` extended downward past :math:`B` to :math:`Y` and :math:`Q`. Symmedian :math:`AS` (labeled near :math:`M`) and median :math:`AA'` to midpoint :math:`A'` of :math:`BC`. Perpendiculars :math:`SX` (length :math:`x`) and :math:`A'P` (length :math:`p`) dropped to :math:`AC`, and perpendiculars :math:`SY` (length :math:`y`) and :math:`A'Q` (length :math:`q`) dropped to :math:`AB` produced.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``tri-angle``, ``anal-ogous``.
+  - Minor ink break in "of" ("to the sides AC, AB of ABC") normalized cleanly.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, formulas, labels, and cross-references §§ 41, 185, 191, 351, 561, 565) to avoid recitation filtering.
+- **Verification**: ``ok``

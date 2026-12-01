@@ -1,0 +1,27 @@
+:folio: 0291
+:page: 272
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 272
+:language: en
+:status: ok
+
+since the two circles share the three points :math:`X, Y, Z`. This establishes the theorem.
+
+**644. Theorem.** *If two points are isogonal conjugates with respect to a triangle, each point is the center of the circle passing through the reflections of the other point across the three sides of the triangle.*
+
+Let :math:`D, E, F` be the orthogonal projections of a point :math:`M` onto the sides of :math:`\triangle ABC`, and let :math:`D', E', F'` be the reflections of :math:`M` across those sides. Then :math:`M` is the homothetic center of triangles :math:`DEF` and :math:`D'E'F'` with homothetic ratio :math:`1 : 2`. Accordingly, if :math:`L` and :math:`L'` are the circumcenters of :math:`DEF` and :math:`D'E'F'`, then :math:`ML : ML' = 1 : 2`; hence :math:`L'` is the reflection of :math:`M` across :math:`L`, and therefore coincides with the isogonal conjugate :math:`M'` of :math:`M` for :math:`\triangle ABC` (§ 641).
+
+**645. Theorem.** *The radical center of the three circles drawn on diameters equal to the segments cut off on the sides of a triangle by a given circle is the isogonal conjugate of the center of the given circle with respect to the triangle.*
+
+Let :math:`D, E, F` be the midpoints of the chords cut by a circle :math:`(M)` on sides :math:`BC, CA, AB` of :math:`\triangle ABC`, and let :math:`(D), (E), (F)` denote the circles constructed on those chords as diameters. Because :math:`AB` and :math:`AC` are the radical axes of :math:`(M), (F)` and :math:`(M), (E)`, respectively, vertex :math:`A` lies on the radical axis of :math:`(E)` and :math:`(F)` (§ 425). Hence the radical axis of :math:`(E)` and :math:`(F)` is the perpendicular dropped from :math:`A` onto side :math:`EF` of the pedal triangle :math:`DEF` of :math:`M` for :math:`\triangle ABC`. The same holds for the radical axes of :math:`(F), (D)` and :math:`(D), (E)`, proving the theorem (§ 637).
+
+**646. Theorem.** *If two isogonal conjugate points with respect to a triangle are collinear with the circumcenter, then their pedal circle is tangent to the nine-point circle of the triangle.*
+
+Let :math:`X, Y` be the endpoints of a circumdiameter of :math:`\triangle ABC`. Their Simson lines :math:`x, y` are perpendicular, and their intersection :math:`L = x \cap y` lies on the nine-point circle :math:`(N)` of :math:`\triangle ABC` (§ 295). The projections :math:`X', Y'` of :math:`X, Y` onto :math:`BC` lie on :math:`x, y`, respectively, and are symmetric with respect to the midpoint :math:`A'` of :math:`BC`; therefore the circle :math:`(X'Y')` having :math:`X'Y'` as diameter passes through :math:`L`.
+
+Now let :math:`P, P'` be *any* two points on the diameter :math:`XY`, and let :math:`D, D'` be their projections onto :math:`BC`. Letting :math:`O` be the circumcenter and :math:`R` the circumradius of :math:`\triangle ABC`, we obtain
+
+.. math::
+
+   A'D : A'X' = OP : R, \qquad A'D' : A'X' = OP' : R;

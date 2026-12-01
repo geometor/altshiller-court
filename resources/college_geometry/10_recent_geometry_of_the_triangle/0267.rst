@@ -1,0 +1,19 @@
+:folio: 0267
+:page: 248
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 248
+:language: en
+:status: ok
+
+**560. Theorem.** *The symmedian from any vertex of a triangle passes through the intersection of the tangents to the circumcircle at the other two vertices.*
+
+Let :math:`D` be the point where the tangents :math:`DB, DC` to the circumcircle :math:`(O)` of :math:`\triangle ABC` at :math:`B` and :math:`C` meet. Since :math:`D` is the pole of :math:`BC` with respect to :math:`(O)`, the diameter :math:`II'` of :math:`(O)` through :math:`D` (Fig. 135) is the perpendicular bisector (mediator) of :math:`BC`, meeting :math:`BC` at its midpoint :math:`A'`. Consequently :math:`(DA'II') = -1`, which gives the harmonic pencil :math:`A(DA'II') = -1`.
+
+Because :math:`\angle IAI'` is a right angle, the rays :math:`AI` and :math:`AI'` bisect :math:`\angle DAA'` (§ 355). Now :math:`AI` is the internal angle bisector of :math:`\angle A` and :math:`AA'` is the median of :math:`\triangle ABC`; by definition, :math:`AD` is therefore the symmedian of :math:`\triangle ABC` issued from :math:`A`.
+
+**561. Theorem.** *The segments into which a symmedian divides the opposite side of a triangle are proportional to the squares of the two adjacent sides.*
+
+The polar :math:`BC` of :math:`D` (Fig. 135) intersects the tangent :math:`AT_a` to the circumcircle :math:`(O)` at :math:`A` in the pole :math:`T_a` of the symmedian :math:`AD`. Therefore the trace :math:`S` of :math:`AD` on :math:`BC` is separated harmonically from :math:`T_a` by the points :math:`B, C` on :math:`(O)`. Since :math:`T_a` divides the segment :math:`BC` externally in the ratio :math:`AB^2 : AC^2` (§ 319), :math:`S` divides :math:`BC` internally in the same ratio :math:`AB^2 : AC^2`, which proves the theorem.
+
+**562. Remark.** This argument also shows that *a symmedian of a triangle is the harmonic conjugate of the tangent to the circumcircle at that vertex with respect to the two sides passing through that vertex.*

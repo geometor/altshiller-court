@@ -23,3 +23,8 @@ Internal and external division of a segment in a given ratio (§§ 54–56, Fig.
 .. collection::
    :type: item
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

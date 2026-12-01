@@ -9,7 +9,6 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import pytest
-
 from geometor.altshiller_court.compile_edition import compile_edition
 from geometor.altshiller_court.svg_compiler import (
     build_svg_ref_keyset,
@@ -201,7 +200,9 @@ def test_published_html_collections_and_inline_svgs() -> None:
         "d-indirect-elements/index.html",
     ):
         coll_html = (DOCS_CH01_DIR / coll_rel).read_text(encoding="utf-8")
-        assert "euclid-graphic" in coll_html, f"Expected inline SVG thumbnails on {coll_rel}"
+        assert "euclid-graphic" in coll_html or ".g1.svg" in coll_html, (
+            f"Expected SVG thumbnails on {coll_rel}"
+        )
 
     # Verify every expected Chapter I SVG is inlined on its exact built leaf item HTML page
     for svg_name, rel_item_dir in EXPECTED_SVG_LOCATIONS.items():

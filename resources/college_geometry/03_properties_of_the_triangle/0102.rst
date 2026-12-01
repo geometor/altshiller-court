@@ -1,0 +1,55 @@
+:folio: 0102
+:page: 83
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 83
+:language: en
+:status: ok
+
+(b) The point :math:`K'` being the midpoint of the side :math:`I_b I_c` of the trapezoid :math:`I_b I_c X_c X_b`, we have:
+
+.. math::
+
+   A'K' = \tfrac{1}{2}(I_b X_b + I_c X_c) = \tfrac{1}{2}(r_b + r_c).
+
+Thus we have the datum:
+
+.. math::
+
+   R, \quad a, \quad r_b + r_c.
+
+Analogous results are obtained considering the sides :math:`CA, AB` of the triangle and the circumdiameters perpendicular to these sides.
+
+**145. Corollary.** *The sum of the exradii of a triangle is equal to the inradius increased by four times the circumradius.*
+
+Indeed, :math:`KK' = KA' + A'K'`.
+
+**146. Carnot's Theorem.** *The sum of the distances of the circumcenter of a triangle from the three sides of the triangle is equal to the circumradius increased by the inradius.*
+
+Indeed, we have (Fig. 55):
+
+.. math::
+
+   OA' = OK - A'K = R - \tfrac{1}{2}(r_a - r),
+
+and similarly:
+
+.. math::
+
+   OB' = R - \tfrac{1}{2}(r_b - r), \quad OC' = R - \tfrac{1}{2}(r_c - r).
+
+Adding these three segments and taking into account the preceding proposition (§ 145), we obtain the stated result.
+
+*Note.* In the case of an obtuse-angled triangle the distance from the circumcenter to the side opposite the obtuse angle is to be taken negatively.
+
+**147. Problem.** *Construct a triangle given one side, the circumradius, and the inradius* :math:`(a, R, r)`.
+
+In the circle of radius :math:`R` construct a chord :math:`BC = a`. The angle :math:`A` is now determined (§ 69), and at the point :math:`I` the side :math:`BC` subtends an angle of :math:`90^\circ + \tfrac{1}{2} A` (§ 111); hence we have a locus for :math:`I` (§ 11, locus 7). A second locus for :math:`I` is the parallel to :math:`BC` at a distance :math:`r` from it. The problem may have two solutions.
+
+**148. Problem.** *Construct a triangle given one base angle, the sum of the two lateral sides, and the inradius* :math:`(B, b + c, r)`.
+
+Produce :math:`BA` (Fig. 56) and lay off :math:`AD = AC`. The triangle :math:`BID` may be constructed for we know the base :math:`BD = b + c`, the angle :math:`IBD = \tfrac{1}{2} B`, and the altitude to :math:`BD = r`. Now:
+
+.. math::
+
+   \angle DCI = DCA + ACI = \tfrac{1}{2} A + \tfrac{1}{2} C = 90^\circ - \tfrac{1}{2} B;

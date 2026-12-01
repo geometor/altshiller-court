@@ -1,0 +1,32 @@
+Folio 0159 (Page 140) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0158 (Page 139, end of Chapter IV)
+- **Current Folio** (``0159.rst``): Page ``140``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0160 (Page 141)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Chapter Opening**: Roman numeral ``V`` at top-left, title ``THE SIMSON LINE``, page number ``140`` centered at bottom.
+- **Article Numbers**: § 282 (the Simson–Wallace line theorem and its converse, numbered equations (1)–(4)).
+- **Cross-References on Page**: Fig. 82 (printed on p. 141).
+- **Hyphenations Resolved**: None on this page.
+- **Diplomatic Notes**:
+  - Equations (1)–(4) print only one ``∠`` symbol per equality (e.g., ``∠APN = AMN``); standard ``\angle`` symbols are restored on both sides in ``:math:``.
+  - In the penultimate line of the converse proof, the print reads ``i.e., angle NPL is supplementary to B`` — a minor authorial slip for ``angle APC is supplementary to B`` (since :math:`\angle NPL + \angle B = 180^\circ` already holds by (1), and (2) gives :math:`\angle APC = \angle NPL`, making :math:`\angle APC` supplementary to :math:`\angle B`). Both the logical deduction and the printed wording are noted here.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving numbered equations (1)–(4) and the direct and converse proofs.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text cites Fig. 82, which appears on p. 141).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0159.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

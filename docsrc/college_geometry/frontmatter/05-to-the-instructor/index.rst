@@ -14,9 +14,6 @@
 To the Instructor
 =================
 
-.. folio:: 0014
-   :page: xv
-
 This book contains much more material than it is possible to cover conveniently with an average college class that meets, say, three times a week for one semester. Some instructors circumvent the difficulty by following the book from its beginning to whatever part can be reached during the term. A good deal can be said in favor of such a procedure.
 
 However, a judicious selection of material in different parts of the book will give the student a better idea of the scope of modern geometry and will materially contribute to the broadening of his geometrical outlook.
@@ -34,4 +31,5 @@ See :ref:`Commentary on To the Instructor <frontmatter-05-to-the-instructor-comm
 .. toctree::
    :hidden:
 
+   summary
    commentary

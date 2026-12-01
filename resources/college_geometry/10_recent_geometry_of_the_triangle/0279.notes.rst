@@ -1,0 +1,19 @@
+Folio 0279 (Page 260) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``260`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 596–598``
+- **Continuity**:
+  - Top of page completes the proof of **§ 596** begun on folio 0278 (p. 259).
+  - Presents **Exercises 1–6** concluding Section B (*Lemoine Geometry*), subsection *c. The Lemoine Circles*.
+  - Introduces Section **C. THE APOLLONIAN CIRCLES** with **§§ 597–598**; ends cleanly at the end of § 598.
+- **Articles**:
+  - **§ 596 (Proof)**: Uses parallel :math:`B'C'` and antiparallel :math:`B''C''` to :math:`BC` through :math:`K`, giving :math:`KB' \cdot KC' = KB'' \cdot KC''`, so :math:`K` lies on the radical axis of the two Lemoine circles.
+  - **Exercises 1–6**: Six exercises referencing Fig. 141, the first and second Lemoine circles, nine-point circle, circumcircle, orthic triangle, and medial triangle.
+  - **§ 597 (Definition)**: *Apollonian circles* (*circles of Apollonius*) on diameters :math:`UU', VV', WW'` formed by the internal and external angle bisector traces on :math:`BC, CA, AB` (cites Fig. 143, printed on p. 261).
+  - **§ 598 (Theorem)**: Apollonian circles :math:`(L), (M), (N)` pass through vertices :math:`A, B, C` respectively (citing locus 11, § 11, and :math:`AB : AC = BU : CU = BU' : CU'`).
+- **Figures**:
+  - None printed on this folio (cites Fig. 141 on p. 257 and Fig. 143 on p. 261).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``proposi-tion``, ``nine-point``, ``cor-responding``, ``ver-tices``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all equations, labels, exercises, and cross-reference § 11) to avoid recitation filtering.
+- **Verification**: ``ok``

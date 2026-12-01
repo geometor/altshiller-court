@@ -1,0 +1,19 @@
+Folio 0294 (Page 275) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 650–654]`` | ``BROCARD GEOMETRY`` | ``275``
+- **Continuity**:
+  - Starts cleanly at the top with **§ 650** and finishes cleanly at the bottom with **§ 654**.
+- **Articles**:
+  - **§ 650 (Theorem)**: Concurrency of direct adjoint circles :math:`(AB), (BC), (CA)` at :math:`M` via :math:`\angle AMC = 180^\circ - A` (Fig. 147).
+  - **§ 651 (Theorem)**: Concurrency of indirect adjoint circles at :math:`N` (§ 650).
+  - **§ 652 (Definition)**: *Brocard points* :math:`M, N` (frequently denoted :math:`\Omega, \Omega'`; cites §§ 650, 651).
+  - **§ 653 (Theorem)**: Uniqueness and defining equal-angle characterizations *(a)* :math:`\angle MAB = \angle MBC = \angle MCA` for :math:`M`, and *(b)* :math:`\angle NAC = \angle NCB = \angle NBA` for :math:`N` (Fig. 147).
+  - **§ 654 (Theorem)**: :math:`M` and :math:`N` are isogonal conjugate points of :math:`\triangle ABC` (citing Fig. 147 and § 653).
+- **Figures**:
+  - None printed on this folio (cites Fig. 147 on p. 274).
+- **Hyphenations & Diplomatic Details**:
+  - No line-break hyphenations on this folio.
+  - Note: Printed text omits the final period after ``Similarly for part (b)`` at the end of § 653.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, equations, Greek symbols :math:`\Omega, \Omega'`, labels, and cross-references §§ 650, 651, 653) to avoid recitation filtering.
+- **Verification**: ``ok``

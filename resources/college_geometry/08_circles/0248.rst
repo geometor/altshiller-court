@@ -1,0 +1,18 @@
+:folio: 0248
+:page: 229
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Exercises — p. 229 (Supplementary Exercises 19–28)
+:language: en
+:status: ok
+
+19. Given two fixed points :math:`A, B` and a variable line passing through a fixed point, construct the two circles passing through :math:`A, B` and tangent to the variable line at :math:`M` and :math:`N`. Prove that the circle through :math:`M, N`, and :math:`A` (or :math:`B`) passes through a second fixed point.
+20. Let :math:`S` be a center of similitude of two orthogonal circles intersecting at :math:`A` and :math:`C`. If :math:`B` and :math:`D` are the intersections of the polars of :math:`S` with respect to the two circles with their line of centers, prove that :math:`ABCD` is a square.
+21. Construct two circles given their two centers of similitude, the length of one common tangent, and the direction of another common tangent.
+22. Determine the locus of a point :math:`P` such that the tangent lengths :math:`PA, PB, PC` from :math:`P` to three given coaxal circles satisfy :math:`PA \cdot PB : PC^2 = k`.
+23. From two variable points :math:`C, D` lying on a fixed line :math:`s` at equal distances from the center :math:`O` of a given circle :math:`(O)`, tangents :math:`CE` and :math:`DF` are drawn to :math:`(O)`, intersecting at :math:`M`. Find the locus of: (a) :math:`M`; (b) the incenter and the orthocenter of triangle :math:`MEF`; (c) the circumcenter of triangle :math:`PEF`, where :math:`P` is a given point.
+24. If two circles intersect at :math:`A` and :math:`B` and are both tangent to a third circle at :math:`C` and :math:`D`, prove that :math:`AC : AD = BC : BD`.
+25. Prove that the polar of a common intersection point of two intersecting circles with respect to a variable circle tangent to both given circles in a fixed mode of contact (both internally, both externally, or one internally and the other externally) passes through a fixed point. Show that when the two given circles are tangent to one another, the property holds for their point of tangency.
+26. Prove that the three common chords of the circumcircle of a triangle with its three excircles meet the corresponding opposite sides of the triangle in three collinear points.
+27. Let :math:`p, q, r` be the lengths of the tangents drawn to a circle :math:`(S)` from the vertices of a triangle with side lengths :math:`a, b, c`. If one of the products :math:`ap, bq, cr` equals the sum of the other two, prove that :math:`(S)` is tangent to the circumcircle of the triangle.
+28. Four circles can be constructed tangent to sides :math:`AB, AC` of triangle :math:`ABC` and to its circumcircle :math:`(O)`. Prove that the four polars of :math:`A` with respect to these four circles pass each through one of the four tritangent centers of :math:`ABC`.

@@ -1,0 +1,28 @@
+:folio: 0184
+:page: 165
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Exercises & Supplementary Exercises — p. 165 (Exercises 6–9; Supplementary 1–11)
+:language: en
+:status: ok
+
+6. Let the circumdiameters :math:`AP, BQ, CR` of triangle :math:`ABC` intersect sides :math:`BC, CA, AB` at :math:`K, L, M`, respectively. Prove that :math:`(KP : AK) + (LQ : AQ) + (MR : AM) = 1` *(printed text; mathematically :math:`(KP : AK) + (LQ : BL) + (MR : CM) = 1`)*.
+7. Prove that the line joining the incenter of triangle :math:`ABC` to the midpoint of the segment connecting :math:`A` to the Nagel point of :math:`ABC` is bisected by the median drawn from :math:`A`.
+8. Apply Desargues' theorem to prove that: (a) the sidelines of the orthic triangle intersect the corresponding sidelines of the given triangle in three collinear points; (b) the lines connecting the points of contact of the sides of a triangle with its inscribed circle intersect the corresponding sidelines of the triangle in three collinear points; (c) the lines joining the vertices of a triangle to the corresponding vertices of its tangential triangle are concurrent. Formulate and prove further analogous propositions.
+9. Using Desargues' theorem, construct with straightedge (ruler) alone the line connecting a given point to the inaccessible point of intersection of two given lines.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. Derive the Simson line theorem (§ 282) as a consequence of Menelaus' theorem.
+2. Prove that: (a) the twelve lines drawn from the vertices of a triangle to the points of contact of the opposite sides with the tritangent circles concur by threes in eight points forming four pairs of isotomic conjugates for the triangle; (b) four of these eight points are the tritangent centers of the anticomplementary triangle of the given triangle.
+3. Given two triangles symmetric to each other with respect to a point, prove that the reciprocal transversals of the sidelines of one triangle taken with respect to the other triangle are concurrent.
+4. If the sides of the cevian triangle of a point with respect to a given triangle are antiparallel to the corresponding sides of the given triangle, prove that the point must be the orthocenter of the given triangle.
+5. Three parallel lines are intersected by three parallel transversals in the points :math:`A, B, C`; :math:`A', B', C'`; :math:`A'', B'', C''`. Prove that the three lines :math:`B''C, C'A'', AB'` are concurrent.
+
+6. Prove that the lines connecting the vertices of a given equilateral triangle to the reflections (images) of an arbitrary point across the respective opposite sidelines are concurrent.
+7. Triangle :math:`(Q) = DEF` is inscribed in triangle :math:`(P) = ABC`, and triangle :math:`(R) = KLM` is inscribed in :math:`(Q)`. Prove that if any two of these three triangles are perspective to the third, then they are perspective to each other.
+8. Concurrent cevians through a point :math:`O` from the vertices of triangle :math:`ABC` meet the opposite sidelines at :math:`D, E, F`. Prove that the lines joining :math:`A, B, C` to the midpoints of segments :math:`EF, FD, DE`, respectively, are concurrent.
+9. Let :math:`(Q)` be the cevian triangle of a point :math:`M` with respect to triangle :math:`(P)`. Prove that the triangle formed by the lines through the vertices of :math:`(P)` parallel to the corresponding sides of :math:`(Q)` is perspective to :math:`(P)`.
+10. Prove that the three lines joining the midpoints of three concurrent cevians of a triangle to the midpoints of the corresponding sides of the triangle are concurrent.
+11. The lines through the vertices of a given triangle :math:`(Q)` parallel to the respective sides of a second given triangle :math:`(P')` form a triangle :math:`(P)`, while the lines through the vertices of :math:`(P')` parallel to the respective sides of :math:`(Q)` form a triangle :math:`(Q')`. Prove that if the triangles in one of the pairs :math:`(P), (Q)` or :math:`(P'), (Q')` are perspective, then the triangles in the other pair are likewise perspective.

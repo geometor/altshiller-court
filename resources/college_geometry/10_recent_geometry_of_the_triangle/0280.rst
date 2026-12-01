@@ -1,0 +1,33 @@
+:folio: 0280
+:page: 261
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 261
+:language: en
+:status: ok
+
+*Otherwise.* Because segment :math:`UU'` subtends a right angle at :math:`A`, the vertex :math:`A` necessarily lies on the circle :math:`(L)`.
+
+The same holds for the other two Apollonian circles :math:`(M)` and :math:`(N)`.
+
+**599. Theorem.** *The circumcircle of a triangle is orthogonal to all three Apollonian circles of the triangle.*
+
+Since :math:`(BCUU') = -1`, the points :math:`B` and :math:`C` are inverses with respect to the circle :math:`(L)` (Fig. 143); consequently :math:`(L)` is orthogonal to the circumcircle :math:`(O)` of :math:`\triangle ABC` (§ 369). The same argument applies to the circles :math:`(M)` and :math:`(N)`.
+
+**600. Theorem.** *The three Apollonian circles of a triangle intersect in two common points.*
+
+Because the Apollonian circle :math:`(M)` passes through vertex :math:`B`, which lies in the interior of circle :math:`(L)`, the two circles :math:`(L)` and :math:`(M)` intersect (Fig. 143). The same holds for the pairs :math:`(L), (N)` and :math:`(M), (N)`.
+
+Now let :math:`J` denote one of the two intersections of :math:`(L)` and :math:`(M)`. By § 598,
+
+.. math::
+
+   JA : JC = BA : BC, \qquad JB : JC = BA : CA,
+
+whence
+
+.. math::
+
+   JA : JB = CA : CB,
+
+which shows that :math:`J` belongs to the circle :math:`(N)` as well.

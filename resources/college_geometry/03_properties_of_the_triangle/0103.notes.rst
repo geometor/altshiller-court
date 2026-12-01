@@ -1,0 +1,13 @@
+Folio 0103 (Page 84) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``84    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 148, 149, 150``
+- **Folio continuity**: Completes § 148 from p. 83 and presents §§ 149–150 completely, ending cleanly at the bottom of the page.
+- **Articles**: §§ 148 (continued), 149, 150.
+- **Figures**:
+  - **Fig. 56**: Triangle :math:`ABC` with horizontal base :math:`BC`, side :math:`BA` produced upward to :math:`D` (:math:`AD = AC`), segment :math:`CD`, and segments :math:`AI`, :math:`BI`, :math:`CI`, :math:`DI` to incenter :math:`I`.
+  - **Fig. 57**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)` with horizontal base :math:`BC` and midpoint :math:`A'`. Vertical altitude line :math:`APDQ` perpendicular to :math:`BC` at :math:`D`, internal bisector :math:`AIKI_a` meeting the circumcircle at :math:`K`, circle centered at :math:`K` on diameter :math:`I I_a` passing through :math:`B` and :math:`C`, perpendiculars :math:`PI` and :math:`Q I_a` (dashed) to :math:`ADQ`, vertical diameter through :math:`O, A', K`, arc of circle :math:`(A, m_a)` through :math:`A'`, and dashed mediator of :math:`AK` meeting :math:`A'K` produced at :math:`O`.
+- **Hyphenations resolved**: ``intersec- / tion`` → ``intersection``, ``tan- / gent`` → ``tangent``, ``re- / spect`` → ``respect``.
+- **Diplomatic & mathematical notes**:
+  - In § 149, the printed enunciation reads ``the inradius, and exradius,`` (evidently a misprint for ``an exradius``) and the proof cites ``(§ 142 a)`` where the relation :math:`A'K = \tfrac{1}{2}(r_a - r)` is proved in § 144 (a) on p. 82; both are transcribed faithfully as printed.

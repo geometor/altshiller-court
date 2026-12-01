@@ -1,0 +1,35 @@
+:folio: 0192
+:page: 173
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 173 (Apollonian Ratio & Pedal Triangles of Inverse Points, §§ 360–362)
+:language: en
+:status: ok
+
+**360. Theorem.** *The ratio of the distances of a variable point on a circle from two fixed inverse points is constant.*
+
+Let the inverse points :math:`P, Q` lie on diameter :math:`AB` (Fig. 97). By § 359 the range :math:`(ABPQ)` is harmonic, and therefore the pencil :math:`M(ABPQ)` is harmonic for any point :math:`M` on the circle. Because :math:`\angle AMB = 90^\circ`, the conjugate rays :math:`MA, MB` bisect :math:`\angle PMQ` (§ 355), yielding:
+
+.. math::
+
+   MP : MQ = PB : BQ.
+
+**361. Definition.** The triangle whose vertices are the feet of the perpendiculars dropped from a given point onto the sidelines of a given triangle is called the *pedal triangle* of that point with respect to (or for) the given triangle.
+
+**362. Theorem.** *(a) The pedal triangles, with respect to a given triangle, of two points that are inverse with respect to the circumcircle of the triangle are similar.*
+
+.. rubric:: Fig. 98
+
+*(b) Conversely. If two points have similar pedal triangles with respect to a given triangle, then those two points are inverse with respect to the circumcircle of the given triangle.*
+
+Let :math:`DEF` and :math:`D'E'F'` be the pedal triangles of :math:`P` and :math:`P'` with respect to triangle :math:`ABC`. In the two circles constructed on diameters :math:`AP` and :math:`AP'`, the chords :math:`EF` and :math:`E'F'` (Fig. 98) subtend the same angle :math:`A` (or its supplement); consequently, the two isosceles triangles formed by chords :math:`EF, E'F'` with the centers of their respective circles are similar. Therefore:
+
+.. math::
+
+   EF : E'F' = AP : AP'.
+
+Similarly:
+
+.. math::
+
+   FD : F'D' = BP : BP', \qquad DE : D'E' = CP : CP'.

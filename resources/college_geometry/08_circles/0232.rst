@@ -1,0 +1,37 @@
+:folio: 0232
+:page: 213
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Coaxal Circles — p. 213 (§§ 475–480)
+:language: en
+:status: ok
+
+If :math:`P` is a point of the locus, the circle :math:`(S)` passing through :math:`P` and coaxal with the given circles :math:`(A)`, :math:`(B)` (§ 451) will have for its center the point :math:`S` which divides the line of centers :math:`AB` of the given circles in the given ratio, internally, if the ratio is negative, and externally, if that ratio is positive (§ 474). Thus the position of the center :math:`S`, and therefore of the circle :math:`(S)`, is uniquely determined by the given ratio, independently of the position of :math:`P`; hence the proposition.
+
+**476. Remark.** If the ratio is given only in magnitude (§ 475), the locus of :math:`P` consists of two circles coaxal with the given circles and having for centers the two points which divide the line of centers of the two given circles internally and externally in the given ratio.
+
+**477. Theorem.** *The circle of similitude of two given circles is coaxal with these circles.*
+
+If :math:`P` is a point of the circle of similitude of the two given circles :math:`(A, a)`, :math:`(B, b)`, we have:
+
+.. math::
+
+   PA : PB = a : b, \quad \text{or} \quad (PA^2 - a^2) : (PB^2 - b^2) = a^2 : b^2.
+
+Thus the ratio of the powers of any point of the circle of similitude of the two given circles with respect to these circles is constant; hence the proposition (§ 475).
+
+**478. Corollary.** *One of the two centers of similitude of two nonintersecting circles lies between the limiting points of the two circles.*
+
+Indeed, the limiting points :math:`L, L'` of two circles :math:`(A), (B)` are inverse points with respect to any circle coaxal with :math:`(A), (B)` (§ 448 a), and in particular with respect to the circle of similitude of :math:`(A), (B)` (§ 477); hence the centers of similitude :math:`S, S'` of :math:`(A), (B)` are separated harmonically by the points :math:`L, L'`.
+
+**479. Remark I.** *If from a point on the circle of similitude of two circles tangents can be drawn to these circles, the ratio of these tangents is equal to the ratio of the radii of the circles.*
+
+**480. Remark II.** *Two circles subtend equal angles at any point of their circle of similitude.*
+
+For if :math:`MP, MQ` (Fig. 117) are the tangents to the circles :math:`(A, a)`, :math:`(B, b)` from a point :math:`M` of their circle of similitude, we have (§ 479):
+
+.. math::
+
+   MP : MQ = a : b;
+
+hence the two right triangles :math:`MPA, MQB` are similar.

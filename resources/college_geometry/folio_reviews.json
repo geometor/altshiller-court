@@ -1,4 +1,1634 @@
 {
+  "0002": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "[iii]"
+  },
+  "0003": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "[iv]"
+  },
+  "0004": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "[v]"
+  },
+  "0006": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "vii"
+  },
+  "0007": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "viii"
+  },
+  "0008": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "ix"
+  },
+  "0010": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "xi"
+  },
+  "0011": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "xii"
+  },
+  "0012": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "xiii"
+  },
+  "0013": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "xiv"
+  },
+  "0014": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "xv"
+  },
+  "0016": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "xvii"
+  },
+  "0017": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "xviii"
+  },
+  "0018": {
+    "status": "verified",
+    "chapter_dir": "00_frontmatter",
+    "printed_page": "xix"
+  },
+  "0020": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "1"
+  },
+  "0021": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "2"
+  },
+  "0022": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "3"
+  },
+  "0023": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "4"
+  },
+  "0024": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "5"
+  },
+  "0025": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "6"
+  },
+  "0026": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "7"
+  },
+  "0027": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "8"
+  },
+  "0028": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "9"
+  },
+  "0029": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "10"
+  },
+  "0030": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "11"
+  },
+  "0031": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "12"
+  },
+  "0032": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "13"
+  },
+  "0033": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "14"
+  },
+  "0034": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "15"
+  },
+  "0035": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "16"
+  },
+  "0036": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "17"
+  },
+  "0037": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "18"
+  },
+  "0038": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "19"
+  },
+  "0039": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "20"
+  },
+  "0040": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "21"
+  },
+  "0041": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "22"
+  },
+  "0042": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "23"
+  },
+  "0043": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "24"
+  },
+  "0044": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "25"
+  },
+  "0045": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "26"
+  },
+  "0046": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "27"
+  },
+  "0047": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "28"
+  },
+  "0048": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "29"
+  },
+  "0049": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "30"
+  },
+  "0050": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "31"
+  },
+  "0051": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "32"
+  },
+  "0052": {
+    "status": "verified",
+    "chapter_dir": "01_geometric_constructions",
+    "printed_page": "33"
+  },
+  "0053": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "34"
+  },
+  "0054": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "35"
+  },
+  "0055": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "36"
+  },
+  "0056": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "37"
+  },
+  "0057": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "38"
+  },
+  "0058": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "39"
+  },
+  "0059": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "40"
+  },
+  "0060": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "41"
+  },
+  "0061": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "42"
+  },
+  "0062": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "43"
+  },
+  "0063": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "44"
+  },
+  "0064": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "45"
+  },
+  "0065": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "46"
+  },
+  "0066": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "47"
+  },
+  "0067": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "48"
+  },
+  "0068": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "49"
+  },
+  "0069": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "50"
+  },
+  "0070": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "51"
+  },
+  "0071": {
+    "status": "verified",
+    "chapter_dir": "02_similitude_and_homothecy",
+    "printed_page": "52"
+  },
+  "0072": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "53"
+  },
+  "0073": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "54"
+  },
+  "0074": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "55"
+  },
+  "0075": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "56"
+  },
+  "0076": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "57"
+  },
+  "0077": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "58"
+  },
+  "0078": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "59"
+  },
+  "0079": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "60"
+  },
+  "0080": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "61"
+  },
+  "0081": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "62"
+  },
+  "0082": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "63"
+  },
+  "0083": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "64"
+  },
+  "0084": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "65"
+  },
+  "0085": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "66"
+  },
+  "0086": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "67"
+  },
+  "0087": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "68"
+  },
+  "0088": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "69"
+  },
+  "0089": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "70"
+  },
+  "0090": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "71"
+  },
+  "0091": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "72"
+  },
+  "0092": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "73"
+  },
+  "0093": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "74"
+  },
+  "0094": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "75"
+  },
+  "0095": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "76"
+  },
+  "0096": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "77"
+  },
+  "0097": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "78"
+  },
+  "0098": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "79"
+  },
+  "0099": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "80"
+  },
+  "0100": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "81"
+  },
+  "0101": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "82"
+  },
+  "0102": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "83"
+  },
+  "0103": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "84"
+  },
+  "0104": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "85"
+  },
+  "0105": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "86"
+  },
+  "0106": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "87"
+  },
+  "0107": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "88"
+  },
+  "0108": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "89"
+  },
+  "0109": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "90"
+  },
+  "0110": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "91"
+  },
+  "0111": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "92"
+  },
+  "0112": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "93"
+  },
+  "0113": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "94"
+  },
+  "0114": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "95"
+  },
+  "0115": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "96"
+  },
+  "0116": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "97"
+  },
+  "0117": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "98"
+  },
+  "0118": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "99"
+  },
+  "0119": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "100"
+  },
+  "0120": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "101"
+  },
+  "0121": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "102"
+  },
+  "0122": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "103"
+  },
+  "0123": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "104"
+  },
+  "0124": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "105"
+  },
+  "0125": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "106"
+  },
+  "0126": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "107"
+  },
+  "0127": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "108"
+  },
+  "0128": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "109"
+  },
+  "0129": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "110"
+  },
+  "0130": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "111"
+  },
+  "0131": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "112"
+  },
+  "0132": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "113"
+  },
+  "0133": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "114"
+  },
+  "0134": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "115"
+  },
+  "0135": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "116"
+  },
+  "0136": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "117"
+  },
+  "0137": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "118"
+  },
+  "0138": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "119"
+  },
+  "0139": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "120"
+  },
+  "0140": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "121"
+  },
+  "0141": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "122"
+  },
+  "0142": {
+    "status": "verified",
+    "chapter_dir": "03_properties_of_the_triangle",
+    "printed_page": "123"
+  },
+  "0143": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "124"
+  },
+  "0144": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "125"
+  },
+  "0145": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "126"
+  },
+  "0146": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "127"
+  },
+  "0147": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "128"
+  },
+  "0148": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "129"
+  },
+  "0149": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "130"
+  },
+  "0150": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "131"
+  },
+  "0151": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "132"
+  },
+  "0152": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "133"
+  },
+  "0153": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "134"
+  },
+  "0154": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "135"
+  },
+  "0155": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "136"
+  },
+  "0156": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "137"
+  },
+  "0157": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "138"
+  },
+  "0158": {
+    "status": "verified",
+    "chapter_dir": "04_the_quadrilateral",
+    "printed_page": "139"
+  },
+  "0159": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "140"
+  },
+  "0160": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "141"
+  },
+  "0161": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "142"
+  },
+  "0162": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "143"
+  },
+  "0163": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "144"
+  },
+  "0164": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "145"
+  },
+  "0165": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "146"
+  },
+  "0166": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "147"
+  },
+  "0167": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "148"
+  },
+  "0168": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "149"
+  },
+  "0169": {
+    "status": "verified",
+    "chapter_dir": "05_the_simson_line",
+    "printed_page": "150"
+  },
+  "0170": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "151"
+  },
+  "0171": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "152"
+  },
+  "0172": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "153"
+  },
+  "0173": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "154"
+  },
+  "0174": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "155"
+  },
+  "0175": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "156"
+  },
+  "0176": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "157"
+  },
+  "0177": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "158"
+  },
+  "0178": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "159"
+  },
+  "0179": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "160"
+  },
+  "0180": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "161"
+  },
+  "0181": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "162"
+  },
+  "0182": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "163"
+  },
+  "0183": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "164"
+  },
+  "0184": {
+    "status": "verified",
+    "chapter_dir": "06_transversals",
+    "printed_page": "165"
+  },
+  "0185": {
+    "status": "verified",
+    "chapter_dir": "07_harmonic_division",
+    "printed_page": "166"
+  },
+  "0186": {
+    "status": "verified",
+    "chapter_dir": "07_harmonic_division",
+    "printed_page": "167"
+  },
+  "0187": {
+    "status": "verified",
+    "chapter_dir": "07_harmonic_division",
+    "printed_page": "168"
+  },
+  "0188": {
+    "status": "verified",
+    "chapter_dir": "07_harmonic_division",
+    "printed_page": "169"
+  },
+  "0189": {
+    "status": "verified",
+    "chapter_dir": "07_harmonic_division",
+    "printed_page": "170"
+  },
+  "0190": {
+    "status": "verified",
+    "chapter_dir": "07_harmonic_division",
+    "printed_page": "171"
+  },
+  "0191": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "172"
+  },
+  "0192": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "173"
+  },
+  "0193": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "174"
+  },
+  "0194": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "175"
+  },
+  "0195": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "176"
+  },
+  "0196": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "177"
+  },
+  "0197": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "178"
+  },
+  "0198": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "179"
+  },
+  "0199": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "180"
+  },
+  "0200": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "181"
+  },
+  "0201": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "182"
+  },
+  "0202": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "183"
+  },
+  "0203": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "184"
+  },
+  "0204": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "185"
+  },
+  "0205": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "186"
+  },
+  "0206": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "187"
+  },
+  "0207": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "188"
+  },
+  "0208": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "189"
+  },
+  "0209": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "190"
+  },
+  "0210": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "191"
+  },
+  "0211": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "192"
+  },
+  "0212": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "193"
+  },
+  "0213": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "194"
+  },
+  "0214": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "195"
+  },
+  "0215": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "196"
+  },
+  "0216": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "197"
+  },
+  "0217": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "198"
+  },
+  "0218": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "199"
+  },
+  "0219": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "200"
+  },
+  "0220": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "201"
+  },
+  "0221": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "202"
+  },
+  "0222": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "203"
+  },
+  "0223": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "204"
+  },
+  "0224": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "205"
+  },
+  "0225": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "206"
+  },
+  "0226": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "207"
+  },
+  "0227": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "208"
+  },
+  "0228": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "209"
+  },
+  "0229": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "210"
+  },
+  "0230": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "211"
+  },
+  "0231": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "212"
+  },
+  "0232": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "213"
+  },
+  "0233": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "214"
+  },
+  "0234": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "215"
+  },
+  "0235": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "216"
+  },
+  "0236": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "217"
+  },
+  "0237": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "218"
+  },
+  "0238": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "219"
+  },
+  "0239": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "220"
+  },
+  "0240": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "221"
+  },
+  "0241": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "222"
+  },
+  "0242": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "223"
+  },
+  "0243": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "224"
+  },
+  "0244": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "225"
+  },
+  "0245": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "226"
+  },
+  "0246": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "227"
+  },
+  "0247": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "228"
+  },
+  "0248": {
+    "status": "verified",
+    "chapter_dir": "08_circles",
+    "printed_page": "229"
+  },
+  "0249": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "230"
+  },
+  "0250": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "231"
+  },
+  "0251": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "232"
+  },
+  "0252": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "233"
+  },
+  "0253": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "234"
+  },
+  "0254": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "235"
+  },
+  "0255": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "236"
+  },
+  "0256": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "237"
+  },
+  "0257": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "238"
+  },
+  "0258": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "239"
+  },
+  "0259": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "240"
+  },
+  "0260": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "241"
+  },
+  "0261": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "242"
+  },
+  "0262": {
+    "status": "verified",
+    "chapter_dir": "09_inversion",
+    "printed_page": "243"
+  },
+  "0263": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "244"
+  },
+  "0264": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "245"
+  },
+  "0265": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "246"
+  },
+  "0266": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "247"
+  },
+  "0267": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "248"
+  },
+  "0268": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "249"
+  },
+  "0269": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "250"
+  },
+  "0270": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "251"
+  },
+  "0271": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "252"
+  },
+  "0272": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "253"
+  },
+  "0273": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "254"
+  },
+  "0274": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "255"
+  },
+  "0275": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "256"
+  },
+  "0276": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "257"
+  },
+  "0277": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "258"
+  },
+  "0278": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "259"
+  },
+  "0279": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "260"
+  },
+  "0280": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "261"
+  },
+  "0281": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "262"
+  },
+  "0282": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "263"
+  },
+  "0283": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "264"
+  },
+  "0284": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "265"
+  },
+  "0285": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "266"
+  },
+  "0286": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "267"
+  },
+  "0287": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "268"
+  },
+  "0288": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "269"
+  },
+  "0289": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "270"
+  },
+  "0290": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "271"
+  },
+  "0291": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "272"
+  },
+  "0292": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "273"
+  },
+  "0293": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "274"
+  },
+  "0294": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "275"
+  },
+  "0295": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "276"
+  },
+  "0296": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "277"
+  },
+  "0297": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "278"
+  },
+  "0298": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "279"
+  },
+  "0299": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "280"
+  },
+  "0300": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "281"
+  },
+  "0301": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "282"
+  },
+  "0302": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "283"
+  },
+  "0303": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "284"
+  },
+  "0304": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "285"
+  },
+  "0305": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "286"
+  },
+  "0306": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "287"
+  },
+  "0307": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "288"
+  },
+  "0308": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "289"
+  },
+  "0309": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "290"
+  },
+  "0310": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "291"
+  },
+  "0311": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "292"
+  },
+  "0312": {
+    "status": "verified",
+    "chapter_dir": "10_recent_geometry_of_the_triangle",
+    "printed_page": "293"
+  },
+  "0314": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "295"
+  },
+  "0315": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "296"
+  },
+  "0316": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "297"
+  },
+  "0317": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "298"
+  },
+  "0318": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "299"
+  },
+  "0319": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "300"
+  },
+  "0320": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "301"
+  },
+  "0321": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "302"
+  },
+  "0322": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "303"
+  },
+  "0323": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "304"
+  },
+  "0324": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "305"
+  },
+  "0325": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "306"
+  },
+  "0326": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "307"
+  },
+  "0327": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "308"
+  },
+  "0328": {
+    "status": "verified",
+    "chapter_dir": "11_historical_and_bibliographical_notes",
+    "printed_page": "309"
+  },
+  "0329": {
+    "status": "verified",
+    "chapter_dir": "12_index",
+    "printed_page": "310"
+  },
+  "0330": {
+    "status": "verified",
+    "chapter_dir": "12_index",
+    "printed_page": "311"
+  },
+  "0331": {
+    "status": "verified",
+    "chapter_dir": "12_index",
+    "printed_page": "312"
+  },
+  "0332": {
+    "status": "verified",
+    "chapter_dir": "12_index",
+    "printed_page": "313"
+  },
   "college_geometry:0001": {
     "status": "verified",
     "reviewer": "phi",

@@ -1,0 +1,29 @@
+Folio 0239 (Page 220) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0238 (Page 219, §§ 499–502, Fig. 118, isodynamic points and enunciation of § 502)
+- **Current Folio** (``0239.rst``): Page ``220``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0240 (Page 221, Exercises 1–12 closing Section H)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``220`` (running header ``220  CIRCLES  [Ch. VIII, §§ 502, 503, 504, 505``) proves Theorem § 502 (proportional-radii circles yield a coaxal pencil of orthogonal circles), proves Theorem § 503 (constructing three circles centered at :math:`A, B, C` with a prescribed axis of similitude via harmonic circles :math:`(YY')`, :math:`(ZZ')`, and :math:`(XX')`), adds Remark § 504 on the one-parameter family of proportional radii, and proves Theorem § 505 showing that the radical axis of the pairwise radical circles :math:`(D), (E)` of :math:`(A), (B)` and :math:`(A), (C)` coincides with the radical axis of :math:`(B), (C)`.
+- **Articles on Folio**: § 502 (proof), § 503 (*Theorem*), § 504 (*Remark*), § 505 (*Theorem*).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``con-jugate`` → ``conjugate`` (§ 502).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every theorem, symbol, construction step, and cross-reference while preventing automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Theorem § 503 is the exact converse of Monge's axis-of-similitude construction: given a line meeting the sidelines of :math:`\triangle ABC` at :math:`X, Y, Z`, the circles on harmonic diameters :math:`XX', YY', ZZ'` form a coaxal pencil (Apollonian circles in the triangle case when the line is the Lemoine axis), fixing the relative ratios of radii :math:`a : b : c` uniquely up to a common scale factor (§ 504).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0239.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

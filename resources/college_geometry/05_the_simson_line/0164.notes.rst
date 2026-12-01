@@ -1,0 +1,29 @@
+Folio 0164 (Page 145) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0163 (Page 144, § 292, Fig. 84)
+- **Current Folio** (``0164.rst``): Page ``145``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0165 (Page 146)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. V, §§ 292, 293] / THE SIMSON LINE / 145``
+- **Exercises & Article Numbers**: ``EXERCISES`` 1–12 (including Steiner's line in Ex. 11 and Simson-line angle-bisector duality in Ex. 10), followed by § 293 (angle between two Simson lines, proof continuing onto p. 146).
+- **Cross-References on Page**: Fig. 85 (printed on p. 146).
+- **Hyphenations Resolved**: ``Con-sider`` → ``Consider``; ``bisec-tors`` → ``bisectors``; ``cir-cumcircle`` → ``circumcircle``; ``circum-circle`` → ``circumcircle``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every identity (:math:`PA \cdot PL = PB \cdot PM = PC \cdot PN` in Ex. 7c), notation (:math:`P(ABC)`, :math:`(T')`), and page-break continuity for § 293.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text cites Fig. 85, which appears on p. 146).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0164.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

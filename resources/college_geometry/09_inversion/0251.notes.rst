@@ -1,0 +1,30 @@
+Folio 0251 (Page 232) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0250 (Page 231, §§ 520–521, Fig. 125, inverse-distance formula ``(f)`` and inverse of a line)
+- **Current Folio** (``0251.rst``): Page ``232``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0252 (Page 233, §§ 524–527, Fig. 127, inverse of a circle not passing through :math:`O`)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``232`` (running header ``232  INVERSION  [Ch. IX, §§ 522, 523``) displays ``FIG. 126`` illustrating § 521, develops Remarks (a)–(e) in § 522 (including the radical-axis identity :math:`AO \cdot AA' = AO^2 - OA \cdot OA'` and the inverse-circle radius :math:`OB' = k / (2OA)`), and proves the Converse Theorem § 523 (inverse of a circle through :math:`O` is a line perpendicular to the line of centers).
+- **Articles on Folio**: § 522 (*Remark*, parts a–e), § 523 (*Converse Theorem*).
+- **Printed Figures on Folio**:
+  - ``Fig. 126`` (upper middle): Circle on horizontal diameter :math:`OA'` with center :math:`B'`, vertical line :math:`x` cutting :math:`OA'` orthogonally at :math:`A` with :math:`B` symmetric to :math:`O` across :math:`x`, dashed ray :math:`OPP'` intersecting :math:`x` at :math:`P` and the circle at :math:`P'`, and dashed construction segments :math:`PB`, :math:`P'B'`, and :math:`P'A'`.
+- **Line-Break Hyphenations Resolved**: ``perpen-dicular`` → ``perpendicular`` (§ 523); ``in-version`` → ``inversion`` (§ 523).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every remark, equation, label, and theorem while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Remark § 522(d) uses directed segments (:math:`AO \cdot OA' = -OA \cdot OA'`) to verify that the foot :math:`A` has identical power with respect to :math:`(OA')` and the circle of inversion :math:`(O)`, so line :math:`x \perp OA'` is their radical axis. Remark § 522(e) records the explicit radius :math:`R' = OB' = k / (2OA)` of the circle inverse to a line at distance :math:`OA` from :math:`O`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0251.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

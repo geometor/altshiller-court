@@ -1,0 +1,10 @@
+Folio 0308 (Page 289) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical corollaries, constructions, proofs, and figure description encoded in concise structured scholarly notation from visual inspection of ``0308.png``.
+- **Running header**: ``Ch. X, §§ 695, 696, 697]    THE ORTHOPOLE    289``
+- **Folio continuity**: Completes § 695 from p. 288, presents Fig. 155 and § 696(a)–(b), and begins § 697 (continuing onto p. 290, folio ``0309``).
+- **Articles**: §§ 695 (end), 696, 697 (start).
+- **Figures**: **Fig. 155** (orthopole :math:`D` of circumdiameter :math:`d`, orthopole :math:`M` of secant :math:`m \parallel d`, Simson line :math:`s`, and points :math:`Q, Q', K, L, I, U, X, P`).
+- **Mathematical notes**: Connects every orthopole to the Simson line perpendicular to the line (§ 695), provides direct ruler-and-compass constructions for orthopoles of diameters and arbitrary parallel lines (§ 696), and sets up the proof that the Simson lines of the circumcircle intersections :math:`Q, Q'` meet at the orthopole :math:`M` of line :math:`QQ'` (§ 697). Note that on the last printed line ``IA_1`` has a small worn subscript ``1``.

@@ -1,0 +1,53 @@
+:folio: 0145
+:page: 126
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The General Quadrilateral — p. 126 (§§ 245–249)
+:language: en
+:status: ok
+
+In :math:`\triangle QAD` (Fig. 75), the median :math:`QS` bisects the segment :math:`D'A'` (which is parallel to base :math:`DA`) at :math:`S'`. Consequently :math:`S` and :math:`S'` are homologous points in the two homothetic quadrilaterals, so line :math:`SS'Q` passes through their center of homothecy. The same holds for line :math:`PR`, proving that their intersection :math:`J` is the homothetic center.
+
+(b) As seen in the figure, the vectors :math:`A'D'` and :math:`AD` have opposite senses; therefore the two quadrilaterals are inversely homothetic, corresponding points such as :math:`A` and :math:`A'` lie on opposite sides of :math:`J`, and :math:`JA : JA' = -3 : 1`.
+
+.. enunciation::
+
+   **246. Theorem.** *The sum of the squares of the four sides of a quadrilateral equals the sum of the squares of its diagonals plus four times the square of the segment connecting the midpoints of the diagonals.*
+
+Applying the median-length formula (§ 106) to triangles :math:`ABD`, :math:`CBD`, and :math:`VAC` (Fig. 74) gives:
+
+.. math::
+
+   \begin{aligned}
+   2 AV^2 &= AB^2 + AD^2 - \tfrac{1}{2} BD^2, \\
+   2 CV^2 &= BC^2 + CD^2 - \tfrac{1}{2} BD^2, \\
+   2 UV^2 &= AV^2 + CV^2 - \tfrac{1}{2} AC^2.
+   \end{aligned}
+
+Multiplying the third equation by :math:`2` and adding the first two equations gives, upon simplification:
+
+.. math::
+
+   4 UV^2 = AB^2 + AD^2 + BC^2 + CD^2 - AC^2 - BD^2.
+
+.. enunciation::
+
+   **247. Corollary.** *The sum of the squares of the sides of a parallelogram equals the sum of the squares of its diagonals.*
+
+.. enunciation::
+
+   **248. Theorem.** *The sum of the squares of the diagonals of a quadrilateral equals twice the sum of the squares of the two segments joining the midpoints of opposite sides.*
+
+The bimedians :math:`PR` and :math:`QS` (Fig. 74) form the diagonals of parallelogram :math:`PQRS` (§ 240), whose sides are half as long as the respective diagonals of :math:`ABCD`. Applying § 247 to :math:`PQRS` immediately yields the theorem.
+
+.. enunciation::
+
+   **249. Problem.** *Construct a quadrilateral given its four sides and the segment joining the midpoints of one pair of opposite sides.*
+
+Given the side lengths of :math:`ABCD` (Fig. 74) and the bimedian :math:`PR`, we can construct parallelogram :math:`PURV` from its diagonal :math:`PR` and its side lengths:
+
+.. math::
+
+   PU = RV = \tfrac{1}{2} BC, \qquad PV = RU = \tfrac{1}{2} AD.
+
+This locates diagonal :math:`UV` of parallelogram :math:`QUSV`, allowing :math:`QUSV` to be constructed similarly. Once the four side midpoints :math:`P, Q, R, S` are determined, triangles :math:`SPA, PQB, \dots` can be completed, yielding quadrilateral :math:`ABCD`.

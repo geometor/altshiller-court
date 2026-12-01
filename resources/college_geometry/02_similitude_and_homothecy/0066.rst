@@ -1,0 +1,29 @@
+:folio: 0066
+:page: 47
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 47
+:language: en
+:status: ok
+
+Let :math:`B'` (Fig. 34) be the reflection of :math:`B` across :math:`O`. Then :math:`\triangle OQB \cong \triangle OPB'`, so the equality of their corresponding angles implies :math:`BM \parallel PB'`; therefore:
+
+.. math::
+
+   AM : AP = AB : AB'.
+
+Because the right-hand ratio is fixed, the variable points :math:`P` and :math:`M` remain collinear with the fixed point :math:`A` with a constant ratio of distances from :math:`A`—that is, :math:`P` and :math:`M` correspond under the homothecy :math:`(A, AB' : AB)`. Since :math:`P` moves along the given circle, the locus of :math:`M` is a circle of known center and known radius (§ 47).
+
+*(Fig. 34)*   *(Fig. 35)*
+
+**§ 49. Problem.** *Construct a triangle given its base, the opposite angle, and the ratio of the sum of the other two sides to their difference* :math:`[a, A, (b + c) : (b - c) = p : q]`.
+
+Let :math:`\triangle ABC` (Fig. 35) be the required triangle, and lay off :math:`AE = AD = AC` along line :math:`AB`. Then (§§ 17, 18):
+
+.. math::
+
+   \angle BDC = \tfrac{1}{2} A, \qquad \angle BEC = 90^\circ - \tfrac{1}{2} A;
+
+hence we know a circular-arc geometric locus (§ 11, locus 7) for both :math:`E` and :math:`D`. Moreover, the variable points :math:`E` and :math:`D` are collinear with the fixed vertex :math:`B`, and the ratio :math:`BD : DE` is given; thus :math:`E` and :math:`D` correspond under the homothecy :math:`(B, -p : q)`. Applying this homothecy to the known locus of :math:`E` yields a second locus for :math:`D`, whose intersection with the original locus of :math:`D` fixes :math:`D`. Finally, the perpendicular bisector (mediator) of :math:`DC` meets line :math:`DBE` at the third vertex :math:`A` of the required :math:`\triangle ABC`.
+
+As an exercise, draw a complete construction diagram for this problem.

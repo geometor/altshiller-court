@@ -1,0 +1,9 @@
+Folio 0314 (Page 295) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Bibliographical abbreviations and reference entries encoded in structured scholarly RST lists from visual inspection of ``0314.png``.
+- **Running header**: None (section opening page; centered page number ``295`` at bottom).
+- **Folio continuity**: Opens ``HISTORICAL AND BIBLIOGRAPHICAL NOTES``, gives all 8 entries of ``A. BOOKS`` and the first 7 entries of ``B. PERIODICALS`` (continues on p. 296, folio ``0315``).
+- **Entries**: Books (``Chl.``, ``Cn.``, ``Crt.``, ``Ech.``, ``Gy.``, ``LHr.``, ``Pt.``, ``Rouché.``); Periodicals (``Bull.``, ``Edinb.``, ``ET.``, ``GAM.``, ``JME.``, ``JMS.``, ``Mathesis.``).
+- **Typographic notes**: Preserves original French spellings from the print edition (``Elémens``, ``algebrique``, ``élémentaire`` singular in *Bull.* title, ``LHuilier``, ``Gerard`` without accent) and open date ranges (``1894– ``, ``1881– ``, ``1893– ``).

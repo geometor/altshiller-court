@@ -1,0 +1,56 @@
+:folio: 0231
+:page: 212
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 212
+:language: en
+:status: ok
+
+Since :math:`O` has equal powers with respect to both circles:
+
+.. math::
+
+   OA^2 - a^2 = OB^2 - b^2, \quad \text{or} \quad OA^2 - OB^2 = a^2 - b^2.
+
+Substituting yields:
+
+.. math::
+
+   d^2 = (AM^2 - BM^2) - (OA^2 - OB^2).
+
+Evaluating successively in both magnitude and sign:
+
+.. math::
+
+   \begin{aligned}
+   d^2 &= (AM + MB)(AM - MB) - (AO + OB)(AO - OB) \\
+       &= AB(AM - MB - AO + OB) \\
+       &= AB[(AO + OM) - (MO + OB) - AO + OB] \\
+       &= 2\,AB \cdot OM = 2\,AB \cdot NP.
+   \end{aligned}
+
+**472. Corollary.** *The power, with respect to a first circle, of a point lying on a second circle equals—both in magnitude and in sign—twice the directed distance from the radical axis of the two circles to the point (oriented from the radical axis to the point) multiplied by the directed line of centers (oriented from the center of the first circle to the center of the second).*
+
+This follows immediately because the power of a point with respect to a circle on which it lies is zero.
+
+**473. Theorem.** *When a circle is coaxal with two given circles, the powers of any point on that circle with respect to the two given circles bear a constant ratio.*
+
+In both magnitude and sign, this constant ratio equals the ratio of the directed distances from the centers of the first and second given circles to the center of the coaxal circle.
+
+Let :math:`P` be any point on a circle :math:`(S)` coaxal with two given circles :math:`(A), (B)`, let :math:`u, v` be the powers of :math:`P` with respect to :math:`(A), (B)`, and let :math:`N` be the foot of the perpendicular from :math:`P` to the radical axis of the pencil :math:`(A), (B), (S)`. Then, in both magnitude and sign (§ 472):
+
+.. math::
+
+   u = 2\,NP \cdot AS, \quad v = 2\,NP \cdot BS;
+
+consequently:
+
+.. math::
+
+   u : v = AS : BS,
+
+which does not depend on the choice of :math:`P` on :math:`(S)`.
+
+**474. Remark.** The signed ratio :math:`u : v` (§ 473) is negative when the center :math:`S` lies on the segment :math:`AB`, and positive when :math:`S` lies outside the segment :math:`AB`.
+
+**475. Converse Theorem.** *The locus of a point whose powers with respect to two given circles maintain a constant ratio—both in magnitude and in sign—is a circle coaxal with the two given circles.*

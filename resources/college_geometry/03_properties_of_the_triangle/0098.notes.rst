@@ -1,0 +1,10 @@
+Folio 0098 (Page 79) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 132 on folio ``0097`` (p. 78), displays Fig. 53 (serving §§ 132–133), and presents §§ 133–136 cleanly to the bottom of the page; continues with § 137 on folio ``0099`` (p. 80). Running header: ``Ch. III, §§ 133, 134, 135, 136]   TRITANGENT CIRCLES   79``.
+- **Articles present**: §§ 133 (*Theorem*: :math:`S = r_a(p - a)`), 134 (*Corollary I*: :math:`r r_a r_b r_c = S^2`), 135 (*Corollary II*: :math:`\tfrac{1}{r_a} + \tfrac{1}{r_b} + \tfrac{1}{r_c} = \tfrac{1}{r}`), and 136 (*Theorem*: :math:`\tfrac{1}{r} = \tfrac{1}{h_a} + \tfrac{1}{h_b} + \tfrac{1}{h_c}`).
+- **Figures**:
+  - **Fig. 53** (serving §§ 132–133): Triangle :math:`\triangle ABC` with horizontal base :math:`BC` and downward extensions of sides :math:`AB` and :math:`AC`; internal bisector :math:`AII_a` through incenter :math:`I` (inside :math:`\triangle ABC`) and excenter :math:`I_a` (below :math:`BC`); dashed perpendiculars from :math:`I` to the three sides, dashed joins :math:`BI_a, CI_a`, and dashed perpendiculars from :math:`I_a` to :math:`BC` and to the produced lines :math:`AB, AC`.
+- **Hyphenations resolved**: ``tri-angle`` → ``triangle``.
+- **Encoding note**: Split across two chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

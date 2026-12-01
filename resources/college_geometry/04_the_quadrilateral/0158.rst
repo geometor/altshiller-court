@@ -1,0 +1,11 @@
+:folio: 0158
+:page: 139
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: Supplementary Exercises — p. 139 (Supplementary Exercises 4–6)
+:language: en
+:status: ok
+
+4. Construct a rectangle similar to a given rectangle whose sides are tangent, respectively, to four given circles.
+5. In a variable triangle :math:`ABC` having a fixed base :math:`BC` and a constant opposite angle :math:`A`, mark off on the internal bisector of :math:`\angle A` a segment :math:`AL = \tfrac{1}{2}(AB + AC)`. Prove that the locus of :math:`L` is a circle.
+6. Prove that for a bicentric quadrilateral (one that is simultaneously cyclic and circumscriptible), the square of its area equals the product of its four side lengths.

@@ -1,0 +1,40 @@
+:folio: 0235
+:page: 216
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 216 (§§ 488–490, Exercises 1–5)
+:language: en
+:status: ok
+
+Now if :math:`(CDEF) = -1`, we have (§ 346):
+
+.. math::
+
+   \text{(1)} \qquad PC^2 = PE \cdot PF.
+
+Similarly for the midpoint of :math:`EF`. Hence the proposition (§ 484).
+
+Conversely, if :math:`P` lies on the radical circle of :math:`(A), (B)`, we have, by definition:
+
+.. math::
+
+   -PC^2 = -PE \cdot PF, \qquad \text{or} \qquad PC^2 = PE \cdot PF,
+
+and the two chords :math:`CD, EF` are harmonic (§ 347).
+
+**489. Corollary.** *Through a given point* :math:`M` *of the radical circle of two given circles pass, in general, two transversals on which the given circles determine two harmonic chords, namely, the two transversals which are perpendicular at* :math:`M` *to the lines joining* :math:`M` *to the centers of the given circles.*
+
+Even when the radical circle :math:`(L)` is real, these perpendiculars at :math:`M` can always be drawn, though they need not intersect the given circles in real points.
+
+**490. Remark.** A transversal on which two orthogonal circles determine two harmonic chords passes through the center of at least one of the two circles.
+
+Indeed, when the two given circles are orthogonal, their centers :math:`A` and :math:`B` lie on the radical circle :math:`(L)` (§ 487 c), so for any point :math:`M` on :math:`(L)` the perpendicular to :math:`AM` at :math:`M` passes through the diametrically opposite point :math:`B` of :math:`A` on :math:`(L)`.
+
+EXERCISES
+---------
+
+1. A variable circle :math:`APQ` passes through a given point :math:`A` and intersects a given line in :math:`P, Q`. If the power of :math:`A` with respect to a second variable circle :math:`(M)` passing through :math:`P, Q` is constant, prove that the distance between the centers of the two variable circles is constant.
+2. A variable circle passes through a fixed point and has its center on a fixed circle. Prove that the radical axis of the variable circle and the fixed circle is tangent to a fixed circle.
+3. Find the locus of a point whose tangent length to a given circle is the mean proportional between a given segment and the distance of the point from a given line.
+4. Prove that the circle having an internal angle bisector of a triangle as diameter is coaxal with the incircle and the excircle centered on that bisector. State and prove an analogous proposition for an external angle bisector.
+5. Prove that the circle on the segment joining the centroid and the orthocenter of a triangle as diameter is coaxal with the circumcircle and the nine-point circle of the triangle.

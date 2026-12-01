@@ -97,3 +97,31 @@ Scan Quality & Verification
 
 - **Archival Scan**: ``00_frontmatter/0008.png`` (300 DPI, ``1421 × 2225`` px)
 - **Verification Status**: ``ok`` (visually verified against raster scan)
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0006``
+     - vii
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/00_frontmatter/0006.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/00_frontmatter/0006.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/00_frontmatter/0006.notes.rst>`_
+   * - ``0007``
+     - viii
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/00_frontmatter/0007.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/00_frontmatter/0007.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/00_frontmatter/0007.notes.rst>`_
+   * - ``0008``
+     - ix
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/00_frontmatter/0008.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/00_frontmatter/0008.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/00_frontmatter/0008.notes.rst>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/frontmatter/03-preface <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/frontmatter/03-preface>`_.

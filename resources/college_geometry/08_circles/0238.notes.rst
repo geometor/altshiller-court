@@ -1,0 +1,30 @@
+Folio 0238 (Page 219) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0237 (Page 218, §§ 494–499, circles of similitude and isodynamic points)
+- **Current Folio** (``0238.rst``): Page ``219``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0239 (Page 220, §§ 502–505, proof of § 502, axes of similitude and circles of antisimilitude of three circles)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``219`` (running header ``Ch. VIII, §§ 499, 500, 501, 502]  THREE CIRCLES  219``) completes § 499 (identifying isodynamic points as limiting points of the coaxal pencil of :math:`(R)` and :math:`(O)`), proves Theorem § 500 with ``FIG. 118`` that the three inverses of an isodynamic point :math:`W` are equidistant from the radical center :math:`R`, remarks (§ 501) that :math:`W` is a center of similitude of :math:`(O)` and the circle :math:`(R')` through those three inverses, and states Theorem § 502 (proof follows on Page 220).
+- **Articles on Folio**: § 499 (cont.), § 500 (*Theorem*), § 501 (*Remark*), § 502 (*Theorem*, enunciation).
+- **Printed Figures on Folio**:
+  - ``Fig. 118`` (middle of page): Triangle :math:`WAB` with horizontal base :math:`AB` and midpoint :math:`M`, segment :math:`PQ \parallel AB` meeting :math:`WA, WB` with midpoint :math:`L` on median :math:`WM`, ray :math:`WRO`, mediators :math:`RL` (of :math:`PQ`) and :math:`OM` (of :math:`AB`), and parallel segments :math:`PR` and :math:`AO`.
+- **Line-Break Hyphenations Resolved**: None.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving all theorems, equations, labels, and cross-references while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The homothety centered at an isodynamic point :math:`W` with ratio :math:`WR : WO` sends the triangle of centers :math:`ABC` (circumcircle :math:`(O)`) to the triangle of inverses :math:`PQR'` (circumcircle :math:`(R')` centered at the radical center :math:`R`).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0238.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

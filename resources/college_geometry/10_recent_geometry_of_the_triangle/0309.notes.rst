@@ -1,0 +1,10 @@
+Folio 0309 (Page 290) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical proofs, corollary, and figure description encoded in concise structured scholarly notation from visual inspection of ``0309.png``.
+- **Running header**: ``290    RECENT GEOMETRY OF THE TRIANGLE    [Ch. X, §§ 697–699]``
+- **Folio continuity**: Completes § 697 from p. 289, states § 698, and begins § 699 with Fig. 156 (breaking before the angle chain onto p. 291, folio ``0310``).
+- **Articles**: §§ 697 (end), 698, 699 (start).
+- **Figures**: **Fig. 156** (orthopole reflection theorem for a line :math:`m` through orthocenter :math:`H`, circles :math:`(Q)` on diameter :math:`BH` and :math:`(R)` on diameter :math:`CH`, antipodes :math:`B'', C''`, and intersection :math:`U = B'Q \cap C'R`).
+- **Mathematical notes**: Concludes the Simson-line concurrency proof for secant orthopoles (§ 697), characterizes the Feuerbach points as orthopoles of circumdiameters through the incenter and excenters (§ 698), and sets up the proof that reflecting the orthopole of an orthocentric line across itself lands on the nine-point circle (§ 699; note that the printed text cites ``§ 689`` instead of ``§ 691`` for the orthopole perpendiculars).

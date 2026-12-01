@@ -1,0 +1,29 @@
+Folio 0259 (Page 240) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0258 (Page 239, §§ 536–537, Fig. 132)
+- **Current Folio** (``0259.rst``): Page ``240``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0260 (Page 241, §§ 541–545, completion of § 541, inverting two nonintersecting circles into concentric circles, and Feuerbach's theorem by inversion)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``240`` (running header ``240  INVERSION  [Ch. IX, §§ 537–541``) completes the proof of Theorem § 537 (using the incenter :math:`M` of :math:`\triangle AB'C'` labeled in Fig. 132), solves the self-inversion problem for three circles (§ 538) and the collinear-centers inversion problem (§ 539), proves that coaxal pencils invert into coaxal pencils (§ 540), and starts Discussion § 541 on basic/limiting points under inversion.
+- **Articles on Folio**: § 537 (cont.), § 538 (*Problem*), § 539 (*Problem*), § 540 (*Theorem*), § 541 (*Discussion*, start).
+- **Printed Figures on Folio**: None (text of § 537 continues referencing ``Fig. 132`` on Page 239 / Folio 0258).
+- **Line-Break Hyphenations Resolved**: ``inver-sion`` → ``inversion`` (§ 539); ``limit-ing`` → ``limiting`` (§ 541).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every angle chain, theorem, problem, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Sections 538–541 establish the inversive invariance of coaxal pencils and orthogonal circles. In particular, § 539 shows that three circles with a real orthogonal circle :math:`(R)` can be inverted into circles whose centers lie on a prescribed line :math:`s` by inverting from either endpoint of the diameter of :math:`(R)` perpendicular to :math:`s`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0259.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

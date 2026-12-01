@@ -1,0 +1,9 @@
+Folio 0329 (Page 310) — Diplomatic & Index Notes
+================================================
+
+- **Status**: ``ok``
+- **Encoding**: Subject index entries (letters A–C) with italicized definition-page markers encoded in structured scholarly RST lists from visual inspection of ``0329.png``.
+- **Running header**: None (section opening page for ``INDEX``; centered page number ``310`` at bottom).
+- **Folio continuity**: Opens ``INDEX`` (two-column layout covering ``Adjoint circles`` through ``Circumscriptible quadrilateral``; continues on p. 311, folio ``0330``).
+- **Entries**: Letters A, B, and C (through ``Circumscriptible quadrilateral``).
+- **Typographic notes**: Italicized page numbers denote the page on which each term is defined.

@@ -1,0 +1,28 @@
+Folio 0235 (Page 216) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0234 (Page 215, §§ 484–488, radical circle definition and start of § 488)
+- **Current Folio** (``0235.rst``): Page ``216``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0236 (Page 217, Exercises 6–12 closing Section G, and Section H: Three Circles, §§ 491–492)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``216`` (running header ``216  CIRCLES  [Ch. VIII, §§ 488, 489, 490``) concludes Theorem § 488 (and its converse) via equation (1) :math:`PC^2 = PE \cdot PF`, adds Corollary § 489 and Remark § 490 on transversals bearing harmonic chords of two (or two orthogonal) circles, and opens the Exercises for Section G (Exercises 1–5).
+- **Articles on Folio**: § 488 (cont.), § 489 (*Corollary*), § 490 (*Remark*), ``EXERCISES`` (1–5).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``deter-mine`` → ``determine`` (§ 490); ``per-pendicular`` → ``perpendicular`` (§ 490); ``ortho-center`` → ``orthocenter`` (Exercise 5).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 5 anticipates the *orthocentroidal circle* on diameter :math:`GH`: because :math:`G` and :math:`H` are the internal and external centers of similitude of the circumcircle :math:`(O)` and the nine-point circle :math:`(N)`, the circle on diameter :math:`GH` is their circle of similitude and therefore coaxal with :math:`(O)` and :math:`(N)` by § 477.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0235.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

@@ -1,0 +1,35 @@
+:folio: 0163
+:page: 144
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 144 (§ 292, Fig. 84)
+:language: en
+:status: ok
+
+In quadrilateral :math:`ASPR` we therefore know :math:`\angle SAR = A`, equal sides :math:`AR = AS = s`, and right angles :math:`\angle ARP = \angle ASP = 90^\circ`. Thus :math:`ASPR` can be constructed directly, and diagonal :math:`AP` is the perpendicular bisector (mediator) of :math:`RS`.
+
+.. [FIG. 84 — Circumcircle of triangle ABC with altitude AD, internal bisector AWP, kite ASPR with right angles at R and S, Simson line RTMS perpendicular to AP at T, and perpendicular PM to BC]
+
+Line :math:`RS` is the simson of :math:`P` for :math:`\triangle ABC` and hence passes through the foot :math:`M` of perpendicular :math:`PM` from :math:`P` to :math:`BC`. Let :math:`T` be the intersection of :math:`RS` with :math:`AWP`. Similar right triangles :math:`PMT` and :math:`ADW` yield:
+
+.. math::
+
+   (2) \qquad PT : AD = PM : AW = PM : (AP - PW),
+
+while in right triangles :math:`PMW` and :math:`APS` we have:
+
+.. math::
+
+   (3) \qquad PM^2 = PT \cdot PW, \qquad PS^2 = PT \cdot PA.
+
+Eliminating :math:`PT` and :math:`PW` between (2) and (3) produces the quadratic equation:
+
+.. math::
+
+   (4) \qquad PM^2 + AD \cdot PM - PS^2 = 0.
+
+Because :math:`AD = h_a` is given and :math:`PS` is known from the constructed quadrilateral :math:`ASPR`, length :math:`PM` is constructible from quadratic equation (4) (§ 67).
+
+Draw circle :math:`(P, PM)` intersecting line :math:`RS` at :math:`M`. The perpendicular to :math:`PM` at :math:`M` intersects sides :math:`AR` and :math:`AS` of quadrilateral :math:`ASPR` at vertices :math:`B` and :math:`C` of the required triangle :math:`ABC`.
+
+No solution exists when :math:`h_a > AT = s \sin \tfrac{1}{2} A`. When :math:`h_a = AT`, the resulting triangle :math:`ABC` is isosceles. When :math:`AD < AT`, the construction produces two solutions symmetric across :math:`AP`.

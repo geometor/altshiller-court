@@ -13,9 +13,6 @@
 § 8. Problem
 ============
 
-.. folio:: 0026
-   :page: 7
-
 .. enunciation::
 
    *On two given circles find two points a given distance apart and such that the line joining them shall have a given direction.*
@@ -47,4 +44,5 @@ See :ref:`Commentary on § 8. Problem <ch01-art-008-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

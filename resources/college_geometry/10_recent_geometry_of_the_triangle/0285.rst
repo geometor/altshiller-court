@@ -1,0 +1,32 @@
+:folio: 0285
+:page: 266
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 266
+:language: en
+:status: ok
+
+*the two vertices of the cosymmedian triangle of the given triangle that do not correspond to the selected vertex of the given triangle.*
+
+The line joining the circumcenter :math:`L` of :math:`\triangle A'JJ'` (Fig. 144) to its Lemoine point :math:`P` (§ 619) is the Brocard diameter of :math:`\triangle A'JJ'`; consequently :math:`LP` intersects the Apollonian circle :math:`(O)` of :math:`\triangle A'JJ'` at the isodynamic points :math:`B, C` of :math:`\triangle A'JJ'`, establishing the theorem.
+
+**622. Remark.** The Lemoine axis of :math:`\triangle A'JJ'` (§ 621) is perpendicular to its Brocard diameter :math:`LP` and passes through the center :math:`O` of its Apollonian circle :math:`(O)`; hence the Lemoine axis of :math:`\triangle A'JJ'` coincides with the mediator of :math:`BC`.
+
+*Consequently, the Lemoine axes of the six triangles :math:`JJ'A', JJ'B', JJ'C', JJ'A, JJ'B, JJ'C` are concurrent.*
+
+**623. Problem.** *Construct a triangle given, in position, its symmedian point, its circumcenter, and one vertex :math:`(K, O, A)`.*
+
+Let the line :math:`AK` meet the circle :math:`(O, OA)` a second time at :math:`A'` (Fig. 144). Construct :math:`L'`, the harmonic conjugate of :math:`K` with respect to :math:`A` and :math:`A'` (§ 577), and then :math:`P`, the harmonic conjugate of :math:`L'` with respect to :math:`K` and :math:`A'` (§ 619). The line joining :math:`P` to the pole :math:`L` of :math:`AK` with respect to the circle :math:`(O, OA)` cuts that circle in the remaining two vertices :math:`B, C` of the required triangle :math:`ABC`.
+
+Provided :math:`K` lies inside the circle :math:`(O, OA)`, the problem admits a unique solution.
+
+**624. Theorem.** *Every Apollonian circle of a triangle meets each of the other two Apollonian circles at an angle of :math:`120^\circ`.*
+
+Since :math:`L` (Fig. 144) is a center of similitude of the two Apollonian circles :math:`(M)` and :math:`(N)` (§ 612), and circle :math:`(L)` is coaxial with :math:`(M)` and :math:`(N)`, the circles :math:`(M)` and :math:`(N)` are inverses of each other with respect to :math:`(L)` (§§ 527, 543). Hence the angle between :math:`(L)` and :math:`(M)` equals the angle between :math:`(L)` and :math:`(N)`; that is, :math:`(L)` bisects the angle between :math:`(M)` and :math:`(N)`. By symmetry, :math:`(M)` bisects the angle between :math:`(L)` and :math:`(N)`, and :math:`(N)` bisects the angle between :math:`(L)` and :math:`(M)`. Because each circle bisects the angle between the other two (§ 531), the theorem follows.
+
+EXERCISES
+~~~~~~~~~
+
+1. Prove that the perpendicular bisectors (mediators) of the internal angle bisectors of a triangle intersect the respective sides of the triangle in three collinear points.
+
+2. If :math:`BC > CA > AB` in :math:`\triangle ABC`, prove that the sum of the reciprocals of the diameters of the Apollonian circles corresponding to :math:`BC` and :math:`AB` equals the reciprocal of the diameter of the Apollonian circle corresponding to :math:`CA`.

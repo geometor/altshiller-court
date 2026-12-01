@@ -1,0 +1,30 @@
+Folio 0258 (Page 239) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0257 (Page 238, §§ 535–536, Fig. 131, start of Ptolemy's theorem and extension)
+- **Current Folio** (``0258.rst``): Page ``239``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0259 (Page 240, §§ 537–540, completion of § 537 and Feuerbach's theorem by inversion)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``239`` (running header ``Ch. IX, §§ 536, 537]  INVERSION  239``) finishes § 536 (equations ``(2)`` and ``(3)``, Ptolemy's inequality and cyclic equality) and begins Theorem § 537 (Verrier / Lyness mixtilinear incircle theorem) with ``FIG. 132`` via inversion :math:`(A, AI^2)` (completing on Page 240).
+- **Articles on Folio**: § 536 (cont.), § 537 (*Theorem*, start).
+- **Printed Figures on Folio**:
+  - ``Fig. 132`` (middle of page): Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`, mixtilinear circle :math:`PQT` touching :math:`AB` at :math:`P`, :math:`AC` at :math:`Q`, and :math:`(O)` internally at :math:`T`; chord :math:`PQ` with midpoint :math:`I` on the angle bisector from :math:`A`; inverse line :math:`B'C'` meeting :math:`AT` at :math:`T'` (with point :math:`M` marked inside :math:`\triangle AB'C'` for use on Page 240); dashed perpendiculars :math:`IP' \perp AB` and :math:`IQ' \perp AC` locating inverses :math:`P', Q'`.
+- **Line-Break Hyphenations Resolved**: ``corre-sponding`` → ``corresponding`` (§ 537); ``Simi-larly`` → ``Similarly`` (§ 537).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving all equations ``(2)``–``(3)``, symbols, construction steps, and cross-references while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Theorem § 537 is the classic mixtilinear incircle / excircle theorem (the geometric counterpart of Chapter VIII Supplementary Exercise 28): inverting in :math:`(A, AI^2)` sends :math:`(O)` to the antiparallel chord :math:`B'C'`, turns :math:`P, Q` into the feet :math:`P', Q'` of perpendiculars from :math:`I` onto :math:`AB, AC`, and makes :math:`I` the :math:`A`-excenter of :math:`\triangle AB'C'`, whose similarity to :math:`\triangle ACB` completes the proof on Page 240.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0258.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

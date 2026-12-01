@@ -1,0 +1,30 @@
+:folio: 0127
+:page: 108
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 108
+:language: en
+:status: ok
+
+hence the angles of the isosceles triangle :math:`NB'C'` are known. Keeping :math:`N` fixed while :math:`B'` varies along the given line :math:`AC` and :math:`\triangle NB'C'` stays similar to itself, the locus of :math:`C'` is a straight line (§ 51), whose intersection with the given line :math:`AB` yields :math:`C'`. Drawing the quadrilateral :math:`AC'NB'` with :math:`\angle C'NB' = 2A` then completes the construction.
+
+EXERCISES
+---------
+
+1. Prove that the medial (complementary) triangle and the Euler triangle of a given triangle are congruent.
+2. Prove that :math:`\triangle DB'C'` is congruent to the Euler triangle (Fig. 68).
+3. Prove that the median :math:`AA'` bisects the segment :math:`OP` (Fig. 68).
+4. Let :math:`P` be the reflection of vertex :math:`A` across side :math:`BC`. Prove that :math:`HP` equals four times the distance from the nine-point center :math:`N` to :math:`BC`.
+5. Prove that the square of the length of the tangent from a vertex of :math:`\triangle ABC` to the nine-point circle equals the product of the altitude from that vertex and the distance of the opposite side from the circumcenter.
+6. Prove that line :math:`HA'` passes through the diametric opposite of :math:`A` on the circumcircle.
+7. Through the vertices of :math:`\triangle ABC`, draw three parallel lines of arbitrary direction and the three lines perpendicular to them through :math:`A, B, C`, forming three rectangles having sides :math:`BC, CA, AB` respectively as diagonals. Prove that the remaining three diagonals of these rectangles are concurrent at a point on the nine-point circle of :math:`\triangle ABC`.
+8. Construct :math:`\triangle ABC` given the positions of one vertex, the orthocenter, and the nine-point center.
+9. Construct :math:`\triangle ABC` given the positions of two vertices and the nine-point center.
+10. Construct :math:`\triangle ABC` given the positions of the circumcenter and one vertex, together with the distances from that vertex to the orthocenter and to the centroid.
+11. Construct :math:`\triangle ABC` given the positions of the nine-point circle and the centroid, together with the difference of two angles.
+12. Construct :math:`\triangle ABC` given the positions of the nine-point center, one vertex, and the foot of the altitude to a side passing through that vertex.
+13. Construct :math:`\triangle ABC` given the positions of the nine-point center, one vertex, and the orthogonal projection of that vertex onto the opposite side.
+14. Construct :math:`\triangle ABC` given the positions of the midpoint of the base, the midpoint of one of the circumcircle arcs subtended by the base, and the Euler point corresponding to the vertex opposite the base.
+15. Prove that if a variable triangle has a fixed base and constant circumradius, its nine-point circle remains tangent to a fixed circle.
+16. Prove that if a variable triangle has a fixed vertex and a fixed nine-point circle, its orthocenter moves along a circle.
+17. A variable triangle has fixed orthocenter, fixed base midpoint, and fixed base direction. Determine the locus of its nine-point center.

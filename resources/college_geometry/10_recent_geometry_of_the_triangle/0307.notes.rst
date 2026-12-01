@@ -1,0 +1,10 @@
+Folio 0307 (Page 288) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical justifications, proofs, and figure description encoded in concise structured scholarly notation from visual inspection of ``0307.png``.
+- **Running header**: ``288    RECENT GEOMETRY OF THE TRIANGLE    [Ch. X, §§ 693–695]``
+- **Folio continuity**: Continues § 693 from p. 287 with Fig. 154, proves § 694, and begins § 695 (breaking mid-sentence after ``is the Simson line of the`` onto p. 289, folio ``0308``).
+- **Articles**: §§ 693 (end), 694, 695 (start).
+- **Figures**: **Fig. 154** (orthopole :math:`M` of line :math:`m` and translated orthopole :math:`M'` of parallel line :math:`m'`). Also references Fig. 155 (printed on p. 289).
+- **Mathematical notes**: Demonstrates translation invariance of orthopoles of parallel lines (§ 693) and proves that the orthopole :math:`D` of any circumdiameter :math:`d` is the midpoint of :math:`PH` (hence lies on the nine-point circle), where :math:`P` is the Simson-line pole associated with direction perpendicular to :math:`d` (§ 694).

@@ -1,0 +1,36 @@
+:folio: 0261
+:page: 242
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 242 (§§ 545–546, Exercises 1–13)
+:language: en
+:status: ok
+
+:math:`N, C'`. Therefore the circumcircle :math:`(T) = LMN` of the tangential triangle of :math:`ABC` and the nine-point circle :math:`(N) \equiv A'B'C'` are inverse with respect to :math:`(O)`, so :math:`(O), (T), (N)` are coaxal.
+
+Hence all four circles :math:`(O), (N), (H), (T)` belong to the same coaxal pencil (§ 441).
+
+**546. Corollary.** *The circumcenter of the tangential triangle lies on the Euler line of the given triangle* (§ 443).
+
+EXERCISES
+---------
+
+1. Prove that tangents drawn from the center of inversion to a curve are also tangent to the inverse curve.
+2. When two circles are inverted with respect to an arbitrary pole, into what figure does their line of centers invert?
+3. Prove that formula (f) (§ 520) remains valid when :math:`P` and :math:`Q` are collinear with the center of inversion.
+4. Prove that the inverse of a harmonic range with respect to a point on its carrier line is again a harmonic range.
+5. Given three noncollinear points :math:`P, A, B` and a variable point :math:`M` on line :math:`AB`, prove that circles :math:`PAM` and :math:`PBM` intersect at a constant angle.
+6. The tangent :math:`LM` to a fixed circle :math:`(O)` at a variable point :math:`M` intersects a fixed line :math:`s` at :math:`L`. Prove that the orthogonal projection :math:`P` of :math:`M` onto :math:`OL` traces a circle.
+7. Given a circle :math:`(O)` and two fixed points :math:`A, B`, a variable line through :math:`B` intersects :math:`(O)` in :math:`C, D`, and lines :math:`AC, AD` meet :math:`(O)` again in :math:`E, F`. Prove that the center of circle :math:`AEF` traces a straight line.
+8. If the lines joining the endpoints :math:`A, B` of a diameter :math:`AB` of a circle :math:`(O)` to a given point :math:`P` intersect :math:`(O)` again in :math:`A', B'`, prove that circle :math:`PA'B'` is orthogonal to :math:`(O)`.
+9. Given two circles :math:`(A)` and :math:`(B)` intersecting at :math:`E, F`, let lines :math:`MEE'` and :math:`MFF'` from any point :math:`M` on :math:`(B)` meet :math:`(A)` again in :math:`E', F'`. Prove that chord :math:`E'F'` is perpendicular to :math:`MB`.
+10. Two perpendicular chords :math:`BC` and :math:`DE` of a circle intersect inside the circle at :math:`A`. Prove that the altitude from :math:`A` of triangle :math:`ABD` is the median from :math:`A` of triangle :math:`ACE`.
+11. Points :math:`A', B', C'` are chosen on the altitudes :math:`AH, BH, CH` of triangle :math:`ABC` so that, in both magnitude and sign:
+
+.. math::
+
+   HA \cdot HA' = HB \cdot HB' = HC \cdot HC'.
+
+Prove that :math:`H` is a tritangent center of triangle :math:`A'B'C'`.
+12. A variable tangent to a fixed circle centered at :math:`A` intersects a second fixed circle centered at :math:`B` in :math:`C, D`. Prove that circle :math:`BCD` remains tangent to a fixed circle. *Hint.* Apply the inversion :math:`(B, BC^2)`.
+13. An angle :math:`BAC` of fixed measure rotates about its fixed vertex :math:`A` and cuts a fixed line :math:`s` in :math:`B, C`. Prove that circle :math:`ABC` remains tangent to a fixed circle.

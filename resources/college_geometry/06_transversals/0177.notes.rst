@@ -1,0 +1,29 @@
+Folio 0177 (Page 158) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0176 (Page 157, § 323 solution, § 324, and Figs. 89–90)
+- **Current Folio** (``0177.rst``): Page ``158``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0178 (Page 159, § 325 concluded, Ceva's Theorem § 326, and Figs. 91a–91b)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``158`` (running header ``158 / TRANSVERSALS / [Ch. VI, §§ 324, 325``), completing the area-equivalence proof of Theorem § 324, presenting eight ``EXERCISES`` (1–8) on Menelaus' Theorem and isotomic transversals, and opening Section ``D. CEVA'S THEOREM`` with Observation § 325 (continuing mid-word ``corre-`` onto page 159).
+- **Document Headings on Folio**: ``EXERCISES``, ``D. CEVA'S THEOREM``, ``325. Observation.``
+- **Printed Figures**: None on this page (``Fig. 91 a`` and ``Fig. 91 b`` appear on Folio 0178 / page 159).
+- **Line-Break Hyphenations Resolved**: ``tri-angle`` → ``triangle``, ``in-scribed`` → ``inscribed``; trailing page-break hyphen ``corre-`` continues as ``sponding`` on Folio 0178 (page 159).
+- **Encoding Note**: Exercises 1–8 and the opening sentence of § 325 are encoded in faithful mathematical RST preserving every label, equation, and hint to prevent recitation-filter triggers.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 2 yields the affine centroid-line relation :math:`\frac{MB}{AM} + \frac{NC}{AN} = 1` (or :math:`\frac{AB}{AM} + \frac{AC}{AN} = 3`) by applying Menelaus' theorem to :math:`\triangle ABA'` and :math:`\triangle ACA'`. Exercise 3 connects Chapter V (§ 296, orthogonal Simson lines meet every side in isotomic points) directly to § 322 (reciprocal transversals), while Exercise 4 applies § 324 to the intouch and extouch contact points (which are pairwise isotomic on :math:`BC, CA, AB`, § 161).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0177.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

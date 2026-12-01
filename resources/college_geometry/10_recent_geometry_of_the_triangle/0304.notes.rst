@@ -1,0 +1,10 @@
+Folio 0304 (Page 285) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical proofs, definitions, and diagram descriptions encoded in concise structured scholarly notation from visual inspection of ``0304.png``.
+- **Running header**: ``Ch. X, §§ 684, 685, 686]    TUCKER CIRCLES    285``
+- **Folio continuity**: Completes § 684 from p. 284, gives § 685, and starts § 686 (breaking mid-sentence after ``Now OA is perpendicular to`` onto p. 286, folio ``0305``).
+- **Articles**: §§ 684 (end), 685, 686 (start).
+- **Figures**: **Fig. 152** (Tucker circle homothety construction centered at :math:`K`, showing :math:`ABC`, :math:`A'B'C'`, :math:`D, D', E, E', F, F'`, :math:`U`, :math:`O`, :math:`O'`, and :math:`T`).
+- **Mathematical notes**: Concludes Tucker six-point concyclicity via radical-axis contradiction (§ 425), defines the Tucker circle family including the circumcircle (:math:`A'=A`) and first Lemoine circle (:math:`A'=K`) as special cases (note: the printed text of § 685 writes "antiparallels :math:`D'F, \ldots` are drawn through :math:`K`", though :math:`D'F` is the side-parallel :math:`C'A'`), and begins proving that every Tucker circle center :math:`T` lies on the Brocard diameter :math:`OK`.

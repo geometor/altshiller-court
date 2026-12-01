@@ -1,0 +1,29 @@
+Folio 0161 (Page 142) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0160 (Page 141, §§ 282–284, Fig. 82)
+- **Current Folio** (``0161.rst``): Page ``142``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0162 (Page 143)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``142 / THE SIMSON LINE / [Ch. V, §§ 285–290``
+- **Article Numbers**: §§ 285, 286, 287 (collinearity of pairwise intersections of three circles concurrent on the center-triangle circumcircle via homothecy :math:`(P, 2)`), 288 (parallelism of :math:`AL', BM', CN'` with Simson line :math:`NLM`), 289 (constructing the pole for a given Simson-line direction), and enunciation of § 290 (Simson line bisects :math:`PH`, proof on p. 143).
+- **Cross-References on Page**: Figs. 82, 83 (p. 143); §§ 282 b, 284, 285, 288.
+- **Hyphenations Resolved**: ``per-pendiculars`` → ``perpendiculars``; ``circum-circle`` → ``circumcircle`` (twice); ``ho-mothecy`` → ``homothecy``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving homothecy :math:`(P, 2)`, angle chain :math:`\angle L'AC = \angle L'PC = \angle LPC = \angle LMC`, and all references.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text cites Fig. 82 from p. 141 and Fig. 83 on p. 143).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0161.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

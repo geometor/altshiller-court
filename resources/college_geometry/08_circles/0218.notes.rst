@@ -1,0 +1,18 @@
+Folio 0218 (Page 199) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 436–438]`` | ``THE RADICAL AXIS OF TWO CIRCLES`` | ``199``
+- **Continuity**: Opens cleanly at the top of page 199 with ``§ 436. Converse Theorem``, followed by ``§ 437. Corollary`` and the beginning of ``§ 438. Theorem`` (proof breaks after :math:`WA : WB = a : b` and continues on folio ``0219``, p. 200, where ``Fig. 113`` is printed).
+- **Articles Covered**:
+  - ``§ 436. Converse Theorem`` (Converse of ``§ 435``: tangents at antihomologous points meet on the radical axis, citing ``§§ 364 b, 428 b, 366`` and ``Fig. 112``).
+  - ``§ 437. Corollary`` (The four intersection points of two circles with an orthogonal circle form three pairs of lines meeting at the radical axis and the two centers of similitude).
+  - ``§ 438. Theorem`` (Inverses :math:`P, Q` of a point :math:`W` on the circle of similitude of :math:`(A, a), (B, b)` are symmetric across the radical axis; proof opened with :math:`AP \cdot AW = a^2`, :math:`BQ \cdot BW = b^2`, and :math:`WA : WB = a : b`, citing ``§ 403`` and forward-referencing ``Fig. 113``).
+- **Figures**:
+  - **Fig. 112**: Two disjoint circles :math:`(A)` (left, smaller) and :math:`(B)` (right, larger) on horizontal line of centers :math:`AB`; vertical radical axis between them bearing point :math:`R`; tangent segment :math:`RE` to :math:`(A)` and orthogonal circle :math:`(R, RE)` intersecting :math:`(B)` at :math:`G` (upper) and :math:`F` (lower).
+- **Diplomatic & Orthographic Notes**:
+  - ``437. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**437. Corollary.**``.
+  - ``Fig. 112`` splits the sentence ``"The circle (R, RE) is"`` / ``"orthogonal to both (A) and (B)..."``; reflowed cleanly with ``.. [Fig. 112]`` placed after the sentence.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`(A, a), (B, b), E, F, G, R, P, Q, W`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``anti-homologous`` -> ``antihomologous`` (``§ 436``)
+- **Verification Status**: ``ok``

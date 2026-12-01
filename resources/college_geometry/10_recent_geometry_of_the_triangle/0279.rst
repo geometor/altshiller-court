@@ -1,0 +1,45 @@
+:folio: 0279
+:page: 260
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 260
+:language: en
+:status: ok
+
+Through the symmedian point :math:`K` of :math:`\triangle ABC`, draw the parallel :math:`B'C'` and the antiparallel :math:`B''C''` to :math:`BC` within angle :math:`A`. Because the four points :math:`B', C', B'', C''` are concyclic,
+
+.. math::
+
+   KB' \cdot KC' = KB'' \cdot KC'',
+
+which means that :math:`K` lies on the radical axis of the two Lemoine circles. Since :math:`K` is the center of the second Lemoine circle, the theorem is established.
+
+EXERCISES
+~~~~~~~~~
+
+1. Prove that the segments :math:`E'F, F'D, D'E` (Fig. 141) are equal in length.
+
+2. Prove that the extended lines :math:`E'F, F'D, D'E` (Fig. 141) form a triangle whose incircle is concentric with the first Lemoine circle of :math:`\triangle ABC` and equal to the nine-point circle of :math:`\triangle ABC`.
+
+3. Prove that the sum of the areas of triangles :math:`AE'F, BF'D, CD'E` (Fig. 141) equals the area of :math:`\triangle DEF`.
+
+4. Prove that the lines :math:`E'F, F'D, D'E` intersect :math:`BC, CA, AB`, respectively (Fig. 141), on the radical axis of the circumcircle and the first Lemoine circle of :math:`\triangle ABC`.
+
+5. Prove that the radical axis of the first Lemoine circle and the nine-point circle of a triangle passes through the points where the Lemoine parallels meet the corresponding sides of the orthic triangle.
+
+6. Prove that the radical axis of the second Lemoine circle and the nine-point circle of a triangle passes through the points where the Lemoine antiparallels meet the corresponding sides of the medial triangle.
+
+C. THE APOLLONIAN CIRCLES
+=========================
+
+**597. Definition.** Let the internal and external bisectors of angles :math:`A, B, C` of :math:`\triangle ABC` intersect the opposite sides :math:`BC, CA, AB` at :math:`U, U'`; :math:`V, V'`; and :math:`W, W'`, respectively. The circles drawn on diameters :math:`UU', VV', WW'` are called the *Apollonian circles*, or the *circles of Apollonius*, of :math:`\triangle ABC` (Fig. 143).
+
+**598. Theorem.** *Each Apollonian circle passes through the corresponding vertex of the triangle.*
+
+The circle :math:`(L)` having diameter :math:`UU'` is the locus of points whose distances to :math:`B` and :math:`C` stand in the ratio (locus 11, § 11)
+
+.. math::
+
+   BU : CU = BU' : CU'.
+
+Since :math:`AB : AC = BU : CU`, vertex :math:`A` belongs to this locus. The same argument applies to the other two Apollonian circles :math:`(M)` and :math:`(N)`.

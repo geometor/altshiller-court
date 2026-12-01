@@ -13,9 +13,6 @@
 § 88. Theorem
 =============
 
-.. folio:: 0084
-   :page: 65
-
 .. enunciation::
 
    *The three medians of a* :g:`*triangle* <0084.g1:< A B C >>` *meet in a* :g:`*point* <0084.g1:G>`\ *, and each median is trisected by this point.*
@@ -41,4 +38,5 @@ See :ref:`Commentary on § 88. Theorem <ch03-art-088-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,23 @@
+:folio: 0093
+:page: 74
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 74
+:language: en
+:status: ok
+
+The *inscribed circle* (or *incircle*) :math:`(I)` together with the three *escribed circles* (or *excircles*) :math:`(I_a), (I_b), (I_c)` are collectively called the four *tritangent circles* of :math:`\triangle ABC`,
+
+*(Fig. 50)*
+
+and their centers :math:`I, I_a, I_b, I_c` are the four *tritangent centers* of the triangle.
+
+**§ 119. Corollaries.** The preceding two theorems (§§ 116, 117) imply:
+
+*Corollary I.* *The four tritangent centers of a triangle lie on six lines—namely, the six angle bisectors of the triangle.*
+
+Three of these lines pass through each tritangent center, and each line contains two tritangent centers.
+
+*Corollary II.* *Given the six midpoints of the arcs subtended by the sides of a triangle on its circumcircle, the four tritangent centers can be constructed with a straightedge alone.*
+
+**§ 120. Theorem.** *Any two tritangent centers divide the angle bisector on which they lie harmonically.*

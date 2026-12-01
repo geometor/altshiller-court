@@ -1,0 +1,24 @@
+:folio: 0249
+:page: 230
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 230 (§§ 518–519)
+:language: en
+:status: ok
+
+CHAPTER IX — INVERSION
+======================
+
+**518. Definitions.** Given a fixed point :math:`O`, called the *center* (or *pole*) *of inversion*, and a nonzero constant :math:`k`, called the *constant of inversion*, we associate with each point :math:`P` of the plane the point :math:`P'` on the line :math:`OP` determined by :math:`OP \cdot OP' = k`. The point :math:`P'` is called the *inverse* of :math:`P`, and clearly :math:`P` is likewise the inverse of :math:`P'`.
+
+When :math:`k > 0`, :math:`P` and :math:`P'` lie on the same side of :math:`O`; when :math:`k < 0`, they lie on opposite sides of :math:`O`.
+
+For :math:`k > 0`, the circle :math:`(O)` centered at :math:`O` with squared radius :math:`k` is called the *circle of inversion*, and its radius :math:`\sqrt{k}` is the *radius of inversion*. Every point on :math:`(O)` coincides with its own inverse, and any pair :math:`P, P'` are inverse with respect to :math:`(O)` in the earlier sense (§ 358).
+
+The line :math:`OP` connecting :math:`P` to the center of inversion :math:`O` is called the *radius vector* of :math:`P`. The inversion with center :math:`O` and constant :math:`k` is often denoted by :math:`(O, k)`.
+
+When :math:`P` and :math:`P'` correspond under :math:`(O, k)` and :math:`P` traces a curve :math:`(C)`, the locus :math:`(C')` traced by :math:`P'` is called the *inverse of the curve* :math:`(C)`.
+
+**519. Theorem.** *Two points* :math:`P, Q` *and their corresponding points* :math:`P', Q'` *are collinear, or concyclic.*
+
+In the noncollinear case, the lines :math:`PQ` and :math:`P'Q'` are antiparallel with respect to the radii vectors :math:`OPP'` and :math:`OQQ'`.

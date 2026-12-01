@@ -1,0 +1,43 @@
+:folio: 0151
+:page: 132
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Cyclic Quadrilateral — p. 132 (§§ 259–264)
+:language: en
+:status: ok
+
+**259. Remark.** The perpendicular dropped from the midpoint of either diagonal onto the other diagonal likewise passes through :math:`M`, because the segment joining the midpoints of the diagonals is also bisected by the centroid :math:`J` (§ 242).
+
+**260. Definition.** The reflection of the circumcenter of a cyclic quadrilateral across its centroid is called the *anticenter* of the cyclic quadrilateral.
+
+.. enunciation::
+
+   **261. Theorem.** *The four segments connecting each vertex of a cyclic quadrilateral to the orthocenter of the triangle determined by the remaining three vertices bisect one another.*
+
+Let :math:`H_d` and :math:`H_a` denote the orthocenters of triangles :math:`ABC` and :math:`DBC` (Fig. 78). By § 195:
+
+.. math::
+
+   AH_d = 2OQ = DH_a,
+
+and both :math:`AH_d` and :math:`DH_a` are perpendicular to :math:`BC`. Consequently :math:`ADH_a H_d` is a parallelogram, so its diagonals :math:`AH_a` and :math:`DH_d` bisect each other. By the same argument, :math:`DH_d` and each of the corresponding segments :math:`BH_b, CH_c` mutually bisect each other. Hence all four segments share a common midpoint :math:`X`, which serves as the center of symmetry exchanging quadrilaterals :math:`ABCD` and :math:`H_a H_b H_c H_d`.
+
+**262. Remark.** The common midpoint :math:`X` (§ 261) coincides with the anticenter :math:`M` of :math:`ABCD`.
+
+In :math:`\triangle DAH_d`, midline :math:`SX` is parallel to :math:`AH_d` and hence perpendicular to :math:`BC`; therefore :math:`SX` passes through :math:`M` (§ 258). The same holds for :math:`PX, QX, RX`, establishing :math:`X = M`. Thus the anticenter :math:`M` is the center of symmetry of quadrilaterals :math:`ABCD` and :math:`H_a H_b H_c H_d`.
+
+.. enunciation::
+
+   **263. Theorem.** *The nine-point circles of the four triangles formed by the vertices of a cyclic quadrilateral concur at the quadrilateral's anticenter.*
+
+Because vertex :math:`D` lies on the circumcircle of :math:`\triangle ABC` (Fig. 78), the midpoint :math:`M` of segment :math:`DH_d` connecting :math:`D` to the orthocenter :math:`H_d` of :math:`\triangle ABC` (§ 261) lies on the nine-point circle of :math:`\triangle ABC` (§ 210). The same argument applies to each of the other three triangles.
+
+.. enunciation::
+
+   **264. Theorem.** *The sum of the squares of the distances from the anticenter of a cyclic quadrilateral to its four vertices equals the square of the circumdiameter.*
+
+Applying the median formula (§ 106) in :math:`\triangle MAD` (Fig. 78) yields:
+
+.. math::
+
+   (1) \qquad MA^2 + MD^2 = 2MS^2 + \tfrac{1}{2} AD^2.

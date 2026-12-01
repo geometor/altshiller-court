@@ -1,0 +1,29 @@
+:folio: 0290
+:page: 271
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 271
+:language: en
+:status: ok
+
+*if the isogonal conjugates of :math:`AM, BM, CM` are parallel, then :math:`M` lies on the circumcircle of the triangle.*
+
+Let :math:`X, Y, Z` denote the orthogonal projections of :math:`M` onto the sides of :math:`\triangle ABC`. The isogonal conjugates :math:`p, q, r` of :math:`AM, BM, CM` are perpendicular to :math:`YZ, ZX, XY`, respectively (§ 627). If :math:`M` lies on the circumcircle :math:`(O)` of :math:`\triangle ABC`, then :math:`X, Y, Z` are collinear (§ 282 a), so :math:`p, q, r` are parallel.
+
+Conversely, if :math:`p, q, r` are parallel, then :math:`YZ, ZX, XY` are likewise parallel (§ 627); hence :math:`X, Y, Z` are collinear, and :math:`M` must lie on :math:`(O)` (§ 282 b).
+
+**639. Definition.** The perpendiculars drawn at the vertices of a triangle to the lines joining those vertices to a given point form a triangle called the *antipedal triangle* of the given point with respect to the given triangle.
+
+**640. Theorem.** *If two points are isogonal conjugates with respect to a triangle, the pedal triangle of either point is homothetic to the antipedal triangle of the other.*
+
+Let :math:`E, F` be the feet of the perpendiculars dropped from a given point :math:`M` onto sides :math:`AC, AB` of :math:`\triangle ABC`. Then :math:`EF` is perpendicular to the isogonal conjugate of :math:`AM` in :math:`\angle A` (§ 627), and that line passes through the isogonal conjugate :math:`M'` of :math:`M` with respect to :math:`\triangle ABC`. Consequently :math:`EF` is parallel to the side of the antipedal triangle of :math:`M'` passing through :math:`A`. The same holds for the remaining two pairs of corresponding sides of the pedal triangle of :math:`M` and the antipedal triangle of :math:`M'`, proving the theorem.
+
+**641. Theorem.** *The six orthogonal projections of two isogonal conjugate points onto the sides of a triangle are concyclic.*
+
+Taken four at a time, the six projections lie on three circles all having the same center—the midpoint of the segment joining the two isogonal points (§§ 631, 633); hence the three circles coincide.
+
+**642. Definition.** This common circle (§ 641) is often called the *pedal circle* of the two isogonal conjugate points.
+
+**643. Converse Theorem.** *The circumcircle of the pedal triangle of a point with respect to a given triangle intersects the sides of that triangle a second time in the vertices of the pedal triangle of a second point, which is the isogonal conjugate of the first point with respect to the triangle.*
+
+Let :math:`(L)` be the circumcircle of the pedal triangle :math:`XYZ` of point :math:`M` with respect to :math:`\triangle ABC`. If :math:`X'Y'Z'` is the pedal triangle for :math:`\triangle ABC` of the isogonal conjugate :math:`M'` of :math:`M`, then all six points :math:`X, Y, Z, X', Y', Z'` lie on a single circle (§ 641) which coincides with :math:`(L)`,

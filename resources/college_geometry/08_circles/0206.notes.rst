@@ -1,0 +1,19 @@
+Folio 0206 (Page 187) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 398–402]`` | ``CENTERS OF SIMILITUDE`` | ``187``
+- **Continuity**: Continues the proof of ``§ 398. Theorem`` from folio ``0205`` (p. 186) with ``"and, similarly:"`` and finishes cleanly at the bottom of page 187 with ``§ 402. Definition``.
+- **Articles Covered**:
+  - ``§ 398. Theorem`` (concluded): establishes equation ``(1)`` :math:`PP' \cdot QQ' = AA' \cdot BB'`.
+  - ``§ 399. Remark``: limiting tangent case :math:`TT'^2 = PP' \cdot QQ'`.
+  - ``§ 400. Theorem``: product of distances from a center of similitude to two antihomologous points is constant (:math:`SA \cdot SB \cdot SA' \cdot SB' = SP^2 \cdot SQ'^2`, referencing ``Fig. 106`` from p. 186).
+  - ``§ 401. Corollary``: two pairs of antihomologous points relative to the same center of similitude are cyclic or collinear.
+  - ``§ 402. Definition``: *circle of similitude* of two given circles (diameter = segment between the two centers of similitude).
+- **Figures**: None printed on this page (references ``Fig. 106`` on p. 186).
+- **Diplomatic & Orthographic Notes**:
+  - ``399. Remark.`` printed in bold italic / italic; ``401. COROLLARY.`` printed in bold numeral + small caps; normalized to ``**399. Remark.**`` and ``**401. Corollary.**``.
+  - Displayed equation ``(1)`` is left-numbered in print.
+- **Hyphenations Resolved**:
+  - ``proposi-tion`` -> ``proposition`` (``§ 400``)
+  - ``deter-mined`` -> ``determined`` (``§ 402``)
+- **Verification Status**: ``ok``

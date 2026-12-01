@@ -1,0 +1,28 @@
+:folio: 0276
+:page: 257
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 257
+:language: en
+:status: ok
+
+4. Construct a triangle given, in position, the orthogonal projections of its Lemoine point onto the three sides.
+
+5. Construct a triangle given, in position, one vertex, the centroid, and the symmedian point.
+
+6. Construct :math:`\triangle ABC` given, in position, the extended side lines :math:`AB` and :math:`AC` together with the symmedian point :math:`K`.
+
+7. Prove that the sides of the pedal triangle of the symmedian point of a triangle are proportional to the medians of the original triangle, and that the angles of this pedal triangle equal the angles between those medians.
+
+8. Draw perpendiculars to the medians of a triangle through its respective vertices. Prove that the symmedian point of the triangle bounded by these three lines coincides with the centroid of the given triangle.
+
+9. Through vertices :math:`B` and :math:`C` of :math:`\triangle ABC`, draw parallels to the tangent to the circumcircle :math:`(O)` at :math:`A`, intersecting :math:`AC` and :math:`AB` at :math:`A'` and :math:`A''`, respectively, and let :math:`A'A''` meet :math:`BC` at :math:`U`. Prove that :math:`AU` and its analogues :math:`BV, CW` are concurrent.
+
+10. Erect squares externally on each of the three sides of a triangle. Prove that the lines connecting the vertices of the triangle formed by the extended outer sides of these three squares to the corresponding vertices of the base triangle concur in a single point (which coincides with the Lemoine point of the base triangle).
+
+c. THE LEMOINE CIRCLES
+----------------------
+
+**588. Theorem.** *The three lines through the Lemoine point of a triangle parallel to its sides cut those sides in six concyclic points.*
+
+Let the three parallels :math:`EKF'`, :math:`D'KF`, :math:`DKE'` through the symmedian point :math:`K` (Fig. 141) to sides :math:`BC, CA, AB` of :math:`\triangle ABC` intersect those sides at :math:`D, D'`; :math:`E, E'`; and :math:`F, F'`, respectively. Since :math:`AFKE'` is a parallelogram, the segment :math:`E'F` is bisected by the symmedian :math:`AK` and is therefore antiparallel to :math:`BC` (§ 564 b), and consequently antiparallel to :math:`EF'`; hence the four points :math:`E, E', F, F'` are concyclic.

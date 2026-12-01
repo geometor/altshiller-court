@@ -13,9 +13,6 @@
 Locus 12
 ========
 
-.. folio:: 0035
-   :page: 16
-
 .. enunciation::
 
    *The locus of a point the difference of the squares of whose distances from two given points is constant, is a straight line perpendicular to the line joining the given points.*
@@ -50,9 +47,6 @@ or:
 
    (AC - BC)(AC + BC) = d^2,
 
-.. folio:: 0036
-   :page: 17
-
 and therefore, denoting :g:`AC <0035.g1:/ A C />` + :g:`BC <0035.g1:/ B C />` = :g:`AB <0035.g1:/ A B />` by :math:`a`:
 
 .. math::
@@ -72,4 +66,5 @@ See :ref:`Commentary on Locus 12 <ch01-locus-12-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

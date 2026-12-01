@@ -1,0 +1,41 @@
+:folio: 0324
+:page: 305
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 305
+:language: en
+:status: ok
+
+*(Continuation of Article Notes from p. 304.)*
+
+- **§ 585**: Ad. Mineur, *Mathesis* (1934), p. 257; A. Droz-Farny, *ET.*, LXI (1894), p. 90, Q. 12223.
+- **§ 586**: Schloemilch (see Note 558).
+- **§ 588**: Proof method due to Brianchon and Poncelet; see D. E. Smith (Note 207), pp. 337, 338.
+- **§ 592**: R. Tucker, *Proceedings of the London Math. Soc.*, XVIII (1886–1887), p. 3; *Mathesis* (1887), p. 12; E. Lemoine (1873), *NA.*, p. 365, prop. 4°.
+- **§ 596**: E. Lemoine, *JME.* (1894), p. 112, Q. 442.
+- **§ 597**: See Note 11, locus 11; J. Neuberg, *Mathesis* (1885), p. 204.
+- **§ 600**: Vecten, *GAM.*, X (1819–1820), p. 202.
+- **§ 601**: J. Neuberg, *Mathesis* (1885), p. 204; *Rouché*, p. 475.
+- **§§ 604, 605**: N. A.-C., *Tohoku Mathematical Journal*, XXXIX (1934), Part 2, p. 264, art. 1.
+- **§§ 609–614**: N. A.-C., "On the Circles of Apollonius," *Monthly*, XXII (1915), pp. 304–305; *Mathesis* (1926), p. 144.
+- **§§ 621, 622**: Sollertinski, *Mathesis* (1894), p. 116, Q. 841.
+- **§ 624**: E. Lemoine, *Mathesis* (1902), p. 147; N. A.-C., *Mathesis* (1927), note 49, 2°.
+- **§ 625**: Isogonal conjugation first examined by J. J. A. Mathieu, *NA.* (1865), pp. 393 ff.; most of arts. 625–644 appear in Émile Vigarié, *JME.* (1885), pp. 33 ff.
+- **§ 635**: Mathieu (Note 625), p. 400.
+- **§ 638**: *Bull.*, I (1895–1896), p. 73, Q. 77.
+- **§ 644**: Cf. N. A.-C., *Modern Pure Solid Geometry*, p. 244, art. 750.
+- **§§ 646, 647, 648**: K. Sivaraj, *Mathematics Student*, XIII (1945), p. 69; V. Thébault, *Mathesis*, LVI (1947), p. 31; see Note 215.
+- **§ 649**:
+  - *Brocard (1875)*: H. Brocard (*NA.*, pp. 192, 286, Q. 1166) characterized the two Brocard points (earlier encountered in passing, cf. Note 558).
+  - *Brocard (1881)*: Presented *Nouveau cercle du plan du triangle* (art. 666) to the *Association Française pour l'Avancement des Sciences*, establishing Brocard as co-founder of modern triangle geometry.
+  - *Co-founders*: J. Neuberg (Liège, Belgium) is paired with Lemoine and Brocard as the third co-founder of modern triangle geometry.
+- **§ 652**: Name *Brocard points* credited to A. Morel, *JME.* (1883), p. 70.
+- **§§ 656, 659, 661, 663**: *Ech.*, p. 25, art. 12.3°; p. 77, art. 3; p. 29, art. 15.1°; p. 36, art. 16.1°.
+- **§ 666**: Term *Brocard circle* proposed by A. Morel, *JME.* (1883), p. 70.
+- **§ 669**: H. Brocard, *ET.*, LIX (1893), p. 50, Q. 11638; *JME.* (1893), p. 69, Q. 437.
+- **§ 670a**: *Gy.*, p. 106, art. 150.
+- **§ 670b**: Neuberg, *Rouché*, p. 480, art. 42.
+- **§ 671**: C. Jonescu-Bujor, *Mathesis* (1938), p. 360, note 36, 3°.
+- **§§ 672, 673, 674**: Neuberg, *Rouché*, p. 480, art. 42.
+- **§ 675**: *Ech.*, p. 90, art. 43, 1°.
+- **§ 676**: *Mathesis* (1889), p. 243, no. 1; A. Emmerich, *ET.*, XIII (1908), p. 88, Q. 9992.

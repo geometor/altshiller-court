@@ -1,0 +1,38 @@
+:folio: 0212
+:page: 193
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 193
+:language: en
+:status: ok
+
+When the circle :math:`(B)` is bisected by the given circle :math:`(A)` and :math:`E, F` denote the endpoints of their common chord, we have (Fig. 109):
+
+.. math::
+
+   AE^2 = BE^2 + AB^2, \quad \text{or} \quad BE^2 = AE^2 - AB^2 = -(AB^2 - AE^2),
+
+establishing the theorem.
+
+**420. Corollary.** *For a given circle* :math:`(A)` *and a point* :math:`B`: *if* :math:`B` *lies exterior to* :math:`(A)`, *then* :math:`B` *is the center of a circle orthogonal to* :math:`(A)`; *if* :math:`B` *lies interior to* :math:`(A)`, *then* :math:`B` *is the center of a circle bisected by* :math:`(A)`. *In the former case, the square of the radius of* :math:`(B)` *equals the power of* :math:`B` *with respect to* :math:`(A)`; *in the latter case, it equals the negative of the power of* :math:`B` *with respect to* :math:`(A)`.
+
+EXERCISES
+---------
+
+1. Prove that: (a) the locus of a point having constant power with respect to a given circle is a circle concentric with the given circle; (b) the locus of the center of a circle of given radius orthogonal to a given circle is a circle concentric with the given circle.
+
+2. Prove that if the sum of the powers of the center of one of two given circles with respect to both circles vanishes, then the two circles are orthogonal.
+
+3. Prove that: (a) the locus of a point whose sum of powers with respect to two given circles is constant is a circle centered at the midpoint of their line of centers, and conversely; (b) the locus of a point whose sum of powers with respect to three given circles is constant is a circle centered at the centroid of the triangle formed by their centers, and conversely.
+
+4. Suppose the square of the distance between a fixed point and a variable point equals the sum (or the difference) of the powers of those two points with respect to a fixed circle. Determine the locus of the variable point.
+
+5. For two points inverse with respect to a circle, prove that: (a) the sum of their powers with respect to the circle equals the square of the distance between them; (b) the product of their powers with respect to the circle equals the negative of the product of the square of the circle's radius and the square of the distance between the two points.
+
+6. Prove that the sum of the reciprocals of the powers, with respect to a given circle, of any two points inverse for that circle equals the negative of the reciprocal of the square of its radius.
+
+7. Prove that the power of the orthocenter of a triangle with respect to its circumcircle is four times its power with respect to the triangle's nine-point circle.
+
+8. Prove that the sum of the powers of the three vertices of a triangle with respect to its nine-point circle equals one-fourth the sum of the squares of the sides of the triangle.
+
+9. Let :math:`ABCD` be a rectangle inscribed in a circle of center :math:`O`, and let :math:`PX, PX', PY, PY'` be the perpendiculars dropped from an arbitrary point :math:`P` onto the sides :math:`AB, CD, AD, BC`, respectively. Prove that :math:`PX \cdot PX' + PY \cdot PY'` equals the power of :math:`P` with respect to the circle :math:`O`.

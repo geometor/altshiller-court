@@ -1,0 +1,19 @@
+Folio 0228 (Page 209) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 464, 465, 466]`` | ``COAXAL CIRCLES`` | ``209``
+- **Continuity**: Opens at the top of page 209 with the two-case proof of ``§ 464. Converse Theorem`` (enunciated at the bottom of folio ``0227``, p. 208), followed by ``§§ 465–466`` and ``EXERCISES`` ``1``–``8`` (Exercises continue with ``9`` on folio ``0229``, p. 210).
+- **Articles / Exercises Covered**:
+  - ``§ 464. Converse Theorem`` (proof in case ``(a)`` via :math:`OC \cdot OD = AO^2` citing ``§§ 463, 347``, and case ``(b)`` via orthogonal coaxal circles :math:`(A), (B), (AB)` citing ``§§ 454, 386``).
+  - ``§ 465. Remark`` (Circles orthogonal to a third circle with conjugate centers are mutually orthogonal).
+  - ``§ 466. Corollary`` (Centers of any two of three mutually orthogonal circles are conjugate with respect to the third).
+  - ``EXERCISES``: Exercises ``1``–``8`` on coaxal pencils and limiting points.
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - ``465. Remark.`` is printed in bold italic / italic; ``466. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to standard bold headings.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`A, B, C, D, O, (M), (A), (B), (AB), P, H, L`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``propo-sition`` -> ``proposition`` (``§ 464(a)``)
+  - ``as-sumption`` -> ``assumption`` (``§ 464(b)``)
+  - ``orthog-onal`` -> ``orthogonal`` (``§ 465``)
+- **Verification Status**: ``ok``

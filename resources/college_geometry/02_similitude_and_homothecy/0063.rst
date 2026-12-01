@@ -1,0 +1,32 @@
+:folio: 0063
+:page: 44
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 44
+:language: en
+:status: ok
+
+9. Draw a chord in a given circle that is trisected by two fixed radii.
+10. Construct a triangle given one median and the two angles it forms with the two adjacent sides.
+11. Draw a line through a given point such that the two segments cut off on it by three given concurrent lines are in a prescribed ratio.
+12. Given three concurrent lines together with a fourth line, draw a secant so that the three segments cut off on it by the four lines have prescribed ratios.
+
+**§ 45. Problem.** *Inscribe in a given triangle a triangle whose sides are parallel to those of a second given triangle.*
+
+Let :math:`\triangle DEF` (Fig. 31) be the desired triangle inscribed in :math:`\triangle ABC`. Draw an arbitrary line :math:`E'F' \parallel EF` intersecting :math:`AC` at :math:`E'` and :math:`AB` at :math:`F'`, and let the parallels through :math:`E'` and :math:`F'` to :math:`ED` and :math:`FD`, respectively, meet at :math:`D'`. Then :math:`\triangle DEF` and :math:`\triangle D'E'F'` are homothetic
+
+*(Fig. 31)*
+
+with homothetic center :math:`A = (EE', FF')`; hence :math:`A, D, D'` are collinear. Since :math:`\triangle D'E'F'` can be constructed directly, the intersection of :math:`AD'` with side :math:`BC` yields vertex :math:`D` of the required triangle, and the rest of the construction follows immediately.
+
+The problem admits a unique solution.
+
+**§ 46. Problem.** *Inscribe in a given triangle a parallelogram having a prescribed angle and a prescribed ratio of adjacent sides.*
+
+Let :math:`DEFG` (Fig. 32) be the required parallelogram inscribed in the given triangle :math:`\triangle ABC`. Draw an arbitrary segment :math:`D'E' \parallel DE`, and along the line :math:`D'G' \parallel DG` lay off :math:`D'G'` such that
+
+.. math::
+
+   D'E' : D'G' = DE : DG = k = \text{the given ratio}.
+
+Through :math:`E'` and :math:`G'` draw parallels to :math:`EF` and :math:`GF`, respectively.

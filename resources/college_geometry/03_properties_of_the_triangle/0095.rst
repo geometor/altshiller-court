@@ -1,0 +1,19 @@
+:folio: 0095
+:page: 76
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 76
+:language: en
+:status: ok
+
+*(Fig. 52)*
+
+(a) Consider the incenter :math:`I` and excenter :math:`I_a`. Since the pairs of angle bisectors :math:`BI \perp BI_a` and :math:`CI \perp CI_a` are orthogonal (Fig. 52), both :math:`B` and :math:`C` lie on the circle with diameter :math:`II_a`.
+
+Moreover, the center of this circle is the intersection of the perpendicular bisector (mediator) of :math:`BC` with line :math:`II_a`. Both lines pass through :math:`K`, the midpoint of the arc :math:`BC` of the circumcircle :math:`(O)` of :math:`\triangle ABC` not containing :math:`A`; thus the center of circle :math:`(II_a)` is :math:`K`.
+
+(b) Consider the two excenters :math:`I_b` and :math:`I_c`. Since :math:`BI_b \perp BI_c` and :math:`CI_b \perp CI_c`, the vertices :math:`B` and :math:`C` lie on the circle with diameter :math:`I_bI_c`.
+
+By the same argument as in (a), the center of circle :math:`(I_bI_c)` is :math:`K'`, the midpoint of the arc :math:`BC` of the circumcircle :math:`(O)` containing :math:`A`.
+
+The points :math:`K, K'` (§ 121) form the endpoints of the diameter of :math:`(O)` perpendicular to :math:`BC`. The diameters :math:`LL'` and :math:`MM'` of :math:`(O)` perpendicular to :math:`AC` and :math:`AB`, respectively, play the same role as :math:`KK'`, completing the proof.

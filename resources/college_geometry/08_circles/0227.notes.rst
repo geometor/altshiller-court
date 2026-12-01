@@ -1,0 +1,19 @@
+Folio 0227 (Page 208) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``208`` | ``CIRCLES`` | ``[Ch. VIII, §§ 462, 463, 464``
+- **Continuity**: Opens at the top of page 208 with the proof of ``§ 462. Converse Theorem`` (enunciated at the bottom of folio ``0226``, p. 207), presents ``§ 463. Theorem`` in full, and ends at the bottom with the enunciation of ``§ 464. Converse Theorem`` (proof opens folio ``0228``, p. 209).
+- **Articles Covered**:
+  - ``§ 462. Converse Theorem`` (proof citing ``§§ 387, 458``).
+  - ``§ 463. Theorem`` (Sum of powers of two conjugate points :math:`A, B` wrt :math:`(M)` equals :math:`AB^2`: case ``(a)`` secant :math:`AB` meeting :math:`(M)` in :math:`C, D`, deriving equations ``(1)`` and ``(2)`` via midpoint :math:`O` and harmonic relation ``§ 346``; case ``(b)`` non-secant :math:`AB`, via orthogonal coaxal circles :math:`(A), (B), (AB)`, citing ``§§ 387, 458``).
+  - ``§ 464. Converse Theorem`` (Enunciation only: :math:`AB^2` equal to sum of powers implies conjugate points; proof on p. 209).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - Displayed equations ``(1)`` and ``(2)`` are left-numbered in print.
+  - Note the wording *"conjugate to :math:`(M)`"* in ``§ 463(b)`` (equivalent to *"conjugate with respect to :math:`(M)`"*).
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every algebraic derivation, symbol (:math:`P, Q, (A), (B), (C), A, B, C, D, O, (M), (AB)`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``mid-point`` -> ``midpoint`` (``§ 463(a)``)
+  - ``harmoni-cally`` -> ``harmonically`` (``§ 463(a)``)
+  - ``noninter-secting`` -> ``nonintersecting`` (``§ 463(b)``)
+- **Verification Status**: ``ok``

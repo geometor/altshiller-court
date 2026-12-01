@@ -1,0 +1,36 @@
+:folio: 0128
+:page: 109
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 109
+:language: en
+:status: ok
+
+18. Prove that the tangent to the nine-point circle at the midpoint of a side of :math:`\triangle ABC` is antiparallel to that side with respect to the other two sides.
+
+G. THE ORTHOCENTRIC QUADRILATERAL
+=================================
+
+**220. Definitions.** If :math:`H` is the orthocenter of :math:`\triangle ABC` (Fig. 72), each of the four points :math:`A, B, C, H` is the orthocenter of the triangle determined by the remaining three. Four points with this property form an *orthocentric group of points*, or an *orthocentric quadrilateral*, and the four triangles formed by taking them three at a time form an *orthocentric group of triangles*.
+
+**221. Theorem.** *All four triangles of an orthocentric group share the same orthic triangle.*
+
+This follows immediately from Fig. 72.
+
+**222. Corollary I.** *All four triangles of an orthocentric group have the same nine-point circle.*
+
+Indeed, it is the circumcircle of their shared orthic triangle (§ 207).
+
+**223. Corollary II.** *All four triangles of an orthocentric group have equal circumradii.*
+
+Each circumradius equals the diameter of their common nine-point circle (§ 209 a).
+
+**224. Theorem.** *The four circumcenters of an orthocentric group of triangles themselves form an orthocentric quadrilateral.*
+
+The circumcenters :math:`O, O_a, O_b, O_c` of the four triangles :math:`ABC, BCH, CHA, HAB` (Fig. 72) are the central reflections of the corresponding orthocenters :math:`H, A, B, C` across their common nine-point center :math:`N` (§§ 222, 209 b), whence the result follows.
+
+**225. Corollary I.** *An orthocentric group of triangles and the orthocentric group of its four circumcenters share the same nine-point circle.*
+
+Because the orthocentric quadrilaterals :math:`HABC` and :math:`O O_a O_b O_c` are symmetric across the nine-point center :math:`N` of :math:`HABC`, the nine-point circle of :math:`O O_a O_b O_c` is the image of :math:`(N)` under central symmetry in :math:`N`, which leaves :math:`(N)` invariant.
+
+**226. Corollary II.** *The four vertices of any orthocentric group of triangles may be regarded as the circumcenters of a second orthocentric group of triangles.*

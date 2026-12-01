@@ -1,0 +1,23 @@
+:folio: 0160
+:page: 141
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 141 (§§ 282–284, Fig. 82)
+:language: en
+:status: ok
+
+*Note.* The proof of the direct theorem remains valid whether point :math:`P` lies inside :math:`\angle B` (as supposed above) or inside either of the other two angles of :math:`\triangle ABC`, and the same holds for the converse proof. If instead :math:`P` lay inside the vertical angle of an angle of :math:`\triangle ABC`, the three feet :math:`L, M, N` clearly could not be collinear.
+
+.. [FIG. 82 — Circumcircle of triangle ABC with pole P, feet L, M, N defining Simson line NML, circles on diameters PA and PC, second intersections L', M', N', and dashed parallel chords AL', BM', CN']
+
+Observe that line :math:`LMN` necessarily intersects the circumcircle, because point :math:`M` lies in its interior.
+
+**283. Definition.** Line :math:`LMN` (§ 282) is called the *Simson line*—or more briefly the *simson*—of point :math:`P` with respect to (or for) :math:`\triangle ABC`; occasionally :math:`LMN` is called the *pedal line* of :math:`P`.
+
+Line :math:`LMN` is sometimes denoted :math:`P(ABC)`, and point :math:`P` is termed the *pole* of line :math:`LMN` relative to :math:`\triangle ABC`.
+
+.. enunciation::
+
+   **284. Theorem.** *When three chords issuing from a single point on a circle serve as diameters of three circles, the three remaining pairwise intersections of these circles are collinear.*
+
+Indeed, if :math:`PA, PB, PC` (Fig. 82) are three chords of one circle, the circles having :math:`PA, PB, PC` as diameters intersect pairwise at the feet of the perpendiculars from :math:`P` onto sides :math:`BC, CA, AB`, and those three feet are collinear by § 282 a.

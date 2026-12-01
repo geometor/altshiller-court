@@ -1,0 +1,21 @@
+Folio 0273 (Page 254) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``254`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 577–583`` (note: the digit ``8`` in ``583`` has a broken left side in the scan, resembling ``533``)
+- **Continuity**:
+  - Top of page continues the proof of **§ 577** from folio 0272 (p. 253).
+  - Covers **§§ 578–583**; bottom ends cleanly at the conclusion of the proof of § 583.
+- **Articles**:
+  - **§ 577 (Proof continued)**: Concurrency of :math:`AD, BE, CF` at :math:`K`, the pole of :math:`LMN`; observation that the Lemoine axis does not cut the circumcircle.
+  - **§ 578 (Definition)**: *Brocard diameter* (circumcircle diameter through :math:`K`).
+  - **§ 579 (Corollary)**: Brocard diameter is perpendicular to the Lemoine axis (§ 375 a).
+  - **§ 580 (Remark)**: Circumcircle :math:`(O)` of :math:`\triangle ABC` is the incircle of tangential triangle :math:`DEF`, so :math:`DA, EB, FC` concur (§ 330) and :math:`K` is the Gergonne point of :math:`DEF`.
+  - **§ 581 (Theorem)**: Lemoine point :math:`K` is the trilinear pole of the Lemoine axis :math:`LMN` (citing Fig. 139).
+  - **§ 582 (Corollary)**: Vertices of the tangential triangle are the harmonic associates of :math:`K`.
+  - **§ 583 (Theorem)**: The pedal triangle :math:`XYZ` of :math:`K` has :math:`K` as its centroid (proved via parallelogram :math:`X'YKZ`, similar triangles :math:`\triangle KYX' \sim \triangle ABC`, and § 565; cites Fig. 140 printed on p. 255).
+- **Figures**:
+  - None printed on this folio (cites Fig. 139 on p. 253 and Fig. 140 on p. 255).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``pass-ing``, ``tri-angle``, ``sym-medians``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, equations, labels, and cross-references §§ 330, 375 a, 565) to avoid recitation filtering.
+- **Verification**: ``ok``

@@ -1,0 +1,9 @@
+Folio 0068 (Page 49) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 50 on folio ``0067`` (p. 48) with Exercises 1–11 and § 51 (Theorem and proof); continues onto folio ``0069`` (p. 50, where Fig. 37 and §§ 52–53 appear). Running header: ``Ch. II, §§ 50, 51]   HOMOTHECY   49``.
+- **Articles present**: Exercises 1–11 (following § 50) and § 51 (*Theorem*: locus of third vertex of a variable triangle similar to a given triangle with one vertex fixed and second tracing a straight line, citing § 252).
+- **Figures**: Text of § 51 references **Fig. 37**, printed on folio ``0069`` (p. 50).
+- **Hyphenations resolved**: ``quadri-lateral`` → ``quadrilateral``.
+- **Encoding note**: Split across three short chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

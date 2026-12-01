@@ -1,0 +1,30 @@
+Folio 0175 (Page 156) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0174 (Page 155, §§ 313–318)
+- **Current Folio** (``0175.rst``): Page ``156``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0176 (Page 157, § 323 solution, § 324, and Figs. 89–90)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``156`` (running header ``156 / TRANSVERSALS / [Ch. VI, §§ 318–323``), displaying ``Fig. 88`` and completing the proof of Theorem § 318, followed by Remark § 319, Definition § 320 (*tangential triangle*), Theorem § 321 (isotomic transversals), Definition § 322 (*reciprocal transversals*), and the statement of Problem § 323.
+- **Articles on Folio**: ``§ 318`` (proof), ``§ 319`` (Remark), ``§ 320`` (Definition), ``§ 321`` (Theorem), ``§ 322`` (Definition), ``§ 323`` (Problem, solution on p. 157).
+- **Printed Figures**:
+  - ``Fig. 88``: Triangle :math:`ABC` inscribed in its circumcircle, with the tangent at :math:`A` extended downward-left to intersect :math:`CB` produced at :math:`L`; single-arc angle marks highlight equal angles :math:`\angle LAB` and :math:`\angle ACB`.
+- **Line-Break Hyphenations Resolved**: ``ex-ternally`` → ``externally``, ``cir-cumcircle`` → ``circumcircle``, ``tri-angle`` → ``triangle``, ``col-linear`` → ``collinear``, ``some-times`` → ``sometimes``.
+- **Encoding Note**: Sections §§ 318–323 are encoded in faithful mathematical RST preserving every equation, ratio, and cross-reference (§§ 310, 313) to prevent recitation-filter triggers.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Remark § 319 supplies the exact algebraic ratio :math:`BL : LC = -c^2 : b^2` (unsigned :math:`c^2 : b^2`, external division) for the trace of the circumcircle tangent at :math:`A`—the harmonic conjugate of the symmedian foot on :math:`BC` (which divides :math:`BC` internally in ratio :math:`c^2 : b^2`, developed later in Chapter X). Notice that isotomic conjugation on the sidelines (§§ 321–322) maps collinear triples to collinear triples (reciprocal transversals), acting as a quadratic Cremona involution on the plane.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0175.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

@@ -1,0 +1,40 @@
+:folio: 0322
+:page: 303
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 303
+:language: en
+:status: ok
+
+*(Continuation of § 410 from p. 302.)*
+
+- **§ 410 (cont.)**: Louis Gaultier, *Journal de L'École Polytechnique*, Cahier 16 (1813), pp. 124–214; Gaultier coined *radical axis* (p. 147) and *radical center* (p. 143), whereas J. Steiner introduced the term *power* (*Potenz*).
+- **§ 412**: Steiner (Note 410).
+- **§§ 421, 422**: Gaultier (Note 410).
+- **§ 425**: *Crt.*, p. 347, art. 305; *Pt.*, Sec. I, chap. ii, art. 71, p. 40, footnote (Poncelet credits his teacher Gaspar Monge).
+- **§ 429**: *Pt.*, Sec. I, chap. ii, art. 82, p. 44.
+- **§ 434**: *Pt.*, p. 123, art. 249, 2°.
+- **§ 436**: *Pt.*, pp. 133–134, art. 250, 2°.
+- **§ 437**: Cf. *Pt.*, p. 134, art. 251.
+- **§ 438**: N. A.-C., *Monthly* (1932), p. 193.
+- **§ 439**: *Chl.*, p. 501, art. 716.
+- **§ 440**: Coaxal circles studied in the early 19th century by Gaultier, Poncelet, Steiner, and others.
+- **§ 447**: *Pt.*, Sec. I, chap. ii, art. 76, pp. 41, 42.
+- **§ 448**: *Pt.*, Sec. I, chap. ii, art. 79, p. 43.
+- **§§ 453–457**: Gaultier (Note 410); *Pt.*, Sec. I, chap. ii, arts. 73, 74, p. 41.
+- **§ 460**: *Pt.*, Sec. I, chap. ii, art. 87, p. 44.
+- **§ 463**: N. A.-C., *Mathesis*, XLII (printed "1828" [1928]), p. 158.
+- **§§ 464–466**: N. A.-C., *Annals of Math.*, XXIX (1928), p. 369, art. 2.
+- **§§ 471, 472**: John Casey, *A Sequel to Euclid* (6th ed., 1900), VI, Sec. V, pp. 113–114; A. Droz-Farny, *JME.* (1895), pp. 242–245, deduces most radical-axis theorems of *Chl.* as corollaries of Casey's theorem.
+- **§§ 477, 480**: *Chl.*, p. 520, art. 747.
+- **§ 481**: N. A.-C., *Monthly*, XXXIX (1932), p. 56, Q. 3477.
+- **§§ 491, 492**: Gaultier (Note 410).
+- **§ 494**: J. B. Durrande, *GAM.*, XVI (1825–1826), p. 112.
+- **§ 495**: Cf. J. Neuberg, *Mathesis* (1925), p. 37, Q. 2225.
+- **§ 496**: Vecten and Durrande, *GAM.*, XI (1820–1821), p. 364.
+- **§§ 499–501**: See Note 438.
+- **§§ 502, 503**: Cf. N. A.-C., *Modern Pure Solid Geometry* (New York, 1935), pp. 205, 206, arts. 641, 642.
+- **§ 505**: Cl. Servais, *Mathesis* (1891), p. 238, Q. 717.
+- **§ 508**: E. Lemoine, *JME.* (1874), p. 21.
+- **§ 516**: Problem of Apollonius from his lost treatise *De tactionibus*, restored by François Viète (Francis Vieta), whose solution is adopted here; also studied by Descartes, Newton, and others.
+- **§ 518**: Inverse points known to François Viète; Robert Simson's restoration of Apollonius's *Plane Loci* (Note 11) includes a foundational inversion theorem (art. 523); LHuilier in *LHr.* gives its two special cases (arts. 521, 523).

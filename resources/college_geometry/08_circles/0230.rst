@@ -1,0 +1,39 @@
+:folio: 0230
+:page: 211
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 211
+:language: en
+:status: ok
+
+When :math:`(S)` belongs to the conjugate pencil :math:`(W)`, every circle of :math:`(U)` satisfies the problem.
+
+**470. Problem.** *Construct a circle belonging to a given coaxal pencil and tangent to a given circle not belonging to the pencil.*
+
+Let the radical axis of the given circle :math:`(S)` and any circle of the pencil :math:`(U)` intersect the radical axis of :math:`(U)` at :math:`I`, and let :math:`T, T'` be the points of tangency of the tangents drawn from :math:`I` to :math:`(S)`. Let the lines :math:`ST, ST'` meet the line of centers of :math:`(U)` at :math:`C, C'`; then the two circles :math:`(C, CT)` and :math:`(C', C'T')` are solutions of the problem.
+
+No solution exists when :math:`I` lies interior to :math:`(S)`.
+
+As an exercise, examine the special cases when the center of :math:`(S)` lies on the line of centers of :math:`(U)`, and when :math:`(S)` itself belongs to :math:`(U)`.
+
+**471. Casey's Theorem.** *The power of a point with respect to a first circle minus its power with respect to a second circle equals—both in magnitude and in sign—twice the directed distance from the radical axis of the two circles to the point (oriented from the radical axis toward the point) multiplied by the directed segment joining their centers (oriented from the center of the first circle to the center of the second).*
+
+.. [Fig. 116]
+
+Let :math:`(A, a)` and :math:`(B, b)` (Fig. 116) be the two given circles, :math:`O` the intersection of their radical axis :math:`r` with :math:`AB`, and :math:`M, N` the feet of the perpendiculars :math:`PM, PN` dropped from the given point :math:`P` onto :math:`AB` and :math:`r`, respectively. Denoting the difference of powers by :math:`d^2`, we have:
+
+.. math::
+
+   d^2 = (PA^2 - a^2) - (PB^2 - b^2) = (PA^2 - PB^2) - (a^2 - b^2).
+
+From the right triangles :math:`PMA` and :math:`PMB`:
+
+.. math::
+
+   PA^2 = PM^2 + AM^2, \quad PB^2 = PM^2 + BM^2;
+
+hence:
+
+.. math::
+
+   PA^2 - PB^2 = AM^2 - BM^2.

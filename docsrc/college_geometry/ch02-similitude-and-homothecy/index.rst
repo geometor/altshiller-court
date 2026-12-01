@@ -4,7 +4,7 @@
 :title: Chapter II: Similitude and Homothecy
 :folio: 0053
 :page: 34
-:folios: 0053–0071
+:folios: 0053
 :pages: 34–52
 
 .. _ch02-similitude-and-homothecy:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter II: Similitude and Homothecy <ch02-similitude-an
 .. toctree::
    :hidden:
 
+   summary
    commentary

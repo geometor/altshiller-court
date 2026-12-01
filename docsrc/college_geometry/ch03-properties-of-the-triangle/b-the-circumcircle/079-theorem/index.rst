@@ -13,9 +13,6 @@
 § 79. Theorem
 =============
 
-.. folio:: 0081
-   :page: 62
-
 .. enunciation::
 
    *The* :g:`*internal* <0081.g1:[ A U ]>` *and* :g:`*external* <0081.g1:[ A U' ]>` *bisectors of an angle of a* :g:`*triangle* <0081.g1:< A B C >>` *pass through the ends of the* :g:`*circumdiameter* <0081.g1:/ L L' />` *which is perpendicular to the* :g:`*side* <0081.g1:/ B C />` *opposite the* :g:`*vertex* <0081.g1:A>` *considered.*
@@ -33,4 +30,5 @@ See :ref:`Commentary on § 79. Theorem <ch03-art-079-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

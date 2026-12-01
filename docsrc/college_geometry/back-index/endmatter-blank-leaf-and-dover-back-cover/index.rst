@@ -4,7 +4,7 @@
 :title: Blank Leaf and Dover Back Cover
 :folio: 0333
 :page: [314]
-:folios: 0333–0334
+:folios: 0333, 0334
 :pages: [314]–[back cover]
 :excerpt: Terminal archival leaves of the 334-page Dover witness (Folios 0333–0334): the blank recto leaf [314] and the unabridged 2007 Dover Publications back cover (ISBN 978-0-486-45805-2).
 
@@ -34,3 +34,8 @@ Recorded in :ref:`334-Folio Archival Scan & Transcription Inventory <scan-invent
 ----
 
 See :ref:`Commentary on Index <back-index-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+
+.. toctree::
+   :hidden:
+
+   summary

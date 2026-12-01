@@ -1,0 +1,29 @@
+:folio: 0260
+:page: 241
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 241 (§§ 541–545)
+:language: en
+:status: ok
+
+The circles of :math:`(E)` invert into the coaxal pencil :math:`(E')` conjugate to :math:`(F')`; hence :math:`A'` and :math:`B'` are the limiting points of :math:`(E')`.
+
+In particular, choosing one limiting point, say :math:`A`, as the pole of inversion maps the circles of :math:`(F)` into straight lines through :math:`B'`; every circle of :math:`(E')` cuts all those lines orthogonally, so :math:`(E')` becomes a family of concentric circles centered at :math:`B'`.
+
+**542. Corollary.** *Under an inversion, two points that are inverse with respect to a circle invert into two points that are inverse with respect to the inverse circle.*
+
+Indeed, the limiting points :math:`A, B` (§ 541) are inverse with respect to any chosen circle :math:`(M)` of :math:`(E)`, and their images :math:`A', B'` are inverse with respect to the inverse circle :math:`(M')`.
+
+**543. Theorem.** *Two inverse circles and the circle of inversion are coaxal.*
+
+Let :math:`(C)` and :math:`(C')` be mutually inverse with respect to the circle of inversion :math:`(S)`. If :math:`(S)` and :math:`(C)` intersect in two points, those points are fixed by inversion, so :math:`(C')` passes through them as well. If :math:`(S)` and :math:`(C)` do not intersect, their coaxal pencil has two limiting points :math:`L, L'`; being inverse in :math:`(S)` they swap under inversion, and being inverse in :math:`(C)` they remain inverse in :math:`(C')` (§ 542), whence :math:`(S), (C), (C')` belong to the same coaxal pencil (§ 448 b).
+
+**544. Corollary.** *If two circles are mutually inverse with respect to a third circle as circle of inversion, that third circle is a circle of antisimilitude of the first two circles.*
+
+Indeed, the center :math:`S` of the circle of inversion :math:`(S)` is a center of similitude of :math:`(C)` and :math:`(C')` (§ 526 b), and :math:`(S)` is coaxal with :math:`(C)` and :math:`(C')` (§ 543); hence the claim.
+
+**545. Theorem.** *In any triangle, the circumcircle, the nine-point circle, the polar circle, and the circumcircle of the tangential triangle are coaxal.*
+
+Vertex :math:`A` and the altitude foot :math:`D` on :math:`BC` are inverse points with respect to the polar circle :math:`(H)` of :math:`ABC`, as are the pairs :math:`(B, E)` and :math:`(C, F)`. Thus the circumcircle :math:`(O) = ABC` and the nine-point circle :math:`(N) = DEF` are inverse with respect to :math:`(H)`, so :math:`(O), (N), (H)` are coaxal (§ 543).
+
+Next, the intersection :math:`L` of the tangents to :math:`(O)` at :math:`B` and :math:`C` is the pole of :math:`BC` with respect to :math:`(O)`; therefore :math:`L` and the midpoint :math:`A'` of :math:`BC` are inverse points with respect to :math:`(O)`. The same holds for :math:`M, B'` and

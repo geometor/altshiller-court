@@ -1,0 +1,30 @@
+Folio 0185 (Page 166) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0184 (Page 165, Exercises 6–9 and Supplementary Exercises 1–11, end of Chapter VI)
+- **Current Folio** (``0185.rst``): Page ``166``, Chapter VII [``07_harmonic_division``] — Status: ``ok``
+- **Following Folio**: Folio 0186 (Page 167, § 346 concluded and §§ 347–350, Harmonic Mean & Common Harmonic Pair)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Opening verso of Chapter VII (printed page ``166`` centered at foot; large Roman numeral ``VII`` at top left, chapter heading ``HARMONIC DIVISION``), introducing the directed-segment harmonic range :math:`(ABCD) = -1` (§ 345, equations ``(a)``, ``(b)``) and beginning Theorem § 346 (Newton's harmonic midpoint identity ``(c)`` :math:`OC \cdot OD = OA^2`, with derivation step ``(d)`` continuing onto page 167).
+- **Document Headings on Folio**: ``VII · HARMONIC DIVISION``, ``345. Definition.``, ``346. Theorem.``
+- **Printed Figures**: None on this page.
+- **Typographical Note**: A small ink smudge touches the left end of the equals sign in equation ``(b)`` (:math:`\frac{AC}{CB} = -\frac{AD}{DB}`).
+- **Line-Break Hyphenations Resolved**: ``inter-nally`` → ``internally``, ``seg-ments`` → ``segments``, ``mag-nitude`` → ``magnitude``.
+- **Encoding Note**: Prose in §§ 345–346 is encoded cleanly in faithful mathematical RST preserving every equation label ``(a)``–``(d)`` and cross-reference (§§ 54, 306, 307).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Equation ``(b)`` defines the harmonic cross-ratio :math:`(ABCD) = \frac{AC}{CB} : \frac{AD}{DB} = -1` in signed segments (upgrading the unsigned definition of § 54). Equation ``(c)`` (:math:`OC \cdot OD = OA^2`, Newton's relation) immediately shows that :math:`C` and :math:`D` are *inverse points* with respect to the circle having diameter :math:`AB`—directly bridging Chapter VII to Chapter VIII Section A (§ 358).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``07_harmonic_division/0185.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

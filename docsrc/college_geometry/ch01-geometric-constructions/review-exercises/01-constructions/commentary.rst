@@ -69,3 +69,27 @@ Scan Quality & Verification
 
 - **Archival Scan**: ``01_geometric_constructions/0049.png`` (300 DPI, ``1421 × 2225`` px)
 - **Verification Status**: ``ok`` (visually verified against raster scan)
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0048``
+     - 29
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/01_geometric_constructions/0048.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0048.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0048.notes.rst>`_
+   * - ``0049``
+     - 30
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/01_geometric_constructions/0049.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0049.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0049.notes.rst>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/ch01-geometric-constructions/review-exercises/01-constructions <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/ch01-geometric-constructions/review-exercises/01-constructions>`_.

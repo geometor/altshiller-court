@@ -1,0 +1,49 @@
+:folio: 0054
+:page: 35
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 35
+:language: en
+:status: ok
+
+where :math:`m` denotes the side of the given square, allowing the required triangle to be constructed directly.
+
+Along :math:`B'C'` lay off :math:`B'C = a`. The line through :math:`C` parallel to :math:`A'C'` intersects :math:`A'B'` at the third vertex of the required triangle :math:`AB'C`.
+
+The problem admits a unique solution.
+
+**§ 26. Problem.** *Construct a triangle given its two lateral sides and the ratio of its base to the corresponding altitude* (:math:`b, c, a : h_a = p : q`).
+
+*(Fig. 23)*
+
+Let :math:`\triangle ABC` be the required triangle (Fig. 23). On the altitude :math:`AD`, mark :math:`AE = q`, and draw :math:`FEG \parallel BC` through :math:`E` (with :math:`F` on :math:`AB` and :math:`G` on :math:`AC`). From the similarity :math:`\triangle AFG \sim \triangle ABC`:
+
+.. math::
+
+   AF : AG = AB : AC = c : b, \qquad FG : AE = BC : AD = p : q;
+
+consequently :math:`FG = p`.
+
+Hence in :math:`\triangle AFG` (similar to the required triangle), the base :math:`FG = p`, the altitude :math:`AE = q`, and the side ratio :math:`AF : AG = c : b` are all known, so :math:`\triangle AFG` can be constructed. Once :math:`\triangle AFG` is drawn, lay off :math:`AB = c` on :math:`AF`; the line through :math:`B` parallel to :math:`FG` meets :math:`AG` produced at the third vertex :math:`C` of the required :math:`\triangle ABC`.
+
+There may be two, one, or no solutions.
+
+**§ 27. Problem.** *Construct a trapezoid given its nonparallel sides, the angle between them, and the ratio of its two parallel sides.*
+
+Let :math:`ABCD` (Fig. 24) be the required trapezoid, and let :math:`E` be the intersection of the nonparallel sides :math:`AD` and :math:`BC`. Since :math:`\triangle ABE \sim \triangle DCE`:
+
+.. math::
+
+   EC : EB = ED : EA = CD : BA = p : q \quad \text{(the given ratio)},
+
+or:
+
+.. math::
+
+   EC : (EB - EC) = ED : (EA - ED) = p : (q - p),
+
+or:
+
+.. math::
+
+   EC : CB = ED : DA = p : (q - p).

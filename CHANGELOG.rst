@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.4.0 (2026-11-30)
+------------------
+
+- **added**: Completed 334-folio archival layer under ``resources/college_geometry/``: upgraded ``structure_map.json`` to canonical dict schema (``326`` visually verified content folios + ``8`` blank versos and Dover covers), completed direct 1-folio-per-turn multimodal scan-vision encoding for all ``266`` remaining content folios across Chapters II–X, Historical and Bibliographical Notes, and Index (``326/326`` content folios verified in ``folio_reviews.json``).
+- **added**: Deterministic ``geometor.altshiller_court.assemble`` pipeline (wired to ``publish assemble``) and ``tests/test_assemble.py`` assembling all Chapter II–XII transcribed folios into their owning codex sections, injecting GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every ``commentary.rst``, and enforcing zero routine diagram PNGs in ``docsrc/``.
+- **added**: Complete 3-track ``summary.rst`` coverage across all ``163`` codex units (book root, frontmatter, Chapters I–X, sections, articles, loci, historical notes, and index).
+- **changed**: Pruned all ``98`` superseded routine diagram ``.png`` and ``.inverted.png`` copies from ``docsrc/college_geometry/`` (preserving 100% of calibrated ``.euclid-graphic`` SVGs in ``docsrc/`` and archival crops in ``resources/``); migrated all ``139`` inline ``.. folio::`` directives and en-dash folio ranges to explicit footer-only ``:folios:`` frontmatter (``nav.book-footer-folios``).
+
 0.3.4 (2026-11-15)
 ------------------
 

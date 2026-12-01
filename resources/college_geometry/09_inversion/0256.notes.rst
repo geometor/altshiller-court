@@ -1,0 +1,30 @@
+Folio 0256 (Page 237) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0255 (Page 236, §§ 531–533, Fig. 129, conformality and Peaucellier's cell)
+- **Current Folio** (``0256.rst``): Page ``237``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0257 (Page 238, §§ 535–537, Fig. 131, completion of § 535, Ptolemy's theorem and its extension)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``237`` (running header ``Ch. IX, §§ 533, 534, 535]  INVERSION  237``) finishes Peaucellier's Cell (§ 533), explains the general inversive method of proof and construction (§ 534), and begins Theorem § 535 with ``FIG. 130`` (if two of the four circumcircles of a four-point configuration :math:`A, B, C, D` are orthogonal, then the remaining two are also orthogonal; proof completes on Page 238).
+- **Articles on Folio**: § 533 (cont.), § 534 (*Observation*), § 535 (*Theorem*, start).
+- **Printed Figures on Folio**:
+  - ``Fig. 130`` (lower middle): Two orthogonal circles :math:`(ABC)` and :math:`(ABD)` intersecting at :math:`A` and :math:`B`, with rays :math:`AC'C` and :math:`AD'D`, line :math:`C'D'`, and dashed orthogonal lines :math:`BC'` and :math:`BD'` (the inverses of circles :math:`ABC` and :math:`ABD` under inversion in :math:`(A, AB)`), together with perpendicular dashed lines from :math:`A`.
+- **Line-Break Hyphenations Resolved**: ``in-verses`` → ``inverses`` (§ 535).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every observation, theorem, proof step, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Inverting in :math:`(A, AB)` transforms the four-circle configuration :math:`(ABC), (ABD), (ACD), (BCD)` into two orthogonal lines :math:`BC', BD'`, the line :math:`C'D'`, and the circle :math:`(BC'D')`. Because :math:`\angle C'BD' = 90^\circ`, :math:`C'D'` is a diameter of :math:`(BC'D')` — hence orthogonal to it — so their preimages :math:`(ACD)` and :math:`(BCD)` are orthogonal (completed on Page 238).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0256.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

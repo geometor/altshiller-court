@@ -1,0 +1,10 @@
+Folio 0094 (Page 75) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Proves § 120 from folio ``0093`` (p. 74), proves § 121 in full, and states § 122 (whose proof begins on folio ``0095``, p. 76). Running header: ``Ch. III, §§ 120, 121, 122]   TRITANGENT CIRCLES   75``.
+- **Articles present**: §§ 120 (proof), 121 (*Theorem*: division ratios :math:`AI : IU = (b + c) : a` and :math:`AI_c : I_cU' = (b - c) : a`), and 122 (*Theorem* statement: segment between two tritangent centers is a diameter of a circle through the two non-collinear vertices).
+- **Figures**:
+  - **Fig. 51** (illustrating §§ 120–121 and continuing to § 122): Triangle :math:`\triangle ABC` inscribed in its circumcircle with horizontal base :math:`BC` extended leftward to :math:`U'`; internal bisector :math:`AIUI_a` crossing :math:`BC` at :math:`U` to excenter :math:`I_a`; external bisector :math:`AI_cU'` through excenter :math:`I_c` to :math:`U'` on :math:`CB` produced; internal bisectors :math:`BI` and :math:`CII_c`; external bisector :math:`I_cBI_a` at :math:`B`.
+- **Hyphenations resolved**: ``differ-ence`` → ``difference``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

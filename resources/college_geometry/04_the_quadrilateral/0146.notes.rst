@@ -1,0 +1,30 @@
+Folio 0146 (Page 127) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0145 (Page 126, §§ 245–249)
+- **Current Folio** (``0146.rst``): Page ``127``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0147 (Page 128)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. IV, §§ 250–253] / THE CYCLIC QUADRILATERAL / 127``
+- **Article Numbers & Sections**: Closes Section A (*The General Quadrilateral*) with §§ 250–251 and ``EXERCISES`` 1–4; opens ``B. THE CYCLIC QUADRILATERAL`` with §§ 252–253.
+- **Cross-References on Page**: § 8 (in § 250).
+- **Hyphenations Resolved**: None on this page.
+- **Diplomatic Note**: In § 251, the displayed sum is printed ``∠APD + BQC = ...`` (omitting the second angle symbol before ``BQC``).
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every equation, exercise, and definition.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0146.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

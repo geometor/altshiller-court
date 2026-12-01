@@ -1,0 +1,23 @@
+:folio: 0176
+:page: 157
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 157 (§ 323 solution, § 324)
+:language: en
+:status: ok
+
+Let :math:`ABC` (Fig. 89) be the given triangle, and let the line through :math:`A` with given direction :math:`d` intersect the lines through :math:`B` and :math:`C` having given direction :math:`d'` at the points :math:`P` and :math:`Q`.
+
+.. rubric:: Fig. 89
+
+If :math:`B', C'` denote the midpoints of :math:`AC, AB`, respectively, then the intersection :math:`L = (PC', QB')` lies on both required transversals. Indeed, because :math:`L` is collinear with :math:`Q` and :math:`B'`, the lines through :math:`L` parallel to :math:`QA` and :math:`QC` intercept two isotomic points on side :math:`AC`; an analogous argument applies to side :math:`AB`.
+
+.. rubric:: Fig. 90
+
+**324. Theorem.** *If the pairs of points* :math:`D, D'`; :math:`E, E'`; :math:`F, F'` *are isotomic on the sides* :math:`BC, CA, AB` *of triangle* :math:`ABC`, *then the two triangles* :math:`DEF` *and* :math:`D'E'F'` *are equivalent (equal in area).*
+
+Let the lines :math:`EF` and :math:`E'F'` (Fig. 90) intersect sideline :math:`BC` at :math:`G` and :math:`G'`. The perpendicular distances from :math:`C` and :math:`D` to the base line :math:`EF` are proportional to :math:`GC` and :math:`GD`; consequently,
+
+.. math::
+
+   \text{area } CEF : \text{area } DEF = GC : GD,

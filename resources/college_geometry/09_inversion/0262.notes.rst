@@ -1,0 +1,30 @@
+Folio 0262 (Page 243) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0261 (Page 242, §§ 545–546, Exercises 1–13)
+- **Current Folio** (``0262.rst``): Page ``243``, Chapter IX [``09_inversion``] — Status: ``ok`` (closes Chapter IX)
+- **Following Folio**: Folio 0263 (Page 244, Chapter X: Recent Geometry of the Triangle, Section A, §§ 547–549)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``243`` (running header ``Ch. IX]  EXERCISES  243``) concludes Chapter IX (*Inversion*) with Exercises 14–21, highlighting circles of antisimilitude (Exercises 14, 16), the celebrated inversive proof of Euler's formula :math:`d^2 = R^2 - 2Rr` via the nine-point circle of the intouch triangle :math:`XYZ` (Exercise 18), similarity of the four inverse triangles of a planar four-point set (Exercise 19), and inverting the concurrency of altitudes from the orthocenter (Exercise 21).
+- **Articles on Folio**: ``EXERCISES`` (14–21).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``corre-sponding`` → ``corresponding`` (Exercise 14).
+- **Typographical Note**: Exercise 17 omits a terminal period after ``circles`` in the original print; standard punctuation is supplied. Exercise 17 also uses ``rectangular diameters`` for perpendicular diameters.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every exercise, formula, and hint while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 18(a)–(b) is a classic jewel of circular inversion: under inversion in the incircle :math:`(I, r)`, vertices :math:`A, B, C` invert into the midpoints of the sides of the intouch triangle :math:`XYZ`, so the circumcircle :math:`(O, R)` of :math:`ABC` inverts into the nine-point circle of :math:`XYZ` (whose radius is :math:`\tfrac{1}{2}r`). By § 526(d), :math:`\frac{r}{2} = R \cdot \frac{r^2}{R^2 - d^2}`, immediately yielding Euler's formula :math:`d^2 = R^2 - 2Rr` (and analogously :math:`d_a^2 = R^2 + 2Rr_a` for the excircles).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0262.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

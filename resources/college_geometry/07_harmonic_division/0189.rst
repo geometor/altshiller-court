@@ -1,0 +1,28 @@
+:folio: 0189
+:page: 170
+:book: Chapter VII
+:section: 07_harmonic_division
+:title: Chapter VII: Harmonic Division — p. 170 (Harmonic Pencils & Perspective Harmonic Ranges, §§ 354–357, Exercises 1–3)
+:language: en
+:status: ok
+
+**354. Definitions.** Four concurrent lines :math:`OA, OB, OC, OD` intersected by one transversal—and hence by every transversal (§ 353)—in four harmonic points are said to constitute a *harmonic pencil*. Each line is a *ray* of the pencil, and :math:`O` is its *center* (or *vertex*). The pairs :math:`OA, OB` and :math:`OC, OD` are *pairs of conjugate rays*, and :math:`OC, OD` are *harmonically conjugate* with respect to (or *harmonically separated* by) :math:`OA, OB`. Such a pencil is denoted by :math:`O(ABCD) = -1` or :math:`O(AB, CD)`.
+
+**355. Theorem.** *If two conjugate rays of a harmonic pencil are perpendicular (rectangular), then they bisect the interior and exterior angles formed by the remaining two rays of the pencil.*
+
+Given :math:`O(ABCD) = -1` (Fig. 96), draw a line parallel to :math:`OA` intersecting rays :math:`OB, OC, OD` at :math:`F, G, H`, respectively. By § 351 we have :math:`GF = FH`. When :math:`OA \perp OB`, it follows that :math:`OF \perp GH`, so triangle :math:`OGH` is isosceles with altitude-median :math:`OF`, proving that :math:`OB` and :math:`OA` bisect the angles between :math:`OC` and :math:`OD`.
+
+.. rubric:: Fig. 96
+
+**356. Theorem.** *If* :math:`(ABCD) = -1`, :math:`(A'B'C'D') = -1`, *and the three lines* :math:`AA', BB', CC'` *concur at a point* :math:`O`, *then line* :math:`DD'` *also passes through* :math:`O`.
+
+Because :math:`(ABCD) = -1`, the intersection of line :math:`OD` with line :math:`A'B'` must be the harmonic conjugate of :math:`C'` with respect to :math:`A', B'` (§ 353), and therefore coincides with :math:`D'`; hence :math:`DD'` passes through :math:`O`.
+
+**357. Corollary.** *If* :math:`(ABCD) = -1` *and* :math:`(AB'C'D') = -1` *lie on two distinct lines* :math:`AB` *and* :math:`AB'` *sharing vertex* :math:`A`, *then the three lines* :math:`BB', CC', DD'` *are concurrent.*
+
+EXERCISES
+~~~~~~~~~
+
+1. Construct the harmonic conjugate of ray :math:`OC` with respect to rays :math:`OA, OB`.
+2. In triangle :math:`ABC`, prove that :math:`A(OHII_b) = -1`.
+3. Prove that on a given straight line there exists, in general, a unique point such that the angle formed by the lines joining it to two given points is bisected by the given line.

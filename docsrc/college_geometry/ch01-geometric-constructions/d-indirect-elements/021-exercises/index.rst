@@ -13,9 +13,6 @@
 § 21. Exercises (1–6)
 =====================
 
-.. folio:: 0046
-   :page: 27
-
 Construct a triangle, given:
 
 1. :math:`h_b + h_c, B, C`.
@@ -32,4 +29,5 @@ See :ref:`Commentary on § 21. Exercises (1–6) <ch01-art-021-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

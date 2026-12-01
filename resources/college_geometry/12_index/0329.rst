@@ -1,0 +1,78 @@
+:folio: 0329
+:page: 310
+:book: Index
+:section: 12_index
+:title: Index — p. 310
+:language: en
+:status: ok
+
+INDEX
+=====
+
+General index covering both text and exercises (page references; *italicized* page numbers indicate definitions; consult also the Table of Contents and List of Names).
+
+A
+-
+
+- **Adjoint circles**
+  - Direct group of — *274–276*, 283
+  - Indirect group of — *274*, 275, 283
+- **Anticenter (of a cyclic quadrilateral)** — *132*, 134, 135, 137, 148, 222
+- **Anticomplementary point** — *69*
+- **Anticomplementary triangle** — *68*, 69, 71, 119, 121, 162, 165, 256, 274, 284, 291
+- **Antihomologous**
+  - Chords — *186*, 198
+  - Points — *186*, 187, 198, 199, 234
+- **Antiparallel lines** — *97*, 145, 165, 201, 230, 231, 239, 249–251, 252, 257–259, 262, 284–286, 291
+- **Antipedal triangle** — *271*, 278, 292
+- **Antiradical axis** — *197*, 221
+- **Antisimilitude, circles of** — *214*, 221, 243
+- **Apollonian** — see Apollonius
+- **Apollonius**
+  - Circle of — *15*, 129
+  - Circles of (for a triangle) — 260–267, 280
+- **Area of a triangle** — 30, 37, 64, 67, 71, 78, 90, 93, 100, 113, 116, 119, 121, 122, 127, 157, 260
+- **Axis**
+  - of homology — see Homology
+  - Homothetic — see Similitude
+  - Lemoine — see Lemoine axis
+  - Orthic — see Orthic axis
+  - Radical — see Radical axis
+
+B
+-
+
+- **Basic points (of a coaxal pencil of circles)** — *202*, 206, 218
+- **Bisecting and bisected circles** — *192*, 193, 197, 205, 209, 259
+- **Brahmagupta's formulas** — 64, 135
+- **Brahmagupta's theorem** — 137
+- **Brocard**
+  - Angle — *276*, 277, 292
+  - Circle — *279*–284, 293
+  - Diameter — *254*, 262, 263, 265, 266, 280, 284, 285, 293
+  - Points — *274*–278, 293
+  - First triangle — *279*–282, 284, 292
+  - Second triangle — *279*, 283, 292
+
+C
+-
+
+- **Carnot's theorem** — 83
+- **Center**
+  - of Homology — see Homology, center of
+  - Homothetic — see Homothetic center
+  - Orthogonal — see Orthogonal center
+  - of Perspectivity — see Homology, center of
+  - Radical — see Radical center
+- **Centroid of a triangle** — *66*–71, 101, 110, 111, 113, 115, 116, 118–123, 125, 135, 145, 149, 153, 158, 183, 189, 193, 205, 216, 227, 247, 254, 257, 270, 281, 282, 291, 292, 293
+- **Centroid of a quadrilateral** — *125*, 131, 132, 137
+- **Ceva's theorem** — 159–163, 253
+- **Cevian** — *160*, 162, 228, 247
+- **Cevian triangle** — *160*, 163, 165
+- **Circle of antisimilitude** — see Antisimilitude
+- **Circle of similitude** — see Similitude
+- **Circumcenter** — *1*
+- **Circumcircle** — *1*
+- **Circumdiameter** — *1*
+- **Circumradius** — *1*
+- **Circumscriptible quadrilateral** — *135*

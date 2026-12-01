@@ -1,0 +1,27 @@
+:folio: 0147
+:page: 128
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Cyclic Quadrilateral — p. 128 (§§ 254–255, Figs. 76a–76b)
+:language: en
+:status: ok
+
+.. enunciation::
+
+   **254. Theorem.** *In a cyclic quadrilateral, the line connecting the midpoints of the two circumcircle arcs subtended by one pair of opposite sides is perpendicular to the line connecting the midpoints of the two arcs subtended by the other pair of opposite sides.*
+
+Let :math:`E, F, G, H` denote the midpoints of the arcs subtended by sides :math:`AB, BC, CD, DA` of cyclic quadrilateral :math:`ABCD`, each midpoint chosen on the side of its chord opposite the remaining two vertices (for instance, :math:`E` lies on the side of chord :math:`AB` opposite :math:`C, D`). Let :math:`M` be the intersection of diagonals :math:`AC` and :math:`BD`.
+
+The interior angle :math:`\angle AMD` is measured by half the sum of arcs :math:`AD` and :math:`BC`. Line :math:`HF` intersects diagonal :math:`BD` at an interior point :math:`S` of circle :math:`(O)`; therefore :math:`\angle HSD` is measured by half the sum of arcs :math:`HD` and :math:`BF`, making it equal to :math:`\tfrac{1}{2}\angle AMD`. Thus :math:`FH` is parallel to the internal bisector of :math:`\angle AMD`.
+
+By the same argument, :math:`EG` is parallel to the internal bisector of :math:`\angle AMB`. Since the bisectors of supplementary angles are perpendicular, :math:`FH \perp EG`.
+
+.. enunciation::
+
+   **255. Ptolemy's Theorem.** *In a cyclic quadrilateral, the product of the two diagonals equals the sum of the products of the two pairs of opposite sides. Conversely.*
+
+Consider a quadrilateral :math:`ABCD` (Fig. 76 a and b) having sides :math:`AB = a`, :math:`BC = b`, :math:`CD = c`, :math:`DA = d` and diagonals :math:`AC = x`, :math:`BD = y`. Let line :math:`m` be the reflection of side :math:`AD` across the bisector of :math:`\angle BAC`.
+
+.. [FIG. 76a & FIG. 76b — Cyclic and non-cyclic cases for Ptolemy's Theorem with reflected ray m and auxiliary point O]
+
+On line :math:`m` there exists a unique point :math:`O` satisfying :math:`\angle AOB = \angle ACD`. Comparing triangles :math:`ACD` and :math:`AOB`, we obtain :math:`\angle ABO = \angle ADC`. Consequently, if :math:`ABCD` is cyclic, point :math:`O` lies on line :math:`BC` (specifically on :math:`CB` produced); conversely, if :math:`O` lies on :math:`BC`, then :math:`ABCD` is immediately seen to be cyclic (Fig. 76 a).

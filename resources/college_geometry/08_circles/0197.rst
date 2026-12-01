@@ -1,0 +1,33 @@
+:folio: 0197
+:page: 178
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 178 (Poles and Polars: Definitions & Properties, §§ 373–378)
+:language: en
+:status: ok
+
+.. rubric:: Fig. 101a
+
+.. rubric:: Fig. 101b
+
+cut by the diameter :math:`AB` of :math:`(O)` are inverse points with respect to :math:`(O)` (§ 368). Thus the point :math:`Q` remains fixed independently of the choice of the secant :math:`PEF` through :math:`P`, proving that the locus of :math:`M` is the straight line through :math:`Q` perpendicular to :math:`AB`.
+
+**374. Definition.** The straight line :math:`MQ` (§ 373) is called the *polar line* (or *polar*) of the point :math:`P` with respect to (or for) the circle, and the point :math:`P` is called the *pole* of the line :math:`MQ`.
+
+**375. Consequences.** *(a) The polar of a given point with respect to a circle is the line perpendicular to the diameter through that point at the inverse of the point with respect to the circle.*
+
+*(b) The pole of a given line with respect to a circle is the inverse of the foot of the perpendicular dropped from the center of the circle onto the given line.*
+
+**376. Remark I.** The polar of any point lying on the circle is the tangent to the circle at that point, and conversely the pole of a tangent is its point of tangency.
+
+Indeed, a point on the circle coincides with its own inverse (§ 358).
+
+**377. Remark II.** Every point in the plane possesses a polar with respect to a given circle, except the center of the circle.
+
+Every line in the plane possesses a pole with respect to a given circle, except the diameters (lines passing through the center of the circle).
+
+**378. Remark III.** When the pole lies inside the circle, its polar does not intersect the circle.
+
+When the pole lies outside the circle, its polar coincides with the chord of contact—the line joining the points of tangency of the two tangents drawn from the pole to the circle.
+
+Indeed, let :math:`P'` (Fig. 102) denote the intersection of the chord of contact :math:`TT'` with the diameter :math:`OP` through the exterior pole :math:`P`. Since triangle :math:`OTP` is right-angled at :math:`T` with altitude :math:`TP'`, we have :math:`OT^2 = OP \cdot OP'`, showing that :math:`P'` is the inverse of :math:`P` with respect to the circle.

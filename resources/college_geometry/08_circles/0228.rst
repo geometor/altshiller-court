@@ -1,0 +1,40 @@
+:folio: 0228
+:page: 209
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 209
+:language: en
+:status: ok
+
+(a) Suppose the line joining the given points :math:`A, B` cuts the circle :math:`(M)` in :math:`C, D`. By hypothesis, formula (2) of § 463 holds for :math:`A, B`, while formula (1) holds identically for any four collinear points; combining (1) and (2) gives:
+
+.. math::
+
+   2\,AO^2 + 2\,OC \cdot OD = AB^2 = 4\,AO^2, \quad \text{or} \quad OC \cdot OD = AO^2,
+
+showing that :math:`A, B` are harmonically separated by :math:`C, D` (§ 347) and are therefore conjugate with respect to :math:`(M)`.
+
+(b) Suppose the line :math:`AB` does not meet :math:`(M)`. By hypothesis, :math:`AB^2` equals the sum of the squares of the radii of the circles :math:`(A), (B)` centered at :math:`A, B` and orthogonal to :math:`(M)`; consequently :math:`(A)` and :math:`(B)` are mutually orthogonal. Therefore the circle :math:`(AB)` described on diameter :math:`AB` passes through the intersection points of :math:`(A)` and :math:`(B)`, making it coaxal with them. Hence :math:`(AB)` is orthogonal to :math:`(M)` (§ 454), so its diametric endpoints :math:`A, B` are conjugate with respect to :math:`(M)` (§ 386).
+
+**465. Remark.** Incidentally, this establishes that two circles orthogonal to a third circle whose centers are conjugate with respect to that third circle are orthogonal to each other.
+
+**466. Corollary.** *When three circles are mutually orthogonal, the centers of any two of them are conjugate points with respect to the third circle.*
+
+EXERCISES
+---------
+
+1. Construct a circle belonging to a given coaxal pencil that bisects a given circle not in that pencil.
+
+2. Determine the locus of the inverse of a fixed point with respect to all circles of a given coaxal pencil.
+
+3. Prove that any common tangent segment between two circles of a nonintersecting coaxal pencil subtends a right angle at either limiting point of the pencil.
+
+4. Let :math:`P` be a point on the radical axis of a coaxal pencil of circles, and let :math:`PH` be a tangent from :math:`P` to one circle of the pencil. Prove that :math:`PH = PL`, where :math:`L` is a limiting point of the pencil.
+
+5. Prove that the tangent drawn from a limiting point of a coaxal pencil to any circle of the pencil is bisected by the radical axis.
+
+6. Prove that the tangent drawn from a limiting point to one circle of a coaxal pencil is divided harmonically by every circle of the pencil that meets it.
+
+7. Let :math:`A, B` and :math:`C, D` be the intersections of two nonintersecting circles with their line of centers, and let :math:`L` be one of their limiting points. Prove that if :math:`AL : LB = CL : LD`, the two circles are equal.
+
+8. Through each vertex of a triangle, construct the circle orthogonal to the circumcircle whose center lies on the opposite side. Prove that these three circles are coaxal.

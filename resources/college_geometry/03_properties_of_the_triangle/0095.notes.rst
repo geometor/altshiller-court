@@ -1,0 +1,11 @@
+Folio 0095 (Page 76) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Proves § 122 (whose statement appeared at the bottom of folio ``0094``, p. 75) with the full-width six-circle diagram Fig. 52; continues with §§ 123–126 on folio ``0096`` (p. 77). Running header: ``76   PROPERTIES OF THE TRIANGLE   [Ch. III, § 122``.
+- **Articles present**: § 122 (proof parts (a) and (b) identifying the six centers :math:`K, K', L, L', M, M'` on the circumcircle :math:`(O)`).
+- **Figures**:
+  - **Fig. 52** (in § 122): Bold triangle :math:`\triangle ABC` inscribed in circumcircle :math:`(O)`; incenter :math:`I` and excenters :math:`I_a, I_b, I_c` linked by all six internal and external bisectors; three circumcircle diameters :math:`KK' \perp BC`, :math:`LL' \perp AC`, and :math:`MM' \perp AB` marking the six arc midpoints; and the six circles (drawn complete or in large arcs) centered at :math:`K, K', L, L', M, M'` having diameters :math:`II_a, I_bI_c, II_b, I_cI_a, II_c, I_aI_b`.
+- **Cross-reference note**: The final paragraph prints ``The points K, K' (§ 121)`` (evidently referring back to the arc-midpoint discussion / Corollary II of § 119 or circumcircle bisector properties; preserved faithfully as printed).
+- **Hyphenations resolved**: ``circum-circle`` → ``circumcircle``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

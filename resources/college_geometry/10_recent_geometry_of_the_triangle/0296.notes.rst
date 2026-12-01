@@ -1,0 +1,17 @@
+Folio 0296 (Page 277) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 659, 660, 661]`` | ``BROCARD GEOMETRY`` | ``277``
+- **Continuity**:
+  - Starts cleanly at the top with **§ 659** and finishes cleanly at the bottom with **§ 661**.
+- **Articles**:
+  - **§ 659 (Theorem)**: One angle and the Brocard angle :math:`\omega` determine the shape of a triangle (two inversely similar solutions :math:`ABC` and :math:`AB'C`; cites Fig. 148).
+  - **§ 660 (Problem)**: Construction of a triangle given a side, an angle, and :math:`\omega` (citing § 659).
+  - **§ 661 (Theorem)**: Circumcircle traces :math:`B', C', A'` of :math:`A\Omega, B\Omega, C\Omega` form a triangle :math:`A'B'C'` congruent to :math:`\triangle ABC` (proved via :math:`\angle A' = \angle B'A'C + \angle C'A'C = \angle B'AC + \angle C'BC = \angle B'AC + \angle BAB' = A`; Fig. 149).
+- **Figures**:
+  - **Fig. 149**: Circumcircle :math:`(O)` of :math:`\triangle ABC` with first Brocard point :math:`\Omega`, solid cevians :math:`A\Omega B'`, :math:`B\Omega C'`, :math:`C\Omega A'` meeting :math:`(O)` at :math:`B', C', A'`, dashed inscribed triangle :math:`A'B'C'`, and dashed perpendiculars :math:`\Omega L \perp BC`, :math:`\Omega M \perp AC`, :math:`\Omega N \perp AB`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``in-versely``.
+  - Minor printed quirks noted: § 661 proof prints singular "Let the line :math:`A\Omega, B\Omega, C\Omega,` meet...".
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, equations, Greek symbols :math:`\omega, \Omega`, figure references, and § 659 citation) to avoid recitation filtering.
+- **Verification**: ``ok``

@@ -1,0 +1,12 @@
+Folio 0088 (Page 69) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Concludes § 101 from folio ``0087`` (p. 68), presents §§ 102–105, and begins Exercises 1–8; continues with Exercises 9–13 and §§ 106–109 on folio ``0089`` (p. 70). Running header: ``Ch. III, §§ 101, 102, 103, 104, 105]   MEDIANS   69``.
+- **Articles present**: §§ 101 (end), 102 (*Problem*: construct triangle from :math:`A, m_b, m_c`), 103 (*Problem*: construct triangle from :math:`a, m_b : m_c, b^2 - c^2`, referencing Fig. 47), 104 (*Problem*: locus of centroid of right triangle :math:`\triangle ACB` rotating around :math:`C` on fixed perpendicular lines), 105 (*Definitions*: isotomic points and isotomic lines), and *Exercises* 1–8.
+- **Figures**: None printed on this page (§ 103 cites **Fig. 47**, printed earlier in Chapter III).
+- **Typographical details**:
+  - In §§ 102 and 103, the scan prints :math:`\tfrac{1}{3} 2 m_c` and :math:`\tfrac{1}{3} 2 m_b` (equivalent to :math:`\tfrac{2}{3} m_c` and :math:`\tfrac{2}{3} m_b`); in § 102, the scan prints ``we derived`` (past tense) for ``we derive``.
+  - Homothecy ratios printed as ``(A', 1:3)`` (scale factor 3 from :math:`G` to :math:`A`) and ``(C, 2:3)`` (scale factor :math:`\tfrac{2}{3}` from :math:`M` to :math:`G`).
+- **Hyphenations resolved**: ``ho-mothecy`` → ``homothecy``; ``me-dians`` → ``medians``; ``direc-tions`` → ``directions``.
+- **Encoding note**: Split across three short chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

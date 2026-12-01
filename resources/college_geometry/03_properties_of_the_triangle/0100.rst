@@ -1,0 +1,78 @@
+:folio: 0100
+:page: 81
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 81
+:language: en
+:status: ok
+
+OTHERWISE. We have (§§ 132, 133):
+
+.. math::
+
+   2 S = a h_a = 2 p r, \quad \text{and} \quad 2 S = a h_a = 2(p - a) r_a;
+
+hence:
+
+.. math::
+
+   a(h_a - r) = (b + c) r, \quad a(h_a + r_a) = (b + c) r_a,
+
+or:
+
+.. math::
+
+   (h_a - r) : (h_a + r_a) = r : r_a.
+
+Solving for :math:`h_a` we obtain the same value as above.
+
+*Note.* The points :math:`P, Q` divide the altitude :math:`AD` internally and externally in the ratio (§ 57):
+
+.. math::
+
+   (r_a - r) : (r_a + r).
+
+**141. Theorem.** *If on an arbitrary line the segments* :math:`DR = r_b`, :math:`DS = r_c` *are laid off, in the same sense, and the harmonic conjugate* :math:`A` *of* :math:`D` *with respect to* :math:`R, S` *is constructed (§ 60), the segment* :math:`AD` *is equal to the altitude to the side joining the two vertices of the triangle relative to the exradii considered.*
+
+The feet :math:`R, S` of the perpendiculars from the points :math:`I_b, I_c` upon :math:`AD` (Fig. 54) divide the segment :math:`AD` harmonically (§ 61), and :math:`DR = r_b`, :math:`DS = r_c`; hence the proposition.
+
+**142. Corollary I.** *Given any two of the segments in one of the groups:*
+
+.. math::
+
+   h_a, r_b, r_c; \quad h_b, r_c, r_a; \quad h_c, r_a, r_b,
+
+*the third segment of the group may be constructed.*
+
+For given any three of the four harmonic points :math:`D, S, A, R`, the fourth point is determined.
+
+**143. Corollary II.** *The point* :math:`D` *obviously divides the segment* :math:`RS = r_b - r_c` *externally in the ratio* :math:`RD : RS = r_b : r_c`; *hence (§ 58):*
+
+.. math::
+
+   \begin{aligned}
+   h_a &= 2(r_b - r_c) r_b r_c : (r_b^2 - r_c^2) \\
+       &= 2 r_b r_c : (r_b + r_c).
+   \end{aligned}
+
+We have two analogous formulas for :math:`h_b` and :math:`h_c`.
+
+OTHERWISE. We have (§ 133):
+
+.. math::
+
+   2 S = a h_a = (a + c - b) r_b, \quad 2 S = a h_a = (a + b - c) r_c;
+
+hence:
+
+.. math::
+
+   a(h_a - r_b) = (c - b) r_b, \quad a(r_c - h_a) = (c - b) r_c,
+
+or:
+
+.. math::
+
+   (h_a - r_b) : (r_c - h_a) = r_b : r_c.
+
+Solving for :math:`h_a`, we obtain the same value as above.

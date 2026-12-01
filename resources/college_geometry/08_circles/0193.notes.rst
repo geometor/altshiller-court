@@ -1,0 +1,30 @@
+Folio 0193 (Page 174) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0192 (Page 173, §§ 360–362 & Fig. 98)
+- **Current Folio** (``0193.rst``): Page ``174``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0194 (Page 175, §§ 365–369 and Fig. 99)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``174`` (running header ``174 / CIRCLES / [Ch. VIII, §§ 362, 363, 364``), concluding the direct and converse proofs of Theorem § 362, presenting six ``EXERCISES`` (1–6) on inverse points, and opening Section ``B. ORTHOGONAL CIRCLES`` with Definition § 363 and Theorem § 364 (proof follows on page 175).
+- **Document Headings on Folio**: ``EXERCISES``, ``B. ORTHOGONAL CIRCLES``, ``363. Definition.``, ``364. Theorem.``
+- **Printed Figures**: None on this page.
+- **Line-Break Hyphenations Resolved**: ``per-pendicular`` → ``perpendicular``.
+- **Notable Printer's Typo (§ 362 converse)**: On line 5, the scan reads *"the left-hand sides of these propositions are equal"* — a slight misprint for *"proportions"* (as printed correctly in line 2 above: *"the right-hand sides of these proportions are equal"*). Emended to *"proportions"* in ``0193.rst`` and recorded here.
+- **Encoding Note**: Prose in § 362, Exercises 1–6, and §§ 363–364 is encoded cleanly in faithful mathematical RST preserving every label and cross-reference (§§ 11, 360).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 2 previews the theory of poles and polars (Section C, § 373): the chord of contact from an exterior point :math:`P` is the polar of :math:`P`, perpendicular to :math:`OP` at the inverse point :math:`P'`. Notice in § 363 how Altshiller-Court defines orthogonality algebraically via Pythagoras (:math:`d^2 = R^2 + R'^2`) first, and deduces perpendicularity of radii/tangents at the intersection points in § 364 (and conversely), directly corresponding to exact Rational Trigonometry orthogonality (:math:`Q(O, O') = Q_1 + Q_2`).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0193.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

@@ -13,9 +13,6 @@
 § 61. Theorem
 =============
 
-.. folio:: 0074
-   :page: 55
-
 .. enunciation::
 
    *The feet of the two pairs of perpendiculars dropped upon a given line from two pairs of* :term:`*harmonic points* <harmonic-division>` *are also two pairs of harmonic points.*
@@ -29,4 +26,5 @@ See :ref:`Commentary on § 61. Theorem <ch03-art-061-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

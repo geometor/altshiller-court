@@ -1,0 +1,77 @@
+:folio: 0332
+:page: 313
+:book: Index
+:section: 12_index
+:title: Index — p. 313
+:language: en
+:status: ok
+
+*(Continuation and conclusion of Index from p. 312.)*
+
+P (cont.)
+---------
+
+- **Pole (of a line for a circle)** — *178*–184, 227, 253, 263
+- **Pole (of a line for a triangle)** — see Trilinear pole
+- **Polygons, similar and similarly placed** — 38
+- **Ptolemy's theorem** — 128, 130, 238
+- **Power of a point (for a circle)** — *191*–194, 202, 204, 212, 215, 217
+
+Q
+-
+
+- **Quadrilateral** — 124–139
+
+R
+-
+
+- **Radical axis**
+  - of two circles — *194*–201, 211, 217, 218, 232, 243, 260, 280, 284, 293
+  - of a pencil of circles — *201*–217, 262, 267
+- **Radical center of three circles** — *217*, 219, 220, 240, 271, 274, 291
+- **Radical circle (of two circles)** — *215*–217
+- **Radius vector of a point** — *230*, 231, 235
+- **Ratio of similitude** — see Similitude
+- **Reciprocal transversals** — *156*, 157, 158, 165, 292
+
+S
+-
+
+- **Self-conjugate triangle** — see Polar triangle
+- **Self-Polar triangle** — see Polar triangle
+- **Similar and similarly placed polygons** — *38*
+- **Similitude**
+  - Axis of — *188*, 220
+  - Center of (see also Homothetic center) — 39, 111, 184–190, 200, 213, 214, 219, 220, 223, 224, 229, 234, 241, 243, 247, 263, 264, 266
+  - Circle of — *187*, 188, 189, 199, 214, 218, 219, 243, 267
+  - External center of — *185*, 189
+  - Internal center of — *185*, 189
+  - Ratio of — see Homothetic ratio
+- **Simson line or simson** — *140*–149, 158, 165, 252, 273, 284, 288, 289
+- **Square** — 2, 8, 22, 30, 32, 34, 35, 43, 45, 46, 229, 252, 257
+- **Steiner point** — *282*, 284
+- **Stewart's theorem** — 152
+- **Symmedian** — *247*–265, 269, 281, 283–286, 291, 292
+  - External — see External
+- **Symmetry** — 40, 109, 112, 114, 149, 165, 199, 200
+  - Center of — 40, 112, 132
+
+T
+-
+
+- **Tangential triangle** — 98, 102, 104, 165, 183, 241, 242, 254, 274
+- **Tarry point** — *283*, 284
+- **Taylor circle** — *287*
+- **Transversal reciprocal** — see Reciprocal
+- **Trilinear polar** — 244, *245*–247, 292
+- **Trilinear pole** — 244, *245*–247, 254
+- **Tritangent**
+  - center or centers — 73–78, 111, 112, 115, 116–118, 120, 134, 165, 171, 177, 189, 190, 229, 242, 247
+  - Circle or circles — 72–93, 105, 116–118, 158, 184, 194, 197, 216, 221, 273
+  - Radius or radii — 78–86, 115, 116–118
+- **Tucker circle** — 284, *285*–287
+
+W
+-
+
+- **Wallace line** — see Simson

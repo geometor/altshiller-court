@@ -4,7 +4,7 @@
 :title: Chapter IV: The Quadrilateral
 :folio: 0143
 :page: 124
-:folios: 0143–0158
+:folios: 0143
 :pages: 124–139
 
 .. _ch04-the-quadrilateral:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter IV: The Quadrilateral <ch04-the-quadrilateral-co
 .. toctree::
    :hidden:
 
+   summary
    commentary

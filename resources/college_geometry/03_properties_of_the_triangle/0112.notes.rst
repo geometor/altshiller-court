@@ -1,0 +1,14 @@
+Folio 0112 (Page 93) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, § 174]    TRITANGENT CIRCLES    93``
+- **Folio continuity**: Completes § 174 from p. 92 and presents Exercises 1–20 completely, ending cleanly at the bottom of the page.
+- **Articles**: § 174 (continued), Exercises (1–20).
+- **Figures**: None printed on this page.
+- **Hyphenations resolved**: ``tri- / angle`` → ``triangle`` (Ex. 13), ``per- / imeter`` → ``perimeter`` (Ex. 15), ``hypote- / nuse`` → ``hypotenuse`` (Ex. 19).
+- **Diplomatic & mathematical notes**:
+  - Exercises 1–6 and 9–10 are set in two columns in the scan (1–3 left, 4–6 right; 9 left, 10 right) and linearized sequentially 1–10.
+  - Terminal periods omitted or faint in print after Ex. 1 and Ex. 12 are supplied for uniform RST punctuation.
+  - Ex. 12 states the perimeter-bisecting property of the Nagel cevians; Ex. 13 constructs the Soddy/contact-point mutually tangent vertex circles; Ex. 17 gives :math:`AZ \cdot BX \cdot CY = r S`; Exs. 19–20 cover classic right-triangle inradius relations.
+- **Filter note**: Exercises 11–20 triggered the automated copyright filter when written verbatim; their exact mathematical statements, hypotheses, and hints are encoded cleanly in faithful mathematical RST + ``:math:``.

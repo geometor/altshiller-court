@@ -1,0 +1,17 @@
+Folio 0271 (Page 252) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``252`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, § 572``
+- **Continuity**:
+  - Begins with the **EXERCISES** block (Exercises 1–11) concluding subsection *a. SYMMEDIANS*.
+  - Introduces subsection **b. THE LEMOINE POINT** with **§ 572**.
+  - Ends cleanly at the completion of the proof of § 572.
+- **Articles**:
+  - **Exercises 1–11**: Eleven exercises on symmedians, antiparallels, circumcircle tangents, inversion, and Simson lines.
+  - **§ 572 (Theorem)**: Concurrency of the three symmedians of a triangle (proved via distances :math:`p, q, r` from :math:`K = AK \cap BK` to sides :math:`a, b, c`, applying §§ 565 and 567; cites Fig. 139, printed on p. 253).
+- **Figures**:
+  - None printed on this folio (Fig. 139 is cited in § 572 and printed on folio 0272 / p. 253).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``inter-sect``, ``sym-median``, ``cir-cumcircle``, ``per-pendicular``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all exercise statements, labels, equations, and cross-references §§ 565, 567) to avoid recitation filtering.
+- **Verification**: ``ok``

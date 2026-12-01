@@ -1,0 +1,29 @@
+:folio: 0250
+:page: 231
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 231 (§§ 520–521, Fig. 125)
+:language: en
+:status: ok
+
+**520. Problem.** *Given the lengths of the radii vectors of two given points and the length of the segment joining those points, to find the length of the segment joining their inverse points.*
+
+.. FIG. 125: Pole O with dashed rays OPP' and OQQ' through four concyclic points P, Q, Q', P' and solid antiparallel chords PQ and P'Q'.
+
+Let :math:`P'` and :math:`Q'` be the inverses of :math:`P` and :math:`Q` under the inversion :math:`(O, k)` (Fig. 125). Since :math:`OP \cdot OP' = k` and triangles :math:`OPQ` and :math:`OP'Q'` are similar, we have:
+
+.. math::
+
+   P'Q' : PQ = OP' : OQ = OP \cdot OP' : OP \cdot OQ = k : OP \cdot OQ;
+
+therefore:
+
+.. math::
+
+   \text{(f)} \qquad P'Q' = PQ\,(k : OP \cdot OQ).
+
+**521. Theorem.** *If a point describes a straight line not passing through the center of inversion, the inverse point describes a circle passing through the center of inversion.*
+
+Let :math:`A` be the foot of the perpendicular dropped from the pole of inversion :math:`O` onto the given line :math:`x`, let :math:`P` be any point on :math:`x`, and let :math:`A', P'` be the inverses of :math:`A, P` (Fig. 126). Because :math:`AP` and :math:`A'P'` are antiparallel with respect to lines :math:`OAA'` and :math:`OPP'` (§ 519), we have :math:`\angle A'P'P = \angle PAO = 90^\circ`; hence :math:`P'` traces the circle :math:`(OA')` having :math:`OA'` as diameter.
+
+*Otherwise.* Let :math:`B` be the reflection of :math:`O` across :math:`x`, and let :math:`B'` be the inverse of :math:`B` (Fig. 126). Since :math:`B, B', P, P'` are concyclic, triangles :math:`OBP` and :math:`OB'P'` are similar; moreover, :math:`\triangle OPB` is isosceles, so :math:`B'P' = B'O`. Thus the variable point :math:`P'` remains at the constant distance :math:`B'O` from the fixed point :math:`B'`, establishing the theorem.

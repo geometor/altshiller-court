@@ -1,0 +1,29 @@
+:folio: 0205
+:page: 186
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 186
+:language: en
+:status: ok
+
+two circles, to the point :math:`P` of :math:`(O)` corresponds a point, say :math:`P'`, of :math:`(O')` such that the radii :math:`OP, O'P'` are parallel. The points :math:`P, P'` form a pair of *homologous points* on the two circles relative to the homothetic center :math:`S`. Likewise, :math:`Q, Q'` are homologous points on the two circles relative to :math:`S`.
+
+.. [Fig. 106]
+
+Let :math:`U, V` be any two points on :math:`(O)` and :math:`U', V'` their homologous points on :math:`(O')` relative to the same center of similitude. The chords :math:`UV, U'V'` are called *homologous chords* of the two circles.
+
+Two homologous chords are parallel—being corresponding lines of two homothetic figures—except when they lie on a line passing through the center of similitude, such as the chords :math:`PQ, P'Q'` (Fig. 106).
+
+(b) Two points lying on two circles, collinear with a center of similitude of the circles, and whose radii are not parallel, are called *antihomologous points* relative to that center of similitude. Thus :math:`P` and :math:`Q'`, as well as :math:`P'` and :math:`Q` (Fig. 106), are pairs of antihomologous points relative to :math:`S`.
+
+If :math:`X, Y` are two points on :math:`(O)`, and :math:`X_a, Y_a` are their antihomologous points on :math:`(O')` relative to the same center of similitude, then the two chords :math:`XY, X_a Y_a` are called *antihomologous chords* of the two circles relative to that center of similitude.
+
+When two circles intersect, two antihomologous points coincide at a common point of the two circles.
+
+**398. Theorem.** *The product of the two segments determined by two pairs of homologous points in which a secant through a center of similitude of two circles cuts these circles, is constant.*
+
+We have (Fig. 106):
+
+.. math::
+
+   \frac{SP}{SA} = \frac{SP'}{SA'} = \frac{SP - SP'}{SA - SA'} = \frac{PP'}{AA'}

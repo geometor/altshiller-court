@@ -1,0 +1,37 @@
+:folio: 0207
+:page: 188
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 188
+:language: en
+:status: ok
+
+**403. Theorem.** *The ratio of the distances of any point on the circle of similitude of two given circles from the centers of these circles is equal to the ratio of the radii of the given circles.*
+
+The centers of similitude divide the line of centers of the two given circles in the ratio of the radii (§ 393); hence the proposition (locus 11, § 11).
+
+**404. Corollary.** *The circle of similitude of two intersecting circles passes through the points common to the given circles.*
+
+**405. Theorem.** *The six centers of similitude of three circles taken in pairs lie by threes on four straight lines.*
+
+.. [Fig. 107]
+
+Let :math:`X, Y, Z` be the external centers of similitude of the pairs of given circles :math:`(B, b), (C, c); (C, c), (A, a); (A, a), (B, b)` and let :math:`X', Y', Z'` be the corresponding internal centers of similitude (Fig. 107). We have (§ 393):
+
+.. math::
+
+   BX : CX = b : c, \quad CY : AY = c : a, \quad AZ : BZ = a : b;
+
+hence:
+
+.. math::
+
+   BX \cdot CY \cdot AZ = CX \cdot AY \cdot BZ,
+
+and therefore :math:`X, Y, Z` are collinear (§ 313).
+
+In the same way it may be shown that the triads of points :math:`X, Y', Z'`; :math:`Y, Z', X'`; :math:`Z, X', Y'` are collinear.
+
+**406. Definition.** The four lines on which the six centers of similitude are situated are called the *axes of similitude*, or the *homothetic axes*, of the three given circles.
+
+**407. Corollary.** *A line joining two of the centers of similitude of three circles taken in pairs passes through a third center of similitude.*

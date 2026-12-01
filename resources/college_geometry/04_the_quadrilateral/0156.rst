@@ -1,0 +1,33 @@
+:folio: 0156
+:page: 137
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: Other Quadrilaterals — p. 137 (§§ 273–277, Fig. 81)
+:language: en
+:status: ok
+
+Indeed, the Varignon parallelogram formed by the side midpoints (§ 240) becomes a rectangle when the diagonals are perpendicular, and the two bimedians are its diagonals.
+
+.. enunciation::
+
+   **274. Corollary.** *In any orthodiagonal quadrilateral, the midpoints of the four sides lie on a circle centered at the centroid of the quadrilateral (§§ 242, 243).*
+
+.. enunciation::
+
+   **275. Theorem.** *In a cyclic orthodiagonal quadrilateral, the anticenter coincides with the point of intersection of the diagonals.*
+
+Let :math:`O` and :math:`J` be the circumcenter and centroid of cyclic quadrilateral :math:`ABCD` (Fig. 81), whose diagonals :math:`AC` and :math:`BD` are perpendicular. The orthocenter :math:`H_d` of :math:`\triangle ABC` lies on the perpendicular :math:`BD` to side :math:`AC`. Since line :math:`DH_d` passes through the anticenter :math:`M` (§§ 261, 262), point :math:`M` lies on diagonal :math:`BH_d D`. By symmetry, :math:`M` also lies on diagonal :math:`AC`, so :math:`M` is the intersection of the diagonals.
+
+.. enunciation::
+
+   **276. Theorem of Brahmagupta (c. 628).** *In any cyclic orthodiagonal quadrilateral, the perpendicular from the intersection of the diagonals to a side bisects the opposite side.*
+
+Indeed, the perpendicular :math:`RP'` dropped from the midpoint :math:`R` of side :math:`CD` (Fig. 81) onto the opposite side :math:`AB` passes through anticenter :math:`M` (§§ 258, 275).
+
+.. enunciation::
+
+   **277. Corollary.** *In a cyclic orthodiagonal quadrilateral, the orthogonal projections of the intersection of the diagonals onto the four sides lie on the circle determined by the midpoints of the four sides.*
+
+.. [FIG. 81 — Cyclic orthodiagonal quadrilateral ABCD with circumcenter O, diagonal intersection M, centroid J, eight-point circle (J), maltitude RMP', and dashed parallelogram MPOR]
+
+Indeed, letting :math:`P` (Fig. 81) be the midpoint of side :math:`AB`, the diameter :math:`PR` of the midpoint circle (§ 273) subtends a right angle at :math:`P'`; hence :math:`P'` lies on that circle, and similarly for the other three projections of :math:`M`.

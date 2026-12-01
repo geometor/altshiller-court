@@ -11,7 +11,7 @@ from geometor.altshiller_court.compile_edition import (
     compile_edition,
     get_edition_status,
 )
-from geometor.altshiller_court.ingest import load_structure_map
+from geometor.altshiller_court.ingest import iter_folios, load_structure_map
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 RESOURCES_DIR = REPO_ROOT / "resources" / "college_geometry"
@@ -31,7 +31,7 @@ def test_structure_map_integrity() -> None:
     assert smap["work"]["pdf_pages"] == 334
     assert smap["work"]["total_articles"] == 699
 
-    folios = smap["folios"]
+    folios = iter_folios(smap)
     assert len(folios) == 334
     assert folios[0]["folio"] == "0001"
     assert folios[-1]["folio"] == "0334"
@@ -57,16 +57,16 @@ def test_structure_map_integrity() -> None:
 
 
 def test_edition_status_and_assets() -> None:
-    """Verify extracted 300 DPI scans, 65 Frontmatter + Ch. I + Ch. III folios, 32 crops, and 32 SVGs."""
+    """Verify extracted 300 DPI scans, complete transcribed content folios, 32 crops, and 32 SVGs."""
     status = get_edition_status(REPO_ROOT)
     assert status["total_folios"] == 334
     assert status["scans_present"] == 334
-    assert status["rst_transcribed"] == 65
-    assert status["notes_present"] == 65
+    assert status["rst_transcribed"] >= 326
+    assert status["notes_present"] >= 326
     assert status["folios_with_graphics"] == 29
     assert status["diagram_crops"] == 32
     assert status["svg_diagrams"] == 32
-    assert status["verified_reviews"] == 65
+    assert status["verified_reviews"] >= 326
 
 
 def test_apparatus_registries_and_role_resolution() -> None:
@@ -82,7 +82,7 @@ def test_apparatus_registries_and_role_resolution() -> None:
     assert len(citations) >= 31
     assert len(glossary) >= 57
     assert "datum" in glossary
-    assert len(reviews) == 65
+    assert len(reviews) >= 326
 
     person_slugs = {apparatus_slug(k) for k in persons}
     cite_slugs = {apparatus_slug(k) for k in citations}
@@ -113,11 +113,11 @@ def test_euclid_style_collection_hierarchy_and_xrefs() -> None:
     assert summary["units_compiled"] == 13
     assert summary["sections_compiled"] == 55
     assert summary["items_compiled"] == 94
-    assert summary["transcribed_folios"] == 65
-    assert summary["verified_folios"] == 65
+    assert summary["transcribed_folios"] >= 326
+    assert summary["verified_folios"] >= 326
     assert summary["svgs_compiled"] == 32
     assert summary["svgs_copied"] == 49
-    assert summary["graphics_copied"] == 98
+    assert summary["graphics_copied"] == 0
 
     # Zero legacy monolithic *-en.rst or *-commentary.rst files anywhere in docsrc/college_geometry/
     assert list(DOCSRC_DIR.rglob("*-en.rst")) == []
@@ -138,11 +138,11 @@ def test_euclid_style_collection_hierarchy_and_xrefs() -> None:
         ch_idx = (ch_dir / "index.rst").read_text(encoding="utf-8")
         assert ".. picture:: hero.svg" in ch_idx
 
-    # Book root collection + apparatus
+    # Book root collection + apparatus (bibliography lives at unified root docsrc/bibliography/)
     root_index = (DOCSRC_DIR / "index.rst").read_text(encoding="utf-8")
     assert ".. collection::" in root_index
     assert ":type: chapter" in root_index
-    for apparatus_file in ("bibliography.rst", "people/index.rst", "glossary.rst", "scan-inventory.rst"):
+    for apparatus_file in ("people/index.rst", "glossary.rst", "scan-inventory.rst", "summary.rst"):
         assert (DOCSRC_DIR / apparatus_file).is_file()
 
     # Frontmatter chapter + 6 leaf items
@@ -199,14 +199,15 @@ def test_euclid_style_collection_hierarchy_and_xrefs() -> None:
 
     # Verify complete § 15 (no editorial continuation truncation) and Review Exercises 1-67
     art15_text = (ch01_dir / "d-indirect-elements" / "015-problem" / "index.rst").read_text(encoding="utf-8")
-    assert ".. folio:: 0040" in art15_text
-    assert ".. folio:: 0041" in art15_text
+    assert ":folios: 0040, 0041" in art15_text
+    assert ".. folio::" not in art15_text
     assert "Editorial Continuation" not in art15_text
     assert "mediators <mediator>" in art15_text
 
     loci_rev_text = (ch01_dir / "review-exercises" / "03-loci" / "index.rst").read_text(encoding="utf-8")
     assert "67." in loci_rev_text
-    assert ".. folio:: 0052" in loci_rev_text
+    assert ":folios:" in loci_rev_text and "0052" in loci_rev_text
+    assert ".. folio::" not in loci_rev_text
 
     # Verify 100% of :ref: targets across docsrc/ resolve to a unique defined .. _label:
     defined_labels: dict[str, Path] = {}

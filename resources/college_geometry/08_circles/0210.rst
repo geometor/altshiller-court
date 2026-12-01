@@ -1,0 +1,36 @@
+:folio: 0210
+:page: 191
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 191
+:language: en
+:status: ok
+
+.. [Fig. 108a]
+.. [Fig. 108b]
+
+**412. Definition.** The constant product (§ 410) is termed the *power of the point* with respect to the circle, or simply its power for the circle.
+
+**413. Consequence.** *Setting* :math:`OA = OB = r` *and* :math:`LO = d`, *we obtain in Fig. 108 a:*
+
+.. math::
+
+   LA \cdot LB = (LO + OA)(OB - OL) = r^2 - d^2,
+
+*and in Fig. 108 b:*
+
+.. math::
+
+   LA \cdot LB = (LO + OA)(LO - OB) = d^2 - r^2.
+
+Adopting directed (signed) magnitudes, both formulas combine into a single statement: *Both in magnitude and in sign, the power of a point with respect to a circle equals the square of the point's distance from the circle's center minus the square of the radius.*
+
+**414. Remark I.** (a) A point's power with respect to a circle is positive, zero, or negative according as the point lies exterior to, on, or interior to the circle.
+
+(b) For an exterior point, its power with respect to the circle equals the square of the length of the tangent drawn from the point to the circle.
+
+(c) For an interior point, its power with respect to the circle equals the negative of the square of half the chord perpendicular to the diameter through that point.
+
+(d) The power of the center of a circle with respect to the circle itself equals the negative of the square of the radius.
+
+**415. Remark II.** Suppose the point :math:`L` and the center :math:`O` of the circle :math:`(O)` are held fixed while the radius :math:`r` decreases to zero. Then :math:`(O)` degenerates into a *point-circle*, yet the notion of the power of a

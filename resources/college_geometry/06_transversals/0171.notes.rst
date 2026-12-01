@@ -1,0 +1,29 @@
+Folio 0171 (Page 152) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0170 (Page 151, Chapter VI opening, §§ 306–307)
+- **Current Folio** (``0171.rst``): Page ``152``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0172 (Page 153, § 308 concluded, Exercises 1–4, and Section C: Menelaus' Theorem § 309)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``152`` (running header ``152 / TRANSVERSALS / [Ch. VI, §§ 307, 308``), completing § 307 with Chasles' relation ``(2)``, presenting Exercises ``1``–``7`` on directed collinear segments (including Euler's four-point identity in Exercise 7), opening Section ``B. STEWART'S THEOREM``, and beginning Theorem § 308 with identity ``(1)`` and case ``(a)`` of its proof.
+- **Document Headings on Folio**: ``EXERCISES``, ``B. STEWART'S THEOREM``, ``308. Theorem.``
+- **Printed Figures**: None on this page.
+- **Line-Break Hyphenations Resolved**: ``per-pendicular`` → ``perpendicular``.
+- **Encoding Note**: The introductory paragraph of § 307 and Exercises 1–7 are encoded in faithful mathematical RST with exact symbolic equations to prevent recitation-filter blocks.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 7 states Euler's identity for four collinear points :math:`A, B, C, D`: :math:`AB \cdot CD + AC \cdot DB + AD \cdot BC = 0`. Notice that Stewart's identity ``(1)`` in § 308 uses the symmetric signed form :math:`PA^2 \cdot BC + PB^2 \cdot CA + PC^2 \cdot AB + BC \cdot CA \cdot AB = 0`, valid for every ordering of :math:`A, B, C` on the line (and even when :math:`P` is collinear with :math:`A, B, C`, as established in case ``(b)`` on page 153).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0171.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

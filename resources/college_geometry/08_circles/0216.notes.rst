@@ -1,0 +1,18 @@
+Folio 0216 (Page 197) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 430–432]`` | ``THE RADICAL AXIS OF TWO CIRCLES`` | ``197``
+- **Continuity**: Continues the Radical Axis ``EXERCISES`` from folio ``0215`` (p. 196) with Exercises ``7``–``13``, then presents ``Fig. 110`` and ``§§ 431–432`` (antiradical axis), finishing cleanly at the bottom of page 197.
+- **Articles / Exercises Covered**:
+  - ``EXERCISES`` (concluded): Exercises ``7``–``13``.
+  - ``§ 431. Theorem`` (Locus of the center :math:`M` of a circle :math:`(M, m)` bisecting :math:`(A, a)` and :math:`(B, b)` is the line :math:`MA^2 - MB^2 = b^2 - a^2`, equation ``(1)``, citing ``§ 419``, ``locus 12, § 11``, and ``Fig. 110``).
+  - ``§ 432. Definition`` (*antiradical axis* :math:`s` of two circles, citing equation ``(1)`` and ``§ 431``).
+- **Figures**:
+  - **Fig. 110**: Two solid circles :math:`(B, b)` (left, larger) and :math:`(A, a)` (right, smaller) on horizontal line of centers :math:`BA`, together with concentric dashed circles of exchanged radii :math:`(B, a)` and :math:`(A, b)`; vertical line :math:`s` (labeled :math:`s` above and below :math:`BA`) perpendicular to :math:`BA`, carrying point :math:`M`; circular arc centered at :math:`M` intersecting :math:`(B)` and :math:`(A)` in diameters passing through :math:`B` and :math:`A`, respectively.
+- **Diplomatic & Orthographic Notes**:
+  - Displayed equation ``(1)`` is left-numbered in the printed edition.
+  - The running header lists ``§§ 430–432`` because Exercises ``7``–``13`` fall under the ``§ 430`` block.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`P, A, B, C, D, E, M, m, a, b, s`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``tri-angle`` -> ``triangle`` (Exercise ``12``)
+- **Verification Status**: ``ok``

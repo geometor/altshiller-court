@@ -1,0 +1,28 @@
+Folio 0137 (Page 118) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0136 (Page 117, Review Exercises 23–41)
+- **Current Folio** (``0137.rst``): Page ``118``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0138 (Page 119)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``118 / PROPERTIES OF THE TRIANGLE / [Ch. III``
+- **Sections & Exercises**: Review Exercises 42–44 (closing *Tritangent Circles*); subsection ``ALTITUDES`` (Review Exercises 45–53, continuing onto p. 119).
+- **Hyphenations Resolved**: None on this page.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every identity (:math:`AX^2 + AX_a^2 + AX_b^2 + AX_c^2 = 3(b^2 + c^2) - a^2`), construction, and locus problem.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0137.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

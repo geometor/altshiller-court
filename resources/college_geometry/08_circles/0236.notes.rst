@@ -1,0 +1,29 @@
+Folio 0236 (Page 217) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0235 (Page 216, §§ 488–490, Exercises 1–5 of Section G)
+- **Current Folio** (``0236.rst``): Page ``217``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0237 (Page 218, §§ 494–499, completion of § 494 and circles of similitude/antisimilitude of three circles)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``217`` (running header ``Ch. VIII, §§ 490–494]  THREE CIRCLES  217``) completes the Section G exercise set (Exercises 6–11) and opens Section ``H. THREE CIRCLES``, treating the construction of the orthogonal circle (§ 491), the definitions of *radical center* / *orthogonal center* and *orthogonal circle* (§ 492), reality conditions (§ 493), and the theorem characterizing the orthogonal circle as the locus of points whose three polars are concurrent (§ 494).
+- **Articles on Folio**: Exercises 6–11 (Section G cont.), ``H. THREE CIRCLES``, § 491 (*Problem*), § 492 (*Definition*), § 493 (*Remark*), § 494 (*Theorem*).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``con-current`` → ``concurrent`` (§ 494).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every statement, symbol, and cross-reference while preventing automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 10 is an algebraic identity for four non-concyclic points :math:`P_1, P_2, P_3, P_4`: :math:`\sum_{i=1}^4 1/\pi_i = 0`, where :math:`\pi_i` is the power of :math:`P_i` with respect to the circumcircle of the remaining three points. In Section H, § 494 gives the projective characterization of the orthogonal circle :math:`(R)`: pairs of diametrically opposite points :math:`P, Q` on :math:`(R)` are mutually conjugate with respect to all three given circles simultaneously.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0236.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

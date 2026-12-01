@@ -1,0 +1,23 @@
+:folio: 0200
+:page: 181
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 181
+:language: en
+:status: ok
+
+**387. Converse Theorem.** *If two diametrically opposite points of one circle are conjugate with respect to another circle, the two circles are orthogonal.*
+
+By assumption, the polar of :math:`P` for :math:`(C)` passes through :math:`R` (Fig. 104); it is also perpendicular to :math:`PC` (§ 375); hence this polar coincides with :math:`RS`, i.e., the point :math:`S` is the inverse of :math:`P` with respect to :math:`(C)` (§ 375); hence the two circles are orthogonal (§ 369).
+
+.. [Fig. 104]
+
+**388. Definition.** A triangle is said to be *self-conjugate*, or *conjugate*, or *self-polar*, or *polar* with respect to a given circle, when each side of the triangle is the polar of the opposite vertex.
+
+It is readily seen that given the circle :math:`(O)`, an infinite number of such triangles may be constructed. Let :math:`P` be an arbitrary point in the plane, and :math:`Q` an arbitrary point on the polar :math:`p` of :math:`P` for :math:`(O)`. The polar :math:`q` of :math:`Q` will pass through :math:`P` (§ 379) and meet :math:`p` in the third vertex :math:`R` of the required triangle :math:`PQR`. The lines :math:`RQ, RP` are the polars of :math:`P, Q`, by construction, and the pole of :math:`PQ` coincides with :math:`R` (§ 384 a).
+
+**389. Remark.** Of the three vertices of a polar triangle one lies inside the circle, and the other two vertices lie outside the circle.
+
+If the vertex :math:`P` of the triangle :math:`PQR`, polar to the circle :math:`(O)`, lies inside of :math:`(O)`, the other two vertices :math:`Q, R` lie on the polar of :math:`P`, and therefore outside of :math:`(O)` (§ 378).
+
+If :math:`P` is taken outside of :math:`(O)`, the polar :math:`p` of :math:`P` cuts :math:`(O)` in two points, say, :math:`E` and :math:`F` (§ 378). The vertices :math:`Q, R` are conjugate with respect to :math:`(O)`, hence they are harmonically separated by :math:`E, F`, and therefore one of them lies inside and the other outside of :math:`(O)`.

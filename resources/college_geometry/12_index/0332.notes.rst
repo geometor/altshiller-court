@@ -1,0 +1,9 @@
+Folio 0332 (Page 313) — Diplomatic & Index Notes
+================================================
+
+- **Status**: ``ok``
+- **Encoding**: Subject index entries (letters P–W) with italicized definition-page markers encoded in structured scholarly RST lists from visual inspection of ``0332.png``.
+- **Running header**: ``INDEX    313``
+- **Folio continuity**: Concludes ``INDEX`` (two-column layout covering ``Pole (of a line for a circle)`` through ``Wallace line``) and the body of the book. Followed by blank leaf ``0333`` and back cover ``0334`` (both skipped).
+- **Entries**: Letters P (cont.), Q, R, S, T, and W.
+- **Typographic notes**: Preserves source capitalization and italicization, including ``Simson line or simson`` and lowercase ``center or centers`` under ``Tritangent``.

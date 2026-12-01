@@ -1,0 +1,37 @@
+:folio: 0251
+:page: 232
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 232 (§§ 522–523, Fig. 126)
+:language: en
+:status: ok
+
+**522. Remark.** (a) Theorem § 521 is commonly stated more briefly: *The inverse of a straight line is a circle through the center of inversion.*
+
+(b) The two proofs of § 521 supply two distinct constructions for the circle inverse to a given line.
+
+.. FIG. 126: Circle on horizontal diameter OA' centered at B', vertical line x meeting OA' at A with reflection B of O across x, dashed ray OPP', and dashed segments PB, P'B', and P'A'.
+
+(c) In Fig. 126, corresponding inverse points lie on the same side of :math:`O`, indicating :math:`k > 0` and a real circle of inversion :math:`(O)`. Both proofs remain valid whether :math:`k` is positive or negative; the reader may draw the negative case.
+
+(d) When the circle of inversion is real, the given line :math:`x` is the radical axis of the circle of inversion :math:`(O)` and the circle :math:`(OA')` inverse to :math:`x`.
+
+Indeed (Fig. 126):
+
+.. math::
+
+   AO \cdot AA' = AO(AO + OA') = AO^2 + AO \cdot OA' = AO^2 - OA \cdot OA'.
+
+Here :math:`AO \cdot AA'` is the power of :math:`A` with respect to :math:`(OA')`, while :math:`AO^2 - OA \cdot OA'` is the power of :math:`A` with respect to :math:`(O)` (since :math:`OA \cdot OA'` is the square of its radius); hence the claim.
+
+(e) From
+
+.. math::
+
+   k = OB \cdot OB' = 2OA \cdot OB',
+
+it follows that the radius :math:`OB'` of the inverse circle :math:`(OA')` equals :math:`k : 2OA`.
+
+**523. Converse Theorem.** *If a point describes a circle passing through the center of inversion, the inverse point describes a straight line perpendicular to the line joining the center of the given circle to the center of inversion.*
+
+The proof follows immediately by reversing the steps of either proof of § 521.

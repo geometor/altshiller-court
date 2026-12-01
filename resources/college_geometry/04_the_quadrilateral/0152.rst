@@ -1,0 +1,27 @@
+:folio: 0152
+:page: 133
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Cyclic Quadrilateral — p. 133 (§§ 264–265, Fig. 79)
+:language: en
+:status: ok
+
+Because :math:`MS = OQ` as opposite sides of a parallelogram, applying the Pythagorean theorem in right triangle :math:`OQB` with circumradius :math:`R` of :math:`ABCD` transforms equation (1) into:
+
+.. math::
+
+   MA^2 + MD^2 = 2R^2 + \tfrac{1}{2} AD^2 - \tfrac{1}{2} BC^2.
+
+Forming the three analogous equations for sides :math:`AB, BC, CD` and adding all four identities cancels the squared side terms and establishes the theorem.
+
+.. enunciation::
+
+   **265. Theorem.** *The incenters of the four triangles determined by the vertices of a cyclic quadrilateral are the vertices of a rectangle.*
+
+.. [FIG. 79 — Cyclic quadrilateral ABCD with arc midpoints E, F, G, H, circles (F, FB) and (H, HA), incenter rectangle A'B'C'D', and collinear excenters B_c, C_b, A_d, D_a]
+
+Let :math:`E, F, G, H` denote the midpoints of the circumcircle arcs subtended by sides :math:`AB, BC, CD, DA` of cyclic quadrilateral :math:`ABCD` (Fig. 79).
+
+Incenters :math:`D'` and :math:`A'` of triangles :math:`ABC` and :math:`DBC` lie on the angle bisectors :math:`AF, DF` of :math:`\angle BAC, \angle BDC` and on circle :math:`(F, FB)` (§§ 116, 122). Hence :math:`\triangle FA'D'` is isosceles, so its base :math:`A'D'` is perpendicular to the bisector :math:`FH` of :math:`\angle A'FD'`. By symmetry, line :math:`FH` is also perpendicular to segment :math:`B'C'` joining the incenters :math:`B', C'` of triangles :math:`CAD` and :math:`BAD`.
+
+Analogously, line :math:`EG` is perpendicular to both :math:`A'B'` and :math:`C'D'`. Because :math:`FH \perp EG` (§ 254), the four incenters form a rectangle :math:`A'B'C'D'`.

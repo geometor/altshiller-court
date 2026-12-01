@@ -1,0 +1,10 @@
+Folio 0091 (Page 72) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Opens Section D (*Tritangent Circles*), subsection *a. Bisectors* of Chapter III; follows the Medians Exercises on folio ``0090`` (p. 71) and breaks mid-§ 114 (after equation ``(a)``) onto folio ``0092`` (p. 73). Running header: ``72   PROPERTIES OF THE TRIANGLE   [Ch. III, §§ 111–114``.
+- **Articles present**: §§ 111 (*Theorem*: angle between internal/external bisectors), 112 (*Theorem*: foot of perpendicular from a vertex to a bisector lies on the midline opposite that vertex), 113 (*Corollary*: four perpendicular feet from one vertex to the four bisectors of the other two angles are collinear), and 114 (*Theorem*: larger angle has shorter internal bisector, proof begun).
+- **Figures**:
+  - **Fig. 49** (in § 114): Triangle :math:`ABC` with horizontal base :math:`BC`; internal bisectors :math:`BD` (:math:`D` on :math:`AC`) and :math:`CE` (:math:`E` on :math:`AB`) intersecting at :math:`H`; point :math:`F` on :math:`AD` with segment :math:`BF` crossing :math:`CE` at :math:`G`; single angle arcs mark :math:`\angle FBD = \angle ACE = \angle ECB`.
+- **Hyphenations resolved**: ``tri-angle`` → ``triangle``; ``ver-tex`` → ``vertex``.
+- **Encoding note**: Split across two chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

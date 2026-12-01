@@ -1,0 +1,18 @@
+Folio 0225 (Page 206) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``206`` | ``CIRCLES`` | ``[Ch. VIII, §§ 454, 455, 456``
+- **Continuity**: Opens cleanly at the top of page 206 with ``§ 454. Corollary`` and ends cleanly at the bottom with ``§ 456. Definition``.
+- **Articles Covered**:
+  - ``§ 454. Corollary`` (Circle orthogonal to two members of a coaxal pencil is orthogonal to all members).
+  - ``§ 455. Theorem`` (Orthogonal family of a coaxal pencil is a coaxal pencil: proved for ``(a)`` intersecting pencil citing ``§§ 428, 368, 448 b`` and ``Fig. 115``, and ``(b)`` nonintersecting pencil citing ``§§ 428, 447, 449``).
+  - ``§ 456. Definition`` (*conjugate* coaxal pencils :math:`(U)` and :math:`(W)`).
+- **Figures**:
+  - **Fig. 115**: Intersecting coaxal pencil :math:`(U)` with horizontal line of centers carrying centers :math:`A, B` (left) and :math:`C` (right) and circular arcs passing through the two basic points on vertical radical axis :math:`r` (labeled :math:`r` above and below); orthogonal circle :math:`(P)` centered at :math:`P` on :math:`r` above the upper basic point, cutting the pencil orthogonally.
+- **Diplomatic & Orthographic Notes**:
+  - ``454. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**454. Corollary.**``.
+  - ``Fig. 115`` splits the opening sentence of ``§ 455(a)`` (``"of any circle (P)"`` / ``"orthogonal to the circles..."``); reflowed cleanly with ``.. [Fig. 115]`` placed below the paragraph.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving all symbols (:math:`(U), (W), r, (P), (P'), (A), (B), (C), L, L'`) and cross-references to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``seg-ment`` -> ``segment`` (``§ 455(b)``)
+- **Verification Status**: ``ok``

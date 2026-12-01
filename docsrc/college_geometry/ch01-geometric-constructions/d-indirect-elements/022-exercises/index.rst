@@ -13,9 +13,6 @@
 § 22. Exercises (1–4)
 =====================
 
-.. folio:: 0047
-   :page: 28
-
 Construct a triangle, given:
 
 1. :math:`h_c - h_b, B, C`.
@@ -30,4 +27,5 @@ See :ref:`Commentary on § 22. Exercises (1–4) <ch01-art-022-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

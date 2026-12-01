@@ -1,0 +1,17 @@
+Folio 0201 (Page 182) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``182`` | ``CIRCLES`` | ``[Ch. VIII, §§ 390, 391, 392``
+- **Continuity**: Opens cleanly at the top of page 182 with ``§ 390. Theorem`` and ends cleanly after Exercise ``3`` of the ``EXERCISES`` set on Poles and Polars (Exercises continue on folio ``0202``, p. 183, starting with Exercise ``4``).
+- **Articles Covered**:
+  - ``§ 390. Theorem`` (Center of a circle for which a triangle is self-polar is the orthocenter, citing ``§ 375``).
+  - ``§ 391. Problem`` (Constructing the polar circle of a given triangle :math:`ABC`; exists uniquely iff :math:`ABC` is obtuse-angled, with squared radius equation ``(1)`` :math:`HA \cdot HD = HB \cdot HE = HC \cdot HF`, citing ``§§ 390, 177, 358``).
+  - ``§ 392. Definition`` (*polar circle*, or *conjugate circle*, of triangle :math:`ABC`, citing ``§ 391``).
+  - ``EXERCISES``: Exercises ``1``, ``2``, and ``3`` (parts ``(a)`` and ``(b)``).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - Displayed equation ``(1)`` is left-numbered in the printed edition.
+  - In Exercise ``3(b)``, the printed text ends with *"of the secant :math:`RPQ`"*, preserved diplomatically (mathematically the arbitrary secant is drawn through :math:`S` meeting :math:`(O)` in :math:`P, Q`, i.e., :math:`SPQ`).
+- **Hyphenations Resolved**:
+  - ``recipro-cals`` -> ``reciprocals`` (Exercise ``3(b)``)
+- **Verification Status**: ``ok``

@@ -1,0 +1,37 @@
+:folio: 0303
+:page: 284
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 284
+:language: en
+:status: ok
+
+*(Continuation of § 683 from p. 283.)*
+
+- From :math:`\angle BCA = \angle ECD`, the chords :math:`AB` and :math:`DE` are equal; consequently :math:`\triangle UAB \cong \triangle UDE`, giving :math:`AU = UD`.
+- Since :math:`\triangle UAB \sim \triangle UAC`, the distances (altitudes) from :math:`U` to :math:`AB` and :math:`AC` stand in the ratio :math:`AB : AC`, so :math:`U` lies on the symmedian from :math:`A` (§ 567). Together with :math:`AU = UD` and § 682, this establishes the theorem.
+
+EXERCISES
+---------
+
+1. Prove that the polar of the circumcenter of a triangle with respect to its second Lemoine circle coincides with the radical axis of the second Lemoine circle and the Brocard circle.
+2. Prove that the lines connecting the vertices of a triangle to the corresponding vertices of its first Brocard triangle divide the respective sides of the triangle inversely as the squares of the other two sides.
+3. Prove that the Lemoine axis and the Brocard circle are mutually inverse under inversion in the circumcircle of the triangle.
+4. Prove that the segments connecting the symmedian point to the vertices of the first Brocard triangle are bisected by the corresponding medians of the given triangle.
+5. Prove that the line joining the symmedian point :math:`K` of a triangle to its nine-point center :math:`O'` passes through the center :math:`Z'` of the Brocard circle of the anticomplementary triangle, and satisfies :math:`KO' = O'Z'`.
+6. Prove that the circumcenter :math:`O` of :math:`\triangle ABC`, the Lemoine point :math:`K_1` of the medial triangle :math:`A_1 B_1 C_1`, and the circumcenter :math:`Z'` of the anticomplementary triangle :math:`A'B'C'` are collinear with :math:`OK_1 = K_1 Z'`.
+7. Prove that the symmedian point and the circumcenter of a triangle serve respectively as the Steiner point and the Tarry point of its first Brocard triangle.
+8. Prove that the Simson line of either intersection of the Brocard diameter with the circumcircle is either parallel or perpendicular to the bisector of the angle formed by a side of the triangle and the corresponding side of its first Brocard triangle.
+
+F. TUCKER CIRCLES
+-----------------
+
+**§ 684. Concyclic Points.** Let :math:`\triangle A'B'C'` be directly homothetic to :math:`\triangle ABC` with the Lemoine point :math:`K` as center of homothety (Fig. 152), and define the six side-intersections:
+
+- :math:`E = B'C' \cap AC`, :math:`F' = B'C' \cap AB`;
+- :math:`F = C'A' \cap BA`, :math:`D' = C'A' \cap BC`;
+- :math:`D = A'B' \cap CB`, :math:`E' = A'B' \cap CA`.
+
+*Theorem.* The six points :math:`D, E, F, D', E', F'` are concyclic.
+
+- *Proof (start)*: In parallelogram :math:`AE'A'F`, diagonal :math:`E'F` is bisected at :math:`U` by diagonal :math:`AA'`, which lies on the symmedian :math:`AA'K` of :math:`\triangle ABC`; therefore :math:`E'F` is antiparallel to :math:`BC`. Analogously, :math:`F'D` is antiparallel to :math:`AC`, and :math:`D'E` is antiparallel to :math:`AB` *(continues on p. 285)*.

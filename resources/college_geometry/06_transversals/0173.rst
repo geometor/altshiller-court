@@ -1,0 +1,41 @@
+:folio: 0173
+:page: 154
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 154 (Menelaus' Theorem, §§ 310–312)
+:language: en
+:status: ok
+
+.. rubric:: Fig. 87a
+
+.. rubric:: Fig. 87b
+
+**310. Menelaus' Theorem.** *The six segments determined by a transversal on the sides of a triangle are such that the product of three nonconsecutive segments is equal to the product of the remaining three.*
+
+Let :math:`L, M, N` be the traces of the transversal :math:`LMN` on the sides :math:`BC, CA, AB` of the triangle :math:`ABC` (Fig. 87 *a* and *b*), and let the parallel through :math:`C` to the opposite side :math:`AB` meet :math:`LMN` in :math:`D`. From the two pairs of similar triangles :math:`NBL` and :math:`DCL`, :math:`MAN` and :math:`MDC` we have:
+
+.. math::
+
+   BL \cdot DC = LC \cdot NB, \qquad CM \cdot AN = MA \cdot DC;
+
+hence, multiplying and simplifying:
+
+.. math::
+
+   BL \cdot CM \cdot AN = LC \cdot NB \cdot MA,
+
+which proves the proposition.
+
+**311. Remark I.** It is often preferable to express Menelaus' relation in ratio form:
+
+.. math::
+
+   \text{(m)} \qquad \frac{AN}{NB} \cdot \frac{BL}{LC} \cdot \frac{CM}{MA} = 1.
+
+One writes formula (m) effortlessly by traversing the perimeter of triangle :math:`ABC` in a consistent rotational sense: on each side, take first the segment from the vertex to the transversal's point of section, and second the segment from that point of section to the next vertex on that side, continuing cyclically until returning to the starting vertex.
+
+**312. Remark II.** When the segments in (m) are treated as directed segments read in this cyclic order, by § 309 either one ratio is negative and two are positive (two internal cuts, one external cut), or all three ratios are negative (three external cuts). In either case, the product holds both in magnitude and in sign:
+
+.. math::
+
+   \text{(m')} \qquad \frac{AN}{NB} \cdot \frac{BL}{LC} \cdot \frac{CM}{MA} = -1.

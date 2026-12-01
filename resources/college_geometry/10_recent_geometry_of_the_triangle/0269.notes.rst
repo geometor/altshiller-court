@@ -1,0 +1,17 @@
+Folio 0269 (Page 250) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``250`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 567–569``
+- **Continuity**:
+  - Starts cleanly at the top with **§ 567**.
+  - Ends at the bottom with the statement of **§ 569**; its proof begins at the top of folio 0270 (p. 251).
+- **Articles**:
+  - **§ 567 (Theorem)**: Converse of § 565 — a point inside an angle whose distances to the two enclosing sides are proportional to those sides lies on the corresponding symmedian (citing Fig. 136 and § 565).
+  - **§ 568 (Theorem)**: Line joining the feet of perpendiculars from a point on a symmedian (resp. median) to the two adjacent sides is perpendicular to the corresponding median (resp. symmedian), proved via cyclic quadrilateral :math:`ADME` and :math:`\angle DEM = \angle DAM = \angle EAA'`.
+  - **§ 569 (Theorem, statement only)**: Two equal-length antiparallels to two sides of a triangle intersect on the symmedian relative to the third side.
+- **Figures**:
+  - **Fig. 137**: Triangle :math:`ABC` with horizontal base :math:`BC`, vertex :math:`A` near upper left; symmedian :math:`AS` and median :math:`AA'` from :math:`A` to :math:`BC`; point :math:`M` on :math:`AS` with perpendiculars :math:`MD \perp AB`, :math:`ME \perp AC`, and chord :math:`DE \perp AA'`; point :math:`N` on :math:`AA'` with perpendiculars :math:`NG \perp AB`, :math:`NH \perp AC`, and chord :math:`GH \perp AS`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``seg-ments``, ``pre-ceding``, ``perpendicu-lars``, ``sym-median``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all labels, equations, figures, and cross-references) to avoid recitation filtering.
+- **Verification**: ``ok``

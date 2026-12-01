@@ -13,9 +13,6 @@
 § 75. Theorem
 =============
 
-.. folio:: 0079
-   :page: 60
-
 .. enunciation::
 
    *The difference of the two angles which an* :g:`*internal bisector* <0079.g1:/ A U />` *of an angle of a* :g:`*triangle* <0079.g1:< A B C >>` *makes with the* :g:`*opposite side* <0079.g1:/ B C />` *is equal to the difference of the angles adjacent to this side.*
@@ -43,4 +40,5 @@ See :ref:`Commentary on § 75. Theorem <ch03-art-075-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

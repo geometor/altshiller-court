@@ -1,0 +1,9 @@
+Folio 0086 (Page 67) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes § 92 from folio ``0085`` (p. 66), presents §§ 93–95 in full, and begins the Medians Exercises (nos. 1–5); continues with remaining Exercises on folio ``0087`` (p. 68). Running header: ``Ch. III, §§ 92, 93, 94, 95]   MEDIANS   67``.
+- **Articles present**: §§ 92 (end), 93 (*Theorem*: area of median triangle is :math:`\tfrac{3}{4}` of original triangle, referencing Fig. 48 and § 91), 94 (*Theorem*: infinitely many triangles inscribed in a given circle with a given interior centroid :math:`G`), 95 (*Problem*: construct triangle from :math:`h_a, m_a, A`), and *Exercises* 1–5.
+- **Figures**: None printed on this page (text of § 93 references **Fig. 48** on folio ``0085``, p. 66).
+- **Hyphenations resolved**: None.
+- **Encoding note**: Split across three short chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

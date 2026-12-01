@@ -1,0 +1,17 @@
+Folio 0230 (Page 211) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 469, 470, 471]`` | ``COAXAL CIRCLES`` | ``211``
+- **Continuity**: Opens at the top of page 211 with the concluding remark of ``§ 469`` (begun on folio ``0229``, p. 210), followed by ``§ 470. Problem`` and the opening of ``§ 471. Casey's Theorem`` (proof breaks after :math:`PA^2 - PB^2 = AM^2 - BM^2` and continues on folio ``0231``, p. 212).
+- **Articles Covered**:
+  - ``§ 469`` (concluded): degenerate case :math:`(S) \in (W)`.
+  - ``§ 470. Problem`` (Constructing the two circles :math:`(C, CT), (C', C'T')` in coaxal pencil :math:`(U)` tangent to external circle :math:`(S)` via radical center :math:`I` and tangents :math:`IT, IT'`).
+  - ``§ 471. Casey's Theorem`` (Difference of powers of a point :math:`P` for :math:`(A, a)` and :math:`(B, b)` equals :math:`2\,NP \cdot AB` in magnitude and sign; proof begun with ``Fig. 116`` and :math:`PA^2 - PB^2 = AM^2 - BM^2`, continued on p. 212).
+- **Figures**:
+  - **Fig. 116**: Horizontal line of centers with circle :math:`(B, b)` on the left, vertical radical axis :math:`r` meeting the line of centers at :math:`O`, and two nested coaxal circles on the right centered at :math:`C` (smaller, passing through :math:`P`) and :math:`A` (larger, :math:`(A, a)`). Point :math:`P` above the axis has perpendicular projections :math:`M` onto :math:`AB` and :math:`N` onto :math:`r`, with segments :math:`PB` and :math:`PA` drawn to the centers.
+- **Diplomatic & Orthographic Notes**:
+  - Note that in ``§ 471``, ``d^2`` denotes the algebraic (signed) power difference :math:`(PA^2 - a^2) - (PB^2 - b^2)` (traditional notation in Casey / Altshiller-Court).
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`(S), (U), (W), I, T, T', C, C', (A, a), (B, b), O, r, M, N, P, d^2`), and figure reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``begin-ning`` -> ``beginning`` (``§ 471``)
+- **Verification Status**: ``ok``

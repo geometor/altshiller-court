@@ -1,0 +1,38 @@
+:folio: 0219
+:page: 200
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 200
+:language: en
+:status: ok
+
+Dividing the first two relations and substituting the third yields:
+
+.. math::
+
+   AP : BQ = AW : BW,
+
+which shows that the lines :math:`AB` and :math:`PQ` are parallel.
+
+Now the circle :math:`WPQ` is orthogonal to both given circles (§ 369); therefore the perpendicular from its center :math:`O` to :math:`AB` is the radical axis of :math:`(A, a)` and :math:`(B, b)`. Because :math:`PQ \parallel AB`, this perpendicular is also the perpendicular bisector (mediator) of the chord :math:`PQ` of circle :math:`WPQ`, proving that :math:`P` and :math:`Q` are symmetric across the radical axis.
+
+.. [Fig. 113]
+
+**439. Corollary.** *The two polars of either center of similitude of two given circles, taken with respect to those two circles, are symmetric with respect to the radical axis of the two circles.*
+
+EXERCISES
+---------
+
+1. Prove that the locus of the center of a circle passing through a given point and bisecting a given circle is a straight line.
+
+2. Construct a circle passing through two given points and bisecting a given circle.
+
+3. Construct a circle passing through a given point and bisecting two given circles.
+
+4. Prove that the locus of the center of a circle that cuts one given circle orthogonally and bisects a second given circle is a straight line perpendicular to the line of centers of the two given circles.
+
+5. Construct a circle orthogonal to two given circles and bisecting a third given circle.
+
+6. Construct a circle passing through a given point, bisecting one given circle, and orthogonal to a second given circle.
+
+7. Given two circles :math:`(O), (O')`, prove that the lines joining an arbitrary point :math:`M` on :math:`(O)` to the two centers of similitude of :math:`(O), (O')` intersect :math:`(O')` in four points, two of which are diametrically opposite on :math:`(O')` while the remaining two are collinear with a fixed point independent of the choice of :math:`M`.

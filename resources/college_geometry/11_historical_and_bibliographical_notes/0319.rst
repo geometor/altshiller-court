@@ -1,0 +1,35 @@
+:folio: 0319
+:page: 300
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 300
+:language: en
+:status: ok
+
+*(Continuation of Article Notes from p. 299.)*
+
+- **§ 236**: R. Goormaghtigh, *Mathesis* (1933), pp. 120–121, note 10.
+- **§ 240**: Pierre Varignon, *Eléments de mathématiques* (1731; 2nd ed., 1734, p. 62); *Cn.*, p. 9, th. 11.
+- **§ 242**: J. D. Gergonne, *GAM.*, I (1810–1811), pp. 232, 311; *Cn.*, p. 9, th. 12.
+- **§ 246**: *Crt.*, p. 328 (attributed by Carnot to Euler).
+- **§ 248**: *Crt.*, p. 327, art. 290, th. 29.
+- **§ 249**: *Cn.*, p. 14, prob. 8; W. J. C. Miller, *ET.*, LXIV (1896), p. 70, Q. 12649.
+- **§ 250**: *Cn.*, p. 69, prob. 27.
+- **§ 255**: Contained in Claudius Ptolemy's *Almagest*; *Crt.*, p. 270, art. 212, 1°.
+- **§ 256**: Special case considered in 1464 by Regiomontanus (Johannes Müller, printed "Meuller", 1436–1476); first straightedge-and-compass construction attributed to Fr. Viète (printed "1540"); *LHr.*, p. 255, art. 140.
+- **§ 257**: Part b known to Regiomontanus (Note 256); *Crt.*, p. 270, art. 212, 2°; Part d: G. Fontené, *Bull.*, IX (1903–1904), p. 147.
+- **§ 258**: H. D. Drury, *ET.*, LXV (1896), p. 107, Q. 13127; Auguste Deteuf, *NA.* (1908), p. 443, prop. 2°.
+- **§ 260**: J. Neuberg, *Mathesis* (1924), p. 314, art. 38.
+- **§ 261**: Jules Mathot, *Mathesis* (1901), pp. 25–26; A. Deteuf, *NA.* (1908), p. 443, prop. 3°.
+- **§ 263**: E. Lemoine, *NA.* (1869), pp. 47, 174, 317; Jules Mathot, *Mathesis* (1901), pp. 25–26; A. Deteuf, *NA.* (1908), p. 447.
+- **§ 264**: Thomas Dobson, *ET.*, I (1864), p. 34, Q. 1431.
+- **§ 265**: J. Neuberg, *NC.*, I (1874), pp. 96, 198; Frank V. Morley, *Monthly* (1917), p. 124, Q. 511.
+- **§§ 266, 267**: N. A.-C., *Monthly*, XXV (1918), pp. 243–246; L. Droussent, "Sur le quadrilatere inscriptible," *Mathesis*, LXVI (1947), pp. 93–95.
+- **§§ 268–269**: Circumscriptible quadrilateral first studied in the 13th century by Jordanus Nemorarius.
+- **§ 270**: J. B. Durrande, *GAM.*, VI (1815–1816), p. 49.
+- **§§ 278–280**: *Cn.*, p. 134, th. 47; p. 129, th. 61; pp. 135, 136, th. 48.
+- **§ 281**: *Crt.*, p. 165, art. 132; *Cn.*, p. 129, th. 61 corollary.
+- **§§ 282, 283**: Discovered by William Wallace (printed "1768–1873") in 1799 in *Mathematical Repository*. Misattributed in 1814 by F. J. Servois to Robert Simson (1687–1768), whose works contain no trace of the line; the designation *Simson line* endures by tradition.
+- **§ 284**: F. J. Servois, *GAM.*, IV (1813–1814), p. 250 (analytic proof).
+- **§§ 286, 287**: J. G., *NA.* (1871), p. 206.
+- **§§ 288, 289**: Heinen, *Crelle's Journal*, III (1828), pp. 285–287.

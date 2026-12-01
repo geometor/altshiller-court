@@ -1,0 +1,49 @@
+:folio: 0113
+:page: 94
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 94
+:language: en
+:status: ok
+
+E. ALTITUDES
+============
+
+a. THE ORTHOCENTER
+------------------
+
+**175. Theorem.** *The three altitudes of a triangle are concurrent.*
+
+Let :math:`H` be the point of intersection of the altitudes :math:`BE, CF` of the triangle :math:`ABC` (Fig. 65), and let the line :math:`AH` meet :math:`BC` in :math:`D`. The points :math:`E, F` lie on the circle having :math:`BC` for diameter, and in the cyclic quadrilateral :math:`BCEF` we have angle :math:`FCB = FEB`. Similarly, in the cyclic quadrilateral :math:`AEHF`, we have angle :math:`FEH = FAH`; therefore:
+
+.. math::
+
+   \angle BAD = FAH = FEH = FEB = FCB.
+
+.. FIG. 65 — Triangle ABC inscribed in circumcircle (O) with altitudes AD, BE, CF concurrent at orthocenter H, orthic triangle DEF, altitude extensions meeting the circumcircle at D', E', F', triangle D'E'F', and radius AO
+
+Thus the two triangles :math:`ABD, BCF` have the angle :math:`B` in common and two other angles equal; hence:
+
+.. math::
+
+   \angle ADB = BFC = 90^\circ,
+
+i.e., :math:`AHD` is the third altitude of the triangle :math:`ABC`.
+
+**176. Definition.** The common point of the three altitudes is called the *orthocenter* of the triangle. It will usually be denoted by the letter :math:`H`.
+
+**177. Theorem.** *In a given triangle the three products of the segments into which the orthocenter divides the altitudes are equal.*
+
+Indeed, in the two similar triangles :math:`BHF, CHE` we have (Fig. 65):
+
+.. math::
+
+   HF : HE = BH : CH, \quad \text{or} \quad CH \cdot HF = BH \cdot HE,
+
+and we may prove, in the same way, that :math:`BH \cdot HE = AH \cdot HD`.
+
+OTHERWISE. In the circle :math:`BCEF` (Fig. 65) we have:
+
+.. math::
+
+   BH \cdot HE = CH \cdot HF.

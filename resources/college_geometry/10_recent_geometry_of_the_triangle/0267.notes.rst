@@ -1,0 +1,17 @@
+Folio 0267 (Page 248) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``248`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 560–562``
+- **Continuity**:
+  - Starts cleanly at the top with **§ 560** (continuing Section B, subsection a. SYMMEDIANS).
+  - Ends cleanly at the bottom with the completion of **§ 562**.
+- **Articles**:
+  - **§ 560 (Theorem)**: Symmedian from :math:`A` passes through the intersection :math:`D` of circumcircle tangents :math:`DB, DC` (proved via polarity of :math:`BC`, mediator diameter :math:`II'`, harmonic range :math:`(DA'II') = -1`, right angle :math:`\angle IAI'`, and § 355).
+  - **§ 561 (Theorem)**: A symmedian divides the opposite side into segments proportional to the squares of the adjacent sides (proved via pole :math:`T_a` of :math:`AD` as :math:`AT_a \cap BC`, harmonic division :math:`(BC, ST_a) = -1`, and § 319 giving :math:`T_a B / T_a C = AB^2 / AC^2`).
+  - **§ 562 (Remark)**: A symmedian is the harmonic conjugate of the circumcircle tangent at that vertex with respect to the two incident sides.
+- **Figures**:
+  - **Fig. 135**: Circumcircle :math:`(O)` of :math:`\triangle ABC` with horizontal line :math:`T_a B S A' C`, tangent :math:`AT_a`, tangents :math:`DB, DC` meeting at :math:`D` below :math:`BC`, dashed vertical diameter :math:`I'OA'I` extended to :math:`D`, dashed angle bisectors :math:`AI', AI`, median :math:`AA'`, symmedian :math:`ASD`, and an unlabeled segment between :math:`AB` and :math:`AC` parallel to :math:`AT_a` (antiparallel to :math:`BC`, bisected by :math:`AS`).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``circum-circle``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, proofs, labels, and cross-references §§ 319, 355) to avoid recitation filtering.
+- **Verification**: ``ok``

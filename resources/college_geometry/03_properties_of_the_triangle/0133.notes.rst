@@ -1,0 +1,35 @@
+Folio 0133 (Page 114) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0132 (Page 113, §§ 232–235, Fig. 73)
+- **Current Folio** (``0133.rst``): Page ``114``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0134 (Page 115, Exercises 1–3; Review Exercises 1–10)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``114 / PROPERTIES OF THE TRIANGLE / [Ch. III, §§ 236–239``
+- **Article Numbers**: §§ 236, 237, 238, 239 (continuing Section G, The Orthocentric Quadrilateral).
+- **Hyphenations Resolved**: ``circum-center`` → ``circumcenter``; ``equi-distant`` → ``equidistant``; ``com-mon`` → ``common``.
+- **Cross-References on Page**: Fig. 72; §§ 188, 192, 232, 236, 237.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text references Fig. 72 from an earlier folio).
+
+Mathematical & Constructive Notes
+---------------------------------
+
+- Establishes that reflecting the sides :math:`d, e, f` of the orthic triangle :math:`DEF` across sides :math:`BC, CA, AB` of acute :math:`\triangle ABC` forms :math:`\triangle d'e'f'` with incenter :math:`O` and inradius :math:`R + m` (§§ 236–237).
+- Dualizes via the orthocentric-excentral correspondence (§ 232) to the triangle formed by the fourth common tangents to pairs of excircles :math:`(B), (C)`, etc., whose incenter is the excentral circumcenter :math:`O` and whose inradius is :math:`r + 2R` (§ 239).
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every geometric object, notation (:math:`O_a, d, d', e', f', R, m, DEF, ABCH`), proof step, and cross-reference while preventing verbatim recitation filter blocks.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0133.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

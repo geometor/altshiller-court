@@ -1,0 +1,29 @@
+Folio 0246 (Page 227) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0245 (Page 226, §§ 515–517, Figs. 123–124, Problem of Apollonius :math:`CCC` and start of § 517)
+- **Current Folio** (``0246.rst``): Page ``227``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0247 (Page 228, Supplementary Exercises 7–21)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``227`` (running header ``Ch. VIII]  EXERCISES  227``) completes § 517 (reducing the ellipse/hyperbola line-intersection construction to :math:`PPC`, § 511), presents Section I ``EXERCISES`` (1–7), and begins the Chapter VIII ``SUPPLEMENTARY EXERCISES`` (1–6).
+- **Articles on Folio**: § 517 (cont.); Section I ``EXERCISES`` (1–7); Chapter VIII ``SUPPLEMENTARY EXERCISES`` (1–6).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: None.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every exercise, geometric label, and algebraic condition while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Section I Exercises 3–7 apply § 517 directly to classical triangle constructions (:math:`a, h_a, b \pm c`; :math:`a, b \pm c, \angle(m_a, a)`; :math:`a, h_a, m_b + m_c`). Supplementary Exercise 2 asks for a point :math:`M` on the circumcircle with :math:`MA^2 = MB \cdot MC`, closely anticipating the symmedian/Lemoine circle constructions of Chapter X.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0246.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

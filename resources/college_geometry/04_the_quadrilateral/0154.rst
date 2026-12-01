@@ -1,0 +1,57 @@
+:folio: 0154
+:page: 135
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: Other Quadrilaterals — p. 135 (Exercises 7–12; §§ 268–270)
+:language: en
+:status: ok
+
+7. Let :math:`H_a, H_b, H_c, H_d` be the orthocenters of the four triangles formed by the vertices of cyclic quadrilateral :math:`ABCD`. Prove that the vertices :math:`A, B, C, D` are, reciprocally, the orthocenters of the four triangles formed by :math:`H_a, H_b, H_c, H_d`.
+8. Prove that for any point on the circumcircle of a cyclic quadrilateral, the product of its distances to one pair of opposite sides equals the product of its distances to the other pair of opposite sides.
+9. Prove that the four segments connecting each vertex of a cyclic quadrilateral to the nine-point center of the triangle formed by the remaining three vertices are concurrent.
+10. Show that the four nine-point centers of the four triangles determined by the vertices of a cyclic quadrilateral lie on a circle.
+11. If three vertices of a variable cyclic quadrilateral remain fixed, find the locus of: (a) its centroid; (b) its anticenter.
+12. Let :math:`a, b, c, d` denote the side lengths and :math:`S` the area of a cyclic quadrilateral, with semiperimeter :math:`p = \tfrac{1}{2}(a + b + c + d)`. Prove Brahmagupta's formula:
+
+    .. math::
+
+       S^2 = (p - a)(p - b)(p - c)(p - d).
+
+C. OTHER QUADRILATERALS
+-----------------------
+
+**268. Definition.** A quadrilateral is called *circumscriptible* when all four of its sides are tangent to a single circle.
+
+.. enunciation::
+
+   **269. Theorem.** *In any circumscriptible quadrilateral, the sums of the two pairs of opposite sides are equal.*
+
+Letting :math:`p, q, r, s` denote the lengths of the tangent segments drawn from the four vertices to the inscribed circle, each sum of opposite sides directly equals :math:`p + q + r + s`.
+
+.. enunciation::
+
+   **270. Converse Theorem.** *If the sum of one pair of opposite sides of a quadrilateral equals the sum of the remaining two sides, then the quadrilateral is circumscriptible.*
+
+Assume quadrilateral :math:`ABCD` (Fig. 80) satisfies:
+
+.. math::
+
+   (1) \qquad AB + CD = AD + BC.
+
+If two adjacent sides of :math:`ABCD` are equal, equation (1) forces the other two adjacent sides to be equal as well, making the proof immediate. Assuming instead that :math:`AB > BC`, relation (1) gives:
+
+.. math::
+
+   (2) \qquad AB - BC = AD - CD.
+
+Choose point :math:`P` between :math:`A` and :math:`B` and point :math:`Q` between :math:`A` and :math:`D` so that:
+
+.. math::
+
+   BP = BC, \qquad DQ = DC;
+
+it then follows from (2) that:
+
+.. math::
+
+   AP = AQ.

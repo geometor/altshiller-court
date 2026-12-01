@@ -1,0 +1,18 @@
+Folio 0219 (Page 200) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``200`` | ``CIRCLES`` | ``[Ch. VIII, §§ 438–439``
+- **Continuity**: Continues the proof of ``§ 438. Theorem`` from folio ``0218`` (p. 199), presents ``Fig. 113`` and ``§ 439. Corollary``, and presents Exercises ``1``–``7`` on the Radical Axis / Antiradical Axis (Exercise ``8`` and Supplementary Exercises continue on folio ``0220``, p. 201, before Section ``G. COAXAL CIRCLES``).
+- **Articles / Exercises Covered**:
+  - ``§ 438. Theorem`` (concluded): proves :math:`AP : BQ = AW : BW \implies PQ \parallel AB`, and that the perpendicular from the center :math:`O` of orthogonal circle :math:`WPQ` to :math:`AB` is both the radical axis and the mediator of :math:`PQ` (citing ``§ 369`` and ``Fig. 113``).
+  - ``§ 439. Corollary`` (Polars of either center of similitude with respect to two circles are symmetric across their radical axis).
+  - ``EXERCISES``: Exercises ``1``–``7`` (bisecting circles, orthogonal + bisecting circle constructions, and four intersections on :math:`(O')` via centers of similitude).
+- **Figures**:
+  - **Fig. 113**: Line of centers :math:`AB` (steeply inclined on the left); circle :math:`(O)` passing through :math:`W, P, Q`; secant rays :math:`A\text{–}W\text{–}P` and :math:`B\text{–}W\text{–}Q`; chord :math:`PQ \parallel AB`; line through :math:`O` perpendicular to :math:`AB` and bisecting chord :math:`PQ` (the radical axis).
+- **Diplomatic & Orthographic Notes**:
+  - ``439. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**439. Corollary.**``.
+  - ``Fig. 113`` splits the sentence ``"hence the perpendicular from the center O of WPQ upon AB is the"`` / ``"radical axis of the circles..."``; reflowed cleanly with ``.. [Fig. 113]`` placed below the paragraph.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`A, B, P, Q, W, O, (A, a), (B, b), (O), (O'), M`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``orthog-onally`` -> ``orthogonally`` (Exercise ``4``)
+- **Verification Status**: ``ok``

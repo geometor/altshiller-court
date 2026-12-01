@@ -1,0 +1,31 @@
+:folio: 0226
+:page: 207
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 207
+:language: en
+:status: ok
+
+In a pair of conjugate coaxal pencils, every circle of either pencil is orthogonal to every circle of the other.
+
+**457. Remark.** Between two conjugate coaxal pencils, one is of the intersecting type and the other is of the nonintersecting type, and the basic points of the first coincide with the limiting points of the second. Moreover, the radical axis and line of centers of one pencil serve respectively as the line of centers and radical axis of the other.
+
+Any pair of distinct points uniquely determines a pair of conjugate coaxal pencils.
+
+**458. Theorem.** *Three or more circles that are orthogonal to a single fixed circle and whose centers lie on a fixed straight line form a coaxal pencil.*
+
+Indeed, such circles constitute the conjugate pencil :math:`(W)` of the coaxal pencil :math:`(U)` determined by the given circle :math:`(A)` and the fixed line taken as radical axis.
+
+**459. Problem.** *Construct a circle passing through a given point and orthogonal to every circle of a given coaxal pencil.*
+
+The desired circle must belong to the conjugate pencil :math:`(W)` of the given pencil :math:`(U)` (§ 456), reducing the task to the problem already solved in § 451.
+
+**460. Theorem.** *The polars of a given point with respect to all circles of a coaxal pencil are concurrent.*
+
+Let the polars of a point :math:`P` with respect to two circles :math:`(A)` and :math:`(B)` of the coaxal pencil :math:`(U)` intersect at :math:`Q`. Then the circle :math:`(PQ)` on diameter :math:`PQ` is orthogonal to both :math:`(A)` and :math:`(B)` (§ 387), and therefore orthogonal to every other circle :math:`(C)` of :math:`(U)` (§ 454). Consequently :math:`P` and :math:`Q` are conjugate with respect to :math:`(C)`, so the polar of :math:`P` with respect to :math:`(C)` passes through :math:`Q`, establishing the concurrency.
+
+**461. Remark.** Because the circle :math:`(PQ)` belongs to the conjugate pencil :math:`(W)` of :math:`(U)`, the point :math:`Q` is diametrically opposite to :math:`P` on the circle of :math:`(W)` passing through :math:`P`, which yields a construction of :math:`Q`.
+
+Furthermore, since the circle :math:`(P)` of :math:`(U)` through :math:`P` is orthogonal to :math:`(PQ)`, the line :math:`PQ` is tangent to :math:`(P)` at :math:`P`, and :math:`Q` is the reflection of :math:`P` across the intersection of that tangent with the radical axis of :math:`(U)`—yielding an alternative construction of :math:`Q`.
+
+**462. Converse Theorem.** *If the polars of a fixed point with respect to three or more circles having collinear centers are concurrent, then the circles belong to a coaxal pencil.*

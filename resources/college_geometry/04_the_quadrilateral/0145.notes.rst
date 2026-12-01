@@ -1,0 +1,29 @@
+Folio 0145 (Page 126) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0144 (Page 125, §§ 241–245, Fig. 75)
+- **Current Folio** (``0145.rst``): Page ``126``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0146 (Page 127)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``126 / THE QUADRILATERAL / [Ch. IV, §§ 245–249``
+- **Article Numbers**: Completion of § 245 (proof of (a) and part (b)); §§ 246 (Euler's quadrilateral theorem), 247 (parallelogram law), 248, 249.
+- **Cross-References on Page**: Figs. 74, 75; §§ 106, 240, 247.
+- **Hyphenations Resolved**: ``homo-thetic`` → ``homothetic``; ``mid-points`` → ``midpoints``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every algebraic derivation (:math:`4UV^2 = AB^2 + AD^2 + BC^2 + CD^2 - AC^2 - BD^2`, :math:`JA : JA' = -3 : 1`, :math:`PU = RV = \tfrac{1}{2}BC`, :math:`PV = RU = \tfrac{1}{2}AD`) and cross-reference.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text references Figs. 74 and 75).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0145.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

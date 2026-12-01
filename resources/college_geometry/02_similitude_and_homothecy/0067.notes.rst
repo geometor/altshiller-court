@@ -1,0 +1,10 @@
+Folio 0067 (Page 48) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 49 on folio ``0066`` (p. 47) and completes § 50 cleanly at page bottom; continues with § 51 on folio ``0068`` (p. 49). Running header: ``48   SIMILITUDE AND HOMOTHECY   [Ch. II, § 50``.
+- **Articles present**: § 50 (*Problem*: line through intersection of two circles intercepting chords in a given ratio :math:`k`, including multiplicity discussion for 2 and 4 solutions).
+- **Figures**:
+  - **Fig. 36** (in § 50): Two intersecting circles :math:`(E)` (left) and :math:`(F)` (right) meeting at :math:`A`; homothetic circle :math:`(E')` below :math:`A`, tangent to :math:`(E)` at :math:`A`, with dashed line of centers :math:`EAE'`; chord line :math:`MAM'` (:math:`M \in (E)`, :math:`M' \in (E')`) and solution secant through :math:`A` and :math:`B`, the second intersection of :math:`(E')` with :math:`(F)`.
+- **Hyphenations resolved**: ``cor-responding`` → ``corresponding``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

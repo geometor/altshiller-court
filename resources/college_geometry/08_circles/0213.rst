@@ -1,0 +1,43 @@
+:folio: 0213
+:page: 194
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 194
+:language: en
+:status: ok
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. A variable circle of constant radius remains orthogonal to a fixed circle. Prove that the endpoints of a diameter of fixed direction of the variable circle trace two fixed circles.
+
+2. Two points :math:`M, M'` vary along a fixed line such that the product of their distances from a fixed point on that line remains constant. Prove that the center of the variable circle passing through :math:`M, M'` and a fixed point in the plane describes a straight line.
+
+3. Let the excircle :math:`(I_a)` of triangle :math:`ABC` intersect the circumcircle :math:`(O)` at :math:`D`, and let the line :math:`I_a D` meet :math:`(O)` again at :math:`E`. Prove that :math:`I_a E` equals the diameter of the circumcircle of :math:`ABC`.
+
+4. Construct a triangle given in position its circumcircle, the intersection of one internal angle bisector with the opposite side, and the product of the other two sides.
+
+5. Prove that the square of the radius of the polar circle of a triangle equals half the power of the orthocenter with respect to the circumcircle. (*Hint.* Use §§ 176, 389.)
+
+6. Prove that the sum of the powers, with respect to the circumcircle of a triangle, of the reflections of the orthocenter across the three vertices equals the sum of the squares of the sides of the triangle.
+
+7. Two unequal circles touch internally at :math:`A`. The tangent to the smaller circle at a point :math:`B` intersects the larger circle at :math:`C` and :math:`D`. Prove that :math:`AB` bisects :math:`\angle CAD`.
+
+8. Let the cevians joining the vertices :math:`A, B, C` of triangle :math:`ABC` to a point :math:`S` meet the opposite sides at :math:`L, M, N`, and let the circle :math:`(LMN)` meet those sides again at :math:`L', M', N'`. Prove that :math:`AL', BM', CN'` are concurrent.
+
+F. THE RADICAL AXIS OF TWO CIRCLES
+==================================
+
+**421. Theorem.** *The locus of a point whose powers with respect to two given circles are equal is a straight line perpendicular to their line of centers.*
+
+For two given circles :math:`(A, a)` and :math:`(B, b)`, any point :math:`X` belonging to the locus satisfies:
+
+.. math::
+
+   XA^2 - a^2 = XB^2 - b^2, \quad \text{or} \quad XA^2 - XB^2 = a^2 - b^2;
+
+whence the locus is a line perpendicular to :math:`AB` (locus 12, § 11).
+
+**422. Definition.** The line obtained in § 421 is called the *radical axis*, or briefly the *axis*, of the two circles.
+
+**423. Corollary.** A point common to two given circles has equal powers with respect to both, since each power equals zero (§ 414 a);

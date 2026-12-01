@@ -1,0 +1,54 @@
+:folio: 0146
+:page: 127
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Cyclic Quadrilateral — p. 127 (§§ 250–253, Exercises 1–4)
+:language: en
+:status: ok
+
+.. enunciation::
+
+   **250. Problem.** *Construct a quadrilateral given two opposite angles, both diagonals, and the angle between the diagonals.*
+
+Take the given diagonal :math:`AC` of the required quadrilateral :math:`ABCD` as a chord, and construct on it the two circular arcs from which :math:`AC` subtends the given angles :math:`B` and :math:`D`. Since the second diagonal is known in both length and direction (via the angle between the diagonals), the construction reduces to translating a segment of given length and direction so that its endpoints lie on those two circles (§ 8).
+
+.. enunciation::
+
+   **251. Theorem.** *The internal angle bisectors of a quadrilateral bound a cyclic quadrilateral.*
+
+Let the internal bisectors of :math:`\angle A, \angle D` of quadrilateral :math:`ABCD` intersect at :math:`P`, and let those of :math:`\angle B, \angle C` intersect at :math:`Q`. Then:
+
+.. math::
+
+   \angle APD = 180^\circ - \tfrac{1}{2}(A + D), \qquad \angle BQC = 180^\circ - \tfrac{1}{2}(B + C),
+
+and adding yields:
+
+.. math::
+
+   \angle APD + \angle BQC = 360^\circ - \tfrac{1}{2}(A + B + C + D) = 360^\circ - 180^\circ = 180^\circ.
+
+As an exercise, state and prove the analogous theorem for the external angle bisectors.
+
+EXERCISES
+~~~~~~~~~
+
+1. Prove that the internal bisectors of two consecutive angles of a quadrilateral intersect at an angle equal to half the sum of the other two angles. Formulate and prove an analogous proposition for the external bisectors.
+2. In quadrilateral :math:`ABCD`, let :math:`P, Q, R, S` be the midpoints of the consecutive sides, :math:`U, V` the midpoints of the diagonals, and :math:`O` any point in the plane. If rays :math:`OP, OQ, OR, OS, OU, OV` are divided in the same ratio at :math:`P', Q', R', S', U', V'`, prove that lines :math:`P'R', Q'S', U'V'` are concurrent.
+3. For a given quadrilateral :math:`ABCD`, prove that the locus of a point :math:`M` satisfying:
+
+   .. math::
+
+      \text{area } MAB + \text{area } MCD = \text{area } MAC + \text{area } MBD
+
+   is the straight line connecting the midpoints of the diagonals.
+4. Construct a quadrilateral given the lengths of all four sides and the length of the segment joining the midpoints of its diagonals.
+
+B. THE CYCLIC QUADRILATERAL
+---------------------------
+
+**252. Definition.** A quadrilateral whose four vertices lie on one circle is called *inscriptible* or *cyclic*.
+
+.. enunciation::
+
+   **253. Theorem.** *In any cyclic quadrilateral: (a) opposite angles are supplementary; (b) the angle formed by a side and a diagonal equals the angle formed by the opposite side and the other diagonal. Conversely.*

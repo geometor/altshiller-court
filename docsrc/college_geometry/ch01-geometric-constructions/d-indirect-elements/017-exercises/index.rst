@@ -13,9 +13,6 @@
 § 17. Exercises (1–9)
 =====================
 
-.. folio:: 0042
-   :page: 23
-
 Construct a triangle, given:
 
 1. :math:`b + c, a, B` (or :math:`C`).
@@ -35,4 +32,5 @@ See :ref:`Commentary on § 17. Exercises (1–9) <ch01-art-017-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

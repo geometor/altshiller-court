@@ -1,0 +1,28 @@
+:folio: 0304
+:page: 285
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 285
+:language: en
+:status: ok
+
+*(Continuation of § 684 from p. 284.)*
+
+- The parallel segments :math:`DD'` and :math:`EF'`, combined with the antiparallels :math:`DF'` (to :math:`AC`) and :math:`D'E` (to :math:`AB`), form an isosceles trapezoid; hence :math:`D, D', E, F'` are concyclic.
+- Symmetrically, :math:`E, E', F, D'` lie on a circle, and :math:`F, F', D, E'` lie on a circle.
+- *Diagram*: **Fig. 152** depicts :math:`\triangle ABC`, the homothetic triangle :math:`\triangle A'B'C'` centered at :math:`K`, the six points :math:`D, D', E, E', F, F'`, midpoint :math:`U` of :math:`AA'` and :math:`E'F`, circumcenters :math:`O` (of :math:`ABC`) and :math:`O'` (of :math:`A'B'C'`), and midpoint :math:`T` of :math:`OO'` on line :math:`OK`.
+- *Uniqueness of the circle*: These three circles cannot be pairwise distinct; otherwise their pairwise radical axes would be the lines :math:`ED'`, :math:`FE'`, and :math:`DF'`, which form a triangle instead of concurring as required for three distinct circles (§ 425). Thus at least two circles coincide, forcing all three to merge into a single circle passing through all six points.
+
+**§ 685. Definition.** The six-point circle of § 684 is called a *Tucker circle* of :math:`\triangle ABC`.
+
+- Since the homothetic ratio of :math:`\triangle ABC` and :math:`\triangle A'B'C'` is arbitrary, :math:`\triangle ABC` admits infinitely many Tucker circles.
+- Selecting any point :math:`A'` on the symmedian :math:`AK` fixes the homothetic ratio and determines a unique Tucker circle.
+- *Limiting/special cases*:
+  - Taking :math:`A' = A` yields the circumcircle of :math:`\triangle ABC`.
+  - Taking :math:`A' = K` (so that the lines :math:`D'F, \ldots` pass through :math:`K`) yields the first Lemoine circle of :math:`\triangle ABC`.
+
+**§ 686. Theorem.** *The centers of all Tucker circles of a triangle lie on its Brocard diameter.*
+
+- *Proof (start)*: In Fig. 152, the circumradius :math:`O'A'` of :math:`\triangle A'B'C'` is parallel to the circumradius :math:`OA` of :math:`\triangle ABC`, and :math:`O'` lies on line :math:`KO` (§ 47).
+- Therefore, the line :math:`UT` through the midpoint :math:`U` of :math:`AA'` parallel to :math:`OA` meets :math:`OO'` at its midpoint :math:`T`.
+- Now :math:`OA` is perpendicular to *(continues on p. 286)*.

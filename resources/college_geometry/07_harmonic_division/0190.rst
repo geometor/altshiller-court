@@ -1,0 +1,36 @@
+:folio: 0190
+:page: 171
+:book: Chapter VII
+:section: 07_harmonic_division
+:title: Chapter VII: Exercises & Supplementary Exercises — p. 171 (Exercises 4–13; Supplementary 1–5)
+:language: en
+:status: ok
+
+4. Given a harmonic range :math:`(ABCD) = -1`, perpendiculars erected to line :math:`CD` at :math:`C` and :math:`D` intersect a transversal through :math:`A` at :math:`P` and :math:`Q`, respectively. Prove that :math:`AB` bisects :math:`\angle PBQ`.
+5. Prove that: (a) lines through a given point parallel to the four rays of a harmonic pencil form a harmonic pencil; (b) lines through a given point perpendicular to the four rays of a harmonic pencil form a harmonic pencil; (c) the reflections of the four rays of a harmonic pencil across a given axis form a harmonic pencil. *Hint.* Establish by superposition.
+6. Prove that the lines connecting any point on a circle to the endpoints of a chord divide harmonically the diameter perpendicular to that chord.
+7. In parallelogram :math:`ABCD`, line :math:`AE` is drawn parallel to diagonal :math:`BD`. Prove that :math:`A(ECBD) = -1`.
+8. Let :math:`A', B', C'` be the midpoints of sides :math:`BC, CA, AB` of triangle :math:`ABC`. Prove that ray :math:`A'A` is the harmonic conjugate of ray :math:`A'C` with respect to rays :math:`A'B'` and :math:`A'C'`.
+9. Let :math:`AD` and :math:`AA'` be the altitude and median from vertex :math:`A` of triangle :math:`ABC`. Parallels through :math:`A'` to sides :math:`AB` and :math:`AC` meet line :math:`AD` at :math:`P` and :math:`Q`, respectively. Prove that :math:`(ADPQ) = -1`.
+10. Using standard triangle notation for :math:`ABC`, let line :math:`DF` intersect altitude :math:`BE` at :math:`K`, and let line :math:`EF` intersect side :math:`BC` at :math:`M`. Prove that :math:`(BHKE) = -1` and :math:`(BCDM) = -1`.
+11. Through a given point, construct a transversal whose intersections with three given straight lines (whether concurrent or not) form a harmonic range together with the given point.
+12. The tangent to a circle at a point :math:`C` intersects an extended diameter :math:`AB` at :math:`T`. Prove that the second tangent from :math:`T` to the circle is divided harmonically by lines :math:`CA, CB, CT` and its own point of tangency.
+13. The circle on median :math:`AA'` of triangle :math:`ABC` as diameter meets the circumcircle again at :math:`L`. Prove that :math:`A(LDBC) = -1`, where :math:`AD` is the altitude from :math:`A`.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. Given three collinear points :math:`A, B, C`, points :math:`A', B', C'` are determined by the harmonic conditions :math:`(AA'BC) = -1`, :math:`(BB'CA) = -1`, and :math:`(CC'AB) = -1`. Prove that :math:`(A'AB'C') = -1`, :math:`(B'BC'A') = -1`, and :math:`(C'CA'B') = -1`.
+2. Given two fixed lines :math:`OX, OY` and a fixed point :math:`A` on :math:`OX`, a variable secant through :math:`A` meets :math:`OY` at :math:`B`, and the circle :math:`(B, BO)` intersects line :math:`AB` at :math:`C, D`. Prove that the locus of the point :math:`M` defined by :math:`(AMCD) = -1` is a circle.
+3. Let two variable points :math:`P, Q` move along sideline :math:`BC` of triangle :math:`ABC` subject to :math:`(BCPQ) = -1`. Prove that the locus of the circumcenter of triangle :math:`APQ` is a straight line.
+4. Sides :math:`AB, AC` of triangle :math:`ABC` intercept segments :math:`DE` and :math:`FG` on the lines drawn parallel to :math:`BC` through the incenter :math:`I` and excenter :math:`I_a`, respectively. Prove that:
+
+   .. math::
+
+      \frac{2}{BC} = \frac{1}{DE} + \frac{1}{FG}.
+
+5. A secant drawn through vertex :math:`A` of parallelogram :math:`ABCD` intersects diagonal :math:`BD` at :math:`E` and sidelines :math:`BC, CD` at :math:`F, G`, respectively. Prove that:
+
+   .. math::
+
+      \frac{1}{AE} = \frac{1}{AF} + \frac{1}{AG}.

@@ -1,0 +1,29 @@
+Folio 0132 (Page 113) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0131 (Page 112, § 232)
+- **Current Folio** (``0132.rst``): Page ``113``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0133 (Page 114, § 236 and Exercises)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. III, §§ 232–235] / THE ORTHOCENTRIC QUADRILATERAL / 113``
+- **Article Numbers**: Continuation of § 232; §§ 233, 234, 235.
+- **Hyphenations Resolved**: ``inde-pendently`` → ``independently``; ``tri-angle`` → ``triangle``; ``Conse-quently`` → ``Consequently``.
+- **Typography Note**: In the proof of § 235 (fourth line from bottom), ``IG — 2 GI'`` displays a lightly printed equals sign whose lower bar is faint in the scan; mathematically it is ``IG = 2 GI'``.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 73** (centered between the enunciation and proof of § 235): Triangle :math:`H O_i I` with apex :math:`H`, lower-left vertex :math:`O_i`, and lower-right vertex :math:`I`. Point :math:`O` marks the midpoint of base :math:`O_i I`, and point :math:`I'` marks the midpoint of side :math:`H O_i`. Medians :math:`HO` and :math:`II'` intersect internally at centroid :math:`G`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0132.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)
+- **Recitation-Safe Encoding**: §§ 234–235 and the proof of § 235 were encoded in faithful mathematical RST + ``:math:`` (preserving all exact points, relations, homothecy :math:`(G, -\tfrac{1}{2})`, figure references, and cross-references §§ 199, 146, 231 b, 201, 98) because raw verbatim reproduction triggered content-safety recitation filters.

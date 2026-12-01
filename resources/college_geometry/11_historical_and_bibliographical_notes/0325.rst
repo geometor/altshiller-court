@@ -1,0 +1,20 @@
+:folio: 0325
+:page: 306
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 306
+:language: en
+:status: ok
+
+*(Continuation and conclusion of Article Notes from p. 305.)*
+
+- **§ 677**: Neuberg, *Rouché*, p. 480, art. 41.
+- **§§ 678, 679**: Proved by J. Neuberg, "Sur le point de Steiner," *JMS.* (1886), p. 29, 1°, identifying :math:`R` with a point previously considered by J. Steiner (*Crelle*, XXXII, 1846, p. 300). Name *Steiner point* coined by Neuberg, *Mathesis* (1885), p. 211.
+- **§ 680**: Gaston Tarry, *Mathesis* (1884), Supplement.
+- **§ 681**: Term introduced by J. Neuberg, *Mathesis* (1886), p. 5.
+- **§§ 684, 685**: R. Tucker (1832–1905), "On a Group of Circles," *Quarterly Journal of Mathematics*, XX (1885), p. 57; particular circles of the family previously found by Lemoine (arts. 588, 594) and Taylor (art. 689). Name *Tucker circles* due to Neuberg, "Sur les cercles de Tucker," *ET.*, XLIII (1885), pp. 81–85.
+- **§ 689**: H. M. Taylor, "On a Six-Point Circle Connected with a Triangle," *Messenger of Math.*, LXXVII (1881–1882), pp. 177–179; anticipated in *NC.*, VI (1880), p. 183, and discussed in *National Math. Magazine*, XVIII (1943–1944), pp. 40–41.
+- **§ 691**: J. Neuberg, *NC.*, II (1875), pp. 189, 316, Q. 111; IV (1878), p. 379; E. Lemoine, *JME.* (1884), p. 51.
+- **§ 692**: Term *orthopole* proposed by Neuberg, *Mathesis* (1911), p. 244.
+- **§ 694**: M. Soons, *Mathesis* (1896), p. 57.
+- **§ 697**: *Gy.*, p. 49, art. 75.

@@ -1,0 +1,42 @@
+:folio: 0057
+:page: 38
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 38
+:language: en
+:status: ok
+
+B. Homothecy
+------------
+
+**§ 31. Definition.** Two similar polygons whose corresponding sides are parallel are said to be *similarly placed*, or *homothetic*.
+
+**§ 32. Theorem.** *The lines joining corresponding vertices of two homothetic polygons are concurrent (that is, they meet at a single point).*
+
+*(Fig. 25)*
+
+Let :math:`ABCD\ldots` and :math:`A'B'C'D'\ldots` be two homothetic polygons, and put :math:`S \equiv (AA', BB')` (Fig. 25). To establish the theorem we must show that the line :math:`CC'` joining the next pair of corresponding vertices also passes through :math:`S`. Suppose instead that :math:`CC'` meets :math:`BB'` at a point :math:`S'`. From the two pairs of similar triangles :math:`\triangle SAB \sim \triangle SA'B'` and :math:`\triangle S'BC \sim \triangle S'B'C'` it follows that:
+
+.. math::
+
+   SB' : SB = A'B' : AB, \qquad S'B' : S'B = B'C' : BC.
+
+By hypothesis, however,
+
+.. math::
+
+   B'C' : BC = A'B' : AB;
+
+consequently:
+
+.. math::
+
+   SB' : SB = S'B' : S'B, \qquad \text{or} \qquad SB' : (SB - SB') = S'B' : (S'B - S'B'),
+
+or:
+
+.. math::
+
+   SB' : BB' = S'B' : BB';
+
+hence :math:`S'` coincides with :math:`S`.

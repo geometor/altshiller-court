@@ -1,0 +1,28 @@
+:folio: 0062
+:page: 43
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 43
+:language: en
+:status: ok
+
+The line through :math:`E = (AC, BF)` parallel to :math:`AF` is the required secant.
+
+**§ 44. Problem.** *Construct a triangle given its vertical angle and the sums of its base with each of the other two sides* (:math:`A, a + b, a + c`).
+
+Let :math:`\triangle ABC` be the required triangle (Fig. 30). Extend :math:`AB` and :math:`AC` and mark :math:`BD = BC` and :math:`CE = BC`; then :math:`AD = a + c` and :math:`AE = a + b`,
+
+*(Fig. 30)*
+
+so :math:`\triangle DAE` can be constructed from two sides and the included angle. Recovering :math:`\triangle ABC` from :math:`\triangle DAE` reduces to drawing a secant :math:`BC` satisfying :math:`DB = BC = CE`, which is the preceding problem (§ 43).
+
+**Exercises**
+
+1. Prove that a homothecy is uniquely determined when given: (a) the homothetic center and one pair of corresponding points; (b) the homothetic ratio and one pair of corresponding points; (c) two pairs of corresponding points.
+2. What figure is homothetic to a parallelogram? To a rectangle? To a square?
+3. Let :math:`A, A'` and :math:`B, B'` be two pairs of homologous points of two homothetic figures :math:`(F)` and :math:`(F')`, and let :math:`M` belong to :math:`(F)`. The parallels through :math:`A'` and :math:`B'` to :math:`AM` and :math:`BM`, respectively, meet at :math:`M'`. Show that :math:`M` and :math:`M'` are homologous points in :math:`(F)` and :math:`(F')`.
+4. For two homothetic triangles, prove that their circumcenters (and other notable centers) are homologous points, and that their altitudes, medians, etc. are homologous lines.
+5. Draw a line through a given point that passes through the inaccessible intersection point of two given lines.
+6. Construct a triangle given :math:`A, a - b, a - c`.
+7. Construct a triangle given :math:`A, a + b, a - c`.
+8. Draw a line parallel to the base of a given trapezoid such that the segment intercepted on it by the nonparallel sides is trisected by the diagonals.

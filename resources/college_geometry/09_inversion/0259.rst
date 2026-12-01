@@ -1,0 +1,35 @@
+:folio: 0259
+:page: 240
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 240 (§§ 537–541)
+:language: en
+:status: ok
+
+The circle :math:`IB'C'` intersects :math:`AI` in the incenter :math:`M` of triangle :math:`AB'C'` (§ 122 a), so in the cyclic quadrilateral :math:`IB'MC'`:
+
+.. math::
+
+   \angle B'IM = \angle B'C'M = \tfrac{1}{2}\angle B'C'A = \tfrac{1}{2}\angle ABC,
+
+because :math:`BC` and :math:`B'C'` are antiparallel with respect to :math:`AB` and :math:`AC`. Likewise :math:`BI` and :math:`B'I` are antiparallel with respect to :math:`AB` and :math:`AI` (as :math:`B', I` are the inverses of :math:`B, I`), yielding:
+
+.. math::
+
+   \angle ABI = \angle B'IA = \angle B'IM = \tfrac{1}{2}\angle ABC.
+
+Hence :math:`I` is the incenter of :math:`ABC`. The case of external tangency is proved analogously.
+
+**538. Problem.** *Find an inversion which transforms three given circles into themselves.*
+
+The power :math:`p` of the required pole :math:`S` with respect to each given circle must equal the inversion constant :math:`k` (§ 526 e); therefore :math:`S` must be the radical center of the three circles and :math:`k` must equal that common power, yielding a unique solution when the centers are noncollinear (§ 493). If the three centers are collinear, there are infinitely many solutions when the circles are coaxal and no solution otherwise.
+
+**539. Problem.** *Find the inversion which transforms three given circles with noncollinear centers into three circles having their centers on a given straight line.*
+
+Because the three inverse circles are orthogonal to the given line :math:`s`, line :math:`s` must be the inverse of a circle passing through the center of inversion :math:`O` and orthogonal to all three given circles — namely, :math:`O` must lie on their orthogonal circle :math:`(R)`. Hence, whenever :math:`(R)` is real, :math:`O` is either endpoint of the diameter of :math:`(R)` perpendicular to :math:`s`.
+
+**540. Theorem.** *A coaxal pencil of circles inverts into a coaxal pencil of circles.*
+
+Let :math:`(P)` and :math:`(Q)` be two circles of the coaxal pencil :math:`(E)` conjugate to the given coaxal pencil :math:`(F)`. Every circle :math:`(C)` of :math:`(F)` inverts into a circle :math:`(C')` orthogonal to the inverse circles :math:`(P')` and :math:`(Q')` (§ 532 a), so :math:`(C')` ranges over a coaxal pencil :math:`(F')` (§ 455).
+
+**541. Discussion.** One of the two conjugate coaxal pencils :math:`(E)` and :math:`(F)`, say :math:`(F)`, possesses two basic points :math:`A, B`, which serve as the limiting points of :math:`(E)`. The inverse circles :math:`(F')` of :math:`(F)` pass through the inverse points :math:`A', B'` of :math:`A, B`.

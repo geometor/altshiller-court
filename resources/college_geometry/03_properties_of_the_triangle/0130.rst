@@ -1,0 +1,25 @@
+:folio: 0130
+:page: 111
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 111
+:language: en
+:status: ok
+
+EXERCISES
+---------
+
+1. Prove that the four Euler lines of the four triangles of an orthocentric group are concurrent.
+2. Prove that the reflection of the circumcenter of :math:`\triangle ABC` across a side coincides with the central reflection of the opposite vertex across the nine-point center.
+3. Prove that the four points of an orthocentric group may be regarded as the centroids of another orthocentric group sharing the same nine-point center, with that center serving as center of similitude of ratio :math:`-3`.
+4. Prove that the circumcenters and the centroids of an orthocentric group of triangles form two orthocentric groups sharing the same nine-point center, which is their homothetic center of ratio :math:`3`.
+5. Prove that the circumcenters of :math:`\triangle HBC, \triangle HCA, \triangle HAB` in an orthocentric group :math:`HABC` form a triangle congruent to :math:`\triangle ABC` with corresponding sides parallel, having :math:`H` as circumcenter and the circumcenter of :math:`\triangle ABC` as orthocenter.
+6. Prove that the centroids of :math:`\triangle HBC, \triangle HCA, \triangle HAB` in an orthocentric group :math:`HABC` form a triangle similar to :math:`\triangle ABC` with corresponding sides parallel, whose orthocenter coincides with the centroid of :math:`\triangle ABC`.
+7. Construct a triangle given the positions of the feet of its altitudes.
+8. Construct :math:`\triangle ABC` given the positions of its nine-point center and the circumcenters of :math:`\triangle CAH` and :math:`\triangle ABH`, where :math:`H` denotes the orthocenter of :math:`\triangle ABC`.
+9. Prove that the algebraic sum of the distances from the four points of an orthocentric group to any line passing through the nine-point center of the group equals zero.
+10. Let :math:`\triangle ABC` be right-angled at :math:`A` with altitude :math:`AD`. Let the bisectors of :math:`\angle BAD, \angle CAD` meet :math:`BC` at :math:`S, S'`, and let the bisectors of :math:`\angle ABD, \angle ACD` meet :math:`AD` at :math:`T, T'`. Denote the incenters of :math:`\triangle ABC, \triangle ABD, \triangle ACD` by :math:`U, V, W`. Prove that: (a) :math:`A, U, V, W` form an orthocentric group; (b) the circumcenter of :math:`\triangle AVW` lies on :math:`AD`; (c) :math:`B, C, V, W` are concyclic; (d) :math:`S, S', T, T'` form an orthocentric group. State and prove additional properties of the figure.
+
+**229. Theorem.** *The four tritangent centers of a triangle form an orthocentric group.*
+
+Indeed, the triangle :math:`I_a I_b I_c` formed by the external bisectors of the given triangle :math:`ABC` has for its altitudes the internal bisectors of :math:`ABC`; hence the incenter :math:`I` of :math:`ABC` is the orthocenter of the triangle :math:`I_a I_b I_c`, which proves the proposition (§ 220).

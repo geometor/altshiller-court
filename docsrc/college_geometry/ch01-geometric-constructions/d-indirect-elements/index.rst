@@ -18,11 +18,13 @@ Section D — Indirect Elements
    :alt: Calibrated Fig. 21 diagram of auxiliary right triangle BGH for indirect elements
    :caption: Fig. 21 — Right auxiliary triangle BGH unfolding altitude sum and side sum (§§ 20–21)
 
-.. folio:: 0040
-   :page: 21
-
 Among the conditions which a figure to be constructed may be required to satisfy, elements may be given which do not occur directly in the figure in question. For instance, it may be required that the sum of two sides of a triangle shall have a given length, or that the difference of the base angles shall have a given magnitude, etc. In order to arrive at a method of solution of such a problem, it is necessary to introduce this “:term:`indirect element <indirect-elements>`” in the analysis of the problem.
 
 .. collection::
    :type: item
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

@@ -1,0 +1,30 @@
+Folio 0160 (Page 141) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0159 (Page 140, § 282)
+- **Current Folio** (``0160.rst``): Page ``141``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0161 (Page 142)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. V, §§ 282, 283, 284] / THE SIMSON LINE / 141``
+- **Article Numbers**: Completes § 282 (*Note* on angle regions and interior intersection with circumcircle); § 283 (definitions of *Simson line* / *simson* / *pedal line*, notation :math:`P(ABC)`, and *pole*); § 284 (collinearity of pairwise intersections of three circles on concurrent chords as diameters).
+- **Cross-References on Page**: Fig. 82; §§ 282, 282 a.
+- **Diplomatic Note**: In the proof of § 284 (fourth line from bottom), ``Indeed, If PA, PB, PC`` capitalizes ``If`` after the comma in the printed scan.
+- **Hyphenations Resolved**: None on this page.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving terminology (*Simson line*, *simson*, *pedal line*, *pole*), notation :math:`P(ABC)`, and figure citations.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 82** (upper center of page): Circumcircle of :math:`\triangle ABC` (:math:`A` upper-left, :math:`B` lower-left, :math:`C` lower-right) with point :math:`P` on arc :math:`AC` (upper-right). Solid perpendiculars from :math:`P` to sidelines :math:`BC, CA, AB` (with :math:`BA` produced past :math:`A`) have feet :math:`L, M, N` lying along the solid Simson line :math:`NML`, and meet the circumcircle a second time at :math:`L', M', N'`, respectively. Circles on diameters :math:`PA` (dashed chord) and :math:`PC` (dashed chord) pass through :math:`A, N, P, M` and :math:`P, C, L, M`; solid chord :math:`PB` is also drawn. Three dashed chords :math:`AL'`, :math:`BM'`, :math:`CN'` are parallel to Simson line :math:`NML` (used in § 288 on p. 142).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0160.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

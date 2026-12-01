@@ -1,0 +1,29 @@
+:folio: 0282
+:page: 263
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 263
+:language: en
+:status: ok
+
+**607. Corollary.** *The circumcircle traces of the symmedians of a triangle also lie on the respective Apollonian circles of the triangle.*
+
+**608. Theorem.** *The polar of the circumcenter of a triangle with respect to any of its Apollonian circles coincides with the corresponding symmedian.*
+
+Indeed, the common chord of the two orthogonal circles :math:`(O)` and :math:`(L)` (§ 606) is simultaneously the polar of :math:`O` with respect to :math:`(L)`.
+
+**609. Corollary.** *The isodynamic points of a triangle are harmonically separated by the circumcenter and the Lemoine point of the triangle.*
+
+**610. Remark.** *The pole of the Brocard diameter with respect to an Apollonian circle of a triangle is the trace on the Lemoine axis of the symmedian through the corresponding vertex.*
+
+Indeed, the pole of the Brocard diameter :math:`OK` with respect to circle :math:`(L)` lies both on the diameter :math:`LMN` of :math:`(L)` perpendicular to :math:`OK` and on the polar :math:`AK` of the point :math:`O` of :math:`OK` with respect to :math:`(L)`.
+
+**611. Observation.** Let :math:`A', B', C'` (Fig. 144) denote the points where the symmedians :math:`AKA', BKB', CKC'` of :math:`\triangle ABC` intersect the circumcircle :math:`(O)`. Then :math:`(O)` meets the Apollonian circles :math:`(M)` and :math:`(N)` in the four points :math:`B, B', C, C'` and is orthogonal to both circles (§ 599). Consequently, among the three pairs of lines :math:`BB'` and :math:`CC'`, :math:`BC` and :math:`B'C'`, and :math:`BC'` and :math:`B'C`, the first pair meets on the radical axis :math:`OK` of :math:`(M)` and :math:`(N)` (§ 437) at :math:`K`, whereas the other two pairs intersect in the two centers of similitude of :math:`(M)` and :math:`(N)`, both of which lie on the line of centers of the two circles—namely, the Lemoine axis :math:`LMN` of :math:`\triangle ABC`.
+
+**612. Theorem.** *The center of any Apollonian circle of a triangle is a center of similitude of the remaining two Apollonian circles.*
+
+Indeed, one center of similitude of the two circles :math:`(M)` and :math:`(N)` (Fig. 144) lies on both the line :math:`BC` and the Lemoine axis :math:`LMN` of :math:`\triangle ABC` (§ 611), and those two lines intersect precisely at the center :math:`L` of the third Apollonian circle :math:`(L)`.
+
+**613. Corollary.** *Every symmedian of a triangle intersects the Lemoine axis in a center of similitude of the two Apollonian circles corresponding to the other two vertices.*
+
+The second center of similitude :math:`L'` (Fig. 144) of the circles :math:`(M)` and :math:`(N)` is separated harmonically from :math:`L` by the centers :math:`M` and :math:`N`. Hence the line :math:`AL'` is separated harmonically from :math:`AL` by the lines :math:`ABN` and :math:`ACM`, meaning that :math:`AL'` is the symmedian issued from :math:`A` (§ 562).

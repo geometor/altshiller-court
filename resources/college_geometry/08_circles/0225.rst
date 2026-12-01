@@ -1,0 +1,21 @@
+:folio: 0225
+:page: 206
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 206
+:language: en
+:status: ok
+
+**454. Corollary.** *Any circle orthogonal to two circles of a coaxal pencil is orthogonal to every circle of the pencil.*
+
+**455. Theorem.** *The family of all circles orthogonal to the circles of a given coaxal pencil itself forms a coaxal pencil.*
+
+(a) Suppose the given pencil :math:`(U)` is of the intersecting type. The radical axis :math:`r` of :math:`(U)` (Fig. 115) contains the center of every circle :math:`(P)` orthogonal to the circles :math:`(A), (B), (C), \dots` of :math:`(U)` (§ 428); consequently, the two basic points of :math:`(U)` are inverse points with respect to :math:`(P)` (§ 368), whence the orthogonal circles form a coaxal pencil (§ 448 b).
+
+.. [Fig. 115]
+
+(b) Suppose the given pencil :math:`(U)` is of the nonintersecting type. For any circle :math:`(P)` orthogonal to all circles of :math:`(U)`, its center :math:`P` lies on the radical axis :math:`r` of :math:`(U)` (§ 428). On the other hand, :math:`r` is the perpendicular bisector (mediator) of the segment :math:`LL'` joining the limiting points :math:`L, L'` of :math:`(U)` (§ 447); hence a circle :math:`(P')` centered at :math:`P` and passing through :math:`L, L'` exists and is orthogonal to all circles of :math:`(U)` (§ 449).
+
+Thus any circle :math:`(A)` of :math:`(U)` is orthogonal to both :math:`(P)` and :math:`(P')`. Because :math:`P` can be the center of only one circle orthogonal to :math:`(A)`, :math:`(P)` must coincide with :math:`(P')` and hence pass through :math:`L` and :math:`L'`, establishing the theorem.
+
+**456. Definition.** The coaxal pencil :math:`(W)` consisting of all circles orthogonal to the circles of a given coaxal pencil :math:`(U)` is called *conjugate* to :math:`(U)`. Clearly, :math:`(U)` is likewise conjugate to :math:`(W)`.

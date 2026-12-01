@@ -13,17 +13,11 @@
 § 72. Problem
 =============
 
-.. folio:: 0077
-   :page: 58
-
 .. enunciation::
 
    *Construct a* :g:`*triangle* <0078.g1:< A B C >>` *given the circumradius, the base, and the product of the sum of the other two sides by one of them* :math:`[R,\; a,\; (b + c)b]`\ *.*
 
 Let :g:`ABC <0078.g1:< A B C >>` be the required triangle inscribed in the given :g:`circle <0078.g1:( O )>`, :term:`center <circumcircle>` :g:`O <0078.g1:O>` (Fig. 43). Produce :g:`BA <0078.g1:[ B A ]>` and lay off :eq:`AD = AC <0078.g1:/ D A / = 0078.g1:/ A C />`. We have angle :g:`BDC <0078.g1:< B D C )>` :math:`= \tfrac{1}{2}` :g:`BAC <0078.g1:< B A C )>`, and the latter angle is determined by :math:`R` and :math:`a` (§ 69). Thus if we place the side :math:`BC = a` in the given :g:`circle <0078.g1:( O )>`, radius :math:`R`, we have a locus for :g:`D <0078.g1:D>` (§ 11, :term:`locus 7 <subtended-angle-locus>`).
-
-.. folio:: 0078
-   :page: 59
 
 .. picture:: 0078.g1.svg
    :alt: Fig. 43 — Auxiliary triangle DBC with AD = AC and tangent DE from D to circumcircle (O)
@@ -44,4 +38,5 @@ See :ref:`Commentary on § 72. Problem <ch03-art-072-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

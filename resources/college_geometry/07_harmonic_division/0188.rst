@@ -1,0 +1,35 @@
+:folio: 0188
+:page: 169
+:book: Chapter VII
+:section: 07_harmonic_division
+:title: Chapter VII: Harmonic Division — p. 169 (Exercise 8; Harmonic Pencils, §§ 351–353)
+:language: en
+:status: ok
+
+8. Let four points :math:`A, B, C, D` lie in order along a straight line. Prove that the locus of a point at which segments :math:`AB` and :math:`CD` subtend equal angles is the circle whose diameter has as its endpoints the common harmonic conjugate pair separating both :math:`A, D` and :math:`B, C`.
+
+**351. Theorem.** *Given a harmonic range* :math:`(ABCD) = -1` *and a point* :math:`O` *off the line* :math:`AB`, *if the line through* :math:`B` *parallel to* :math:`OA` *meets rays* :math:`OC, OD` *at* :math:`P, Q`, *then* :math:`PB = BQ`.
+
+From the two pairs of similar triangles :math:`OAC \sim PCB` and :math:`OAD \sim BQD` (Fig. 95) we obtain:
+
+.. math::
+
+   \text{(p)} \qquad AO : PB = AC : CB, \qquad AO : BQ = AD : BD.
+
+Because :math:`(ABCD) = -1`, the two right-hand ratios are equal in magnitude, whence :math:`PB = BQ`.
+
+**352. Converse Theorem.** *Given four collinear points* :math:`A, B, C, D` *and a point* :math:`O` *outside their line, if the parallel through* :math:`B` *to* :math:`OA` *meets* :math:`OC, OD` *at* :math:`P, Q` *with* :math:`PB = BQ`, *then* :math:`(ABCD) = -1`.
+
+From the same similar triangles we again have relations (p). Because :math:`PB = BQ`, the left-hand sides of (p) are equal, so their right-hand sides are equal as well (with opposite signs of division), establishing :math:`(ABCD) = -1`.
+
+.. rubric:: Fig. 95
+
+**353. Theorem.** *Given* :math:`(ABCD) = -1` *and a point* :math:`O` *off the line* :math:`AB`, *any transversal intersects the four rays* :math:`OA, OB, OC, OD` *in four harmonic points.*
+
+Let :math:`A'B'C'D'` be any transversal (Fig. 95), and draw parallels to :math:`OA` through :math:`B` and :math:`B'` intersecting :math:`OC, OD` at :math:`P, Q` and :math:`P', Q'`, respectively. By similar triangles:
+
+.. math::
+
+   PB : P'B' = OB : OB' = BQ : B'Q'.
+
+Since :math:`(ABCD) = -1`, § 351 yields :math:`PB = BQ`, whence :math:`P'B' = B'Q'`, and therefore :math:`(A'B'C'D') = -1` by § 352.

@@ -1,0 +1,32 @@
+:folio: 0255
+:page: 236
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 236 (§§ 531–533, Fig. 129)
+:language: en
+:status: ok
+
+**531. Theorem.** *If two curves intersect, their angle of intersection is equal to the angle of intersection of the inverse curves at the corresponding point.*
+
+Let :math:`AT` and :math:`AR` be the tangents to the two curves at their intersection :math:`A`, and let :math:`A'T` and :math:`A'R` be the tangents to the inverse curves at the corresponding point :math:`A'`. By § 530, both :math:`T` and :math:`R` lie on the perpendicular bisector of :math:`AA'`, making triangles :math:`TAR` and :math:`TA'R` congruent and giving :math:`\angle TAR = \angle TA'R`.
+
+Succinctly: *Inversion preserves angles.*
+
+**532. Corollary.** (a) *Inversion preserves orthogonality.* (b) *Inversion preserves contact.*
+
+**533. Peaucellier's Cell.** Let :math:`ABCD` (Fig. 129) be a rhombus constructed from four equal rigid bars hinged at the vertices, with joints :math:`B` and :math:`D` linked to a fixed pivot :math:`O` by two equal rigid bars :math:`OB = OD` hinged at :math:`O` and at :math:`B, D`.
+
+.. FIG. 129: Peaucellier's cell with fixed pivot O, rhombus ABCD, equal links OB = OD, dashed perpendicular diagonals OAEC and DEB, driving circle centered at M through O and A, and vertical straight line traced by C.
+
+The points :math:`O, A, C` and the midpoint :math:`E` of :math:`BD` lie on the perpendicular bisector of :math:`BD`, yielding:
+
+.. math::
+
+   \begin{aligned}
+   OA \cdot OC &= (OE - AE)(OE + AE) = OE^2 - AE^2 \\
+               &= (OD^2 - DE^2) - (AD^2 - DE^2) = OD^2 - AD^2.
+   \end{aligned}
+
+Therefore :math:`A` and :math:`C` are inverse points under the inversion centered at :math:`O` whose circle of inversion has radius equal to the leg of a right triangle with hypotenuse :math:`OD` and other leg :math:`AD`. As :math:`A` traces any curve, :math:`C` traces its inverse curve.
+
+In particular, if :math:`A` is connected by a rigid link to a fixed point :math:`M` with :math:`MA = MO`, then :math:`A` describes a circle passing through :math:`O`;

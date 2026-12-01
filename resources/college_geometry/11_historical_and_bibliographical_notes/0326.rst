@@ -1,0 +1,89 @@
+:folio: 0326
+:page: 307
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 307
+:language: en
+:status: ok
+
+LIST OF NAMES
+=============
+
+Index of names spanning both the main text and the historical notes (numbers indicate article/section numbers; see also the general index).
+
+A
+-
+
+- **Alexandrov, I.** — 43, 44.
+- **Alison, J.** — 296, 297.
+- **Apollonius of Perga** (?–225 B.C.) — 11, 373, 516, 518.
+- **Archibald, R. C.** (1875– ) — 393, 394, 395, 533.
+- **Archimedes** (287–212 B.C.) — 88, 175.
+- **Arduesser, J.** (1584–1665) — 182.
+- **Arnauld, A.** (1612–1694) — 185.
+
+B
+-
+
+- **Barisien, E. N.** — 7, 81, 233.
+- **Beard, W. F.** — 304.
+- **Besant, W. H.** — 176, 293, 295.
+- **Beyens, Ignacio** — 12, 14.
+- **Booth, James** — 199.
+- **Bourlet, Carlo** (1866–1913) — 127.
+- **Brahmagupta** (7th century) — 85, 86.
+- **Brianchon, Ch. J.** (1785–1864) — 207, 208, 354, 588.
+- **Brocard, H.** (1845–1922) — 649, 669.
+
+C
+-
+
+- **Carnot, L. N. M.** (1753–1823) — 108, 109, 146, 177, 178–180, 184, 185, 186, 195, 201, 220, 223, 246, 248, 255, 257, 281, 306, 307, 308, 310, 326, 425.
+- **Casey, John** (1820–1891) — 336, 471, 472.
+- **Catalan, E.** (1814–1894) — 8, 13, 15, 17, 18, 51, 52, 76, 90, 118, 119, 120, 122–126, 159–164, 166, 182, 192, 240, 249, 250, 278, 279, 280, 281, 360.
+- **Causse, A.** — 199.
+- **Cesàro, Ernesto** (1859–1906) — 324.
+- **Ceva, Giovanni** (1647–1734) — 326.
+- **Charruit** — 104.
+- **Chasles, Michel** (1793–1880) — 31, 400, 401, 402, 404, 411, 439, 477, 480, 558.
+- **Cochez, O.** — 53, 169.
+
+D
+-
+
+- **Delhez, O.** — 95, 212.
+- **Desargues, Gérard** (1593–1662) — 343.
+- **Descartes, René** (1596–1650) — 306, 307, 516.
+- **Deteuf, Auguste** — 258, 261, 262.
+- **Dobson, Thomas** — 264.
+- **Dostor, Georges** (1868–?) — 110, 203.
+- **Droussent, L.** (1907– ) — 266, 267.
+- **Droz-Farny, A.** — 214, 470, 471, 585.
+- **Drury, H. D.** — 196, 258.
+- **Durrande, J. B.** (1793–1825) — 270, 363, 386, 387, 494, 496.
+
+E
+-
+
+- **Emmerich, A.** (1856–1915?) — 77, 656, 659, 661, 663, 675, 676.
+- **Euclid** (c. 300 B.C.) — 129, 173.
+- **Euler, Leonhard** (1707–1783) — 201, 207, 208, 211, 246, 308.
+
+F
+-
+
+- **Feuerbach, K. W.** (1800–1834) — 145, 207, 208, 215, 216, 217, 698.
+- **Fontené, G.** — 257.
+
+G
+-
+
+- **Gallatly, William** — 235, 670a, 697.
+- **Gaultier, Louis** — 363, 410, 421, 422, 440, 453–457, 491, 492 (See note 410).
+- **Gergonne, J. D.** (1771–1859) — 242, 330, 331, 340, 341, 374.
+- **Girard, Albert** (1595–1632) — 306, 307.
+- **Gob, A.** — 205, 211.
+- **Goormaghtigh, R.** (1893– ) — 236.
+- **Griffiths, J.** — 362.
+- **Grebe** — 556.
+- **Greenstreet, W. J.** — 42.

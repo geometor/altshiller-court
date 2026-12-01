@@ -1,0 +1,47 @@
+:folio: 0161
+:page: 142
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 142 (§§ 285–290)
+:language: en
+:status: ok
+
+.. enunciation::
+
+   **285. Conversely.** *If the three circles constructed on diameters* :math:`PA, PB, PC` *intersect pairwise in three collinear points, then* :math:`P` *is concyclic with* :math:`A, B, C`\ *.*
+
+Indeed, these circles intersect pairwise at the feet of the perpendiculars dropped from :math:`P` onto sidelines :math:`BC, CA, AB`; collinearity of those three feet implies that :math:`P, A, B, C` lie on a circle (§ 282 b).
+
+.. enunciation::
+
+   **286. Theorem.** *If three circles concur at a point on the circumcircle of the triangle of their centers, their remaining three pairwise intersections are collinear.*
+
+Let :math:`A, B, C` be the centers of the three given circles and :math:`P` their common point on circle :math:`(ABC)`. The circles :math:`(A'), (B'), (C')` having :math:`PA, PB, PC` as diameters meet pairwise in three collinear points :math:`D', E', F'` (§ 284). Under the homothecy :math:`(P, 2)`, points :math:`D', E', F'` map onto the pairwise intersections :math:`D, E, F` of the given circles, which are therefore likewise collinear.
+
+.. enunciation::
+
+   **287. Conversely.** *If three circles passing through a common point intersect pairwise in three collinear points, then their common point is concyclic with their three centers.*
+
+If :math:`D, E, F` are collinear, then the corresponding points :math:`D', E', F'` linked by the homothecy :math:`(P, 2)` are also collinear; consequently :math:`P` lies on the circumcircle of :math:`\triangle ABC` (§ 285).
+
+.. enunciation::
+
+   **288. Theorem.** *If the perpendiculars from a point* :math:`P` *of the circumcircle* :math:`(O)` *of* :math:`\triangle ABC` *onto sides* :math:`BC, CA, AB` *meet* :math:`(O)` *again at* :math:`L', M', N'`\ *, then lines* :math:`AL', BM', CN'` *are each parallel to the simson of* :math:`P` *for* :math:`\triangle ABC`\ *.*
+
+From Fig. 82 we obtain the angle equality chain:
+
+.. math::
+
+   \angle L'AC = \angle L'PC = \angle LPC = \angle LMC,
+
+which proves :math:`AL' \parallel NLM`. The same proof applies to :math:`BM'` and :math:`CN'`.
+
+.. enunciation::
+
+   **289. Problem.** *Find the pole on the circumcircle whose Simson line for a given triangle has a prescribed direction.*
+
+Through any vertex—say :math:`B`—of :math:`\triangle ABC`, draw the line in the prescribed direction intersecting circumcircle :math:`(O)` a second time at :math:`K` (Fig. 83). Drop perpendicular :math:`KM` from :math:`K` onto opposite side :math:`AC` and extend it to meet :math:`(O)` again at the required pole :math:`P`. The parallel to :math:`KB` drawn through :math:`M` is then the simson of :math:`P` (§ 288).
+
+.. enunciation::
+
+   **290. Theorem.** *The Simson line bisects the segment joining its pole to the orthocenter of the triangle.*

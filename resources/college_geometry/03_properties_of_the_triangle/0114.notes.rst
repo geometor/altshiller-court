@@ -1,0 +1,11 @@
+Folio 0114 (Page 95) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 178, 179, 180, 181]    ALTITUDES    95``
+- **Folio continuity**: Begins cleanly at § 178, presents §§ 178–180 completely, and introduces § 181 with Fig. 66 and the opening sentence of its proof; § 181 continues on p. 96.
+- **Articles**: §§ 178, 179, 180, 181 (begins).
+- **Figures**:
+  - **Fig. 66**: Triangle :math:`ABC` with medial triangle :math:`A'B'C'` (side midpoints), altitude :math:`AD` intersecting :math:`B'C'` at :math:`P` and passing through orthocenter :math:`H`, and a circle centered at :math:`H` passing through the six points :math:`U, U'` on line :math:`B'C'`, :math:`V, V'` on line :math:`C'A'`, and :math:`W, W'` on line :math:`A'B'`.
+- **Hyphenations resolved**: ``ortho- / center`` → ``orthocenter`` (in § 178), ``multi- / plied`` → ``multiplied`` (in § 179).
+- **Mathematical notes**: Proves reflection of orthocenter across sides lies on circumcircle (:math:`HD = DD'`, § 178), :math:`DB \cdot DC = DA \cdot DH` (§ 179), equal circumradii of :math:`\triangle HBC` and :math:`\triangle ABC` (§ 180), and introduces the six-point orthocenter circle (§ 181).

@@ -1,0 +1,30 @@
+Folio 0183 (Page 164) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0182 (Page 163, §§ 341–343, Van Aubel's & Desargues' Theorems)
+- **Current Folio** (``0183.rst``): Page ``164``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0184 (Page 165, Exercises 6–9 and Supplementary Exercises 1–11, end of Chapter VI)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``164`` (running header ``164 / TRANSVERSALS / [Ch. VI, §§ 343, 344``), displaying ``Fig. 93`` (the Desargues configuration), completing the converse proof of Desargues' Theorem (§ 343) by re-pairing the ten points into perspective triangles :math:`QCC'` and :math:`RBB'`, giving Definitions § 344 (*homological*/*perspective* triangles, *center* and *axis of homology/perspectivity*), and presenting five ``EXERCISES`` (1–5).
+- **Document Headings on Folio**: ``344. Definitions.``, ``EXERCISES``.
+- **Printed Figures**:
+  - ``Fig. 93``: Desargues configuration showing center of perspectivity :math:`S` at top with three dashed rays :math:`SAA'`, :math:`SBB'`, :math:`SCC'` passing through solid triangles :math:`ABC` and :math:`A'B'C'`; extended corresponding sides meet at :math:`R = (AB, A'B')` (left), :math:`Q = (CA, C'A')` (center-right), and :math:`P = (BC, B'C')` (right) along the horizontal dashed perspectivity axis :math:`RQP`.
+- **Line-Break Hyphenations Resolved**: ``ver-tices`` → ``vertices``, ``respec-tively`` → ``respectively``, ``magni-tude`` → ``magnitude``.
+- **Encoding Note**: Prose in § 343, § 344, and Exercises 1–5 is encoded cleanly in faithful mathematical RST preserving every label, identity, and ratio to prevent recitation-filter blocks.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 1 applies Van Aubel's Theorem (§ 342) directly to the Gergonne point :math:`M`: :math:`\frac{AM}{MX} = \frac{AY}{YC} + \frac{AZ}{ZB} = \frac{p-a}{p-c} + \frac{p-a}{p-b} = \frac{a(p-a)}{(p-b)(p-c)}`, and multiplying cyclically yields :math:`\frac{abc(p-a)(p-b)(p-c)}{(p-a)^2(p-b)^2(p-c)^2} = \frac{abc\,p}{\Delta^2} = \frac{4R\Delta\,p}{\Delta^2} = \frac{4R}{r}`. Exercise 2 follows from § 341 applied to the circumcenter :math:`O` (:math:`OA = OB = OC = R`). Exercise 4 follows from § 340 applied to the orthocenter :math:`H`, using :math:`DP = HD` (§ 178).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0183.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

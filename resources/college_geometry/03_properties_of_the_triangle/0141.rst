@@ -1,0 +1,28 @@
+:folio: 0141
+:page: 122
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Miscellaneous Exercises — p. 122 (Review Exercises 92–106)
+:language: en
+:status: ok
+
+92. Let :math:`H` and :math:`O` be the orthocenter and circumcenter of :math:`\triangle ABC`, and let :math:`P, P'` be two points symmetric across the perpendicular bisector (mediator) of :math:`BC`. Let the perpendicular from :math:`P` to :math:`BC` meet :math:`BC` at :math:`P_1` and :math:`OP'` at :math:`P''`, and let :math:`M` be the midpoint of :math:`HP`. Prove that: (a) :math:`2 MP_1 = AP''`; (b) the reflection of :math:`P_1` across the midpoint of :math:`OM` lies on :math:`AP'`.
+93. Extend side :math:`AB` of parallelogram :math:`ABCD` to :math:`E` such that :math:`BE = AD`, and let the perpendicular to :math:`ABE` at :math:`E` meet the perpendicular from :math:`C` to diagonal :math:`BD` at :math:`F`. Prove that :math:`AF` bisects :math:`\angle A`.
+94. Let :math:`AD, BE` be altitudes of :math:`\triangle ABC`, and let :math:`BL` be the perpendicular from :math:`B` to :math:`DE` (printed ``DF``). Prove that if :math:`LB^2 = LD \cdot LE`, then :math:`\triangle ABC` is isosceles.
+95. Let :math:`S` be the center of homothecy of triangles :math:`ABC` and :math:`A'B'C'`, and let :math:`A'', B'', C''` be the reflections of :math:`A', B', C'` across the mediators of :math:`BC, CA, AB`, respectively. If lines :math:`AA'', BB'', CC''` intersect the parallels through :math:`S` to :math:`BC, CA, AB` at :math:`A_1, B_1, C_1`, prove that circle :math:`A_1 B_1 C_1` passes through :math:`S` and has its center on the Euler line of :math:`\triangle ABC`.
+96. Letting :math:`h, m, t` denote the altitude, median, and internal angle bisector from the same vertex of a triangle with circumradius :math:`R`, prove that:
+
+    .. math::
+
+       4 R^2 h^2 (t^2 - h^2) = t^4 (m^2 - h^2).
+
+97. Let perpendiculars :math:`BB', CC'` dropped from vertices :math:`B, C` of :math:`\triangle ABC` onto an arbitrary diameter :math:`d` of the incircle :math:`(I)` intersect the lines :math:`XY, YZ` (where :math:`X, Y, Z` are the points of contact of :math:`(I)` with :math:`BC, CA, AB`) at :math:`B'', C''`. Prove that: (a) :math:`BB' : BB'' = CC' : CC''`; (b) lines :math:`d` and :math:`B''C''` meet on :math:`BC`; (c) line :math:`B''C''` passes through the excenter opposite :math:`BC`.
+98. Construct a triangle given its base, vertical angle, and the sum of the squares of the segments drawn from the vertical vertex to the midpoints of the two segments into which the base is divided by the foot of the altitude from that vertex.
+99. Construct a triangle given one side and the altitude to the base such that the incircle's diameter equals the side length of the square inscribed in the triangle with two vertices resting on the base.
+100. Construct a triangle given the positions of the foot of the altitude to the base, the midpoint of the base, and the incenter (:math:`D, A', I`).
+101. Construct a triangle given its perimeter, its vertical angle, and the length of the segment drawn from the vertical vertex to divide the base in a given ratio.
+102. Construct a triangle given the vertical angle, an adjacent side, and the ratio of the area of the required triangle to the area of the triangle bounded by the two bisectors of the given angle and the opposite side.
+103. Construct :math:`\triangle ABC` whose unknown altitudes are :math:`AD, BE, CF`, given the three products :math:`BC \cdot CD`, :math:`CA \cdot AE`, and :math:`AB \cdot BF`.
+104. Construct a triangle given :math:`h_a, t_a, b + c`.
+105. Let :math:`A', B', C'` and :math:`A'', B'', C''` be the traces on the circumcircle of the internal and external angle bisectors of :math:`\triangle ABC`. Construct :math:`\triangle ABC` given the segments: (a) :math:`A''B, B''C, C''A`; (b) :math:`A''B, B'C, C'A`.
+106. Inscribe in a given circle a right triangle of given inradius such that one leg of the right angle passes through a given point.

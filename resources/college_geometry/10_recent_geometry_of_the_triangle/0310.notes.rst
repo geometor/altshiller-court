@@ -1,0 +1,10 @@
+Folio 0310 (Page 291) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Proof conclusion and numbered exercises encoded in concise structured scholarly notation from visual inspection of ``0310.png``.
+- **Running header**: ``Ch. X]    EXERCISES    291``
+- **Folio continuity**: Completes § 699 from p. 290, gives Exercises 1–6 for Section G (The Orthopole), and opens Chapter X ``SUPPLEMENTARY EXERCISES`` (Exercises 1–4; continues with Exercise 5 on p. 292, folio ``0311``).
+- **Articles**: § 699 (end); Section G Exercises 1–6; Chapter X Supplementary Exercises 1–4.
+- **Figures**: None on this page.
+- **Mathematical notes**: Concludes the nine-point concyclicity proof of § 699 (:math:`U, D, Q, R` concyclic), followed by six orthopole exercises and the first four supplementary exercises for Chapter X. Note that in Supplementary Exercise 1 the symbol :math:`O` denotes the second intersection of :math:`AQ` with the circumcircle rather than the circumcenter.

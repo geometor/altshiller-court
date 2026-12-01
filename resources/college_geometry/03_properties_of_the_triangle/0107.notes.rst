@@ -1,0 +1,11 @@
+Folio 0107 (Page 88) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``88    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 158–160``
+- **Folio continuity**: Begins with Fig. 59 and the proof of § 158 (enunciated on p. 87), followed by §§ 159–160 completely, ending cleanly at the bottom of the page.
+- **Articles**: §§ 158 (proof), 159, 160.
+- **Figures**:
+  - **Fig. 59**: Triangle :math:`ABC` with horizontal base :math:`BC` and sides :math:`AB`, :math:`AC` produced downward to :math:`Z_a`, :math:`Y_a`. Internal angle bisector :math:`A I U I_a` crosses :math:`BC` at :math:`U`. Dashed incircle radii :math:`IX, IY, IZ` with dashed contact triangle :math:`XYZ`; dashed excircle radii :math:`I_a X_a, I_a Y_a, I_a Z_a` to :math:`BC` and the produced sides.
+- **Hyphenations resolved**: None.
+- **Mathematical notes**: Proves :math:`AZ_a = AY_a = p` (§ 158), :math:`BX_a = p - c` and :math:`CX_a = p - b` (§ 159), and that :math:`X` and :math:`X_a` are isotomic conjugates on :math:`BC` (§ 160).

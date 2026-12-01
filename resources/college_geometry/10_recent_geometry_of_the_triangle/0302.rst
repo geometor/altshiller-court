@@ -1,0 +1,39 @@
+:folio: 0302
+:page: 283
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 283
+:language: en
+:status: ok
+
+**§ 680. Corollary.** *Perpendiculars dropped from the vertices of* :math:`\triangle ABC` *onto the corresponding sides of its first Brocard triangle* :math:`A_1 B_1 C_1` *are concurrent.*
+
+- *Proof*: Because each perpendicular is orthogonal to the corresponding parallel through the vertex to :math:`R`, all three perpendiculars pass through :math:`N`, the point diametrically opposite the Steiner point :math:`R` on the circumcircle :math:`(O)`.
+
+**§ 681. Definition.** The point :math:`N` (§ 680) is called the *Tarry point* of :math:`\triangle ABC`.
+
+**§ 682. Theorem.** *The vertices of the second Brocard triangle* :math:`A_2 B_2 C_2` *bisect the chords determined by the circumcircle* :math:`(O)` *on the extended symmedians of* :math:`\triangle ABC`.
+
+- *Proof*: In Fig. 150, :math:`\angle OA_2 K` is inscribed in the semicircle on diameter :math:`OK` of the Brocard circle :math:`(OK)`, so :math:`OA_2 \perp AK`. Hence :math:`A_2` is the midpoint of the chord of :math:`(O)` lying along the symmedian :math:`AK`, and analogously for :math:`B_2` and :math:`C_2`.
+
+**§ 683. Theorem.** *The direct and indirect adjoint circles tangent to the two sides of a given angle of* :math:`\triangle ABC` *intersect at the corresponding vertex of the second Brocard triangle.*
+
+- *Diagram*: **Fig. 151** shows :math:`\triangle ABC` inscribed in :math:`(O)`, the two adjoint circles :math:`(CA)` and :math:`(BA)` meeting again at :math:`U`, lines :math:`AU` and :math:`CU` meeting :math:`(O)` at :math:`D` and :math:`E`, and auxiliary chords :math:`BD, CD, ED`.
+- *Proof (start)*: Denote by :math:`U` the second intersection of adjoint circles :math:`(CA)` and :math:`(BA)` (Fig. 151), and let :math:`AU, CU` meet the circumcircle :math:`(O)` again in :math:`D, E`. By tangent-chord and inscribed-angle relations:
+
+  .. math::
+     :label: 683-1
+
+     \begin{aligned}
+     \angle UAB &= \angle ACU = \angle ACE = \angle ADE, \\
+     \angle UBA &= \angle CAU = \angle CAD = \angle CED.
+     \end{aligned}
+
+  *(Labeled (1) in the source.)*
+- Therefore, the triangles :math:`UAB`, :math:`UAC`, and :math:`UDE` are similar. Moreover, :math:`\angle BAD = \angle BCD`, which implies
+
+  .. math::
+
+     \angle BCA = \angle ECD,
+
+  *(proof continues on p. 284).*

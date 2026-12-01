@@ -46,6 +46,14 @@ def load_structure_map(volume_dir: Path) -> dict[str, Any]:
     return json.loads(map_path.read_text(encoding="utf-8"))
 
 
+def iter_folios(structure: dict[str, Any]) -> list[dict[str, Any]]:
+    """Return ordered folio entry dicts from either canonical dict or legacy list schema."""
+    raw = structure.get("folios", {})
+    if isinstance(raw, dict):
+        return [dict(v, folio=str(k).zfill(4)) for k, v in sorted(raw.items())]
+    return list(raw)
+
+
 def ingest_folios(
     repo_root: Path,
     dpi: int = 300,
@@ -60,7 +68,7 @@ def ingest_folios(
     pdf_path = ensure_source_pdf(repo_root)
     volume_dir = repo_root / "resources" / "college_geometry"
     structure = load_structure_map(volume_dir)
-    folios = structure["folios"]
+    folios = iter_folios(structure)
 
     if not force:
         missing = [

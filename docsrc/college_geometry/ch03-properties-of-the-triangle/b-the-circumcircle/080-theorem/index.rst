@@ -13,9 +13,6 @@
 § 80. Theorem
 =============
 
-.. folio:: 0081
-   :page: 62
-
 .. enunciation::
 
    *The angle which the* :g:`*external bisector* <0081.g1:[ A U' ]>` *makes with the* :g:`*opposite side* <0081.g1:[ B C ]>` *is equal to half the difference of the two angles adjacent to this side.*
@@ -33,4 +30,5 @@ See :ref:`Commentary on § 80. Theorem <ch03-art-080-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

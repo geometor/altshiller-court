@@ -1,0 +1,45 @@
+:folio: 0179
+:page: 160
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 160 (Ceva's Converse, Cevian Triangle, Gergonne & Nagel Points, §§ 327–334)
+:language: en
+:status: ok
+
+**327. Remark.** Treating the segments in formula (c) as directed segments, by § 325 one ratio is always positive while the other two are either both positive or both negative; therefore formula (c) holds both in magnitude and in sign.
+
+Formula (c) can be written down using the same cyclic perimeter traversal rule as formula (m) (§ 311).
+
+**328. Converse Theorem.** *If three points selected on the sidelines of a triangle partition the sides into six directed segments whose two nonconsecutive triples have equal products both in magnitude and in sign, then the three lines connecting these points to the respective opposite vertices are concurrent.*
+
+The proof parallels that of the converse of Menelaus' theorem (§ 313).
+
+**329. Definitions.** When a line passes through a vertex of a triangle, the segment between that vertex and the opposite sideline is called a *cevian* (for instance, :math:`AL, BM, CN` in Fig. 91).
+
+The triangle :math:`LMN` (Fig. 91) formed by the traces of three concurrent cevians through :math:`S` is called the *cevian triangle* of point :math:`S` with respect to triangle :math:`ABC`.
+
+**330. Theorem.** *The cevians connecting the vertices of a triangle to the points of tangency of the opposite sides with the inscribed circle are concurrent.*
+
+Let :math:`X, Y, Z` be the points of contact of the incircle with sides :math:`BC, CA, AB` of triangle :math:`ABC`. By § 157,
+
+.. math::
+
+   AZ = AY, \qquad BX = BZ, \qquad CY = CX,
+
+whence
+
+.. math::
+
+   AZ \cdot BX \cdot CY = BZ \cdot CX \cdot AY,
+
+establishing concurrency by § 328 (since all three divisions are internal).
+
+**331. Definition.** The point of concurrence of :math:`AX, BY, CZ` (§ 330) is called the *Gergonne point* of the triangle.
+
+**332. Theorem.** *The lines connecting the points of contact of any single excircle with the sidelines of a triangle to the respective opposite vertices are concurrent.*
+
+**333. Theorem.** *The lines connecting the vertices of a triangle to the points of contact of the opposite sides with their respective excircles are concurrent.*
+
+The proofs of §§ 332 and 333 follow the same method as § 330.
+
+**334. Definition.** The point of concurrence of the three lines in § 333 is called the *Nagel point* of the triangle.

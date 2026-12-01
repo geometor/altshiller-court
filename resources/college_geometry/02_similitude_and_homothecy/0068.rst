@@ -1,0 +1,32 @@
+:folio: 0068
+:page: 49
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 49
+:language: en
+:status: ok
+
+**Exercises**
+
+1. Through a given point on a circle, draw a chord that is bisected by a given chord.
+2. Through a given point, draw a secant such that the segment cut off on it between a given line and a given circle is divided by the given point in a prescribed ratio.
+3. Through a given point, draw a secant so that the distances from the given point to its two intersections with a given circle stand in a prescribed ratio.
+4. Locate two points, one on each of two given circles, that are collinear with and equidistant from a given point.
+5. Construct a triangle given two sides and the internal bisector of the included angle (:math:`b, c, t_a`).
+6. Draw a straight line on which two concentric circles cut off chords in a prescribed ratio.
+
+7. Given three concentric circles, draw a secant so that the segment intercepted between the first and second circles equals that intercepted between the second and third circles.
+8. A point :math:`P` varies on a fixed circle with center :math:`C`, and :math:`A` is a fixed point. Determine the locus of the intersection of line :math:`AP` with the internal bisector of :math:`\angle ACP`.
+9. A variable triangle has a fixed base and a fixed circumcircle (circumscribed circle). Determine the locus of the midpoints of its two lateral sides, and the locus of the midpoint of the segment connecting those two midpoints.
+10. From fixed points :math:`B` and :math:`C`, drop perpendiculars :math:`BB'` and :math:`CC'` onto a variable line :math:`AB'C'` passing through a fixed point :math:`A` collinear with :math:`B` and :math:`C`. Find the locus of :math:`M = (BC', B'C)`.
+11. On the base :math:`BC` of a given triangle :math:`\triangle ABC`, find a point :math:`P` such that :math:`AP^2 : BP \cdot PC` takes a given value.
+
+**§ 51. Theorem.** *If a variable triangle remains similar to a given triangle while one vertex stays fixed and a second vertex moves along a fixed straight line, then the third vertex also moves along a straight line.*
+
+Let :math:`A` (Fig. 37) be the fixed vertex, let :math:`\triangle ABC` be the position in which the base :math:`BC` lies along the given line :math:`p`, and let :math:`\triangle AB'C'` be any other position of the variable triangle. Since :math:`AB'` subtends equal angles at :math:`C` and :math:`C'`, the quadrilateral :math:`AB'CC'` is cyclic (§ 252), giving :math:`\angle ACC' = \angle AB'C'`. Hence:
+
+.. math::
+
+   \angle BCC' = \angle BCA + \angle ACC' = \angle BCA + \angle AB'C'.
+
+Because both terms on the right are constant, line :math:`CC'` meets the fixed line :math:`p` at a constant angle. Since :math:`C` is fixed, :math:`CC'` is a fixed straight line, proving the theorem.

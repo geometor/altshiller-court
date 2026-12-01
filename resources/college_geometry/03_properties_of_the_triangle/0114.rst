@@ -1,0 +1,25 @@
+:folio: 0114
+:page: 95
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 95
+:language: en
+:status: ok
+
+**178. Theorem.** *The segment of the altitude extended between the orthocenter and the second point of intersection with the circumcircle is bisected by the corresponding side of the triangle.*
+
+Angle :math:`BD'D = C` (Fig. 65), for they intercept the same arc :math:`AB` on the circumcircle, and angle :math:`BHD = C`, because the sides of the two angles are respectively perpendicular; hence the triangle :math:`BHD'` is isosceles, and since :math:`BD` is perpendicular to :math:`HD'`, we have :math:`HD = DD'`.
+
+**179. Corollary.** *The product of the segments into which a side of a triangle is divided by the foot of the altitude is equal to this altitude multiplied by the distance of the side from the orthocenter.*
+
+Indeed, in the circumcircle of :math:`ABC` (Fig. 65) we have :math:`DB \cdot DC = DA \cdot DD'`, and :math:`DD' = DH` (§ 178).
+
+**180. Theorem.** *The circumcircle of the triangle formed by two vertices and the orthocenter of a given triangle is equal to the circumcircle of the given triangle.*
+
+The two triangles :math:`HBC, D'BC` (Fig. 65) are congruent (§ 178), and the circumcircle of :math:`D'BC` coincides with the circumcircle of :math:`ABC`; hence the proposition.
+
+**181. Theorem.** *Any three equal circles having for centers the vertices of a given triangle cut the respective sides of the medial triangle in six points equidistant from the orthocenter of the given triangle.*
+
+.. FIG. 66 — Triangle ABC with medial triangle A'B'C', altitude AD crossing B'C' at P through orthocenter H, and circle (H) passing through six intersections U, U', V, V', W, W' on the extended sides of A'B'C'
+
+Let :math:`U, U'`; :math:`V, V'`; :math:`W, W'` be the points of intersection of the sides :math:`B'C', C'A', A'B'` of the medial triangle :math:`A'B'C'` of the triangle :math:`ABC` with the three circles, of equal radii, having for centers the vertices :math:`A, B, C` (Fig. 66).

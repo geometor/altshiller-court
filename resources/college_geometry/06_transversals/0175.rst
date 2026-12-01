@@ -1,0 +1,53 @@
+:folio: 0175
+:page: 156
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 156 (§ 318 proof, §§ 319–323)
+:language: en
+:status: ok
+
+.. rubric:: Fig. 88
+
+Let :math:`L, M, N` (Fig. 88) denote the traces on sidelines :math:`BC, CA, AB` of the tangents to the circumcircle of :math:`ABC` drawn at vertices :math:`A, B, C`. Since both :math:`\angle LAB` and :math:`\angle C` are measured by half of arc :math:`AB`, triangles :math:`ALB` and :math:`ALC` are similar, yielding:
+
+.. math::
+
+   AL : LC = AB : AC, \qquad \text{or} \qquad AL^2 : LC^2 = AB^2 : AC^2.
+
+By the tangent-secant relation :math:`AL^2 = LB \cdot LC`, this reduces to:
+
+.. math::
+
+   BL : LC = c^2 : b^2.
+
+Analogously,
+
+.. math::
+
+   CM : MA = a^2 : c^2, \qquad AN : NB = b^2 : a^2;
+
+therefore :math:`L, M, N` are collinear (§ 313).
+
+**319. Remark.** This proof incidentally establishes that the tangent to the circumcircle at any vertex of a triangle divides the opposite side externally in the ratio of the squares of the two adjacent sides.
+
+**320. Definition.** The triangle bounded by the three tangents to the circumcircle of a given triangle at its vertices is called the *tangential triangle* of the given triangle.
+
+**321. Theorem.** *The isotomic points of three collinear points on the sidelines of a triangle are themselves collinear.*
+
+If :math:`L, M, N` are three collinear points on sides :math:`BC, CA, AB` of triangle :math:`ABC`, then by § 310:
+
+.. math::
+
+   \frac{BL}{LC} \cdot \frac{CM}{MA} \cdot \frac{AN}{NB} = -1.
+
+Let :math:`L', M', N'` be the isotomic points of :math:`L, M, N`; then
+
+.. math::
+
+   CL' : L'B = BL : LC, \qquad BN' : N'A = AN : NB, \qquad AM' : M'C = CM : MA,
+
+whence the collinearity of :math:`L', M', N'` follows immediately by § 313.
+
+**322. Definition.** Two transversals related in this manner, such as :math:`LMN` and :math:`L'M'N'`, are called *reciprocal transversals*.
+
+**323. Problem.** *Construct two lines of given directions that are reciprocal transversals with respect to a given triangle.*

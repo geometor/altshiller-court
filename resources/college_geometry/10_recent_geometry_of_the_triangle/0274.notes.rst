@@ -1,0 +1,21 @@
+Folio 0274 (Page 255) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 584, 585]`` | ``LEMOINE GEOMETRY`` | ``255``
+- **Continuity**:
+  - Top of page displays **Fig. 140** (first cited in § 583 on p. 254; also used in §§ 584–585).
+  - Covers **§ 584** and the beginning of **§ 585** (First Solution complete; Second Solution starts on the last two lines and continues on folio 0275 / p. 256).
+- **Articles**:
+  - **§ 584 (Corollary)**: :math:`X'` is the orthocenter of :math:`\triangle AYZ`, so :math:`AX'` is the median from :math:`A` (§ 568); with :math:`I` the midpoint of :math:`YZ`, :math:`KX' = 2\,KI = KX`, proving that the reflection of the pedal projection of :math:`K` across :math:`K` lies on the corresponding median.
+  - **§ 585 (Problem)**: Construct a triangle given two vertices :math:`B, C` and the Lemoine point :math:`K` in position.
+
+    - *First Solution*: Uses :math:`X`, midpoint :math:`A'` of :math:`BC`, reflection :math:`X'` of :math:`X` across :math:`K`, midpoint :math:`I` of :math:`KX'`, perpendicular from :math:`I` to :math:`A'X'` meeting circle on diameter :math:`KB` at :math:`Z`, and :math:`A = A'X' \cap BZ` (0, 1, or 2 solutions).
+    - *Second Solution*: Opens by naming given vertices :math:`B, C`, Lemoine point :math:`K`, and centroid :math:`G` (continued on p. 256).
+
+- **Figures**:
+  - **Fig. 140**: Triangle :math:`ABC` with base :math:`BC`, Lemoine point :math:`K`, pedal projections :math:`X, Y, Z` on :math:`BC, CA, AB`, reflections :math:`X', Y', Z'` of :math:`X, Y, Z` across :math:`K` lying on the three medians (including :math:`AX'A'` to midpoint :math:`A'` of :math:`BC`), parallelogram :math:`X'YKZ`, dashed diagonal :math:`YZ` intersecting :math:`KX'` at midpoint :math:`I`, and symmedian :math:`AK`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``perpen-dicular``.
+  - Note: In § 585 First Solution, the printed edition cites ``(§ 565)`` for :math:`YZ \perp AX'A'`, which is an authorial/printer slip for ``§ 568``; preserved faithfully as printed (``§ 565``).
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` to avoid recitation filtering.
+- **Verification**: ``ok``

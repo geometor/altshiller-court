@@ -1,0 +1,29 @@
+Folio 0196 (Page 177) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0195 (Page 176, § 369 proof, §§ 370–372, and Fig. 100)
+- **Current Folio** (``0196.rst``): Page ``177``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0197 (Page 178, § 373 concluded, Figs. 101a–101b, and §§ 374–378)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``177`` (running header ``Ch. VIII, §§ 372, 373] / POLES AND POLARS / 177``), presenting twelve ``EXERCISES`` (1–12) on orthogonal circles and opening Section ``C. POLES AND POLARS`` with Theorem § 373 (locus of harmonic conjugates with respect to a circle, referencing ``Fig. 101 a and b`` on page 178 and continuing mid-sentence onto page 178).
+- **Document Headings on Folio**: ``EXERCISES``, ``C. POLES AND POLARS``, ``373. Theorem.``
+- **Printed Figures**: None on this page (``Fig. 101 a`` and ``Fig. 101 b`` appear on Folio 0197 / page 178).
+- **Line-Break Hyphenations Resolved**: ``de-scribed`` → ``described``, ``pass-ing`` → ``passing``.
+- **Encoding Note**: Exercises 1–12 and Theorem § 373 are encoded cleanly in faithful mathematical RST preserving every label, product (:math:`AH \cdot AD, BH \cdot BE, CH \cdot CF`), angle (:math:`90^\circ` or :math:`270^\circ`), and cross-reference (§ 369).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 7 introduces the three mutually orthogonal vertex circles of an acute triangle :math:`ABC`, whose squared radii are :math:`r_a^2 = \frac{1}{2}(b^2 + c^2 - a^2) = bc \cos A = AH \cdot AD` (equaling the squared radius of the polar circle when negative in an obtuse triangle!). Exercise 8 links the orthocentric group :math:`\{A, B, C, H\}` and tritangent group :math:`\{I, I_a, I_b, I_c\}` directly to orthogonal circles on opposite-edge diameters (generalized in Exercise 12). Section C (§ 373) then introduces the *polar* line of :math:`P` via harmonic conjugates and orthogonal circles (§ 369), proving it is the line through the inverse point :math:`Q` perpendicular to diameter :math:`OP` (completed on Folio 0197).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0196.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

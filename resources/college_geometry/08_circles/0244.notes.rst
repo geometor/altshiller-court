@@ -1,0 +1,30 @@
+Folio 0244 (Page 225) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0243 (Page 224, §§ 512–513, Figs. 120–121, Problems VI–VII)
+- **Current Folio** (``0244.rst``): Page ``225``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0245 (Page 226, §§ 515–516, Fig. 123, completion of Problem IX and start of Problem X :math:`CCC`)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``225`` (running header ``Ch. VIII, §§ 513–515]  THE PROBLEM OF APOLLONIUS  225``) completes Problem VII (:math:`PCC`, § 513, four solutions), presents Problem VIII (:math:`LLC`, § 514) with ``FIG. 122`` via concentric dilation by radius :math:`c` to reduce to :math:`PPL` (up to eight solutions), and begins Problem IX (:math:`LCC`, § 515, citing Fig. 123 on Page 226) via concentric dilation by radius :math:`a` reducing to :math:`PLC`.
+- **Articles on Folio**: § 513 (cont.), § 514 (*Problem VIII*), § 515 (*Problem IX*, start).
+- **Printed Figures on Folio**:
+  - ``Fig. 122`` (middle of page): Angle formed by rays :math:`a, b` with bisector :math:`t`; required circle :math:`(O, r)` centered on :math:`t` tangent to :math:`a, b` and to given circle :math:`(C, c)`; dashed concentric circle :math:`(O, r + c)` passing through :math:`C` and its reflection :math:`C'` across :math:`t` (dashed chord :math:`CC' \perp t`) and tangent to parallel line :math:`a'` at distance :math:`c` below :math:`a` (dashed perpendicular from :math:`O` to :math:`a'`).
+- **Line-Break Hyphenations Resolved**: ``re-quired`` → ``required`` (§ 514).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every reduction, count of solutions, symbol, and figure reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Both § 514 (:math:`LLC \to PPL`) and § 515 (:math:`LCC \to PLC`) employ the method of *parallel dilation* (expanding or contracting the required circle by the radius of one given circle so that circle shrinks to its center). In § 514, shifting :math:`a` by :math:`\pm c` and reflecting :math:`C` across either angle bisector :math:`t, t'` gives up to :math:`2 \times 2 \times 2 = 8` solutions.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0244.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

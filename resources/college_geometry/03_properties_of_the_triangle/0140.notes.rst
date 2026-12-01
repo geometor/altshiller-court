@@ -1,0 +1,29 @@
+Folio 0140 (Page 121) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0139 (Page 120, Review Exercises 68–80)
+- **Current Folio** (``0140.rst``): Page ``121``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0141 (Page 122)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. III] / MISCELLANEOUS EXERCISES / 121``
+- **Exercises**: Completes Exercise 80 from p. 120, then presents Miscellaneous Exercises 81–91.
+- **Hyphenations Resolved**: ``direc-tions`` → ``directions``; ``prob-lems`` → ``problems``.
+- **Diplomatic Notes**: Period omitted in print at the end of Ex. 83 (after ``bisectors``) and in Ex. 89 (after ``respectively`` before ``Prove``). In Ex. 86, ``H`` denotes an arbitrary intersection on ``BC`` (distinct from the orthocenter).
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every algebraic relation (:math:`4Rr^2`, :math:`A'A \cdot A'U = A'B^2 = A'C^2`, :math:`AX \cdot XX' \cdot BC = \cdots = 4rS`) and geometric condition.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0140.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

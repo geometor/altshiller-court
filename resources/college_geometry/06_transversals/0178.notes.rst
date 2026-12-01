@@ -1,0 +1,31 @@
+Folio 0178 (Page 159) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0177 (Page 158, § 324 concluded, Exercises 1–8, Section D: Ceva's Theorem § 325)
+- **Current Folio** (``0178.rst``): Page ``159``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0179 (Page 160, §§ 327–334, Converse of Ceva's Theorem, Cevian Triangle, Gergonne & Nagel Points)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``159`` (running header ``Ch. VI, §§ 325, 326] / CEVA'S THEOREM / 159``), featuring ``Fig. 91a`` and ``Fig. 91b``, completing Observation § 325 (continuing ``sponding`` from page 158), and giving two proofs of Ceva's Theorem (§ 326, formula ``(c)``): first by parallels and similar triangles, second (``OTHERWISE.``) by applying Menelaus' Theorem twice.
+- **Articles on Folio**: ``§ 325`` (concluded), ``§ 326`` (Ceva's Theorem, two proofs, formula ``(c)``).
+- **Printed Figures**:
+  - ``Fig. 91a``: Triangle :math:`ABC` with internal point :math:`S`; cevians :math:`ASL, BSM, CSN` divide sides :math:`BC, CA, AB` internally at :math:`L, M, N`; auxiliary lines :math:`BD, CE \parallel ASL` meet :math:`CN` produced at :math:`D` and :math:`BM` produced at :math:`E`.
+  - ``Fig. 91b``: Triangle :math:`ABC` with external point :math:`S` below side :math:`BC`; cevian :math:`ALS` divides :math:`BC` internally at :math:`L`, while :math:`CSN, BSM` divide :math:`AB, AC` produced externally at :math:`N, M`; auxiliary lines :math:`BD, CE \parallel ALS` meet :math:`CN, BM` at :math:`D, E`.
+- **Line-Break Hyphenations Resolved**: Page-break word ``corre-sponding`` spans Folios 0177–0178.
+- **Encoding Note**: Prose in §§ 325–326 is encoded cleanly in faithful mathematical RST preserving every equation, sign, and formula tag ``(c)``.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Notice how the second (``OTHERWISE.``) proof immediately establishes formula ``(c)`` *both in magnitude and in sign* directly from Menelaus' signed relation ``(m')`` (§ 312), because in the product :math:`(LB \cdot CM \cdot AS)(AN \cdot BC \cdot LS) = (-BC \cdot MA \cdot SL)(-NB \cdot CL \cdot SA)`, the sign reversals :math:`LB = -BL`, :math:`CL = -LC`, :math:`AS = -SA`, :math:`SL = -LS` introduce four minus signs (:math:`(-1)^4 = +1`), leaving :math:`+1` on the right-hand side.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0178.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

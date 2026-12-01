@@ -15,7 +15,7 @@ Commentary on § 86. Corollary
 Back to :ref:`§ 86. Corollary <ch03-art-086>`.
 
 Folio 0083 (Page 64) — Diplomatic & Mathematical Notes
-=====================================================
+------------------------------------------------------
 
 Summary & Folio Continuity
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -45,7 +45,7 @@ Scan Quality & Verification
 - **Verification Status**: ``ok`` (visually verified against raster scan)
 
 Folio 0084 (Page 65) — Diplomatic & Mathematical Notes
-=====================================================
+------------------------------------------------------
 
 Summary & Folio Continuity
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -76,3 +76,27 @@ Scan Quality & Verification
 
 - **Archival Scan**: ``03_properties_of_the_triangle/0084.png`` (300 DPI, ``1421 × 2225`` px)
 - **Verification Status**: ``ok`` (visually verified against raster scan; SVG overlap ``100.0%``)
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0083``
+     - 64
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/03_properties_of_the_triangle/0083.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/03_properties_of_the_triangle/0083.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/03_properties_of_the_triangle/0083.notes.rst>`_
+   * - ``0084``
+     - 65
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/03_properties_of_the_triangle/0084.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/03_properties_of_the_triangle/0084.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/03_properties_of_the_triangle/0084.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/03_properties_of_the_triangle/0084.json>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/ch03-properties-of-the-triangle/b-the-circumcircle/086-corollary <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/ch03-properties-of-the-triangle/b-the-circumcircle/086-corollary>`_.

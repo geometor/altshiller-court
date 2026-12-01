@@ -1,0 +1,35 @@
+:folio: 0318
+:page: 299
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 299
+:language: en
+:status: ok
+
+*(Continuation of Article Notes from p. 298.)*
+
+- **§ 192**: Ph. Naudé (1654–1729) in 1737; *Cn.*, p. 27, Pr. 1.
+- **§ 195**: *Crt.*, p. 163, art. 131.
+- **§ 196**: H. D. Drury, *ET.*, XXVIII (1915), p. 59, Q. 17521.
+- **§ 199**: James Booth, *JME.* (1879), p. 236; A. Causse, *Bull.*, I (1895–1896), pp. 23–24 (analogous formulas for obtuse-angled triangles).
+- **§ 200**: Janculescu, *Mathesis* (1913), p. 111, Q. Ex. 1625.
+- **§ 201**: Leonhard Euler (1707–1783), *Proceedings of the St. Petersburg Academy of Sciences* (1765), analytic proof; earliest geometric proof in *Crt.*, pp. 163–164, art. 131.
+- **§ 203**: G. Dostor, *NA.* (1883), p. 369.
+- **§ 205**: A. Gob, "Sur la droite et le cercle d'Euler," *Mathesis* (1889), Supplement, p. 1, art. 1.
+- **§§ 207, 208**:
+  - *Euler (1765)*: In *Proceedings of St. Petersburg (Leningrad) Academy of Sciences*, proved that the orthic circumcircle coincides with the medial circumcircle.
+  - *Brianchon & Poncelet*: Joint memoir in *GAM.*, XI (1820–1821), pp. 205 ff. (th. IX, p. 215), rediscovered Euler's circle and showed it passes through the three Euler points (cf. D. E. Smith, ed., *A Source Book in Mathematics*, New York, 1929, pp. 337–338).
+  - *Rediscoveries*: Numerous authors, including Feuerbach (Note 145), who did not include the Euler points.
+  - *Terminology*: *nine-point circle* (Poncelet; standard in English); *Euler circle* (prevalent in French); *Feuerbach circle* (standard in German).
+- **§ 211**: A. Gob, "Sur la droite et le cercle d'Euler," *Mathesis* (1889), Supplement, p. 2, art. 2.
+- **§ 212**: O. Delhez, *Mathesis* (1915), p. 110, note 10.
+- **§ 214**: A. Droz-Farny, *ET.*, XVI (1894), p. 42, Q. 12157; *JME.* (1894), p. 214, Q. 537.
+- **§§ 215, 216, 217**: Feuerbach, art. 57 (Note 145), computational/trigonometric proof (cf. D. E. Smith, pp. 339–345, under Note 207); E. H. Neville, *Mathematical Gazette*, XXI (1937), p. 127.
+- **§ 218**: Mascart, *ET.*, LXIII (1895), p. 46, Q. 10228.
+- **§ 219**: *Mathesis* (1902), p. 48, Q. 1309.
+- **§ 220**: *Crt.*, p. 162, art. 130; term "orthocentric group of points" introduced by Longchamps, *Mathesis* (1888), p. 210.
+- **§ 223**: *Crt.*, p. 163.
+- **§§ 224, 225**: Sarkar, *ET.*, LVII (1892), p. 82, Q. 11269; *Mathesis* (1928), p. 436, Q. Ex. 52.
+- **§§ 225–228**: N. A.-C., *Monthly*, XXVII (1920), pp. 199–202.
+- **§ 233**: E. N. Barisien, *NA.*, pp. 485–486, Q. 1538.
+- **§ 235**: William Gallatly, *ET.*, XVI (1909), p. 46.

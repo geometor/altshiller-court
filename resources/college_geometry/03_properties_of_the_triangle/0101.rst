@@ -1,0 +1,41 @@
+:folio: 0101
+:page: 82
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 82
+:language: en
+:status: ok
+
+*Note.* The points :math:`S, R` divide the altitude :math:`AD` internally and externally in the ratio (§ 57)
+
+.. math::
+
+   (r_b - r_c) : (r_b + r_c).
+
+**144. Data.** Let :math:`A'` be the midpoint of the side :math:`BC` (Fig. 55), and let :math:`X, X_a, X_b, X_c` be the feet of the perpendiculars from the tritangent centers :math:`I, I_a, I_b, I_c` upon the side :math:`BC`. Let the parallel to :math:`BC` through :math:`I` intersect the diameter :math:`KK'` in :math:`K''` and :math:`I_a X_a`, produced, in :math:`J`.
+
+.. FIG. 55 — Circumcircle (O) of triangle ABC, perpendicular diameter KK' through A', tritangent centers I, I_a, I_b, I_c with feet X, X_a, X_b, X_c on line BC, and dashed parallel IK''J to BC
+
+(a) The point :math:`K` being the midpoint of the side :math:`I I_a` of the triangle :math:`I J I_a`, we have:
+
+.. math::
+
+   K A' + A' K'' = K K'' = \tfrac{1}{2} I_a J = \tfrac{1}{2}(I_a X_a + X_a J),
+
+and:
+
+.. math::
+
+   A' K'' = X_a J = r;
+
+hence:
+
+.. math::
+
+   A' K = \tfrac{1}{2}(r_a - r).
+
+Now when :math:`R` and :math:`a` are given, the segment :math:`A' K` is determined; hence we have the datum:
+
+.. math::
+
+   R, \quad a, \quad r_a - r.

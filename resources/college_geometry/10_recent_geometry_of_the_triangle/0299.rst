@@ -1,0 +1,45 @@
+:folio: 0299
+:page: 280
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 280
+:language: en
+:status: ok
+
+From (1) it follows that the two isosceles triangles :math:`ABC_1` and :math:`BCA_1` are similar, whence
+
+.. math::
+
+   \angle BA_1A' = \angle AC_1C' = \angle PC_1O.
+
+Consequently the four points :math:`A_1, C_1, O, P` are concyclic, so :math:`P` lies on the circle :math:`(OK)`. Applying the same reasoning to triangles :math:`BCA_1` and :math:`CAB_1` shows that :math:`A_1B` and :math:`B_1C` also intersect on :math:`(OK)`. Thus the three lines :math:`A_1B, B_1C, C_1A` concur at the same point :math:`P` on :math:`(OK)`. From the similarity of the three isosceles triangles :math:`A_1BC, B_1CA, C_1AB` we obtain
+
+.. math::
+
+   \angle PAB = \angle PBC = \angle PCA,
+
+showing that :math:`P` coincides with the first Brocard point :math:`\Omega`.
+
+By an analogous argument, the three lines :math:`B_1A, A_1C, C_1B` concur on :math:`(OK)` at the second Brocard point :math:`\Omega'`.
+
+**668. Remark.** From the three similar isosceles triangles of § 667, we have
+
+.. math::
+
+   AC_1 : AB_1 = c : b, \qquad BA_1 : BC_1 = a : c, \qquad CA_1 : CB_1 = a : b.
+
+**669. Theorem.** *The Brocard circle and the first Lemoine circle of a triangle are concentric.*
+
+Indeed, both circles share as their center the midpoint of the segment connecting the circumcenter and the symmedian point of the triangle (§§ 590, 666).
+
+**670. Theorem.** *(a) The Brocard circle of a triangle is orthogonal to all three Apollonian circles.*
+
+*(b) The radical axis of the Brocard circle and the circumcircle is the Lemoine axis.*
+
+*(a)* The Lemoine point :math:`K` is conjugate to the circumcenter :math:`O` with respect to each Apollonian circle of the triangle (§ 608), from which the orthogonality of :math:`(OK)` to those circles follows (§§ 387, 666).
+
+*(b)* Both the Brocard circle :math:`(OK)` and the circumcircle :math:`(O)` are orthogonal to the Apollonian circles (§ 599), so :math:`(OK)` and :math:`(O)` determine the coaxial pencil :math:`(U)` conjugate to the coaxial pencil :math:`(W)` of Apollonian circles (§ 456). Consequently, the line of centers of :math:`(W)`—that is, the Lemoine axis (§ 600)—is the radical axis of :math:`(U)` (§ 455), proving the theorem.
+
+**671. Theorem.** *The Brocard circle is tangent to the radical axis of the two Lemoine circles.*
+
+The line of centers of the two Lemoine circles lies on the Brocard diameter of the triangle, and the radical axis of these two circles passes

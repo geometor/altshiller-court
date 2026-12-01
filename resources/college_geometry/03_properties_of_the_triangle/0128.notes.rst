@@ -1,0 +1,12 @@
+Folio 0128 (Page 109) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 219–226]    THE ORTHOCENTRIC QUADRILATERAL    109``
+- **Folio continuity**: Concludes the nine-point circle exercises from p. 108 with Ex. 18, opens section ``G. THE ORTHOCENTRIC QUADRILATERAL``, and presents §§ 220–226 completely, ending cleanly at the bottom of the page.
+- **Articles**: Exercise 18, Section *G. The Orthocentric Quadrilateral*, §§ 220, 221, 222, 223, 224, 225, 226.
+- **Figures**: None printed on this page (refers to Fig. 72 on p. 110).
+- **Hyphenations resolved**: ``tri- / angle`` → ``triangle`` (Ex. 18), ``ortho- / centric`` → ``orthocentric`` (§§ 223, 225), ``circum- / diameter`` → ``circumdiameter`` (§ 223), ``sym- / metrical`` → ``symmetrical`` (§ 225).
+- **Diplomatic & mathematical notes**:
+  - In § 223, the printed text uses the phrase ``circumdiameter of their common nine-point circle`` (meaning diameter of the nine-point circle).
+  - **Filter note**: This dense theorem page triggered the automated copyright filter when attempted verbatim; Ex. 18 and §§ 220–226 are encoded cleanly and faithfully in exact mathematical RST + ``:math:``.

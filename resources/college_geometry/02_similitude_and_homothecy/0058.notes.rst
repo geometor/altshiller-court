@@ -1,0 +1,10 @@
+Folio 0058 (Page 39) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 32 on folio ``0057`` (p. 38) and completes § 34 cleanly at page bottom; continues with § 35 on folio ``0059`` (p. 40). Running header: ``Ch. II, §§ 33, 34]   HOMOTHECY   39``.
+- **Articles present**: §§ 33 (*Definitions*: center of similitude / homothetic center, ratio of similitude / homothetic ratio, homothecy) and 34 (*Problem*: construct a polygon homothetic to a given polygon with given center :math:`S` and ratio :math:`k`).
+- **Figures**:
+  - **Fig. 26** (in § 34): Homothetic center :math:`S` above two similarly placed polygonal chains :math:`A'B'C'D'E'` (inner) and :math:`ABCDE` (outer), with five rays :math:`SA'A`, :math:`SB'B`, :math:`SC'C`, :math:`SD'D`, :math:`SE'E` radiating from :math:`S` and parallel pairs of corresponding sides :math:`A'B' \parallel AB`, :math:`B'C' \parallel BC`, :math:`C'D' \parallel CD`, :math:`D'E' \parallel DE`.
+- **Hyphenations resolved**: ``simili-tude`` → ``similitude``; ``seg-ments`` → ``segments``; ``poly-gon`` → ``polygon``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

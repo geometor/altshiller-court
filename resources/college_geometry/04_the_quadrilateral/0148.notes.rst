@@ -1,0 +1,31 @@
+Folio 0148 (Page 129) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0147 (Page 128, §§ 254–255, Figs. 76a–76b)
+- **Current Folio** (``0148.rst``): Page ``129``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0149 (Page 130)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. IV, §§ 255, 256] / THE CYCLIC QUADRILATERAL / 129``
+- **Article Numbers**: Completes § 255 (*Ptolemy's Theorem*, direct proof, Ptolemy's inequality :math:`xy < ac + bd`, and converse) and presents § 256 (constructing a cyclic quadrilateral from :math:`a, b, c, d` via an Apollonian circle).
+- **Numbered Equations**: (1), (2), (3) within § 255.
+- **Cross-References on Page**: Figs. 76 a, 76 b; § 255 (equation (1)).
+- **Hyphenations Resolved**: ``quadri-lateral`` → ``quadrilateral`` (twice); ``construc-tion`` → ``construction``; ``tri-angle`` → ``triangle``.
+- **Diplomatic Note**: The article ``a`` in ``i.e., in a (noncyclic) quadrilateral`` shows a minor ink smudge in the scan.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving numbered equations (1)–(3), Ptolemy's inequality, and the Apollonian circle construction.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text references Figs. 76 a and 76 b from p. 128).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0148.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

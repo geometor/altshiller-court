@@ -14,9 +14,6 @@
 Preface and Acknowledgments
 ===========================
 
-.. folio:: 0006
-   :page: vii
-
 Before the :cite:`first edition of this book <court:1925>` appeared, a generation or more ago, modern geometry was practically nonexistent as a subject in the curriculum of American colleges and universities. Moreover, the educational experts, both in the academic world and in the editorial offices of publishing houses, were almost unanimous in their opinion that the colleges felt no need for this subject and would take no notice of it if an avenue of access to it were opened to them.
 
 The academic climate confronting this :cite:`second edition <court:1952>` is radically different. College geometry has a firm footing in the vast majority of schools of collegiate level in this country, both large and small, including a considerable number of predominantly technical schools. Competent and often even enthusiastic personnel are available to teach the subject.
@@ -29,16 +26,10 @@ Many proofs have been simplified. For a considerable number of others, new proof
 
 The :term:`harmonic ratio <harmonic-division>` is now introduced much earlier in the course. This change offered an opportunity to simplify the presentation of some topics and enhance their interest.
 
-.. folio:: 0007
-   :page: viii
-
 The book has been enriched by the addition of numerous exercises of varying degrees of difficulty. A goodly portion of them are noteworthy propositions in their own right, which could, and perhaps should, have their place in the text, space permitting. Those who use the book for reference may be able to draw upon these exercises as a convenient source of instructional material.
 
 | :person:`N. A.-C. <altshiller-court>`
 | *Norman, Oklahoma*
-
-.. folio:: 0008
-   :page: ix
 
 ACKNOWLEDGMENTS
 ---------------
@@ -58,4 +49,5 @@ See :ref:`Commentary on Preface and Acknowledgments <frontmatter-03-preface-comm
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,27 @@
+:folio: 0243
+:page: 224
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 224 (§§ 512–513, Figs. 120–121)
+:language: en
+:status: ok
+
+whence the segment :math:`EC` can be constructed as a fourth proportional, determining the second point :math:`C` on line :math:`EB` and reducing the construction to Problem II (:math:`PPL`), which yields two solutions.
+
+.. FIG. 120: Circle (A) with vertical diameter EF meeting horizontal line s at G, tangent circle (I) touching (A) at L and s at D, line of centers ALI, collinear points E-L-D, secant ECB, and dashed segments FL and FD.
+
+Using the opposite diameter endpoint :math:`F` in the same way as :math:`E` furnishes two additional solutions, giving four solutions in total.
+
+**513. Problem VII.** *Draw a circle passing through a given point and tangent to two given circles* (:math:`PCC`).
+
+The points of contact :math:`M` and :math:`N` of the required circle :math:`(O)` (Fig. 121) with the two given circles :math:`(C)` and :math:`(D)` are collinear with a center of similitude :math:`S` of :math:`(C)` and :math:`(D)` (§ 409).
+
+.. FIG. 121: Two circles (C) and (D) with line of centers CDS through external center of similitude S, tangent circle (O) touching (C) at M and (D) at N, collinear points S-N-M, and secant SAB.
+
+Hence, if the line :math:`SA` joining :math:`S` to the given point :math:`A` on :math:`(O)` intersects :math:`(O)` again at :math:`B`, then:
+
+.. math::
+
+   SA \cdot SB = SM \cdot SN.
+
+Because the right-hand side has a known constant value (§ 400), the point :math:`B` can be located on the given line :math:`SA`, and the problem

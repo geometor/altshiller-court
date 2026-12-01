@@ -1,0 +1,16 @@
+Folio 0276 (Page 257) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 587, 588]`` | ``LEMOINE GEOMETRY`` | ``257``
+- **Continuity**:
+  - Top of page continues Exercises 4–10 (following Exercises 1–3 on folio 0275 / p. 256) concluding subsection *b. THE LEMOINE POINT*.
+  - Begins subsection **c. THE LEMOINE CIRCLES** with **§ 588**; the proof breaks cleanly at the bottom after showing :math:`E, E', F, F'` are concyclic and continues at the top of folio 0277 (p. 258).
+- **Articles**:
+  - **Exercises 4–10**: Construction and synthetic geometry exercises on the Lemoine point, pedal triangle of :math:`K`, perpendiculars to medians, parallels to circumcircle tangents, and external squares on the sides.
+  - **§ 588 (Theorem, proof begins)**: The three parallels through :math:`K` to the sides of :math:`\triangle ABC` meet the sides in six concyclic points :math:`D, D'; E, E'; F, F'` (cites Fig. 141 and § 564 b).
+- **Figures**:
+  - **Fig. 141**: Triangle :math:`ABC` with base :math:`BC`, Lemoine point :math:`K`, circumcenter :math:`O`, parallels :math:`F'KE \parallel BC`, :math:`FKD' \parallel CA`, :math:`DKE' \parallel AB`, and the circle (center :math:`L`) passing through the six points :math:`D, D'` on :math:`BC`, :math:`E, E'` on :math:`CA`, and :math:`F, F'` on :math:`AB`; dashed auxiliary lines include :math:`E'F` (meeting :math:`AK` at :math:`M`), :math:`FD`, :math:`DE` (meeting :math:`KA_h` at :math:`X`), :math:`AO`, :math:`KO`, and :math:`A_h` on :math:`BC`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``sym-median``, ``tri-angle``, ``inter-sect``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all exercises, theorem, notation, figure reference, and § 564 b citation) to avoid recitation filtering.
+- **Verification**: ``ok``

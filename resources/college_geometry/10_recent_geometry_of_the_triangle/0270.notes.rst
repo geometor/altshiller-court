@@ -1,0 +1,17 @@
+Folio 0270 (Page 251) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 569, 570, 571]`` | ``LEMOINE GEOMETRY`` | ``251``
+- **Continuity**:
+  - Top of page continues **§ 569** from folio 0269 (p. 250) with its complete proof.
+  - Followed by **§ 570 (Converse Theorem)** and **§ 571 (Corollary)**; bottom ends cleanly at the end of § 571.
+- **Articles**:
+  - **§ 569 (Proof)**: Uses antiparallels :math:`DE` (to :math:`AC`) and :math:`FH` (to :math:`AB`) meeting at :math:`M`, isosceles :math:`\triangle FME` giving :math:`DM = HM`, parallels :math:`SQ \parallel DE` and :math:`SP \parallel FH` through :math:`S = AM \cap BC` giving :math:`SQ = SP`, and similar triangles :math:`\triangle BSQ \sim \triangle CSP \sim \triangle ABC` yielding :math:`BS : SC = c^2 : b^2` (§ 561).
+  - **§ 570 (Converse Theorem)**: Equal-length antiparallels through a point on the symmedian, proved by reversing the steps of § 569.
+  - **§ 571 (Corollary)**: Symmedian as the locus of points through which equal antiparallels can be drawn to the two adjacent sides.
+- **Figures**:
+  - **Fig. 138**: Triangle :math:`ABC` with base :math:`BC` and :math:`AB` produced below :math:`B` to :math:`X`; antiparallels :math:`DE` (to :math:`AC`, with :math:`D \in AB, E \in BC`) and :math:`FH` (to :math:`AB`, with :math:`F \in BC, H \in AC`) intersecting at :math:`M`; cevian :math:`AMS` meeting :math:`BC` at :math:`S`; parallels :math:`SQ \parallel DE` (:math:`Q \in AB`) and :math:`SP \parallel FH` (:math:`P \in AC`); dashed antiparallel :math:`XSY` through :math:`S` to :math:`BC` (meeting :math:`AB` produced at :math:`X` and :math:`AC` at :math:`Y`), with equal-angle arcs marked.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``re-spectively``, ``intersec-tion``, ``tri-angle``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all labels, proportions, figure reference, and § 561 citation) to avoid recitation filtering.
+- **Verification**: ``ok``

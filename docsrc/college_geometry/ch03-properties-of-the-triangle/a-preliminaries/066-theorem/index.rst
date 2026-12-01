@@ -13,9 +13,6 @@
 § 66. Theorem
 =============
 
-.. folio:: 0074
-   :page: 55
-
 .. enunciation::
 
    *The sum of the squares of two harmonic segments is equal to four times the square of the distance between the midpoints of these segments.*
@@ -39,4 +36,5 @@ See :ref:`Commentary on § 66. Theorem <ch03-art-066-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

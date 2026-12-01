@@ -1,0 +1,35 @@
+:folio: 0149
+:page: 130
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Cyclic Quadrilateral — p. 130 (§§ 256–257, Fig. 77)
+:language: en
+:status: ok
+
+The two locus circles locating vertex :math:`A` intersect in two points symmetric across line :math:`BC`. Choosing either point yields congruent figures symmetric across :math:`BC`, so the construction admits essentially one solution.
+
+.. [FIG. 77 — Three cyclic quadrilaterals ABCD (solid), A'BCD (dashed BA'=d, A'D=a), and ABCD' (dotted AD'=c, D'C=d) inscribed in the same circumcircle]
+
+**257. Remark.** (a) The construction above took side :math:`d` to be opposite side :math:`b`. Taking side :math:`a` or side :math:`c` opposite :math:`b` produces two other cyclic quadrilaterals. Once :math:`ABCD` has been constructed, the corresponding quadrilaterals :math:`A'BCD` and :math:`ABCD'` are readily inscribed in the same circumcircle (Fig. 77), and because each case has a unique solution (§ 256), these complete all three cases.
+
+(b) Because arcs :math:`BAD'` and :math:`CDA'` are equal by construction (Fig. 77), their subtended chords are equal:
+
+.. math::
+
+   BD' = CA' = z.
+
+Hence the three cyclic quadrilaterals :math:`ABCD`, :math:`ABCD'`, and :math:`A'BCD` share just three distinct diagonal lengths :math:`x, y, z`.
+
+Applying Ptolemy's theorem to quadrilaterals :math:`ABCD'` and :math:`A'BCD` yields:
+
+.. math::
+
+   xz = ad + bc, \qquad yz = ab + cd,
+
+from which follows:
+
+.. math::
+
+   x : y = (ad + bc) : (ab + cd).
+
+The student may formulate this ratio verbally. Combining this relation with equation (3) of § 255 immediately yields explicit expressions for :math:`x` and :math:`y`.

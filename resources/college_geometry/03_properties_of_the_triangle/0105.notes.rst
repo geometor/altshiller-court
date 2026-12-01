@@ -1,0 +1,10 @@
+Folio 0105 (Page 86) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``86    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 152–155``
+- **Folio continuity**: Completes the proof of Euler's Theorem (§ 152) from p. 85 and presents §§ 153–155 completely, ending cleanly at the bottom of the page.
+- **Articles**: §§ 152 (continued), 153, 154, 155.
+- **Figures**: None printed on this page (refers to Fig. 58 on p. 85).
+- **Hyphenations resolved**: None.
+- **Mathematical notes**: Completes Euler's distance formula :math:`d^2 = R(R - 2r)`, states the excenter analogues :math:`OI_a^2 = R(R + 2r_a)`, derives :math:`I I_a^2 = 4R(r_a - r)` and :math:`I_b I_c^2 = 4R(r_b + r_c)` (§ 154), and proves Poncelet's porism for triangles (§ 155).

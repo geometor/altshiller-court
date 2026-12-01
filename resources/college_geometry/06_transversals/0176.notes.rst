@@ -1,0 +1,31 @@
+Folio 0176 (Page 157) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0175 (Page 156, § 318 proof, §§ 319–323, and Fig. 88)
+- **Current Folio** (``0176.rst``): Page ``157``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0177 (Page 158, § 324 concluded, Exercises, and Section D: Ceva's Theorem)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``157`` (running header ``Ch. VI, §§ 323, 324] / MENELAUS' THEOREM / 157``), presenting the constructive solution to Problem § 323 with ``Fig. 89``, followed by ``Fig. 90`` and the statement and opening proof of Theorem § 324 (equivalence in area of isotomic inscribed triangles :math:`DEF` and :math:`D'E'F'`).
+- **Articles on Folio**: ``§ 323`` (solution), ``§ 324`` (Theorem, proof continues onto page 158).
+- **Printed Figures**:
+  - ``Fig. 89``: Triangle :math:`ABC` with side midpoints :math:`B'` on :math:`AC` and :math:`C'` on :math:`AB`; line :math:`APQ` (direction :math:`d`) meets parallel lines :math:`BP` and :math:`CQ` (direction :math:`d'`) at :math:`P` and :math:`Q`; lines :math:`PC'` and :math:`QB'` intersect at the common point :math:`L`.
+  - ``Fig. 90``: Triangle :math:`ABC` with isotomic point pairs :math:`(D, D')` on :math:`BC`, :math:`(E, E')` on :math:`CA`, :math:`(F, F')` on :math:`AB`; line :math:`EF` produced meets :math:`CB` produced at :math:`G` on the left, while line :math:`F'E'` produced meets :math:`BC` produced at :math:`G'` on the right; segments :math:`DF, DE` complete triangle :math:`DEF`.
+- **Line-Break Hyphenations Resolved**: None on this page.
+- **Encoding Note**: Prose in §§ 323–324 is encoded cleanly in faithful mathematical RST preserving every label, ratio, and geometric step.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+In § 323, the construction exploits the midpoint-parallelogram property: for any point :math:`L` on :math:`QB'`, the parallels from :math:`L` to :math:`QA` and :math:`QC` cut :math:`AC` at points equidistant from :math:`B'`, hence isotomic on :math:`AC`. Since :math:`L = (PC', QB')` satisfies this simultaneously on :math:`AB` and :math:`AC`, the two lines through :math:`L` in directions :math:`d, d'` are automatically isotomic on :math:`BC` as well by Theorem § 321.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0176.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

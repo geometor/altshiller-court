@@ -1,0 +1,30 @@
+Folio 0166 (Page 147) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0165 (Page 146, §§ 293–297 & Fig. 85)
+- **Current Folio** (``0166.rst``): Page ``147``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0167 (Page 148, § 299 concluded and §§ 300–305)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``147`` (running header ``Ch. V, §§ 298, 299] / THE SIMSON LINE / 147``), containing Theorem § 298 with ``Fig. 86``, equation ``(1)``, an explanatory *Note*, and the statement and opening proof of Theorem § 299 (the Miquel point theorem for four lines).
+- **Articles on Folio**: ``§ 298`` (Theorem + Note), ``§ 299`` (Theorem, continues onto page 148).
+- **Printed Figures**:
+  - ``Fig. 86``: Circle :math:`(O)` circumscribing two inscribed triangles :math:`ABC` (solid) and :math:`DEF` (dashed). From a point :math:`P` on :math:`(O)`, chords :math:`PK \perp AC` (solid) and :math:`PK' \perp DF` (dashed) meet :math:`(O)` again at :math:`K` and :math:`K'`. Chords :math:`BK` (solid) and :math:`EK'` (dashed) are extended to meet outside :math:`(O)` on the left.
+- **Typographical Note**: A stray ink speck appears before "The simsons" on the first line below ``Fig. 86``, and a tiny ink blot appears beneath the comma after :math:`r` in ":math:`p, q, r, s`"; both are printing artifacts rather than punctuation.
+- **Line-Break Hyphenations Resolved**: ``inter-sections`` → ``intersections``.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+In § 298, because :math:`PK \perp AC` and :math:`PK' \perp DF`, the arc :math:`KK'` equals twice the angle between :math:`AC` and :math:`DF`, which by inscribed/interior-chord angle measure is :math:`\text{arc } AD + \text{arc } CF`, independent of :math:`P`. Theorem § 299 establishes the existence of the Miquel point :math:`M` of a complete quadrilateral :math:`pqrs` directly via the Wallace–Simson criterion (§ 282): the four feet :math:`P, Q, R, S` are collinear on the Simson–Wallace line of :math:`M`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0166.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

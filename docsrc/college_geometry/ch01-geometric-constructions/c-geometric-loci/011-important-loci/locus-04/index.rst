@@ -13,9 +13,6 @@
 Locus 4
 =======
 
-.. folio:: 0031
-   :page: 12
-
 .. enunciation::
 
    *The locus of a point equidistant from two given points is the perpendicular bisector of the segment determined by the two points.*
@@ -29,4 +26,5 @@ See :ref:`Commentary on Locus 4 <ch01-locus-04-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

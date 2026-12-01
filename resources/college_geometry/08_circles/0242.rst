@@ -1,0 +1,31 @@
+:folio: 0242
+:page: 223
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: The Problem of Apollonius — p. 223 (§§ 508–512, Fig. 119)
+:language: en
+:status: ok
+
+.. FIG. 119: Circle through A and B tangent to horizontal line t at T, with line AB meeting t at I and reflection B' of B across t joined to A and T by dashed segments.
+
+The reflection (symmetric) of :math:`T` with respect to :math:`I` gives a second solution of the problem.
+
+**509. Problem III.** *Construct a circle tangent to two given lines and passing through a given point* (:math:`PLL`).
+
+Any required circle must also pass through the reflection :math:`P'` of the given point :math:`P` across the angle bisector of the two given lines, reducing the construction to Problem II (§ 508).
+
+**510. Problem IV.** *Construct a circle tangent to three given lines* (:math:`LLL`) (§ 117).
+
+Note also the degenerate cases in which two of the given lines, or all three, are parallel.
+
+**511. Problem V.** *Draw a circle passing through two given points and tangent to a given circle* (:math:`PPC`) (§ 470).
+
+**512. Problem VI.** *Draw a circle passing through a given point, tangent to a given line and to a given circle* (:math:`PLC`).
+
+Suppose the required circle :math:`(I)` (Fig. 120) passes through the given point :math:`B`, touches the given circle :math:`(A)` at :math:`L`, and touches the given line :math:`s` at :math:`D`. Since :math:`L` is a center of similitude of :math:`(A)` and :math:`(I)`, the line :math:`LD` passes through one endpoint, say :math:`E`, of the diameter :math:`EF` of :math:`(A)` parallel to the radius :math:`ID` of :math:`(I)`. Because :math:`EF` is the diameter of :math:`(A)` perpendicular to :math:`s`, the point :math:`E` is known.
+
+Let :math:`EF` intersect :math:`s` at :math:`G`. Because diameter :math:`EF` subtends a right angle at :math:`L`, segment :math:`DF` subtends right angles at both :math:`L` and :math:`G`, making :math:`LFGD` a cyclic quadrilateral. Consequently:
+
+.. math::
+
+   EF \cdot EG = EL \cdot ED = EB \cdot EC,

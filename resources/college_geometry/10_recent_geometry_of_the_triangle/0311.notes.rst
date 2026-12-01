@@ -1,0 +1,10 @@
+Folio 0311 (Page 292) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Numbered supplementary exercises encoded in concise structured scholarly notation from visual inspection of ``0311.png``.
+- **Running header**: ``292    RECENT GEOMETRY OF THE TRIANGLE    [Ch. X]``
+- **Folio continuity**: Continues Chapter X Supplementary Exercises from p. 291 (Exercises 5–21; continues with Exercise 22 on p. 293, folio ``0312``).
+- **Articles**: Chapter X Supplementary Exercises 5–21.
+- **Figures**: None on this page.
+- **Mathematical notes**: Covers loci of Lemoine point and centroid (Ex. 5–6), isogonal conjugation and trilinear poles/polars (Ex. 7–8, 17), cosymmedian and Brocard triangle constructions and metric relations (Ex. 10–15, 20–21), antipedal triangle of :math:`K` (Ex. 16), and orthocentric-group Lemoine-orthocenter concurrency (Ex. 18).

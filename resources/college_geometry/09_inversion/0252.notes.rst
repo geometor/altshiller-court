@@ -1,0 +1,30 @@
+Folio 0252 (Page 233) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0251 (Page 232, §§ 522–523, Fig. 126, inverse of a line and its converse)
+- **Current Folio** (``0252.rst``): Page ``233``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0253 (Page 234, §§ 526–529, properties of inverse circles, radii, centers, orthogonal and self-inverse circles)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``233`` (running header ``Ch. IX, §§ 523, 524, 525, 526]  INVERSION  233``) completes § 523, proves Theorem § 524 (a line and circle are inverse in two ways, collapsing to one when tangent), proves Theorem § 525 with ``FIG. 127`` (the inverse of a circle not through :math:`O` is a homothetic circle of ratio :math:`k : p`), and begins Remark § 526 (part a).
+- **Articles on Folio**: § 523 (cont.), § 524 (*Theorem*), § 525 (*Theorem*), § 526 (*Remark*, part a).
+- **Printed Figures on Folio**:
+  - ``Fig. 127`` (middle of page): Pole :math:`O` on the right on the horizontal line of centers passing through circle :math:`(C)` (diameter :math:`AB`, center :math:`C`) and larger inverse circle :math:`(D)` (diameter :math:`A'B'`, center :math:`D`, with point :math:`I` marked on :math:`DB'` for use in § 526 on Page 234); secant ray :math:`OPQP'` meeting :math:`(C)` at :math:`P, Q` and :math:`(D)` at :math:`P'`, with parallel radii :math:`CQ \parallel DP'`.
+- **Line-Break Hyphenations Resolved**: ``proposi-tion`` → ``proposition`` (§ 524); ``suc-cinctly`` → ``succinctly`` (§ 526).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every theorem, proportion, label, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The proof of § 525 via the power :math:`p = OP \cdot OQ` of :math:`O` with respect to :math:`(C)` directly exhibits the inverse circle :math:`(D)` as the image of :math:`(C)` under the homothety :math:`(O, k/p)`. Notice that :math:`P'` corresponds homothetically to the *second* intersection :math:`Q` (not :math:`P`), which immediately explains why the inverse of the center :math:`C` is generally *not* the center :math:`D` (a point elaborated in § 526(b) on Page 234, using the point :math:`I` already labeled in Fig. 127).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0252.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

@@ -1,0 +1,58 @@
+:folio: 0090
+:page: 71
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 71
+:language: en
+:status: ok
+
+Since :math:`DA' = AG`, multiplying the second equation by :math:`2` and adding the three equalities gives, after simplifying:
+
+.. math::
+
+   MA^2 + MB^2 + MC^2 - 3 MG^2 = \tfrac{1}{2} BC^2 + \tfrac{3}{2} AG^2.
+
+Repeating the same argument for medians :math:`BB'` and :math:`CC'` yields two analogous identities; summing all three gives:
+
+.. math::
+
+   3(MA^2 + MB^2 + MC^2 - 3 MG^2) = \tfrac{1}{2}(BC^2 + CA^2 + AB^2) + \tfrac{3}{2}(GA^2 + GB^2 + GC^2).
+
+Using § 108, namely
+
+.. math::
+
+   BC^2 + CA^2 + AB^2 = 3(GA^2 + GB^2 + GC^2),
+
+we obtain the stated theorem directly.
+
+**§ 110. Corollary.** *When :math:`M` (§ 109) coincides with the circumcenter :math:`O` of :math:`\triangle ABC`:*
+
+.. math::
+
+   3 R^2 = GA^2 + GB^2 + GC^2 + 3 OG^2,
+
+or equivalently:
+
+.. math::
+
+   OG^2 = R^2 - \tfrac{1}{9}(a^2 + b^2 + c^2).
+
+**Exercises**
+
+1. Prove that two points at equal distances from the centroid of a triangle have equal sums of squares of distances to its three vertices, and conversely.
+2. Construct a triangle given :math:`a, m_a, b + c`.
+3. Determine the locus of a point such that the sum of the squares of its distances from two vertices of a given triangle equals the square of its distance from the third vertex.
+4. A variable chord of a fixed circle subtends a right angle at a fixed point. Prove that the locus of the midpoint of the chord is a circle.
+5. For a triangle with sides :math:`a, b, c` and area :math:`S`, show that the area of the triangle whose vertices are the feet of the perpendiculars from the centroid onto the three sides equals:
+
+   .. math::
+
+      \frac{4 S^3 (a^2 + b^2 + c^2)}{9 a^2 b^2 c^2}.
+
+6. Construct a triangle given the ratios :math:`a : b` and :math:`b : c` together with the sum of its three medians.
+7. Let :math:`\triangle A''B''C''` be the anticomplementary triangle of :math:`\triangle ABC`, and let :math:`A'` be the midpoint of :math:`BC`. Prove that:
+
+   .. math::
+
+      A'B''^2 - A'C''^2 = 2(AB^2 - AC^2).

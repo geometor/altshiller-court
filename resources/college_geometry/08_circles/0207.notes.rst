@@ -1,0 +1,17 @@
+Folio 0207 (Page 188) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``188`` | ``CIRCLES`` | ``[Ch. VIII, §§ 403–407``
+- **Continuity**: Opens cleanly at the top of page 188 with ``§ 403. Theorem`` and ends cleanly at the bottom with ``§ 407. Corollary``.
+- **Articles Covered**:
+  - ``§ 403. Theorem`` (Apollonius-circle property of the circle of similitude, citing ``§ 393`` and ``locus 11, § 11``).
+  - ``§ 404. Corollary`` (Circle of similitude of intersecting circles passes through their common points).
+  - ``§ 405. Theorem`` (Six centers of similitude of three circles :math:`(A, a), (B, b), (C, c)` lie by threes on four straight lines, proved via Menelaus's theorem citing ``§§ 393, 313`` and ``Fig. 107``).
+  - ``§ 406. Definition`` (*axes of similitude*, or *homothetic axes*, of three given circles).
+  - ``§ 407. Corollary`` (Line joining any two centers of similitude of three circles passes through a third).
+- **Figures**:
+  - **Fig. 107**: Triangle of centers :math:`ABC` with internal centers of similitude :math:`X'` on :math:`BC`, :math:`Y'` on :math:`CA`, :math:`Z'` on :math:`AB`, and external centers of similitude :math:`X` on :math:`BC` extended, :math:`Y` on :math:`CA` extended, :math:`Z` on :math:`AB` extended; the four axes of similitude :math:`XYZ`, :math:`XY'Z'`, :math:`YZ'X'`, and :math:`ZX'Y'` are drawn.
+- **Diplomatic & Orthographic Notes**:
+  - ``404. COROLLARY.`` and ``407. COROLLARY.`` are printed with bold numerals and small-caps labels; normalized to ``**404. Corollary.**`` and ``**407. Corollary.**``.
+- **Hyphenations Resolved**: None.
+- **Verification Status**: ``ok``

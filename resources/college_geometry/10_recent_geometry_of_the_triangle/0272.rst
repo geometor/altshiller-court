@@ -1,0 +1,19 @@
+:folio: 0272
+:page: 253
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 253
+:language: en
+:status: ok
+
+**573. Definition.** The point of concurrency of the three symmedians of a triangle is called the *symmedian point*, or the *Lemoine point*, of the triangle, and is customarily denoted by :math:`K`.
+
+**574. Corollary.** *The distances from the Lemoine point :math:`K` to the three sides of the triangle are proportional to the lengths of those sides, and :math:`K` is the unique interior point of the triangle possessing this property. The vertices of the tangential triangle of the given triangle likewise share this property (§§ 565, 560).*
+
+**575. Remark.** The concurrency theorem (§ 572) can also be proved from other properties of symmedians—for instance, by combining § 561 with Ceva's theorem. Further methods will be noted in the sequel.
+
+**576. Definition.** The line passing through the traces, on the sides of a given triangle, of the tangents to its circumcircle at the respective opposite vertices (§ 319) is called the *Lemoine axis* of the triangle.
+
+**577. Theorem.** *The Lemoine point of a triangle is the pole of its Lemoine axis with respect to the circumcircle.*
+
+Let the tangent :math:`AL` to the circumcircle :math:`(O)` of :math:`\triangle ABC` at vertex :math:`A` intersect :math:`BC` at :math:`L` (Fig. 139). The polar of :math:`L` with respect to :math:`(O)` passes through :math:`A` and through the pole :math:`D` of :math:`BC` (§ 379), so this polar is the symmedian :math:`AD` (§ 560). The same holds for the corresponding points :math:`M` and :math:`N`. Since the points :math:`L, M, N` are collinear, it follows

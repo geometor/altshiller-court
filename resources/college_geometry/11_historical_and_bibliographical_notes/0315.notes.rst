@@ -1,0 +1,9 @@
+Folio 0315 (Page 296) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Periodical abbreviations and article-by-article historical/bibliographical attributions encoded in structured scholarly RST lists from visual inspection of ``0315.png``.
+- **Running header**: ``296    HISTORICAL AND BIBLIOGRAPHICAL NOTES``
+- **Folio continuity**: Completes Section ``B. PERIODICALS`` (``Monthly.``, ``NA.``, ``NC.``) and begins the article-keyed notes with §§ 4–42 (continues on p. 297, folio ``0316``).
+- **Entries**: Periodicals (3 entries); Article notes §§ 4, 6, 7, 8, 11 (general, locus 4, locus 11), 12, 13, 14, 15, 17, 18, 24–30, 28, 31–53, 42.
+- **Typographic notes**: Source prints ``apollonius`` lowercase in Simson's title (normalized to ``Apollonius`` here). Both § 15 and § 17 cite ``Cn., p. 59, prob. 9``.

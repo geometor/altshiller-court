@@ -1,0 +1,30 @@
+Folio 0192 (Page 173) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0191 (Page 172, Chapter VIII opening, §§ 358–359 & Fig. 97)
+- **Current Folio** (``0192.rst``): Page ``173``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0193 (Page 174, § 362 concluded, Exercises 1–6, and Section B: Orthogonal Circles §§ 363–364)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``173`` (running header ``Ch. VIII, §§ 360, 361, 362] / INVERSE POINTS / 173``), proving the Apollonian constant-ratio property of inverse points (§ 360), defining the *pedal triangle* (§ 361), and presenting Theorem § 362(a)–(b) with ``Fig. 98`` (proof continues onto page 174).
+- **Articles on Folio**: ``§ 360`` (Theorem), ``§ 361`` (Definition), ``§ 362`` (Theorem, parts (a) and (b); proof continues on p. 174).
+- **Printed Figures**:
+  - ``Fig. 98``: Triangle :math:`ABC` inscribed in its circumcircle with an interior point :math:`P` and its exterior circumcircle-inverse :math:`P'`; dashed perpendiculars from :math:`P` drop to :math:`D, E, F` on sidelines :math:`BC, CA, AB`, and dashed perpendiculars from :math:`P'` drop to :math:`D', E', F'` (the top-left label :math:`F'` on :math:`BA` produced has a double-struck/smudged prime resembling :math:`F''` in the scan), with segments :math:`EF` and :math:`E'F'` drawn solidly.
+- **Line-Break Hyphenations Resolved**: ``cen-ters`` → ``centers``.
+- **Encoding Note**: Sections §§ 360–362 are encoded in faithful mathematical RST preserving every label, ratio, and cross-reference (§§ 355, 359).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Theorem § 362 combines the pedal-side formula :math:`EF = AP \sin A` (giving :math:`EF : E'F' = AP : AP'`) with the Apollonian ratio property (§ 360): :math:`P` and :math:`P'` are inverse with respect to the circumcircle :math:`(ABC)` if and only if :math:`AP : AP' = BP : BP' = CP : CP'`, i.e., if and only if their pedal triangles :math:`DEF` and :math:`D'E'F'` are similar! (The proof concludes on Folio 0193; note that if :math:`P = P'` on the circumcircle, both pedal triangles degenerate to the Simson line.)
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0192.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

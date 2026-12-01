@@ -1,0 +1,43 @@
+:folio: 0253
+:page: 234
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 234 (§§ 526–528)
+:language: en
+:status: ok
+
+(b) The center of inversion is a center of similitude of the given circle and its inverse circle.
+
+(c) Inverse points :math:`P` and :math:`P'` are antihomologous points on the two inverse circles, and :math:`P'` traverses :math:`(D)` in the opposite orientation to :math:`P` traversing :math:`(C)`.
+
+(d) If :math:`R` and :math:`R'` are the radii of :math:`(C)` and :math:`(D)` (Fig. 127), then:
+
+.. math::
+
+   R' : R = OP' : OQ = OP \cdot OP' : OP \cdot OQ = k : p,
+
+so that:
+
+.. math::
+
+   R' = R\,(k : p).
+
+(e) When the constant of inversion equals the power of :math:`O` with respect to :math:`(C)`, :math:`P'` coincides with :math:`Q` and the circle inverts into itself. For :math:`k > 0` (a real circle of inversion), this states: *A circle orthogonal to the circle of inversion inverts into itself.*
+
+**527. Observation.** Crucially, the center :math:`D` of the inverse circle :math:`(D)` (§ 526) is *not* the inverse of the center :math:`C` of :math:`(C)`. To find the inverse :math:`I` of :math:`C`, let :math:`A, B` be the diametric endpoints of :math:`(C)` on line :math:`OCD`, with inverses :math:`A', B'` (Fig. 127). In both magnitude and sign:
+
+.. math::
+
+   OA + OB = 2OC, \qquad OA \cdot OA' = OB \cdot OB' = OC \cdot OI = k;
+
+dividing the terms of the first relation by these equal products yields:
+
+.. math::
+
+   \frac{1}{OA'} + \frac{1}{OB'} = \frac{2}{OI}.
+
+Hence :math:`I` is the harmonic conjugate of :math:`O` with respect to :math:`A', B'` (§ 348); in other words, *the center of a circle inverts into the inverse, with respect to the inverse circle, of the center of inversion.*
+
+**528. Theorem.** *Any two circles may be considered as the inverse to one another, in two different ways.*
+
+If two circles are mutually inverse, the pole of inversion must be one of their centers of similitude (§ 526 b), and the constant of inversion must equal the product of the distances from that center of similitude to two antihomologous points on the two circles (§ 526).

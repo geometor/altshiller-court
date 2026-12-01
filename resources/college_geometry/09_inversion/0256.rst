@@ -1,0 +1,19 @@
+:folio: 0256
+:page: 237
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 237 (§§ 533–535, Fig. 130)
+:language: en
+:status: ok
+
+consequently, :math:`C` traces a straight line perpendicular to :math:`MO` (§ 523). This mechanism, known as *Peaucellier's Cell*, converts circular motion into exact rectilinear motion.
+
+**534. Observation.** Under an inversion, geometric relations within a figure :math:`(F)` correspond to transformed relations in the inverse figure :math:`(F')`. The fundamental theorems just established let us translate any property :math:`(P)` of :math:`(F)` into its counterpart :math:`(P')` in :math:`(F')` and vice versa.
+
+This correspondence provides a powerful method of proof: to prove a property of :math:`(F)`, choose a convenient inversion sending :math:`(F)` into a simpler figure :math:`(F')` where the corresponding property :math:`(P')` is readily established, thereby proving the desired property of :math:`(F)`. The same method applies to geometric constructions, as the following propositions illustrate.
+
+**535. Theorem.** *If two of the four circles determined by four points taken three at a time are orthogonal, the remaining two circles are also orthogonal.*
+
+.. FIG. 130: Two orthogonal circles (ABC) and (ABD) meeting at A and B, rays AC'C and AD'D, line C'D', and dashed perpendicular inverse lines BC' and BD' meeting at right angle at B.
+
+Let :math:`A, B, C, D` (Fig. 130) be the four points, and assume circles :math:`ABC` and :math:`ABD` are orthogonal. Under the inversion with circle of inversion :math:`(A, AB)`, the point :math:`B` is fixed, and circles :math:`ABC` and :math:`ABD` invert into two straight lines (§ 523) meeting at a right angle at :math:`B` (§ 532 a) and passing respectively through the inverses :math:`C'` and :math:`D'` of :math:`C` and :math:`D`.

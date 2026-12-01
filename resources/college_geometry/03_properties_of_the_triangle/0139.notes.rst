@@ -1,0 +1,29 @@
+Folio 0139 (Page 120) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0138 (Page 119, Review Exercises 54–67)
+- **Current Folio** (``0139.rst``): Page ``120``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0140 (Page 121)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``120 / PROPERTIES OF THE TRIANGLE / [Ch. III``
+- **Sections & Exercises**: Review Exercises 68–72 (closing *The Nine-Point Circle*); subsection ``MISCELLANEOUS EXERCISES`` (Review Exercises 73–80, with Ex. 80 breaking mid-sentence after ``and A'`` onto p. 121).
+- **Hyphenations Resolved**: ``con-tact`` → ``contact``.
+- **Notable Results**: Ex. 68 is Johnson's theorem on three equal circles through a point :math:`L`; Ex. 79 states the homothecy ratio :math:`H'I : OI = r : R` linking the intouch triangle's orthocenter :math:`H'` to the line :math:`OI`.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every theorem statement, notation, and page-break continuity.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0139.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

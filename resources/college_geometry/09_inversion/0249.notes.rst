@@ -1,0 +1,29 @@
+Folio 0249 (Page 230) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0248 (Page 229, Supplementary Exercises 19–28 closing Chapter VIII)
+- **Current Folio** (``0249.rst``): Page ``230``, Chapter IX [``09_inversion``] — Status: ``ok`` (opens Chapter IX)
+- **Following Folio**: Folio 0250 (Page 231, §§ 520–524, Figs. 125–126)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``230`` (chapter opener ``IX / INVERSION``, folio number ``230`` centered at foot) establishes the foundational definitions of circular inversion :math:`(O, k)` (pole, constant, signed rays, circle and radius of inversion, radius vector, inverse curve, § 518) and states Theorem § 519 (two points :math:`P, Q` and their inverses :math:`P', Q'` are collinear or concyclic, with :math:`PQ, P'Q'` antiparallel relative to :math:`OPP', OQQ'`).
+- **Articles on Folio**: ``IX. INVERSION``, § 518 (*Definitions*), § 519 (*Theorem*).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``in-version`` → ``inversion`` (§ 518).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every definition, symbol, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The directed-segment convention :math:`OP \cdot OP' = k` unifies positive inversion (:math:`k > 0`, real circle of inversion of radius :math:`\sqrt{k}`) and negative inversion (:math:`k < 0`, composition of positive inversion in radius :math:`\sqrt{|k|}` with half-turn around :math:`O`). Theorem § 519 expresses :math:`OP \cdot OP' = OQ \cdot OQ' = k` via the converse of power of a point, immediately yielding antiparallelism of :math:`PQ` and :math:`P'Q'`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0249.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

@@ -1,0 +1,27 @@
+:folio: 0296
+:page: 277
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 277
+:language: en
+:status: ok
+
+**659. Theorem.** *One angle of a triangle together with its Brocard angle determines the triangle up to similarity.*
+
+Through the vertex :math:`A` of the given angle :math:`\angle BAC` (Fig. 148) and through an arbitrary point :math:`C` on side :math:`AC`, draw two lines :math:`AM` and :math:`CM` inside :math:`\angle A` making angles equal to the given Brocard angle :math:`\omega` with sides :math:`AB` and :math:`AC`, respectively, and intersecting at :math:`M`. If :math:`B` is a point on side :math:`AB` at which segment :math:`CM` subtends angle :math:`\omega`, then :math:`\triangle ABC` has the given angle :math:`A` and the given Brocard angle :math:`\omega`.
+
+In general, there exist two points :math:`B` and :math:`B'` on side :math:`AB` at which :math:`CM` subtends angle :math:`\omega`; the two resulting triangles :math:`ABC` and :math:`AB'C` are inversely similar.
+
+**660. Problem.** *Construct a triangle given one side, one angle, and the Brocard angle.*
+
+The two given angles determine a triangle similar to the required triangle (§ 659), from which the desired triangle is readily constructed.
+
+**661. Theorem.** *The traces on the circumcircle of a triangle of the lines connecting the vertices to a Brocard point form a triangle congruent to the given triangle.*
+
+Let the lines :math:`A\Omega, B\Omega, C\Omega` intersect the circumcircle :math:`(O)` of :math:`\triangle ABC` at :math:`B', C', A'`, respectively. In :math:`\triangle A'B'C'` (Fig. 149),
+
+.. math::
+
+   \angle A' = \angle B'A'C + \angle C'A'C = \angle B'AC + \angle C'BC = \angle B'AC + \angle BAB' = A.
+
+The same holds for :math:`\angle B'` and :math:`\angle C'`. Since :math:`\triangle ABC` and :math:`\triangle A'B'C'` are similar and inscribed in the same circle, they are congruent.

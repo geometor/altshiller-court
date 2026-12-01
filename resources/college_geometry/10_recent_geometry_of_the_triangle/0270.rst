@@ -1,0 +1,47 @@
+:folio: 0270
+:page: 251
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 251
+:language: en
+:status: ok
+
+Let :math:`DE` and :math:`FH` (Fig. 138) be antiparallels to the sides :math:`AC` and :math:`AB`, respectively, of :math:`\triangle ABC`, intersecting at :math:`M`. Then
+
+.. math::
+
+   \angle HFC = \angle DEB = A,
+
+so :math:`\triangle FME` is isosceles. Consequently
+
+.. math::
+
+   FM = EM, \qquad ED = FH; \qquad \text{hence } DM = HM.
+
+Let :math:`S` denote the trace of :math:`AM` on :math:`BC`, and draw :math:`SQ \parallel DE` and :math:`SP \parallel FH` through :math:`S`. From similar triangles we obtain
+
+.. math::
+
+   SQ : MD = AS : AM = SP : MH,
+
+and because :math:`MD = MH`, it follows that :math:`SQ = SP`.
+
+Both triangles :math:`BSQ` and :math:`CSP` are similar to :math:`\triangle ABC`, giving
+
+.. math::
+
+   BS : SQ = c : b, \qquad SP : SC = c : b.
+
+Multiplying these two proportions and using :math:`SQ = SP`, we find
+
+.. math::
+
+   BS : SC = c^2 : b^2,
+
+which shows that :math:`S` is the foot of the symmedian from :math:`A` (§ 561).
+
+**570. Converse Theorem.** *The two antiparallels to two sides of a triangle drawn through any point on the symmedian relative to the third side have equal length.*
+
+This converse follows by reversing the steps of the direct proof.
+
+**571. Corollary.** *The symmedian corresponding to a given side of a triangle is the locus of points through which equal-length antiparallels may be drawn to the other two sides of the triangle.*

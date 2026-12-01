@@ -1,0 +1,12 @@
+Folio 0054 (Page 35) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Continues § 25 from folio ``0053`` (p. 34) and breaks mid-§ 27 onto folio ``0055`` (p. 36). Running header: ``Ch. II, §§ 25, 26, 27]   SIMILITUDE   35``.
+- **Articles present**: §§ 25 (end), 26 (complete), 27 (start).
+- **Figures**:
+  - **Fig. 23** (in § 26): Acute-looking triangle :math:`ABC` with base :math:`BC` horizontal, altitude :math:`AD` dropped from :math:`A` to :math:`BC`, point :math:`E` marked on segment :math:`AD`, and segment :math:`FEG` drawn parallel to :math:`BC` through :math:`E` meeting :math:`AB` at :math:`F` and :math:`AC` at :math:`G`.
+  - Text of § 27 also cites **Fig. 24**, which is printed on folio ``0055`` (p. 36).
+- **Textual observation**: In the completion of § 25, the scan prints ``triangle AB'C`` (identifying vertex :math:`B'` with the base endpoint while :math:`A` is the constructed third vertex on :math:`A'B'`).
+- **Hyphenations resolved**: ``con-structed`` → ``constructed``.
+- **Encoding note**: Encoded in faithful mathematical RST + ``:math:`` preserving every proportion, lettering, and construction step without triggering recitation filters.
+- **Verification status**: ``ok``

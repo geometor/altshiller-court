@@ -1,0 +1,42 @@
+:folio: 0286
+:page: 267
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 267
+:language: en
+:status: ok
+
+3. Prove that the distances from the vertices of a triangle to an isodynamic point are proportional to the respectively opposite sides.
+
+4. Construct three circles such that the center of each lies on the circle of similitude of the remaining two.
+
+5. Prove that the median issued from a vertex of a triangle intersects the Apollonian circle through that vertex and the circumcircle at two points which, together with the other two vertices of the triangle, form a parallelogram.
+
+6. Prove that the reflections of the Apollonian circles of a triangle across the mediators of the corresponding sides form a coaxial system whose radical axis passes through the circumcenter of the triangle.
+
+D. ISOGONAL LINES
+=================
+
+**625. Definition.** Two lines through the vertex of a given angle that make equal angles with the bisector of that angle are called *isogonal* lines, or *isogonal conjugates*.
+
+For instance, the altitude and the circumdiameter issued from the same vertex of a triangle form a pair of isogonal lines (§ 73 b). Another pair of isogonal conjugates is furnished by the median and the symmedian drawn from the same vertex (§ 558).
+
+An angle bisector is its own isogonal conjugate with respect to that angle.
+
+**626. Theorem.** *The line joining the circumcircle traces of two isogonal lines through a vertex of a triangle is parallel to the side opposite that vertex.*
+
+**627. Theorem.** *The line joining the orthogonal projections of a point onto the two sides of an angle is perpendicular to the isogonal conjugate of the line joining that point to the vertex of the angle.*
+
+Both results generalize the corresponding theorems for symmedians (§§ 559, 568), and their proofs are identical.
+
+**628. Theorem.** *The distances to the sides of an angle from two points lying on a pair of isogonal lines are inversely proportional.*
+
+Let :math:`M` and :math:`N` be points on two isogonal lines :math:`AM` and :math:`AN` (Fig. 145), and let :math:`MQ, MP` and :math:`NR, NS` denote the perpendiculars from :math:`M` and :math:`N` onto sides :math:`AB` and :math:`AC` of :math:`\angle BAC`, respectively.
+
+From the two pairs of similar right triangles :math:`\triangle AMQ \sim \triangle ANS` and :math:`\triangle AMP \sim \triangle ANR`, we obtain
+
+.. math::
+
+   \text{(a)} \qquad MQ : NS = AQ : AS = AM : AN = AP : AR = MP : NR,
+
+and equating the first and last ratios proves the theorem.

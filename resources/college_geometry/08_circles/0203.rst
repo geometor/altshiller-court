@@ -1,0 +1,32 @@
+:folio: 0203
+:page: 184
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 184
+:language: en
+:status: ok
+
+2. Prove that the perpendiculars drawn from the orthocenter of a triangle to the lines connecting the vertices with a given point intersect the opposite sides of the triangle in three collinear points.
+
+3. Prove that the perpendiculars dropped from the vertices of a triangle to the lines joining the midpoints of the opposite sides to the orthocenter meet those opposite sides in three points lying on a line perpendicular to the Euler line of the triangle.
+
+4. Prove that the perpendiculars to the internal angle bisectors of a triangle erected at the incenter meet the corresponding sides in three points lying on a line perpendicular to the segment joining the incenter and circumcenter.
+
+5. Let :math:`A', B', C'` be the intersections of a transversal with the sides :math:`BC, CA, AB` of triangle :math:`ABC` having orthocenter :math:`H`. Prove that the perpendiculars from :math:`A, B, C` to :math:`HA', HB', HC'`, respectively, are concurrent at a point lying on the perpendicular from :math:`H` to the transversal :math:`A'B'C'`.
+
+6. Prove that the polars of four points forming a harmonic range constitute a harmonic pencil, and conversely.
+
+7. Through the intersection :math:`D` of the tangents :math:`DB, DC` to the circumcircle :math:`(O)` of triangle :math:`ABC`, draw a line parallel to the tangent to :math:`(O)` at :math:`A`, meeting :math:`AB, AC` at :math:`E, F`. Prove that :math:`D` is the midpoint of :math:`EF`.
+
+8. Prove that: (a) if a circle :math:`(P)` is tangent to the sides :math:`AB, AC` of triangle :math:`ABC` at :math:`E, F`, then the chord :math:`EF`, the perpendicular from the center :math:`P` to :math:`BC`, and the median from :math:`A` of :math:`ABC` are concurrent; (b) if :math:`X, Y, Z` and :math:`X_a, Y_a, Z_a` are the points of contact of the sides :math:`BC, CA, AB` of triangle :math:`ABC` with the incircle :math:`(I)` and the excircle :math:`(I_a)`, then the intersections of :math:`YZ` with :math:`IX` and of :math:`Y_a Z_a` with :math:`I_a X_a` are collinear with :math:`A` and the midpoint :math:`A'` of :math:`BC`.
+
+D. CENTERS OF SIMILITUDE
+========================
+
+**393. Converse Problem.** Given a circle, a homothetic center, and a homothetic ratio, we previously constructed a homothetic circle (§ 47), finding that the ratio of the two radii equals the homothetic ratio and that the homothetic center divides the line of centers in that ratio.
+
+Consider now the converse problem: *Given two circles* :math:`(A), (B)` *(Fig. 105), determine a center* :math:`M` *and a ratio* :math:`k` *such that* :math:`(B)` *corresponds to* :math:`(A)` *under the homothecy* :math:`(M, k)`.
+
+From the recalled properties, :math:`k` must equal the ratio :math:`a : b` of the radii :math:`a, b` of :math:`(A), (B)`, and :math:`M` must be one of the two points :math:`S, S'` dividing the line of centers :math:`AB` externally and internally in the ratio :math:`a : b`.
+
+Conversely, under either homothecy :math:`(S, a : b)` or :math:`(S', -a : b)`, the image of :math:`(A)` coincides with :math:`(B)`. Hence: *Two circles are homothetic in two and only two ways.*

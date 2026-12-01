@@ -1,0 +1,29 @@
+Folio 0241 (Page 222) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0240 (Page 221, Section H Exercises 1–13 and Supplementary Exercises 1–2)
+- **Current Folio** (``0241.rst``): Page ``222``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0242 (Page 223, §§ 509–511, Fig. 119, Problems III–V of Apollonius)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``222`` (running header ``222  CIRCLES  [Ch. VIII, §§ 506, 507, 508``) finishes the Supplementary Exercises (3–7) and opens Section ``I. THE PROBLEM OF APOLLONIUS``, enumerating the ten classical tangency problems (:math:`PPP` through :math:`CCC`, § 506), listing Problem I (:math:`PPP`, § 507), and solving Problem II (:math:`PPL`, § 508, citing § 452 and adding an alternative reflection-and-angle-subtended solution referencing Fig. 119 on Page 223).
+- **Articles on Folio**: Supplementary Exercises 3–7; ``I. THE PROBLEM OF APOLLONIUS``; § 506 (*Ten Problems*), § 507 (*Problem I*), § 508 (*Problem II*).
+- **Printed Figures on Folio**: None printed on this page (text of § 508 references Fig. 119, which appears on Page 223 / Folio 0242).
+- **Line-Break Hyphenations Resolved**: None.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every exercise, problem classification, angle chain, and cross-reference while preventing automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+In § 508, reflecting :math:`B` across the tangent line :math:`t` to :math:`B'` turns the :math:`PPL` tangency condition into an inscribed-angle locus on segment :math:`AB'`: :math:`\angle ATB' = 180^\circ - \angle BIT`, intersecting :math:`t` at the point(s) of contact :math:`T`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0241.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

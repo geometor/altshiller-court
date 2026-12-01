@@ -1,0 +1,29 @@
+Folio 0162 (Page 143) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0161 (Page 142, §§ 285–290)
+- **Current Folio** (``0162.rst``): Page ``143``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0163 (Page 144)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. V, §§ 290, 291, 292] / THE SIMSON LINE / 143``
+- **Article Numbers**: Proof of § 290 (Simson line bisects :math:`HP`); § 291 (midpoint lies on the nine-point circle :math:`(N)`); start of § 292 (*De la Hire's Problem*, equation (1), continuing onto p. 144).
+- **Cross-References on Page**: Figs. 83, 84 (p. 144); §§ 122, 178, 210.
+- **Hyphenations Resolved**: ``nine-point`` (retained hyphenated compound).
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving equation (1) and :math:`AR = AS = \tfrac{1}{2}(AB + AC) = s`.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 83** (center of page): Circumcircle of :math:`\triangle ABC` (:math:`A` top-left, :math:`B` lower-left, :math:`C` lower-right) with pole :math:`P` at top. Altitude :math:`BHET` (foot :math:`E` on :math:`AC`, orthocenter :math:`H`, second circumcircle intersection :math:`T`), perpendicular chord :math:`PMUK` to :math:`AC` (meeting :math:`AC` at :math:`M` and circumcircle at :math:`K`), parallel segments :math:`BK` and :math:`HU` forming parallelogram :math:`BHUK`, chord :math:`PT` completing isosceles trapezoid :math:`HUPT`, segment :math:`HP`, Simson line :math:`NML` (crossing :math:`BA` produced at :math:`N`, :math:`AC` at :math:`M`, :math:`BC` at :math:`L`, bisecting :math:`HP`), and dashed perpendiculars :math:`PN` and :math:`PL`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0162.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

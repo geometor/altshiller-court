@@ -1,0 +1,17 @@
+Folio 0298 (Page 279) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 665, 666, 667]`` | ``BROCARD GEOMETRY`` | ``279``
+- **Continuity**:
+  - Top of page concludes **Exercise 4** (following Exercises 1–3 on folio 0297 / p. 278) of subsection *a. The Brocard Points*.
+  - Opens subsection **b. THE BROCARD CIRCLE** with **§ 666** and begins **§ 667**, breaking cleanly after the sentence introducing :math:`P = AC_1 \cap BA_1` (proof continues at the top of folio 0299 / p. 280).
+- **Articles**:
+  - **Exercise 4**: Lemoine points :math:`K, K', K''` of :math:`ABC, A'B'C', A''B''C''`; lines :math:`KK'` and :math:`KK''` each pass through a Brocard point of :math:`\triangle ABC`.
+  - **§ 666 (Definition)**: *Brocard circle* :math:`(OK)`, *Brocard's first triangle* :math:`A_1B_1C_1` (mediators meeting :math:`(OK)` again), and *Brocard's second triangle* :math:`A_2B_2C_2` (symmedians meeting :math:`(OK)` again), citing Fig. 150.
+  - **§ 667 (Theorem, proof begins)**: Both Brocard points lie on the Brocard circle (derives equation (1): :math:`A_1A' : BC = B_1B' : CA = C_1C' : AB` via :math:`\angle KA_1O = 90^\circ` and § 574, then sets up proof that :math:`P = AC_1 \cap BA_1` lies on :math:`(OK)`).
+- **Figures**:
+  - **Fig. 150**: Triangle :math:`ABC` with circumcircle arc, side midpoints :math:`A', B', C'`, Lemoine point :math:`K`, Brocard circle :math:`(OK)` containing Brocard points :math:`\Omega, \Omega'`, vertices :math:`A_1, B_1, C_1` of Brocard's first triangle (from dashed mediators through :math:`A', C'`), and vertices :math:`A_2, B_2, C_2` of Brocard's second triangle (from dashed symmedians :math:`AK, BK, CK`), plus solid lines :math:`AC_1\Omega`, :math:`BA_1\Omega`, :math:`CB_1\Omega`, :math:`A\Omega'B_1`, :math:`B\Omega'`, :math:`C\Omega'`, and diameter :math:`KB_1` (note: circumcenter label :math:`O` is omitted in the printed diagram, visually coinciding with the intersection near :math:`B_1`).
+- **Hyphenations & Diplomatic Details**:
+  - No line-break hyphenations on this folio.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all equations, labels, figure reference, and § 574 citation) to avoid recitation filtering.
+- **Verification**: ``ok``

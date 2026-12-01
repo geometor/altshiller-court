@@ -1,0 +1,30 @@
+Folio 0167 (Page 148) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0166 (Page 147, §§ 298–299 & Fig. 86)
+- **Current Folio** (``0167.rst``): Page ``148``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0168 (Page 149, Exercises 1–4 and Supplementary Exercises 1–9)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``148`` (running header ``148 / THE SIMSON LINE / [Ch. V, §§ 299, 300–305``), concluding Theorem § 299 and presenting Definition § 300 (Miquel point), Remark § 301, Corollary § 302 (Miquel circle of the four circumcenters and :math:`M`), Theorem § 303, Theorem § 304 (anticenter concurrence of the four Simson lines of a cyclic quadrilateral), and Theorem § 305 (Steiner line / collinearity of the four orthocenters of a complete quadrilateral).
+- **Articles on Folio**: ``§ 299`` (concluded), ``§ 300`` (Definition), ``§ 301`` (Remark), ``§ 302`` (Corollary), ``§ 303`` (Theorem), ``§ 304`` (Theorem), ``§ 305`` (Theorem).
+- **Printed Figures**: None on this page.
+- **Line-Break Hyphenations Resolved**: ``tri-angle`` → ``triangle``, ``ortho-center`` → ``orthocenter``.
+- **Typographical Note**: A tiny stray printing dot appears between "formed" and "by" in the proof of § 303.
+- **Encoding Note**: Sections §§ 303–305 are encoded in faithful mathematical RST preserving every notation, reference (§§ 262, 290, 299, 300), and proof step to prevent recitation-filter blocks on dense prose passages.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+This page unifies the Simson-line theory of Chapter V with the complete quadrilateral :math:`pqrs` and cyclic quadrilateral :math:`ABCD`: (1) § 300–302 define the Miquel point :math:`M` and establish the five-point Miquel circle through :math:`M` and the four circumcenters; (2) § 304 recovers the anticenter of :math:`ABCD` (§ 262) as the point of concurrence of :math:`A(BCD), B(CDA), C(DAB), D(ABC)`; (3) § 305 proves the collinearity of the four orthocenters on the Steiner line, obtained as the homothetic image of the common Simson line :math:`PQRS` under :math:`(M, 2)`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0167.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

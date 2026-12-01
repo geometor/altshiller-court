@@ -1,0 +1,21 @@
+:folio: 0245
+:page: 226
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 226 (§§ 515–517, Figs. 123–124)
+:language: en
+:status: ok
+
+Since Problem VI (:math:`PLC`) has four solutions and the parallel :math:`p'` may be taken on either side of :math:`p`, Problem IX (:math:`LCC`) admits up to eight solutions.
+
+.. FIG. 123: Given circles (A, a) and (B, b) with horizontal line p, required circle (O, r) tangent to all three, and dashed concentric circle (O, r + a) passing through A while touching dashed circle (B, b - a) and parallel line p'.
+
+**516. Problem X. The Problem of Apollonius.** *Draw a circle tangent to three given circles* (:math:`CCC`).
+
+Let :math:`(A, a)`, :math:`(B, b)`, and :math:`(C, c)` be the three given circles, and let :math:`(O, r)` be the required circle. Assuming :math:`a` is the smallest of the three radii, the concentric circle :math:`(O, r + a)` passes through :math:`A` and is tangent to the circles :math:`(B, b - a)` and :math:`(C, c - a)`. Thus the construction of :math:`(O, r + a)` reduces to Problem VII (:math:`PCC`), fixing the center :math:`O`. In general, the problem admits up to eight solutions.
+
+**517. Problem.** *On a given line to find a point the sum (or the difference) of whose distances from two given points shall have a given length.*
+
+.. FIG. 124: Two side-by-side diagrams for sum (left) and difference (right) of distances MA and MB from points A, B to point M on line p, showing reflection B' of B across p and circle (M, MB) tangent to arc (A, m).
+
+Let :math:`p` be the given line, :math:`A` and :math:`B` the given points, :math:`m` the given length, and :math:`M` the required point on :math:`p`. The circle :math:`(M, MB)` (Fig. 124) passes through the reflection :math:`B'` of :math:`B` across :math:`p` and is tangent to the

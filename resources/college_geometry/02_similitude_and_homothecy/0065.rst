@@ -1,0 +1,32 @@
+:folio: 0065
+:page: 46
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 46
+:language: en
+:status: ok
+
+10. Draw a line parallel to the base of a given triangle such that the segment intercepted on it by the remaining two sides subtends a given angle at a given point on the base.
+11. If :math:`m` denotes the side of a square inscribed in :math:`\triangle ABC` with two vertices lying on side :math:`BC = a`, and :math:`h` is the altitude to :math:`BC`, prove that :math:`m(a + h) = ah`.
+
+**§ 47. Theorem.** *In two homothetic figures, if a point of the first traces a circle, the corresponding point of the second also traces a circle.*
+
+Consider a homothecy :math:`(S, k)`. Let :math:`O` be the center and :math:`A` any point of the circle in the first figure (Fig. 33), and let :math:`O', A'` be their homothetic images in the second figure.
+
+*(Fig. 33)*
+
+By construction, :math:`\triangle SOA \sim \triangle SO'A'`; therefore:
+
+.. math::
+
+   O'A' : OA = SA' : SA = k; \qquad \text{hence} \qquad O'A' = k \cdot OA.
+
+Thus the distance :math:`O'A'` is constant: as :math:`A` moves around the circle of the first figure, :math:`A'` remains at the fixed distance :math:`k \cdot OA` from the fixed point :math:`O'`, tracing a circle with center :math:`O'` and radius :math:`k \cdot OA`.
+
+More concisely: *The homothetic of a circle is a circle.*
+
+*Note.* Observe carefully that (a) the centers :math:`O` and :math:`O'` of two homothetic circles are homologous points in the homothecy, and (b) the ratio of their radii equals the homothetic ratio.
+
+If one circle passes through the homothetic center, the second circle also passes through that center, and the two circles are tangent there.
+
+**§ 48. Problem.** *Let :math:`PQ` be a variable diameter of a given circle with center :math:`O`, and let :math:`A, B` be two fixed points collinear with :math:`O`. Find the locus of :math:`M = (AP, BQ)`.*

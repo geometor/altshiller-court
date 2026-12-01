@@ -13,9 +13,6 @@
 § 86. Exercises (1–4)
 =====================
 
-.. folio:: 0084
-   :page: 65
-
 Construct a triangle, given:
 
 1. :math:`a, A, bc`.
@@ -30,4 +27,5 @@ See :ref:`Commentary on § 86. Exercises (1–4) <ch03-art-086-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

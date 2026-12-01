@@ -1,0 +1,33 @@
+:folio: 0180
+:page: 161
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 161 (Exercises 1–4, Isotomic Conjugates & Medial Nagel Point, §§ 335–337)
+:language: en
+:status: ok
+
+EXERCISES
+~~~~~~~~~
+
+1. Apply Ceva's theorem to prove that in any triangle (a) the medians are concurrent; (b) the internal angle bisectors are concurrent; (c) the altitudes are concurrent. *Hint.* Use :math:`AF : AE = b : c`.
+2. A line parallel to side :math:`BC` of triangle :math:`ABC` intersects sides :math:`AB, AC` at :math:`B', C'`. Prove that lines :math:`BC'` and :math:`B'C` intersect on the median drawn from vertex :math:`A`.
+3. Given triangle :math:`ABC` and two points :math:`P, P'`, draw parallels through :math:`P'` to :math:`PA, PB, PC` meeting :math:`BC, CA, AB` at :math:`D', E', F'`, and parallels through :math:`P` to :math:`P'A, P'B, P'C` meeting :math:`BC, CA, AB` at :math:`D, E, F`. Prove that if :math:`AD', BE', CF'` are concurrent, then :math:`AD, BE, CF` are likewise concurrent.
+4. Centered at a point :math:`M` on side :math:`BC` of triangle :math:`ABC`, two circles are drawn passing through :math:`B` and :math:`C`, respectively, intersecting :math:`AB` again at :math:`N` and :math:`AC` again at :math:`P`. Determine the position of :math:`M` for which :math:`AM, BP, CN` are concurrent. *Hint.* Examine the traces on :math:`BC` of the perpendicular bisectors (mediators) of :math:`AB` and :math:`AC`.
+
+**335. Theorem.** *If the cevians joining three points on the sidelines of a triangle to the opposite vertices are concurrent, then the cevians joining their three isotomic points to the opposite vertices are also concurrent.*
+
+The proof follows the exact pattern used for reciprocal transversals (§ 321).
+
+**336. Definition.** The two points of concurrency paired in § 335 are called *isotomic conjugates* (or briefly *isotomic points*) with respect to the triangle.
+
+**337. Theorem.** *The incenter of a triangle coincides with the Nagel point of its medial triangle.*
+
+Let :math:`L` be the intersection of the extended inradius :math:`IX` with the cevian :math:`AX_a` (Fig. 92). From the two pairs of similar triangles :math:`IUX \sim UX_aI_a` and :math:`AIL \sim AI_aX_a`, we obtain:
+
+.. math::
+
+   XI : X_aI_a = IU : UI_a, \qquad IL : X_aI_a = IA : AI_a.
+
+The right-hand ratios are equal because the pairs :math:`A, U` and :math:`I, I_a` form a harmonic range (§ 120); hence :math:`XI = IL`. Moreover, :math:`XA' = A'X_a` (§ 160), so :math:`A'I` is a midline of triangle :math:`LX X_a` and therefore :math:`A'I \parallel AX_a`.
+
+Because :math:`A'I` and :math:`AX_a` are parallel lines passing through corresponding vertices :math:`A'` and :math:`A` of the homothetic triangles :math:`A'B'C'` (medial) and :math:`ABC` (§ 98), the line :math:`A'I` corresponds to the Nagel cevian :math:`AX_a`. The analogous correspondences for :math:`B'I` and :math:`C'I` show that :math:`A'I, B'I, C'I` concur at the Nagel point of :math:`A'B'C'`, which is therefore :math:`I`.

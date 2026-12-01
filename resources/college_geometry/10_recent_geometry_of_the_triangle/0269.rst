@@ -1,0 +1,25 @@
+:folio: 0269
+:page: 250
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 250
+:language: en
+:status: ok
+
+**567. Theorem.** *If a point has perpendicular distances to two sides of a triangle proportional to those two sides, then the point lies on the symmedian corresponding to the third side.*
+
+Here the point is assumed to lie inside the angle formed by the two sides under consideration.
+
+Suppose :math:`M` is a point whose distances to :math:`b` and :math:`c` are proportional to :math:`b` and :math:`c`, and let :math:`S` be the trace of :math:`AM` on :math:`BC` (Fig. 136). Then the distances from :math:`S` to :math:`b` and :math:`c` are likewise proportional to :math:`b` and :math:`c`, so :math:`S` divides :math:`BC` into segments in the ratio :math:`b^2 : c^2`, by the argument of § 565. Because there is a unique internal point dividing :math:`BC` in this ratio, :math:`S` is the foot of the symmedian, proving the theorem.
+
+**568. Theorem.** *If perpendiculars are dropped from a point on a symmedian (respectively, median) to the two including sides of a triangle, then the line joining the feet of these perpendiculars is perpendicular to the corresponding median (respectively, symmedian).*
+
+In :math:`\triangle ABC`, let :math:`AA'` and :math:`AS` denote the median and the symmedian issued from :math:`A` (Fig. 137). If :math:`MD, ME` are the perpendiculars to :math:`AB, AC` from a point :math:`M` on :math:`AS`, then quadrilateral :math:`ADME` is cyclic, and therefore
+
+.. math::
+
+   \angle DEM = \angle DAM = \angle EAA'.
+
+Because :math:`ME \perp AE`, it follows that :math:`ED \perp AA'`. By an analogous argument, :math:`GH \perp AS` (where :math:`NG \perp AB` and :math:`NH \perp AC` for a point :math:`N` on :math:`AA'`).
+
+**569. Theorem.** *If two antiparallels to two sides of a triangle are equal in length, they intersect on the symmedian relative to the third side of the triangle.*

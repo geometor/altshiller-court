@@ -13,16 +13,10 @@
 Loci (59–67)
 ============
 
-.. folio:: 0051
-   :page: 32
-
 59. :math:`A, B, C, D` are fixed points on a circle :math:`(O)`. The lines joining :math:`C, D` to a variable point :math:`P` meet :math:`(O)` again in :math:`Q, R`. Find the :term:`locus <geometric-locus>` of the second point of intersection :math:`S` of the two circles :math:`PQB, PRA`.
 60. Find the :term:`locus <geometric-locus>` of a point at which two given circles subtend equal angles.
 61. Given two points :math:`A, B`, collinear with the center :math:`O` of a given circle, and a variable diameter :math:`PQ` of this circle, find the :term:`locus <geometric-locus>` of the second point of intersection of the two circles :math:`APO, BQO`.
 62. On the sides :math:`OA, OB` of a given angle :math:`O` two variable points :math:`A', B'` are marked so that the ratio :math:`AA' : BB'` is constant, and on the segment :math:`A'B'` the point :math:`I` is marked so that the ratio :math:`A'I : B'I` is constant. Prove that the :term:`locus <geometric-locus>` of the point :math:`I` is a straight line.
-
-.. folio:: 0052
-   :page: 33
 
 63. A variable circle, passing through the vertex of a given angle, meets the sides of this angle in the points :math:`A, B`. Show that the :term:`locus <geometric-locus>` of the ends of the diameter parallel to the chord :math:`AB` consists of two straight lines.
 64. :math:`AA', BB'` are two rectangular diameters of a given circle :math:`(O)`. A variable secant through :math:`B` meets :math:`(O)` in :math:`M` and :math:`AA'` in :math:`N`. Show that the point of intersection :math:`P` of the tangent to :math:`(O)` at :math:`M` with the perpendicular to :math:`AA'` at :math:`N` describes a straight line.
@@ -37,4 +31,5 @@ See :ref:`Commentary on Loci (59–67) <ch01-review-loci-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

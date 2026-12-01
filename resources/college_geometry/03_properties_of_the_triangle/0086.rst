@@ -1,0 +1,35 @@
+:folio: 0086
+:page: 67
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 67
+:language: en
+:status: ok
+
+each sequence the sides of each triangle equal three-fourths of the sides of the preceding triangle in that sequence.
+
+**§ 93. Theorem.** *The area of the triangle whose sides are the medians of a given triangle equals three-fourths of the area of the given triangle.*
+
+The area of :math:`\triangle AA'K` (Fig. 48) is the sum of the areas of :math:`\triangle AKL` and :math:`\triangle A'KL`. These two triangles share the base :math:`KL`, and each has altitude equal to half the corresponding altitude of :math:`\triangle ABC`; therefore:
+
+.. math::
+
+   \text{area } \triangle AA'K : \text{area } \triangle ABC = KL : BC = \tfrac{3}{4} \quad (\S\,91).
+
+**§ 94. Theorem.** *Infinitely many triangles can be inscribed in a given circle having a given interior point as their centroid.*
+
+Choose an arbitrary point :math:`A` on the given circle :math:`(O)` and join it to the prescribed centroid :math:`G`. Extend :math:`AG` to :math:`A'` so that :math:`GA' = \tfrac{1}{2} GA`, and draw :math:`OA'`. The line through :math:`A'` perpendicular to :math:`OA'` intersects the circumcircle :math:`(O)` at the remaining two vertices :math:`B, C` of :math:`\triangle ABC`.
+
+A point :math:`A` produces a valid triangle whenever :math:`A'` lies inside :math:`(O)`. The locus of :math:`A'` is the circle :math:`(N)` corresponding to :math:`(O)` under the homothecy :math:`(G, -\tfrac{1}{2})`. Thus, if :math:`(N)` lies wholly inside :math:`(O)`, every point :math:`A` on :math:`(O)` yields a solution; otherwise, :math:`(O)` contains an arc from which :math:`A` is excluded.
+
+**§ 95. Problem.** *Construct a triangle given an altitude and a median from the same vertex together with the angle at that vertex* (:math:`h_a, m_a, A`).
+
+Let :math:`A'` and :math:`B'` be the midpoints of sides :math:`BC` and :math:`AC` of the required :math:`\triangle ABC`, and let :math:`AD` be the altitude from :math:`A`. Right triangle :math:`\triangle ADA'` can be constructed directly. The median :math:`AA'` subtends at :math:`B'` the known angle :math:`180^\circ - A`, furnishing one locus for :math:`B'`, while :math:`B'` also lies on the line joining the midpoints of :math:`AA'` and :math:`AD`. Their intersection fixes :math:`B'`, and :math:`\triangle ABC` follows at once.
+
+**Exercises**
+
+1. Prove that the line joining a vertex of a triangle to the midpoint of a median trisects the side opposite that vertex.
+2. Construct a triangle given the positions of two vertices and its centroid.
+3. Construct a triangle whose medians lie along three given concurrent lines, and show that one vertex may be selected arbitrarily on one of those lines.
+4. Prove that a line drawn through the centroid parallel to a side of a triangle splits the triangle's area in the ratio :math:`4 : 5`.
+5. Prove that the segments connecting the midpoints of the three sides partition a triangle into four congruent triangles.

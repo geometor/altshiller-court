@@ -1,0 +1,10 @@
+Folio 0302 (Page 283) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical statements, proofs, and equation labels encoded in concise structured scholarly notation from visual inspection of ``0302.png``.
+- **Running header**: ``Ch. X, §§ 680–683]    BROCARD GEOMETRY    283``
+- **Folio continuity**: Begins cleanly at § 680; § 683 breaks mid-sentence after ``∠ BCA = ECD,`` and continues on p. 284 (folio ``0303``).
+- **Articles**: §§ 680, 681, 682, 683 (start).
+- **Figures**: **Fig. 151** (adjoining circles :math:`(CA)` and :math:`(BA)` of :math:`\triangle ABC` intersecting at :math:`U`, with extensions :math:`AUD`, :math:`CUE` to circumcircle :math:`(O)`). Also references Fig. 150 in § 682.
+- **Mathematical notes**: Defines the Tarry point :math:`N` as the circumcircle antipode of the Steiner point :math:`R` (§§ 680–681), proves the midpoint-of-symmedian-chord characterization of the second Brocard triangle :math:`A_2 B_2 C_2` (§ 682), and begins proving that direct and indirect adjoint circles at vertex :math:`A` meet at :math:`A_2` (§ 683).

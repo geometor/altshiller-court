@@ -1,0 +1,37 @@
+:folio: 0150
+:page: 131
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Cyclic Quadrilateral — p. 131 (§§ 257–258, Fig. 78)
+:language: en
+:status: ok
+
+(c) Quadrilaterals :math:`ABCD` and :math:`A'BCD` (Fig. 77) share :math:`\triangle BCD`, while triangles :math:`ABD` and :math:`A'BD` have equal corresponding sides; hence the two quadrilaterals have equal area (are equivalent). By the same reasoning, :math:`DABC` and :math:`D'ABC` are equivalent. Therefore all three cyclic quadrilaterals :math:`ABCD`, :math:`A'BCD`, and :math:`ABCD'` are equivalent.
+
+(d) Let :math:`R` and :math:`S` denote the common circumradius and common area of :math:`ABCD`, :math:`A'BCD`, and :math:`ABCD'`. Starting from Ptolemy's relation (§ 255):
+
+.. math::
+
+   xy = ac + bd,
+
+multiplying by :math:`z` and applying :math:`abc = 4RS` (§ 86) yields:
+
+.. math::
+
+   xyz = acz + bdz = 4R(\text{area } A'CD + \text{area } A'CB),
+
+that is:
+
+.. math::
+
+   xyz = 4RS.
+
+.. enunciation::
+
+   **258. Theorem.** *In a cyclic quadrilateral, the four perpendiculars dropped from the midpoints of the sides onto the respectively opposite sides are concurrent.*
+
+Let :math:`O` and :math:`J` be the circumcenter and centroid (§ 243) of cyclic quadrilateral :math:`ABCD`, and let :math:`P, Q, R, S` be the midpoints of sides :math:`AB, BC, CD, DA` (Fig. 78). Let the perpendicular :math:`SS'` from :math:`S` to :math:`BC` intersect line :math:`OJ` at :math:`M`. Since :math:`SS' \parallel OQ` (both are perpendicular to :math:`BC`) and :math:`J` is the midpoint of :math:`QS`, it follows that :math:`J` is also the midpoint of :math:`OM`.
+
+.. [FIG. 78 — Cyclic quadrilateral ABCD in (O) with midpoints P, Q, R, S, centroid J, maltitude SS', anticenter M, and orthocenters H_a, H_d]
+
+Consequently, :math:`SS'` passes through :math:`M`, the reflection of circumcenter :math:`O` across centroid :math:`J`. Because :math:`M` is independent of which side was chosen, all four such perpendiculars concur at :math:`M`.

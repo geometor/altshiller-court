@@ -1,0 +1,31 @@
+Folio 0141 (Page 122) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0140 (Page 121, Review Exercises 80–91)
+- **Current Folio** (``0141.rst``): Page ``122``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0142 (Page 123)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``122 / PROPERTIES OF THE TRIANGLE / [Ch. III``
+- **Exercises**: Miscellaneous Exercises 92–106 (continuing onto p. 123).
+- **Hyphenations Resolved**: None on this page.
+- **Diplomatic Notes**:
+  - In Ex. 94, the scan prints ``perpendicular from B to DF``, an evident misprint for ``DE`` (since only altitudes ``AD, BE`` are defined and the hypothesis reads ``LB^2 = LD · LE``).
+  - In Ex. 97, the scan prints ``lines XY, YZ`` for the chords joining contact points :math:`X, Y, Z` on :math:`BC, CA, AB` (by symmetry between :math:`B` and :math:`C`, :math:`XY` and :math:`XZ` would be expected if :math:`X \in BC`; printed lettering is preserved and flagged here).
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every identity (:math:`4R^2 h^2(t^2 - h^2) = t^4(m^2 - h^2)` in Ex. 96), construction datum, and lettering.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0141.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

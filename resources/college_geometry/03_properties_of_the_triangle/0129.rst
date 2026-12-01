@@ -1,0 +1,19 @@
+:folio: 0129
+:page: 110
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 110
+:language: en
+:status: ok
+
+Indeed, the two orthocentric groups :math:`HABC, O O_a O_b O_c` are symmetrical with respect to their common nine-point center :math:`N`; hence the first group may be derived from the second in precisely the same manner in which the second has been derived from the first.
+
+.. FIG. 72 — Orthocentric group HABC in circumcircle (O) with altitudes AD, BE, CF, common nine-point circle (N) through A', B', C', D, E, F, P, Q, R, reflected orthocentric group O O_a O_b O_c of circumcenters with altitude feet D', E', F', and centroids G_a, G_b
+
+**227. Theorem.** *The four centroids of an orthocentric group of triangles form an orthocentric group.*
+
+The centroids :math:`G, G_a, G_b, G_c` of the four triangles :math:`ABC, BCH, CHA_c` :math:`HAB` of an orthocentric group (Fig. 72) correspond to the orthocenters :math:`H, A, B, C` of these triangles in the homothecy :math:`(N, -\tfrac{1}{3})` (§ 209); hence the proposition.
+
+**228. Theorem.** *The nine-point circle of an orthocentric group of triangles is concentric with the nine-point circle of the orthocentric group formed by the centroids of the given group of triangles.*
+
+Indeed, the nine-point circle :math:`(N_g)` of the orthocentric group :math:`G G_a G_b G,` (§ 227) corresponds to the nine-point circle :math:`(N)` of the group :math:`HABC` in the homothecy :math:`(N, -\tfrac{1}{3})`; hence :math:`N` is the common center of the two circles :math:`(N)` and :math:`(N_g)`.

@@ -205,27 +205,8 @@ def extract_depaginated_blocks(
 
 
 def render_blocks_with_folios(blocks: list[FolioBlock]) -> str:
-    """Render ``FolioBlock`` list to RST, emitting ``.. folio::`` milestones at folio transitions."""
-    out: list[str] = []
-    seen_folios: set[str] = set()
-    active_folio: str | None = None
-
-    for blk in blocks:
-        start_fid, start_page = blk.primary_folio
-        if start_fid != active_folio and start_fid not in seen_folios:
-            out.append(f".. folio:: {start_fid}\n   :page: {start_page}")
-            seen_folios.add(start_fid)
-            active_folio = start_fid
-
-        out.append(blk.text)
-
-        for extra_fid, extra_page in blk.folios[1:]:
-            if extra_fid not in seen_folios:
-                out.append(f".. folio:: {extra_fid}\n   :page: {extra_page}")
-                seen_folios.add(extra_fid)
-                active_folio = extra_fid
-
-    return "\n\n".join(out)
+    """Render ``FolioBlock`` list to seamless RST prose (source folios live in ``:folios:`` frontmatter)."""
+    return "\n\n".join(blk.text for blk in blocks if blk.text.strip())
 
 
 CH01_SECTION_META: dict[str, tuple[str, str, str, str]] = {
@@ -685,9 +666,8 @@ def copy_referenced_graphics(
             if svg_src.is_file():
                 shutil.copy2(svg_src, dest_item_dir / svg_src.name)
                 copied_svgs += 1
-
-            for suffix in (".png", ".inverted.png"):
-                png_src = source_chap_dir / f"{stem}{suffix}"
+            else:
+                png_src = source_chap_dir / f"{stem}.png"
                 if png_src.is_file():
                     shutil.copy2(png_src, dest_item_dir / png_src.name)
                     copied_pngs += 1

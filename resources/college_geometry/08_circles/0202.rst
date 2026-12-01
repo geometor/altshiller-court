@@ -1,0 +1,38 @@
+:folio: 0202
+:page: 183
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 183
+:language: en
+:status: ok
+
+4. If the vertices of a triangle :math:`(P)` have for their polars, with respect to a circle :math:`(O)`, the sides of the triangle :math:`(Q)`, show that the vertices of the triangle :math:`(Q)` have for their polars the sides of the triangle :math:`(P)`.
+
+5. Through a given point to draw a line passing through the inaccessible center of a given circle.
+
+6. A variable circle passes through a fixed point :math:`C`, and two fixed points :math:`H, K` are conjugate with respect to the circle; prove that the center of the circle lies on a straight line perpendicular to the line joining :math:`C` to the midpoint of :math:`HK`.
+
+7. On a given line to find two points which shall be equidistant from a given point on the line, and conjugate with respect to a given circle.
+
+8. Show that (a) the two poles of the common chord of two orthogonal circles with respect to these circles coincide with the centers of the given circles; (b) if :math:`AB, CD` are two harmonic segments, the harmonic conjugate of the midpoint of :math:`AB` with respect to the pair :math:`C, D` coincides with the harmonic conjugate of the midpoint of :math:`CD` with respect to the pair :math:`A, B`.
+
+9. Show that the polar circle of a triangle cuts the sides of the triangle harmonically.
+
+10. Prove that the pole of the line joining two conjugate points is the orthocenter of the triangle determined by the two given points and the center of the circle.
+
+11. If :math:`X` is any point on the side :math:`BC` of the triangle :math:`ABC`, show that the circle on :math:`AX` as diameter is orthogonal to the polar circle of the triangle.
+
+12. A line meets two given circles in two pairs of points. Find two points on this line such that each shall be the point of intersection of the two polars of the other with respect to the two given circles.
+
+13. Infinitely many triangles can be constructed that are self-polar with respect to a given circle and share a common vertex. Prove that: (a) their centroids are collinear; (b) their orthocenter is a fixed point; (c) their circumcenters lie on a fixed straight line.
+
+14. Let :math:`P, Q` be the midpoints of two chords :math:`AB, CD` of a circle. Prove that if :math:`AB` bisects :math:`\angle CPD`, then :math:`CD` bisects :math:`\angle AQB`.
+
+15. Let :math:`A, B` be the orthogonal projections of a point :math:`M` on a circle :math:`(O)` onto two perpendicular diameters :math:`u, v`. Prove that the line joining the projections onto :math:`u, v` of the pole of :math:`AB` with respect to :math:`(O)` is tangent to :math:`(O)`.
+
+16. Let :math:`P, Q` be any two points, and let :math:`PM, QN` be the perpendiculars dropped from each point onto the polar of the other with respect to a circle with center :math:`O`. Prove that :math:`OP : PM = OQ : QN`.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. Prove that: (a) the perpendiculars drawn to the mediator of a side of a triangle at the points where that mediator meets the remaining two sides pass through vertices of the tangential triangle; (b) the line :math:`AI` intersects the sides :math:`XY, XZ` in two points :math:`P, Q` that are inverse with respect to the incircle :math:`(I) = XYZ`, and the perpendiculars to :math:`AI` at :math:`P, Q` pass through the vertices :math:`B, C` of the triangle :math:`ABC`.

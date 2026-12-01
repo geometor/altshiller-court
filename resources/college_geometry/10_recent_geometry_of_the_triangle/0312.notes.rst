@@ -1,0 +1,10 @@
+Folio 0312 (Page 293) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Numbered supplementary exercises encoded in concise structured scholarly notation from visual inspection of ``0312.png``.
+- **Running header**: ``Ch. X]    EXERCISES    293``
+- **Folio continuity**: Concludes Chapter X Supplementary Exercises (Exercises 22–26) and the main text of Chapter X. Followed by blank verso leaf ``0313`` (p. 294, skipped) before Historical and Bibliographical Notes on folio ``0314`` (p. 295).
+- **Articles**: Chapter X Supplementary Exercises 22–26.
+- **Figures**: None on this page.
+- **Mathematical notes**: Final five exercises on Brocard points, Brocard angle invariance for an equilateral triangle's pedal triangles, Brocard circle through orthocenter characterization of equilateral triangles, and reflection triangles of the Brocard points.

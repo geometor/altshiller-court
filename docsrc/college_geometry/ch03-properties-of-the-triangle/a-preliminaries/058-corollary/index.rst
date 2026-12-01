@@ -13,9 +13,6 @@
 § 58. Corollary
 ===============
 
-.. folio:: 0073
-   :page: 54
-
 .. enunciation::
 
    *If* :math:`AB = a` *and* :math:`CD = b`\ *, we have* :math:`b = 2apq : (p^2 - q^2)`\ *.*
@@ -35,4 +32,5 @@ See :ref:`Commentary on § 58. Corollary <ch03-art-058-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

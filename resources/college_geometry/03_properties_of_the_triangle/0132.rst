@@ -1,0 +1,31 @@
+:folio: 0132
+:page: 113
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: The Orthocentric Quadrilateral — p. 113 (§§ 232–235, Fig. 73)
+:language: en
+:status: ok
+
+vertices :math:`B, C` of :math:`ABC` and have its center on the circumcircle of :math:`ABC`. This proposition, however, was proved independently (§ 122).
+
+The circle having :math:`I_b I_c` for diameter corresponds to the circle having :math:`BC` for diameter. Both these circles were considered before, independently (§§ 122, 175).
+
+The student may find other examples of this kind.
+
+.. enunciation::
+
+   **233. Theorem.** *The area of the triangle formed by the excenters of a given acute-angled triangle is equal to the product of the perimeter and the circumradius of the given triangle.*
+
+.. enunciation::
+
+   **234. Theorem.** *For an acute-angled triangle, the sum of the distances from its vertices to the respective sides of the orthic triangle equals the circumdiameter of the given triangle plus the distance from the orthocenter to one side of the orthic triangle.*
+
+These propositions arise as translations of results established earlier (§§ 199, 146).
+
+.. enunciation::
+
+   **235. Theorem.** *The line segment connecting the orthocenter of a triangle to the circumcenter of its excentral triangle is bisected by the incenter of the medial triangle.*
+
+.. [FIG. 73 — Triangle H O_i I with midpoints O of O_i I and I' of H O_i, medians HO and I I' meeting at G]
+
+In triangle :math:`ABC`, let :math:`O_i` (Fig. 73) denote the circumcenter of the excentral triangle :math:`I_a I_b I_c`; by § 231 b, :math:`O_i` is the reflection of the incenter :math:`I` across the circumcenter :math:`O` of :math:`ABC`. Letting :math:`H` and :math:`G` be the orthocenter and centroid of :math:`ABC`, the relation :math:`HG = 2 GO` (§ 201) implies that :math:`G` is likewise the centroid of :math:`\triangle HIO_i`. Therefore the median :math:`IG` passes through the midpoint :math:`I'` of :math:`HO_i`, with :math:`IG = 2 GI'`, meaning :math:`I'` is the image of :math:`I` under the homothecy :math:`(G, -\tfrac{1}{2})`. Thus :math:`I'` corresponds in the medial triangle :math:`A'B'C'` to the incenter :math:`I` of :math:`ABC` (§ 98), establishing the theorem.

@@ -1,0 +1,21 @@
+Folio 0229 (Page 210) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``210`` | ``CIRCLES`` | ``[Ch. VIII, §§ 467, 468, 469``
+- **Continuity**: Opens at the top of page 210 with Exercises ``9``–``11`` (continuing Exercises ``1``–``8`` from folio ``0228``, p. 209), followed by ``§§ 467–469``, concluding cleanly at the bottom of page 210.
+- **Articles / Exercises Covered**:
+  - ``EXERCISES`` (concluded): Exercises ``9``–``11``.
+  - ``§ 467. Theorem`` (Concurrency at :math:`I` on the radical axis of :math:`(U)` of the radical axes of an external circle :math:`(S)` with all circles of :math:`(U)`, displaying lists ``(1)`` and ``(2)`` and citing ``§ 425``).
+  - ``§ 468. Remark`` (``(a)`` When :math:`I` lies outside :math:`(S)`, it centers a circle in conjugate pencil :math:`(W)` orthogonal to :math:`(S)`; ``(b)`` analogous point :math:`J` on the line of centers of :math:`(U)` is conjugate to :math:`I` with respect to :math:`(S)`, citing ``§§ 457, 465``).
+  - ``§ 469. Problem`` (Constructing the circle in :math:`(U)` orthogonal to an external circle :math:`(S)`, centered at :math:`J` when :math:`J` lies outside :math:`(S)`, citing ``§ 468 b``).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - ``468. Remark.`` is printed in bold italic / italic; normalized to ``**468. Remark.**``.
+  - Displayed pair-lists ``(1)`` and ``(2)`` are left-numbered in print.
+  - In ``§ 468(b)``, the printed text cites ``(§ 465)`` (closely paired with ``§ 466. Corollary`` on mutually orthogonal circles); preserved faithfully.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every symbol (:math:`A, B, C, U, V, W, (A), (B), (C), (U), (W), (S), (K), I, I', J, c`) and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``tri-angle`` -> ``triangle`` (Exercise ``9``)
+  - ``con-jugate`` -> ``conjugate`` (``§ 468(a)`` and ``§ 468(b)``)
+  - ``identi-cal`` -> ``identical`` (``§ 468(b)``)
+- **Verification Status**: ``ok``

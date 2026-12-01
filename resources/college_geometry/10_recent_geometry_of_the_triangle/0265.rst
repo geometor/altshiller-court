@@ -1,0 +1,35 @@
+:folio: 0265
+:page: 246
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 246 (§§ 552–557, Exercises 1–2)
+:language: en
+:status: ok
+
+**552. Definition.** The vertices :math:`L'' = (BM', CN')`, :math:`M'' = (CN', AL')`, and :math:`N'' = (AL', BM')` of the triangle bounded by the lines :math:`AL', BM', CN'` (§ 547) are called the *harmonic associates* of :math:`P` with respect to triangle :math:`ABC`.
+
+**553. Theorem.** *The harmonic associates of* :math:`P` *(§ 552) lie on the lines* :math:`AP, BP, CP` *and are harmonically separated from* :math:`P` *by the vertex-trace pairs* :math:`(A, L)`, :math:`(B, M)`, *and* :math:`(C, N)`, *respectively.*
+
+Cutting the two harmonic pencils (Fig. 133)
+
+.. math::
+
+   B(ACMM') = -1, \qquad C(ABNN') = -1
+
+by the transversal :math:`APL` shows that both :math:`BM'` and :math:`CN'` pass through the harmonic conjugate of :math:`P` with respect to :math:`A` and :math:`L`. Thus that harmonic conjugate coincides with :math:`L'' = BM' \cap CN'`, and similarly for :math:`M''` and :math:`N''`.
+
+**554. Corollary.** *The triangle* :math:`L''M''N''` *of harmonic associates of* :math:`P` *is perspective to* :math:`ABC` *with center of perspectivity* :math:`P` *and axis of perspectivity equal to the trilinear polar of* :math:`P` *for* :math:`ABC`.
+
+**555. Remark.** Given triangle :math:`ABC` and a line :math:`p = L'M'N'`, the lines :math:`AL', BM', CN'` form triangle :math:`L''M''N''`, and the lines :math:`AL'', BM'', CN''` concur at the harmonic pole :math:`P` of :math:`p` with respect to :math:`ABC`.
+
+**556. Theorem.** *The point* :math:`P` *and its three harmonic associates* :math:`L'', M'', N''` *with respect to triangle* :math:`ABC` *form a four-point group such that any three determine a triangle circumscribed about and perspective to* :math:`ABC`, *with the fourth point as center of perspectivity.*
+
+The corresponding axes of perspectivity are :math:`L'MN`, :math:`LM'N`, and :math:`LMN'` (together with :math:`L'M'N'`), as follows directly from Fig. 133.
+
+**557. Remark.** Although Fig. 133 was built starting from :math:`ABC` and :math:`P`, starting instead from :math:`ABC` and any one harmonic associate, say :math:`L''`, reproduces the exact same configuration, because the harmonic conjugate of :math:`L''` with respect to :math:`A, L` recovers :math:`P`.
+
+EXERCISES
+---------
+
+1. Prove that the orthic axis of a triangle is the trilinear polar of the orthocenter with respect to both the given triangle and its orthic triangle, and that the vertices of the given triangle are the harmonic associates of the orthocenter with respect to the orthic triangle.
+2. Prove that the trilinear polar of the incenter of a triangle passes through the feet of the external angle bisectors, and that this line is perpendicular to the line joining the

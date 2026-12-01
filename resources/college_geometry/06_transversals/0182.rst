@@ -1,0 +1,60 @@
+:folio: 0182
+:page: 163
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 163 (Van Aubel's & Desargues' Theorems, §§ 341–343)
+:language: en
+:status: ok
+
+**341. Corollary.** *We have:*
+
+.. math::
+
+   \frac{AS}{AL} + \frac{BS}{BM} + \frac{CS}{CN} = 2.
+
+Indeed, writing
+
+.. math::
+
+   \frac{AS}{AL} = \frac{AL - SL}{AL} = 1 - \frac{SL}{AL},
+
+and forming the analogous expressions for the remaining two ratios, addition yields the stated identity.
+
+**342. Theorem.** *If* :math:`LMN` *is the cevian triangle of a point* :math:`S` *with respect to triangle* :math:`ABC`, *then:*
+
+.. math::
+
+   \frac{AS}{SL} = \frac{AM}{MC} + \frac{AN}{NB}.
+
+Draw lines through :math:`C` and :math:`B` parallel to :math:`ASL` intersecting :math:`BM` and :math:`CN` at :math:`E` and :math:`D`, respectively. By similar triangles:
+
+.. math::
+
+   \begin{aligned}
+   AS : EC &= AM : MC, \\
+   AS : DB &= AN : NB, \\
+   SL : EC &= BL : BC, \\
+   SL : DB &= LC : BC.
+   \end{aligned}
+
+Dividing the sum of the first two equalities by the sum of the last two immediately produces the stated formula.
+
+**343. Desargues' Theorem.** *Given two triangles* :math:`ABC` *and* :math:`A'B'C'`, *if the three lines* :math:`AA', BB', CC'` *are concurrent at a point* :math:`S`, *then the three intersections* :math:`P \equiv (BC, B'C')`, :math:`Q \equiv (CA, C'A')`, *and* :math:`R \equiv (AB, A'B')` *lie on a straight line* :math:`s`. *Conversely.*
+
+Cutting the three triangles :math:`SBC, SCA, SAB` (Fig. 93) by the transversals :math:`PB'C', QC'A', RA'B'`, respectively, Menelaus' theorem gives, both in magnitude and in sign:
+
+.. math::
+
+   \frac{SB'}{B'B} \cdot \frac{BP}{PC} \cdot \frac{CC'}{C'S} = -1, \qquad
+   \frac{SC'}{C'C} \cdot \frac{CQ}{QA} \cdot \frac{AA'}{A'S} = -1, \qquad
+   \frac{SA'}{A'A} \cdot \frac{AR}{RB} \cdot \frac{BB'}{B'S} = -1.
+
+Multiplying these three identities and canceling common factors yields:
+
+.. math::
+
+   \frac{BP}{PC} \cdot \frac{CQ}{QA} \cdot \frac{AR}{RB} = -1,
+
+which establishes the collinearity of :math:`P, Q, R` (§ 313).
+
+Conversely, assume that :math:`P, Q, R` are collinear. Let :math:`S` be the point of intersection of lines :math:`BB'` and :math:`CC'`; it remains to show that line :math:`AA'` also passes through :math:`S`.

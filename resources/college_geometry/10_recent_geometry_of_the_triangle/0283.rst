@@ -1,0 +1,17 @@
+:folio: 0283
+:page: 264
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 264
+:language: en
+:status: ok
+
+**614. Theorem.** *The traces on the circumcircle of any two symmedians of a triangle are collinear with the center of the Apollonian circle passing through the third vertex.*
+
+Indeed, the lines :math:`BC` and :math:`B'C'` (§ 611) (Fig. 144) intersect the Lemoine axis in the same point :math:`L` (§ 612).
+
+**615. Theorem.** *The two lines joining two vertices of a triangle to the circumcircle traces of the other vertex's symmedian (namely :math:`BC'` and :math:`B'C`) meet at the trace of the third symmedian on the Lemoine axis.*
+
+The lines :math:`BC'` and :math:`B'C` intersect in the center of similitude :math:`L'` of the two Apollonian circles :math:`(M)` and :math:`(N)` (§ 611), and this point is simultaneously the trace of the symmedian :math:`AKA'` on the Lemoine axis :math:`LMN` (§ 613).
+
+**616. Theorem.** *The three traces of the symmedians of a triangle on its circumcircle form a triangle possessing the same Apollonian circles as the original triangle.*

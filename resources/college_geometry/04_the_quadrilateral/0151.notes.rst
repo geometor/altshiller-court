@@ -1,0 +1,29 @@
+Folio 0151 (Page 132) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0150 (Page 131, §§ 257–258, Fig. 78)
+- **Current Folio** (``0151.rst``): Page ``132``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0152 (Page 133)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``132 / THE QUADRILATERAL / [Ch. IV, §§ 259–264``
+- **Article Numbers**: §§ 259, 260 (definition of *anticenter*), 261, 262, 263 (concurrency of the four nine-point circles at the anticenter), and start of § 264 (equation (1), proof continuing onto p. 133).
+- **Cross-References on Page**: Fig. 78; §§ 106, 195, 210, 242, 258, 261.
+- **Hyphenations Resolved**: None on this page.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every identity (:math:`AH_d = 2OQ = DH_a`, :math:`MA^2 + MD^2 = 2MS^2 + \tfrac{1}{2}AD^2`) and cross-reference.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text references Fig. 78 from p. 131).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0151.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

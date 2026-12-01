@@ -1,0 +1,57 @@
+:folio: 0297
+:page: 278
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 278
+:language: en
+:status: ok
+
+The same result holds for the second Brocard point.
+
+Observe that :math:`\triangle A'B'C'` is obtained from :math:`\triangle ABC` by a counterclockwise rotation through angle :math:`2\omega` about the circumcenter :math:`O` of :math:`\triangle ABC`, since
+
+.. math::
+
+   \angle AOA' = 2\,\angle ACA' = 2\omega.
+
+**662. Remark.** Point :math:`\Omega` is the second Brocard point of :math:`\triangle A'B'C'`, because
+
+.. math::
+
+   \angle \Omega A'C' = \angle CA'C' = \angle CBC' = \omega,
+
+and similarly
+
+.. math::
+
+   \angle \Omega C'B' = \angle BC'B' = \angle BAB' = \omega.
+
+**663. Corollary.** *The two Brocard points of a triangle lie at equal distances from its circumcenter.*
+
+Between the two congruent triangles :math:`ABC` and :math:`A'B'C'`, point :math:`\Omega'` of :math:`\triangle ABC` corresponds to point :math:`\Omega` of :math:`\triangle A'B'C'`; therefore :math:`\Omega` and :math:`\Omega'` are equidistant from their common circumcenter.
+
+**664. Theorem.** *The pedal triangle of either Brocard point is similar to the given triangle.*
+
+Let :math:`L, M, N` be the orthogonal projections of the Brocard point :math:`\Omega` onto sides :math:`BC, CA, AB` of :math:`\triangle ABC` (Fig. 149). Using the definition of the Brocard point together with the two cyclic quadrilaterals :math:`\Omega MAN` and :math:`\Omega NBL`, we obtain successively
+
+.. math::
+
+   \begin{aligned}
+   \angle A &= \angle \Omega AN + \angle \Omega AM = \angle \Omega BL + \angle \Omega AM = \angle \Omega NL + \angle \Omega AM \\
+            &= \angle \Omega NL + \angle \Omega NM = \angle MNL.
+   \end{aligned}
+
+The same holds for the remaining pairs of angles of :math:`\triangle ABC` and :math:`\triangle MNL`, and analogously for :math:`\Omega'`.
+
+**665. Corollary.** *The pedal triangles of the two Brocard points are congruent.*
+
+Indeed, they are similar (§ 664) and share the same circumcircle (§ 654).
+
+EXERCISES
+~~~~~~~~~
+
+1. Prove that the antipedal triangles of the Brocard points are similar to the given triangle.
+
+2. Construct a triangle given, in position, two extended side lines and one Brocard point.
+
+3. Prove that: (a) :math:`\triangle \Omega CA` and :math:`\triangle \Omega' BA` are similar (and identify further pairs of similar triangles); (b) :math:`A\Omega : A\Omega' = b : c` (and state two analogous relations); (c) :math:`B\Omega \cdot C\Omega' = C\Omega \cdot A\Omega' = A\Omega \cdot B\Omega'`; (d) :math:`c \cdot C\Omega = b \cdot B\Omega'` (and state two analogous relations); (e) :math:`A\Omega : B\Omega : C\Omega = (b : a) : (c : b) : (a : c)`, and analogously for :math:`\Omega'`.

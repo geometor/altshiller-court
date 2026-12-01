@@ -1,0 +1,36 @@
+:folio: 0240
+:page: 221
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Exercises & Supplementary Exercises — p. 221
+:language: en
+:status: ok
+
+EXERCISES
+---------
+
+1. If the squares of the radii of three given circles are all increased or all diminished by the same constant, prove that the radical center of the three circles remains unchanged.
+2. Prove that the radical center of the three circles having the sides of a triangle as diameters coincides with the orthocenter of the triangle.
+3. Prove that the orthocenter of triangle :math:`ABC` is the radical center of the three circles constructed on three cevians :math:`AP, BQ, CR` as diameters.
+4. Construct a circle such that the tangents drawn to it from three given points have prescribed lengths.
+5. Find a point that is concyclic with its three inverses with respect to three given circles.
+6. Given three nonintersecting circles, prove that the three pairs of limiting points formed by taking the circles in pairs are concyclic.
+7. Prove that the three pairwise antiradical axes of three given circles are concurrent.
+8. If each of three given circles is tangent to the other two, prove that their orthogonal circle is a tritangent circle of the triangle formed by their centers.
+9. Given three circles, construct a fourth circle whose radical axes with the three given circles pass respectively through three given points.
+10. Given three circles with noncollinear centers, prove that any three of their six circles of antisimilitude whose centers are collinear form a coaxal pencil.
+11. Prove that the distances of an isodynamic point of three circles from their centers are proportional to the radii of the respective circles.
+12. Given three circles :math:`(A), (B), (C)`, let a line parallel to :math:`BC` meet :math:`AB` and :math:`AC` in :math:`D` and :math:`E`. If :math:`(D)` and :math:`(E)` are the circles centered at :math:`D` and :math:`E` coaxal with :math:`(A), (B)` and :math:`(A), (C)` respectively, prove that the radical axis of :math:`(D), (E)` coincides with the radical axis of :math:`(B), (C)`.
+13. Prove that: (a) if three pairs of points lie on the three sidelines of a triangle such that every two pairs are concyclic, then all six points lie on one circle; (b) if three pairs of points :math:`A', A''`; :math:`B', B''`; :math:`C', C''` on the sides :math:`BC, CA, AB` of triangle :math:`ABC` satisfy
+
+.. math::
+
+   AC' \cdot AC'' = AB' \cdot AB'', \qquad BA' \cdot BA'' = BC' \cdot BC'', \qquad CB' \cdot CB'' = CA' \cdot CA'',
+
+then all six points are concyclic.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. Prove that the foot of the perpendicular dropped from the orthocenter of a triangle to the line joining a vertex to the intersection of the opposite side with the corresponding side of the orthic triangle lies on the circumcircle of the triangle.
+2. Construct a triangle given, in position, its orthocenter, one vertex, and the point of intersection of the opposite side with the corresponding side of its orthic triangle.

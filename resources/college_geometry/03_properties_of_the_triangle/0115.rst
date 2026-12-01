@@ -1,0 +1,77 @@
+:folio: 0115
+:page: 96
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 96
+:language: en
+:status: ok
+
+If :math:`H` is the orthocenter of :math:`ABC` and :math:`P` the trace of the altitude :math:`AD` on the side :math:`B'C'`, we have:
+
+.. math::
+
+   PU^2 = PU'^2 = AU^2 - AP^2 = HU^2 - HP^2;
+
+hence:
+
+.. math::
+
+   \begin{aligned}
+   AU^2 - HU^2 &= AP^2 - HP^2 = (AP + PH)(AP - PH) \\
+               &= AH(PD - PH) = AH \cdot HD,
+   \end{aligned}
+
+or:
+
+.. math::
+
+   HU^2 = AU^2 - AH \cdot HD.
+
+Now, by assumption:
+
+.. math::
+
+   AU = BV = CW;
+
+hence (§ 177):
+
+.. math::
+
+   HU = HV = HW.
+
+**182. Problem.** *Construct a triangle, given its altitudes* :math:`(h_a, h_b, h_c)`.
+
+We have:
+
+.. math::
+
+   a h_a = b h_b = c h_c \; (= 2S).
+
+Dividing by :math:`h_a h_b`, we obtain:
+
+.. math::
+
+   a : h_b = b : h_a = c : m,
+
+where :math:`m = h_a h_b : h_c` and is therefore readily constructed as a fourth proportional to the three given altitudes.
+
+The required triangle is thus similar to the triangle :math:`DEF` in which :math:`EF = h_b`, :math:`FD = h_a`, and :math:`DE = m`. On the altitude :math:`DK` of this triangle lay off :math:`DL = h_a`. The parallel through :math:`L` to :math:`EF` meets :math:`DE, DF` in the vertices :math:`B, C` of the required triangle :math:`ABC`, whose third vertex :math:`A` coincides with :math:`D`.
+
+The solution of the proposed problem depends upon the construction of the triangle :math:`DEF`, so that we must have:
+
+.. math::
+
+   h_a + h_b > m > h_a - h_b,
+
+or, replacing :math:`m` by its value and dividing by :math:`h_a h_b`:
+
+.. math::
+
+   \left(\frac{1}{h_b} + \frac{1}{h_a}\right) > \frac{1}{h_c} > \left(\frac{1}{h_b} - \frac{1}{h_a}\right).
+
+EXERCISES
+---------
+
+1. Prove that the circumcenter of a triangle is the orthocenter of its medial triangle.
+2. Construct a triangle, given, in position, the orthocenter and a vertex, and the directions of the sides passing through that vertex.
+3. Construct a triangle, given, in position, the orthocenter and two vertices.

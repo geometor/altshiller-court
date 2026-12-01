@@ -1,0 +1,41 @@
+:folio: 0185
+:page: 166
+:book: Chapter VII
+:section: 07_harmonic_division
+:title: Chapter VII: Harmonic Division — p. 166 (§§ 345–346)
+:language: en
+:status: ok
+
+VII · HARMONIC DIVISION
+=======================
+
+**345. Definition.** Suppose points :math:`C, D` divide segment :math:`AB` internally and externally in the same ratio (§ 54). Treating the segments along line :math:`ABCD` as directed segments (§ 306) and expressing the division ratios of :math:`AB` by :math:`C, D` as
+
+.. math::
+
+   AC : CB, \qquad AD : DB,
+
+the first ratio is positive and the second is negative. Consequently, both in magnitude and in sign:
+
+.. math::
+
+   \begin{aligned}
+   \text{(a)} \qquad &(AC : CB) + (AD : DB) = 0, \\
+   \text{(b)} \qquad &\frac{AC}{CB} = -\frac{AD}{DB}, \qquad \text{or} \qquad \frac{AC}{CB} : \frac{AD}{DB} = -1.
+   \end{aligned}
+
+Relation (b) is commonly abbreviated by the symbol :math:`(ABCD) = -1`, and the four points are said to constitute a *harmonic range*.
+
+**346. Theorem.** *When the segments of a harmonic range* :math:`(ABCD) = -1` *are measured from the midpoint* :math:`O` *of segment* :math:`AB`, *we have, both in magnitude and in sign:*
+
+.. math::
+
+   \text{(c)} \qquad OC \cdot OD = OA^2.
+
+From formula (b) by componendo and dividendo we obtain:
+
+.. math::
+
+   \text{(d)} \qquad \frac{AC + CB}{AC - CB} = \frac{AD - DB}{AD + DB}.
+
+Applying the directed-segment identities of §§ 306, 307, we have, both in magnitude and in sign:

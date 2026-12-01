@@ -4,7 +4,7 @@
 :title: Chapter VI: Transversals
 :folio: 0170
 :page: 151
-:folios: 0170–0184
+:folios: 0170
 :pages: 151–165
 
 .. _ch06-transversals:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>`
 .. toctree::
    :hidden:
 
+   summary
    commentary

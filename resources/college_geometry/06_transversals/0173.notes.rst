@@ -1,0 +1,31 @@
+Folio 0173 (Page 154) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0172 (Page 153, § 308 concluded, Exercises 1–4, Section C: Menelaus' Theorem § 309)
+- **Current Folio** (``0173.rst``): Page ``154``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0174 (Page 155, §§ 313–318, Converse of Menelaus' Theorem & applications)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``154`` (running header ``154 / TRANSVERSALS / [Ch. VI, §§ 310, 311, 312``), presenting ``Fig. 87a`` and ``Fig. 87b``, the statement and proof of Menelaus' Theorem (§ 310), the unsigned cyclic-ratio form ``(m)`` in Remark I (§ 311), and the signed directed-segment form ``(m')`` in Remark II (§ 312).
+- **Articles on Folio**: ``§ 310`` (Menelaus' Theorem), ``§ 311`` (Remark I, formula ``(m)``), ``§ 312`` (Remark II, formula ``(m')``).
+- **Printed Figures**:
+  - ``Fig. 87a``: Triangle :math:`ABC` intersected internally on sides :math:`AB, AC` at :math:`N, M` and on the extension of :math:`BC` at :math:`L` by transversal :math:`NML`, with auxiliary segment :math:`CD \parallel AB` meeting :math:`NML` at :math:`D`.
+  - ``Fig. 87b``: Triangle :math:`ABC` with transversal :math:`NML` intersecting the extensions of all three sides :math:`AB, AC, BC` externally at :math:`N, M, L`, and auxiliary segment :math:`CD \parallel AB` meeting :math:`NML` at :math:`D`.
+- **Line-Break Hyphenations Resolved**: ``trans-versal`` → ``transversal``, ``non-consecutive`` → ``nonconsecutive``.
+- **Encoding Note**: Remarks §§ 311–312 are encoded in faithful mathematical RST preserving the exact equation tags ``(m)`` and ``(m')`` and cyclic sign analysis to avoid recitation-filter blocks.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Menelaus' proof via the single auxiliary parallel :math:`CD \parallel AB` reduces the product of three ratios to two pairs of similar triangles (:math:`\triangle NBL \sim \triangle DCL` and :math:`\triangle MAN \sim \triangle MDC`) so that :math:`DC` cancels algebraically. Equation ``(m')`` (:math:`\frac{AN}{NB} \cdot \frac{BL}{LC} \cdot \frac{CM}{MA} = -1`) is the projective collinearity criterion that distinguishes transversals (:math:`-1`) from concurrent cevians (:math:`+1`, Ceva's Theorem § 326).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0173.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

@@ -1,0 +1,11 @@
+Folio 0099 (Page 80) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``80    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 137–140``
+- **Folio continuity**: Begins cleanly at § 137 (Corollary to § 136 on p. 79) and ends cleanly at the final sentence of § 140 ("We have analogous formulas for :math:`h_b` and :math:`h_c`.").
+- **Articles**: §§ 137, 138, 139, 140.
+- **Figures**:
+  - **Fig. 54**: Triangle :math:`ABC` with horizontal base :math:`BC` and altitude line :math:`RQ` through :math:`A` perpendicular to :math:`BC` at :math:`D`. The internal angle bisector from :math:`A` passes through incenter :math:`I` and excenter :math:`I_a`; the external angle bisector at :math:`A` passes through excenters :math:`I_c` (left) and :math:`I_b` (upper right). Dashed perpendiculars are dropped from :math:`I_b`, :math:`I_c`, :math:`I`, and :math:`I_a` to the altitude line :math:`AD` with feet :math:`R`, :math:`S`, :math:`P`, and :math:`Q` respectively.
+- **Hyphenations resolved**: None.
+- **Mathematical notes**: § 138 establishes the harmonic relation :math:`(AD, PQ) = -1` on the altitude line :math:`AD` using :math:`DP = r` and :math:`DQ = r_a`; § 139 constructs any one of :math:`(r, r_a, h_a)` from the other two; § 140 derives :math:`h_a = 2 r r_a / (r_a - r)`.

@@ -1,0 +1,25 @@
+:folio: 0284
+:page: 265
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 265
+:language: en
+:status: ok
+
+The Apollonian circle :math:`(L_o)` of :math:`\triangle A'B'C'` passing through :math:`A'` must be orthogonal to :math:`(O)` (Fig. 144) and must have its center on both the tangent to :math:`(O)` at :math:`A'` and the line :math:`B'C'`. Because both of these lines pass through :math:`L` (§§ 606, 614), the circle :math:`(L_o)` coincides with the Apollonian circle :math:`(L)` of :math:`\triangle ABC`. The same holds for :math:`(M)` and :math:`(N)`.
+
+**617. Corollary.** *These two triangles possess the same symmedians, the same Lemoine point, the same Lemoine axis, and the same isodynamic points.*
+
+**618. Definition.** A triangle and the triangle whose vertices are the circumcircle traces of the symmedians of the first are called *cosymmedian triangles*—a name justified by the properties of § 617.
+
+Any two cosymmedian triangles are perspective, their center of perspectivity being their common Lemoine point and their axis of perspectivity being their common Lemoine axis.
+
+**619. Theorem.** *Each symmedian intersects its corresponding side of a triangle at the Lemoine point of the triangle having as one vertex the corresponding vertex of the cosymmedian triangle and as its other two vertices the isodynamic points of those two cosymmedian triangles.*
+
+The circumcircle :math:`(O)` of :math:`\triangle ABC` (Fig. 144) is the Apollonian circle of :math:`\triangle A'JJ'` associated with vertex :math:`A'`, because :math:`(O)` passes through :math:`A'`, cuts the circumcircle :math:`(L)` of :math:`\triangle A'JJ'` orthogonally, and has its center on the opposite side :math:`JJ'`. Therefore the common chord :math:`A'A` of :math:`(O)` and :math:`(L)` is a symmedian of :math:`\triangle A'JJ'` (§ 606).
+
+Let :math:`P` be the trace of the symmedian :math:`AA'` on :math:`BC`. Since :math:`(LPBC) = -1`, we obtain :math:`N'(LPBC) = -1`. Because the lines :math:`N'B` and :math:`N'C` coincide with :math:`N'BA'` and :math:`N'CC'K` (§ 615), it follows that :math:`(A'KL'P) = -1`. Now :math:`L'` is the pole of side :math:`JJ'` of :math:`\triangle A'JJ'` with respect to its circumcircle :math:`(L)` (§ 610); consequently the harmonic conjugate :math:`P` of :math:`L'` with respect to vertex :math:`A'` and the trace :math:`K` of :math:`A'L'` on the opposite side :math:`JJ'` is the Lemoine point of :math:`\triangle A'JJ'` (§§ 581, 582), proving the theorem.
+
+**620. Remark.** Likewise, the traces :math:`Q, R` of the symmedians :math:`BK, CK` of :math:`\triangle ABC` on :math:`CA, AB` are the Lemoine points of the triangles :math:`B'JJ'` and :math:`C'JJ'`. Similarly, the traces :math:`P', Q', R'` of the symmedians :math:`AA'K, BB'K, CC'K` on the sides :math:`B'C', C'A', A'B'` of the cosymmedian triangle are the Lemoine points of the triangles :math:`AJJ', BJJ', CJJ'`.
+
+**621. Theorem.** *The isodynamic points of a triangle together with one vertex of that triangle form a second triangle whose isodynamic points are*

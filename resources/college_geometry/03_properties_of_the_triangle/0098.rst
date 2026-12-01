@@ -1,0 +1,49 @@
+:folio: 0098
+:page: 79
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 79
+:language: en
+:status: ok
+
+**§ 133. Theorem.** *Each exradius of a triangle equals the area divided by the difference between the semiperimeter and the side relative to that exradius.*
+
+*(Fig. 53)*
+
+From Fig. 53 we obtain:
+
+.. math::
+
+   \begin{aligned}
+   S &= \text{area } \triangle ABI_a + \text{area } \triangle ACI_a - \text{area } \triangle BCI_a \\
+     &= \tfrac{1}{2} c r_a + \tfrac{1}{2} b r_a - \tfrac{1}{2} a r_a = \tfrac{1}{2} r_a(b + c - a) = r_a(p - a).
+   \end{aligned}
+
+**§ 134. Corollary I.** *The product of the four tritangent radii of a triangle equals the square of its area.*
+
+.. math::
+
+   r r_a r_b r_c = S^4 : p(p - a)(p - b)(p - c) = S^4 : S^2 = S^2.
+
+**§ 135. Corollary II.** *The reciprocal of the inradius equals the sum of the reciprocals of the three exradii of the triangle.*
+
+.. math::
+
+   \frac{1}{r_a} + \frac{1}{r_b} + \frac{1}{r_c} = \frac{(p - a) + (p - b) + (p - c)}{S} = \frac{p}{S} = \frac{1}{r}.
+
+**§ 136. Theorem.** *The reciprocal of the inradius of a triangle equals the sum of the reciprocals of its three altitudes.*
+
+We have:
+
+.. math::
+
+   2 S = 2 pr = a h_a = b h_b = c h_c,
+
+.. math::
+
+   \begin{aligned}
+   2 p : \frac{1}{r} = a : \frac{1}{h_a} = b : \frac{1}{h_b} = c : \frac{1}{h_c}
+   &= (a + b + c) : \left(\frac{1}{h_a} + \frac{1}{h_b} + \frac{1}{h_c}\right),
+   \end{aligned}
+
+and since :math:`2p = a + b + c`, the proposition is proved.

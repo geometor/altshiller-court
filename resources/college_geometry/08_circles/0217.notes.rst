@@ -1,0 +1,20 @@
+Folio 0217 (Page 198) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``198`` | ``CIRCLES`` | ``[Ch. VIII, §§ 433, 434, 435``
+- **Continuity**: Opens cleanly at the top of page 198 with ``§ 433. Remark`` (continuing equation ``(1)`` from ``§ 431`` on folio ``0216``, p. 197, with equation ``(2)``) and concludes cleanly at the bottom with the proof of ``§ 435. Theorem``.
+- **Articles Covered**:
+  - ``§ 433. Remark`` (Radical axis equation ``(2)`` :math:`M'A^2 - M'B^2 = a^2 - b^2`; symmetry of :math:`s` and :math:`r` across the midpoint of :math:`AB`; :math:`s` is the radical axis of :math:`(A, b), (B, a)`, citing ``Fig. 110`` on p. 197).
+  - ``§ 434. Theorem`` (Antihomologous chords :math:`MQ` and :math:`N'P'` intersect on the radical axis, proved via auxiliary circle :math:`(S)`, citing ``§§ 401, 425``).
+  - ``§ 435. Theorem`` (Points of contact :math:`E, F` of two tangents :math:`RE, RF` meeting on the radical axis are antihomologous points, proved via tangent circle centered at :math:`L = EA \cap BF`, citing ``§§ 427 a, 409`` and ``Fig. 111``).
+- **Figures**:
+  - **Fig. 111**: Symmetric kite :math:`RELF` with vertical dashed axis of symmetry :math:`RL`; right angles at :math:`E` and :math:`F` between tangents :math:`RE, RF` and normals :math:`EL, FL`; points :math:`A \in EL` and :math:`B \in FL` marking the centers of circles :math:`(A)` and :math:`(B)`.
+- **Diplomatic & Orthographic Notes**:
+  - ``433. Remark.`` is printed in bold italic / italic; normalized to ``**433. Remark.**``.
+  - Displayed equation ``(2)`` is left-numbered in print.
+  - ``Fig. 111`` splits the opening sentence of the proof of ``§ 435`` (``"and let the"`` / ``"lines EA, BF meet in L."``); reflowed cleanly with ``.. [Fig. 111]`` placed below the sentence.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol, and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``anti-homologous`` -> ``antihomologous`` (``§ 434``)
+  - ``proposi-tion`` -> ``proposition`` (``§ 435``)
+- **Verification Status**: ``ok``

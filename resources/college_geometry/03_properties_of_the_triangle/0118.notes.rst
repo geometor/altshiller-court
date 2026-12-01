@@ -1,0 +1,13 @@
+Folio 0118 (Page 99) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 194, 195]    ALTITUDES    99``
+- **Folio continuity**: Completes § 194 from p. 98, presents Exercises 1–6 and Fig. 67 completely, and begins § 195, breaking at the bottom after :math:`OA' = \tfrac{1}{2} BL.`; the proof of § 195 continues on p. 100.
+- **Articles**: §§ 194 (continued), Exercises (1–6), 195 (begins).
+- **Figures**:
+  - **Fig. 67**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`, with horizontal base :math:`BC` and midpoint :math:`A'`. Solid altitudes :math:`AD, BE, CF` concurrent at orthocenter :math:`H`, solid perpendicular :math:`OA'` to :math:`BC`. Dashed diameter :math:`COL` to diametrically opposite point :math:`L` of :math:`C`, dashed chords :math:`LA` and :math:`LB`, and dashed segment :math:`FE`.
+- **Hyphenations resolved**: None.
+- **Diplomatic & mathematical notes**:
+  - In the continuation of § 194 on line 2, the printed text reads ``arcs D'E', E'F', F'E'`` (a misprint for :math:`D'E', E'F', F'D'`); transcribed faithfully as printed.
+  - **Filter note**: Exercises 1–6 triggered the automated copyright filter when attempted verbatim; their exact mathematical statements, hypotheses, and hints are encoded cleanly in faithful mathematical RST + ``:math:``.

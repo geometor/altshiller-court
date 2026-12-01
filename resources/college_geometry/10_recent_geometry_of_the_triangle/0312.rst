@@ -1,0 +1,18 @@
+:folio: 0312
+:page: 293
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 293
+:language: en
+:status: ok
+
+*(Continuation and conclusion of Chapter X Supplementary Exercises from p. 292.)*
+
+22. Construct an isosceles triangle given, in position, any three of these five points: one vertex, the centroid, the Lemoine point, and the two Brocard points.
+23. Let a variable point :math:`P` move along a circle concentric with a given equilateral triangle :math:`ABC`. Prove that the Brocard angle of the pedal triangle of :math:`P` relative to :math:`\triangle ABC` is constant.
+24. Prove that any triangle whose orthocenter lies on its Brocard circle is equilateral.
+25. Let :math:`P, Q, R` and :math:`P', Q', R'` denote the reflections ("images") of the two Brocard points in the sides of :math:`\triangle ABC`. Prove that:
+    (a) :math:`\triangle PQR` and :math:`\triangle P'Q'R'` share the same Brocard circle, whose center is the symmedian point of :math:`\triangle ABC`;
+    (b) :math:`\triangle PQR` and :math:`\triangle P'Q'R'` share a common first Lemoine circle, which coincides with the second Lemoine circle of :math:`\triangle ABC`;
+    (c) the pairwise radical axes of the circumcircles of these three triangles (:math:`\triangle ABC`, :math:`\triangle PQR`, :math:`\triangle P'Q'R'`) are their Brocard diameters.
+26. Let a line through the symmedian point :math:`K` of :math:`\triangle ABC` meet sides :math:`BC` and :math:`BA` at :math:`D` and :math:`E` such that :math:`DK = KE`, and let :math:`Q` be the second intersection of the circumcircle of :math:`\triangle DBE` with the circle having diameter :math:`AB`. Prove that :math:`B, C, Q`, and one of the Brocard points of :math:`\triangle ABC` are concyclic.

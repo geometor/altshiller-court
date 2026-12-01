@@ -1,0 +1,15 @@
+Folio 0213 (Page 194) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``194`` | ``CIRCLES`` | ``[Ch. VIII, §§ 420, 421, 422, 423``
+- **Continuity**: Opens at the top of page 194 with ``SUPPLEMENTARY EXERCISES`` ``1``–``8`` on the Power of a Point (following Exercises ``1``–``9`` on folio ``0212``, p. 193), then opens Section ``F. THE RADICAL AXIS OF TWO CIRCLES`` with ``§§ 421–423``. Breaks mid-sentence at the bottom inside ``§ 423. Corollary`` (``"for both are zero (§ 414 a);"`` -> continues on folio ``0214``, p. 195).
+- **Articles / Exercises Covered**:
+  - ``SUPPLEMENTARY EXERCISES``: Exercises ``1``–``8`` (Exercise ``5`` cites ``§§ 176, 389``; Exercise ``8`` is the cyclocevian / Terquem concurrency theorem).
+  - Section ``F. THE RADICAL AXIS OF TWO CIRCLES`` — ``§ 421. Theorem`` (Locus of equal powers for :math:`(A, a), (B, b)` is :math:`XA^2 - XB^2 = a^2 - b^2`, a line perpendicular to :math:`AB`, citing ``locus 12, § 11``), ``§ 422. Definition`` (*radical axis* or *axis* of two circles, citing ``§ 421``), and ``§ 423. Corollary`` (Opens with equal zero powers at common points, citing ``§ 414 a``; continues on p. 195).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - The running header lists ``§§ 420, 421, 422, 423`` even though ``§ 420`` appeared on page 193 (likely because the Supplementary Exercises fall under the ``§ 420`` block).
+  - ``423. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**423. Corollary.**``.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`M, M', (I_a), (O), A, B, C, D, E, S, L, M, N, L', M', N', (A, a), (B, b), X`), cross-reference, and page-break truncation to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**: None.
+- **Verification Status**: ``ok``

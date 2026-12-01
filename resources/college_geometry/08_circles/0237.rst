@@ -1,0 +1,31 @@
+:folio: 0237
+:page: 218
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 218 (§§ 494–499)
+:language: en
+:status: ok
+
+Notice that :math:`Q` also lies on the orthogonal circle :math:`(R)`, and that :math:`P` and :math:`Q` are diametrically opposite on :math:`(R)`.
+
+**495. Theorem.** *If* :math:`(O)` *is the circle passing through the centers* :math:`A, B, C` *of the three given circles* :math:`(A, a)`, :math:`(B, b)`, :math:`(C, c)`, *and* :math:`(R)` *is the orthogonal circle of these three circles, the distances of* :math:`A, B, C` *from the radical axis of the circles* :math:`(R)` *and* :math:`(O)` *are proportional to* :math:`a^2, b^2, c^2`.
+
+If :math:`p` denotes the distance of :math:`A` from the radical axis :math:`m` of :math:`(R)` and :math:`(O)`, then :math:`2p \cdot RO` equals the difference of the powers of :math:`A` with respect to :math:`(R)` and :math:`(O)` (§ 471). Since those two powers are :math:`a^2` and :math:`0` respectively, we obtain:
+
+.. math::
+
+   a^2 = 2p \cdot RO, \qquad \text{or} \qquad p : a^2 = 1 : 2RO.
+
+Because the right-hand side is constant, the theorem follows.
+
+**496. Theorem.** *The three circles of similitude of three given circles taken in pairs are coaxal.*
+
+For three given circles :math:`(A), (B), (C)`, the circle of similitude :math:`(S_{ab})` of :math:`(A)` and :math:`(B)` is coaxal with them (§ 477), and therefore orthogonal to the orthogonal circle :math:`(R)` of :math:`(A), (B), (C)` (§ 454). Furthermore, :math:`A` and :math:`B` divide a diameter of :math:`(S_{ab})` harmonically (§ 394), so :math:`A` and :math:`B` are inverse points with respect to :math:`(S_{ab})`, whence the circle :math:`(O)` through :math:`A, B, C` is also orthogonal to :math:`(S_{ab})`. The same holds for :math:`(S_{bc})` and :math:`(S_{ca})`. Since all three circles of similitude are orthogonal to both :math:`(R)` and :math:`(O)`, they are coaxal (§ 455).
+
+**497. Remark.** This conclusion remains valid even if the orthogonal circle :math:`(R)` does not exist as a real circle, because the argument shows that the radical center :math:`R` has equal powers with respect to the three circles of similitude, as does the center :math:`O` of :math:`(O)`; thus the line :math:`OR` is the common radical axis of any two of those three circles of similitude.
+
+**498. Corollary.** *The centers of the three circles of similitude* :math:`(S_{ab}), (S_{bc}), (S_{ca})` *(§ 496) lie on the radical axis of* :math:`(R)` *and* :math:`(O)`.
+
+**499. Definition.** When the coaxal pencil determined by the three circles of similitude of three given circles (§ 496) has two basic points, those points are called the *isodynamic points* of the three given circles.
+
+The isodynamic points of three circles are the limiting points of the

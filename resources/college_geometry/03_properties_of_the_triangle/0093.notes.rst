@@ -1,0 +1,10 @@
+Folio 0093 (Page 74) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Concludes § 118 from folio ``0092`` (p. 73) with Fig. 50, states § 119 (Corollaries I and II), and states § 120 (whose proof begins on folio ``0094``, p. 75). Running header: ``74   PROPERTIES OF THE TRIANGLE   [Ch. III, §§ 118, 119, 120``.
+- **Articles present**: §§ 118 (end: tritangent circles and tritangent centers), 119 (*Corollaries I and II* on the 4-point / 6-line configuration and ruler-only construction from circumcircle arc midpoints), and 120 (*Theorem* statement: two tritangent centers divide the bisector segment harmonically).
+- **Figures**:
+  - **Fig. 50** (in § 118): Bold triangle :math:`\triangle ABC` with extended sidelines, showing the incircle :math:`(I)` touching :math:`BC, CA, AB` at :math:`X, Y, Z` and partial arcs of all three excircles :math:`(I_a)` (below :math:`BC`, tangencies :math:`X_a, Y_a, Z_a`), :math:`(I_b)` (upper right, tangencies :math:`X_b, Y_b, Z_b`), and :math:`(I_c)` (upper left, tangencies :math:`X_c, Y_c, Z_c`). Solid internal bisectors :math:`AII_a, BII_b, CII_c` concur at :math:`I`; dashed perpendicular radii connect each center to its three points of tangency.
+- **Hyphenations resolved**: None.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

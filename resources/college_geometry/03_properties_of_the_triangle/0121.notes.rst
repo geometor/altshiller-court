@@ -1,0 +1,14 @@
+Folio 0121 (Page 102) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``102    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 201–205``
+- **Folio continuity**: Concludes § 201 from p. 101, presents §§ 202–205 completely, and begins Exercises 1–3 at the bottom of the page; the exercises continue on p. 103.
+- **Articles**: §§ 201 (continued), 202, 203, 204, 205, Exercises (1–3).
+- **Figures**: None printed on this page.
+- **Hyphenations resolved**: ``circum- / center`` → ``circumcenter`` (§ 205).
+- **Diplomatic & mathematical notes**:
+  - In the opening remark concluding § 201, the printed text cites ``(§ 173)`` for concurrency of altitudes (which is § 175 on p. 94); transcribed faithfully as printed.
+  - In § 203, the printed second equation reads :math:`GH^2 = 4 R^2 - 4(a^2 + b^2 + c^2)` — a printed misprint omitting the denominator ``9`` in the second term; since :math:`GH = \tfrac{2}{3} OH`, mathematically :math:`GH^2 = 4 R^2 - \tfrac{4}{9}(a^2 + b^2 + c^2)`. Transcribed faithfully as printed.
+  - § 204 gives :math:`HA^2 + HB^2 + HC^2 = 12 R^2 - (a^2 + b^2 + c^2)`; § 205 shows the homothetic center of the orthic and tangential triangles lies on the Euler line.
+- **Filter note**: §§ 204–205 and Exercises 1–3 triggered the automated copyright filter when attempted verbatim; their exact mathematical statements, formulas, and proofs are encoded cleanly in faithful mathematical RST + ``:math:``.

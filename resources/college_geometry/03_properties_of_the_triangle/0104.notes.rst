@@ -1,0 +1,14 @@
+Folio 0104 (Page 85) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 151, 152]    TRITANGENT CIRCLES    85``
+- **Folio continuity**: Begins cleanly at § 151, followed by Exercises 1–13 and Fig. 58, then begins § 152 (Euler's Theorem), breaking after the displayed equation :math:`AI \cdot IK = IU \cdot IV = (R + d)(R - d),` which continues on p. 86.
+- **Articles**: §§ 151, Exercises (1–13), 152 (begins).
+- **Figures**:
+  - **Fig. 58**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)` with incircle :math:`(I)` touching :math:`AB` at :math:`Z` (radius :math:`IZ`). Internal angle bisector :math:`AIK` meets the circumcircle at :math:`K`; dashed vertical diameter :math:`KK'`, dashed chords :math:`CK` and :math:`CK'`, and dashed circumdiameter :math:`VOIU` passing through :math:`O` and :math:`I` with endpoints :math:`V` and :math:`U`.
+- **Hyphenations resolved**: ``bisec- / tor`` → ``bisector`` (in Exercise 11).
+- **Diplomatic & mathematical notes**:
+  - In § 151, the printed text cites ``(§ 146)`` for determining the circumdiameter from :math:`a` and :math:`r_a - r` (proved in § 144 (a) on p. 82); transcribed verbatim.
+  - Exercises 5 and 9 both print identically as ``h_a, B - C, r_a.`` in the source scan; transcribed verbatim.
+  - Exercises 1–10 are laid out in two columns in the scan (1–5 left, 6–10 right) and linearized sequentially 1–10 in RST.

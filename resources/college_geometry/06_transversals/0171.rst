@@ -1,0 +1,58 @@
+:folio: 0171
+:page: 152
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 152 (§ 307, Exercises 1–7, Section B: Stewart's Theorem § 308)
+:language: en
+:status: ok
+
+:math:`A, B`, or beyond :math:`A`, or beyond :math:`B`. Expressing the relative position of :math:`C` with respect to :math:`A` and :math:`B` solely via unsigned segment lengths :math:`AB, AC, BC` yields three distinct equalities corresponding to those three positions. Directed segments unify all three cases into a single identity:
+
+.. math::
+
+   (2) \qquad AB = AC + CB, \qquad \text{or} \qquad AB + BC + CA = 0.
+
+EXERCISES
+~~~~~~~~~
+
+1. Show that :math:`AB + BC + CD = AD`.
+2. Show that if :math:`M` is the midpoint of segment :math:`AB`, then in both magnitude and sign: :math:`AB = 2\,AM = 2\,MB`.
+3. Show that for collinear points :math:`O, A, B`, both in magnitude and in sign:
+
+   .. math::
+
+      OA^2 + OB^2 = AB^2 + 2\,OA \cdot OB.
+
+4. Show that for any three collinear points :math:`A, B, P` with :math:`M` the midpoint of :math:`AB`, both in magnitude and in sign, :math:`PM = \frac{1}{2}(PA + PB)`.
+5. Show that if :math:`OA + OB + OC = 0` and :math:`P` is any point on the line :math:`AB`, then :math:`PA + PB + PC = 3\,PO`.
+6. Show that if on the same line :math:`OA + OB + OC = 0` and :math:`O'A' + O'B' + O'C' = 0`, then :math:`AA' + BB' + CC' = 3\,OO'`.
+7. Show that :math:`AB \cdot CD + AC \cdot DB + AD \cdot BC = 0`. *Hint.* Write :math:`CD = CA + AD`, :math:`DB = DA + AB`, :math:`BC = BA + AC`; substitute and simplify.
+
+B. STEWART'S THEOREM
+--------------------
+
+**308. Theorem.** *If* :math:`A, B, C` *are three collinear points, and* :math:`P` *any other point, we have, both in magnitude and in sign:*
+
+.. math::
+
+   (1) \qquad PA^2 \cdot BC + PB^2 \cdot CA + PC^2 \cdot AB + BC \cdot CA \cdot AB = 0.
+
+(a) If :math:`P` lies outside the line :math:`ABC`, let :math:`E` be the foot of the perpendicular from :math:`P` on :math:`ABC`. We have:
+
+.. math::
+
+   \begin{aligned}
+   PA^2 &= PE^2 + EA^2 = PE^2 + (EC + CA)^2 \\
+        &= PE^2 + EC^2 + 2\,EC \cdot CA + CA^2, \\
+   PB^2 &= PE^2 + EB^2 = PE^2 + (EC + CB)^2 \\
+        &= PE^2 + EC^2 + 2\,EC \cdot CB + CB^2.
+   \end{aligned}
+
+Now :math:`PE^2 + EC^2 = PC^2` and :math:`CB = -BC`; hence, substituting, we obtain:
+
+.. math::
+
+   \begin{aligned}
+   PA^2 &= PC^2 + CA^2 + 2\,EC \cdot CA, \\
+   PB^2 &= PC^2 + BC^2 - 2\,EC \cdot BC,
+   \end{aligned}

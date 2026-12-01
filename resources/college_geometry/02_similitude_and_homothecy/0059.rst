@@ -1,0 +1,29 @@
+:folio: 0059
+:page: 40
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 40
+:language: en
+:status: ok
+
+**§ 35. Definitions.** The paired points :math:`A` and :math:`A'`, :math:`B` and :math:`B'`, :math:`\ldots` (§ 34) are termed *corresponding points*, *homologous points*, or *homothetic points* of the homothecy.
+
+The homothetic ratio :math:`k` may be positive or negative. When :math:`k > 0`, homologous points lie on the same side of the homothetic center and the two polygons are *directly homothetic*; when :math:`k < 0`, homologous points lie on opposite sides of the center and the polygons are *inversely homothetic*.
+
+Of special importance is the case :math:`k = -1`. Here the homothetic center :math:`S` bisects the segment joining every pair of corresponding points; the polygons are called *symmetric* with respect to :math:`S`, and :math:`S` is their *center of symmetry*.
+
+For brevity, the homothecy with center :math:`S` and ratio :math:`k` is denoted by :math:`(S, k)`.
+
+**§ 36. Generalizations.** Given a homothetic center :math:`S` and ratio :math:`k`, the corresponding points :math:`A', B', C', \ldots` can clearly be constructed whether or not :math:`A, B, C, \ldots` form the vertices of a convex polygon. The notion of homothetic figures is therefore extended as follows: given any figure :math:`(F)` consisting of points :math:`A, B, C, \ldots` distributed arbitrarily in the plane, select a fixed center :math:`S` and ratio :math:`k`, and mark :math:`A', B', C', \ldots` on :math:`SA, SB, SC, \ldots` so that
+
+.. math::
+
+   SA' : SA = SB' : SB = \cdots = k.
+
+By definition, the resulting figure :math:`(F')` composed of :math:`A', B', C', \ldots` is homothetic to :math:`(F)` with center :math:`S` and ratio :math:`k`.
+
+This generalization extends still further: the figure :math:`(F)` need not be restricted to isolated points. Suppose a point :math:`M` of :math:`(F)` traces a continuous curve :math:`(C)`. Constructing the corresponding homothetic point :math:`M'` for every position of :math:`M` produces a curve :math:`(C')` belonging to :math:`(F')`, called the homothetic of :math:`(C)`.
+
+In particular, :math:`M` may trace a straight line or a circle.
+
+**§ 37. Theorem.** *In two homothetic figures, if a point of the first figure traces a straight line, the homologous point of the second figure also traces a straight line, and these two lines are parallel.*

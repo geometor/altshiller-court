@@ -14,9 +14,6 @@
 Table of Contents
 =================
 
-.. folio:: 0010
-   :page: xi
-
 Analytical Table of Contents spanning Chapters I–X, Historical and Bibliographical Notes, List of Names, and Index (pp. xi–xiv).
 
 .. list-table::
@@ -81,9 +78,6 @@ Analytical Table of Contents spanning Chapters I–X, Historical and Bibliograph
      - 57
    * -   Exercises
      - 59, 64
-
-.. folio:: 0011
-   :page: xii
 
 .. list-table::
    :widths: 82 18
@@ -166,9 +160,6 @@ Analytical Table of Contents spanning Chapters I–X, Historical and Bibliograph
    * -  Exercises
      - 145, 149
 
-.. folio:: 0012
-   :page: xiii
-
 .. list-table::
    :widths: 82 18
    :header-rows: 0
@@ -250,9 +241,6 @@ Analytical Table of Contents spanning Chapters I–X, Historical and Bibliograph
    * -   Supplementary Exercises
      - 227
 
-.. folio:: 0013
-   :page: xiv
-
 .. list-table::
    :widths: 82 18
    :header-rows: 0
@@ -321,4 +309,5 @@ See :ref:`Commentary on Table of Contents <frontmatter-04-contents-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

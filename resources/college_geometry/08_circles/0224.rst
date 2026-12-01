@@ -1,0 +1,36 @@
+:folio: 0224
+:page: 205
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 205
+:language: en
+:status: ok
+
+**452. Problem.** *Construct a circle belonging to a given coaxal pencil and tangent to a given straight line.*
+
+Let :math:`M` be the intersection of the given line :math:`s` with the radical axis :math:`r` of the pencil. Draw a tangent :math:`MT` from :math:`M` to any circle :math:`(A)` of the pencil, and mark on :math:`s` the points :math:`P, P'` such that :math:`MP = MP' = MT`. Let the perpendiculars :math:`PU, P'U'` erected to :math:`s` at :math:`P, P'` meet the line of centers :math:`c` of the pencil at :math:`U, U'`; then the two circles :math:`(U, UP)` and :math:`(U', U'P')` solve the problem.
+
+Examine the special cases in which :math:`s` is parallel to :math:`r`, or in which :math:`s` intersects :math:`r` between the two basic points of an intersecting pencil.
+
+EXERCISES
+---------
+
+1. Prove that a family of circles forms a coaxal pencil if: (a) their centers are collinear and there exists a point having equal powers with respect to all of them; or (b) there exist two distinct points each of which has equal powers with respect to all circles of the family.
+
+2. Prove that all circles orthogonal to a given circle whose centers lie on a fixed diameter of that circle form a coaxal pencil.
+
+3. If two variable points :math:`P, P'` on a fixed straight line remain conjugate with respect to a fixed circle, prove that the circle having :math:`PP'` as diameter generates a coaxal pencil.
+
+4. Prove that the circles whose centers lie on a fixed straight line and which bisect a given circle form a coaxal pencil.
+
+5. A common tangent touches two circles :math:`(A), (B)` at :math:`T, T'`, and a third circle :math:`(C)` coaxal with :math:`(A), (B)` intersects :math:`TT'` at :math:`E, F`. Prove that :math:`(EFTT') = -1`.
+
+6. Construct a circle of prescribed radius belonging to a given coaxal pencil.
+
+7. Prove that: (a) the three circles each passing through a given point :math:`P` and the two endpoints of an altitude of a given triangle share a second common point :math:`P'`; (b) when :math:`P` is the centroid of the triangle, :math:`P'` lies on the orthic axis; (c) when :math:`P` lies on the circumcircle, :math:`P'` lies on the nine-point circle.
+
+8. If a chord of a circle belonging to a coaxal pencil passes through a limiting point of the pencil, prove that the orthogonal projection of that chord onto the line of centers is a diameter of a circle of the pencil.
+
+**453. Theorem.** *Any circle whose center lies on the radical axis of a coaxal pencil and which is orthogonal to one circle of the pencil is orthogonal to all circles of the pencil.*
+
+Let :math:`(A)` be a circle of a given coaxal pencil :math:`(U)`, and let :math:`(P, p)` be a circle orthogonal to :math:`(A)` whose center :math:`P` lies on the radical axis :math:`r` of :math:`(U)`. Then the power of :math:`P` with respect to :math:`(A)` equals :math:`p^2` (§ 414 a); because :math:`P` lies on :math:`r`, the power of :math:`P` with respect to every circle of :math:`(U)` likewise equals :math:`p^2` (§ 440 a), whence :math:`(P, p)` is orthogonal to every other circle of :math:`(U)` (§ 414 b).

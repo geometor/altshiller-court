@@ -13,9 +13,6 @@
 § 4. Analytic Method
 ====================
 
-.. folio:: 0022
-   :page: 3
-
 Some construction problems are direct applications of known propositions and their solutions are almost immediately apparent. Example: Construct an equilateral triangle.
 
 If the solution of a problem is more involved, but the solution is known, it may be presented by starting with an operation which we know how to perform, followed by a series of operations of this kind, until the goal is reached.
@@ -43,4 +40,5 @@ See :ref:`Commentary on § 4. Analytic Method <ch01-art-004-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

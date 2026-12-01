@@ -1,0 +1,53 @@
+:folio: 0119
+:page: 100
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 100
+:language: en
+:status: ok
+
+On the other hand, the pairs of opposite sides of the quadrilateral :math:`ALBH` are respectively perpendicular to the lines :math:`AC, BC`; hence :math:`ALBH` is a parallelogram, and :math:`BL = AH`, which proves the proposition.
+
+**196. Theorem.** *In a triangle the distances of the vertices from the orthocenter, increased by the corresponding exradii, are equal* (Fig. 55).
+
+We have (§ 144):
+
+.. math::
+
+   r_a - r = 2 KA' = 2(KO - OA');
+
+hence (§ 195):
+
+.. math::
+
+   2 OA' + r_a = AH + r_a = 2 KO + r = 2 R + r,
+
+and similarly:
+
+.. math::
+
+   BH + r_b = CH + r_c = 2 R + r.
+
+**197. Theorem.** *The ratio of a side of a triangle to the corresponding side of the orthic triangle is equal to the ratio of the circumradius to the distance of the side considered from the circumcenter.*
+
+The segment :math:`AH` (Fig. 67) is the circumdiameter of the triangle :math:`AEF`, and the lines :math:`BC, EF` are corresponding sides in the two similar triangles :math:`AEF, ABC` (§ 184); hence (§ 195):
+
+.. math::
+
+   BC : EF = 2R : AH = R : OA'.
+
+**198. Corollary.** *The sum of the ratios of the sides of the orthic triangle to the corresponding sides of a given acute-angled triangle is equal to the ratio of the sum of the circumradius and the inradius of the given triangle to the circumradius of the same triangle.*
+
+Indeed, the sum of these ratios is equal to the sum of the distance of the sides of the given triangle from the circumcenter divided by the circumradius; hence (§ 146) the proposition.
+
+**199. Theorem.** *The perimeter of the orthic triangle of an acute-angled triangle is equal to the doubled area of the given triangle divided by the circumradius of the given triangle.*
+
+If :math:`e, f, g` are the sides of the orthic triangle of the triangle :math:`ABC`, we have (§ 197):
+
+.. math::
+
+   e + f + g = (a \cdot OA' + b \cdot OB' + c \cdot OC') : R,
+
+and the sum in the parentheses represents the double area of :math:`ABC`; hence the proposition.
+
+**200. Problem.** *Construct a triangle given, in position, the traces* :math:`D, U, A'` *on the base of the triangle of the altitude, the internal bisector, and the*

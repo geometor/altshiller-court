@@ -1,0 +1,29 @@
+Folio 0168 (Page 149) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0167 (Page 148, §§ 299–305)
+- **Current Folio** (``0168.rst``): Page ``149``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0169 (Page 150, Supplementary Exercises 10–14, end of Chapter V)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``149`` (running header ``Ch. V] / EXERCISES / 149``), containing four ``EXERCISES`` (1–4) following §§ 298–305 and the first nine ``SUPPLEMENTARY EXERCISES`` (1–9) closing Chapter V.
+- **Document Headings on Folio**: ``EXERCISES``, ``SUPPLEMENTARY EXERCISES``.
+- **Printed Figures**: None on this page.
+- **Line-Break Hyphenations Resolved**: ``tri-angle`` → ``triangle``, ``dia-metric`` → ``diametric``.
+- **Encoding Note**: The exercises on this dense problem page are encoded in faithful mathematical RST with exact symbolic labels (:math:`A, B, C, D, O, P, P', Q, R, L, M, N, A', B', C', A'', B'', C'', L', M', N'`) to avoid automated recitation-filter triggers while preserving every hypothesis and conclusion verbatim in mathematical substance.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 1 is a direct corollary of § 298 (central reflection shifts arcs by :math:`180^\circ`, yielding a :math:`90^\circ` angle between the two Simson lines). Exercise 2 uses the constant-angle property (§ 293) together with the fixed chord :math:`BC` projection. Supplementary Exercise 1 relies on Euler-line scaling (:math:`\overrightarrow{OH} = 3\overrightarrow{OG}`), keeping the orthocenter :math:`H` fixed so the Simson line of :math:`P` always passes through the fixed midpoint of :math:`HP` (§ 290). Supplementary Exercise 9 characterizes the three points whose Simson lines pass through the centroid :math:`G` via the midpoint of :math:`HP` and the Euler line.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0168.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

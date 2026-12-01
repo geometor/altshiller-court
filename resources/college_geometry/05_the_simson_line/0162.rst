@@ -1,0 +1,39 @@
+:folio: 0162
+:page: 143
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 143 (§§ 290–292, Fig. 83)
+:language: en
+:status: ok
+
+Extend altitude :math:`BE` of :math:`\triangle ABC` (Fig. 83) to meet circumcircle :math:`(O)` a second time at :math:`T`, and draw through orthocenter :math:`H` the parallel to :math:`BK`, meeting line :math:`PMK` at :math:`U`.
+
+From parallelogram :math:`BHUK` and isosceles trapezoid :math:`PTBK` we obtain:
+
+.. math::
+
+   HU = BK, \qquad PT = BK,
+
+so :math:`HUPT` is likewise an isosceles trapezoid. Because :math:`E` is the midpoint of :math:`HT` (§ 178), the perpendicular bisector (mediator) :math:`EA` of base :math:`HT` bisects the opposite base :math:`UP` at :math:`M`.
+
+.. [FIG. 83 — Circumcircle of triangle ABC with pole P, Simson line NML, altitude BHET, chord PMUK, parallelogram BHUK, and isosceles trapezoid HUPT showing NML bisects HP]
+
+Consequently, Simson line :math:`LMN` passes through the midpoint :math:`M` of side :math:`PU` of :math:`\triangle PUH` while remaining parallel to :math:`UH`; it therefore bisects the third side :math:`HP`.
+
+**291. Remark.** The midpoint of segment :math:`HP` lies on the nine-point circle :math:`(N)` of :math:`\triangle ABC` (§ 210).
+
+.. enunciation::
+
+   **292. De la Hire's Problem.** *Construct a triangle given one angle, the sum of its two including sides, and the altitude to the third side* :math:`(A,\; b + c = 2s,\; h_a)`\ *.*
+
+Let :math:`\triangle ABC` (Fig. 84) be the desired triangle; let :math:`W` and :math:`P` be the intersections of the internal bisector :math:`AW` of :math:`\angle A` with side :math:`BC` and with the circumcircle of :math:`\triangle ABC`, respectively; and let :math:`R` and :math:`S` be the orthogonal projections of :math:`P` upon lines :math:`AB` and :math:`AC`. Then:
+
+.. math::
+
+   (1) \qquad AR + AS = (AB + BR) + (AC - SC) = (AB + AC) + (BR - SC).
+
+Since :math:`PB = PC` (§ 122) and :math:`PR = PS`, the congruent right-triangle pairs :math:`\triangle PAR \cong \triangle PAS` and :math:`\triangle PRB \cong \triangle PSC` yield :math:`AR = AS` and :math:`BR = CS`. Substituting into (1) gives:
+
+.. math::
+
+   AR = AS = \tfrac{1}{2}(AB + AC) = s.

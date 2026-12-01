@@ -1,0 +1,25 @@
+:folio: 0139
+:page: 120
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Review Exercises (Nine-Point Circle; Miscellaneous) — p. 120 (Review Exercises 68–80)
+:language: en
+:status: ok
+
+68. Let :math:`A, B, C` be the centers of three congruent circles :math:`(A), (B), (C)` concurrent at a point :math:`L`, and let :math:`D, E, F` be the remaining pairwise intersections of :math:`(B)` and :math:`(C)`, :math:`(C)` and :math:`(A)`, and :math:`(A)` and :math:`(B)`. Prove that circle :math:`DEF` has the same radius as the three given circles and is centered at the orthocenter of :math:`\triangle ABC`.
+69. Prove that the lines through the respective Euler points of a triangle parallel to its internal angle bisectors are concurrent, and that the line connecting their point of concurrency to the nine-point center is parallel to the line joining the circumcenter and incenter. Formulate and prove analogous propositions employing both internal and external bisectors.
+70. Show that the nine-point center of :math:`\triangle IBC` lies on the internal bisector of :math:`\angle A'` of the complementary (medial) triangle :math:`A'B'C'` of :math:`\triangle ABC`. Formulate and prove analogous theorems for triangles :math:`I_a BC`, :math:`I_b BC`, and :math:`I_c BC`.
+71. Let :math:`O` and :math:`H` be the circumcenter and orthocenter of :math:`\triangle ABC`. Show that the nine-point circles of triangles :math:`OHA`, :math:`OHB`, and :math:`OHC` pass through two common points.
+72. Let :math:`A', B', C'` be the midpoints of sides :math:`BC, CA, AB` of :math:`\triangle ABC`, respectively. Show that the nine-point centers of triangles :math:`AB'C'`, :math:`BC'A'`, and :math:`CA'B'` form a triangle homothetic to :math:`\triangle ABC` in the ratio :math:`1 : 2`. Investigate further properties of this configuration.
+
+MISCELLANEOUS EXERCISES
+~~~~~~~~~~~~~~~~~~~~~~~
+
+73. Prove that the Euler lines of the three corner triangles cut off from a given triangle by the sides of its orthic triangle concur at a point lying on the nine-point circle of the given triangle.
+74. If a triangle :math:`(S)` is inscribed in a similar triangle :math:`(T)`, prove that the orthocenter of :math:`(S)` coincides with the circumcenter of :math:`(T)`.
+75. Let the circle :math:`(BC)` on diameter :math:`BC` of :math:`\triangle ABC` meet sides :math:`CA, AB` at :math:`E, F`. Prove that on any line through :math:`E` (or :math:`F`), the double chord cut out by circles :math:`(BC)` and :math:`(AEF)` has its midpoint on the nine-point circle of :math:`\triangle ABC`.
+76. Prove that the reflections of the foot of the altitude to the base of a triangle across its other two sides lie on the side of the orthic triangle corresponding to that base.
+77. In the plane of a triangle, determine two directions such that the three pairs of lines having those directions and passing through the vertices meet the opposite sidelines in six concyclic points.
+78. Show that the midpoint of an altitude of a triangle, the point of tangency of the corresponding side with the excircle opposite that vertex, and the incenter of the triangle are collinear.
+79. Prove that the line joining circumcenter :math:`O` to incenter :math:`I` of a triangle passes through the orthocenter :math:`H'` of the contact triangle formed by the tangency points of the incircle with the sides, and moreover :math:`H'I : OI = r : R`. Does this proposition remain valid for the excenters?
+80. Let :math:`X'` be the reflection across the internal bisector of :math:`\angle A` of the point of tangency of side :math:`BC` of :math:`\triangle ABC` with the incircle, and let :math:`A'`
