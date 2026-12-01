@@ -7,6 +7,8 @@
 :folios: 0286, 0287, 0288, 0289, 0290, 0291, 0292, 0293
 :pages: 267–274
 :excerpt: Develops the quadratic Cremona transformation of isogonal conjugation  with respect to triangle ABC (§§ 625–648), pairing every interior/exterior point P with its reflection-in-bisectors conjugate P'.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-d-isogonal-lines:
 

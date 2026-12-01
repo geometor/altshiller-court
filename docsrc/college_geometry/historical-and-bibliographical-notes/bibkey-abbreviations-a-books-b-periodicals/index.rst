@@ -7,6 +7,8 @@
 :folios: 0314, 0315
 :pages: 295–296
 :excerpt: Keys the bibliographic abbreviations on Folios 0314–0315 (pp. 295–296) to the eight classical treatises and ten nineteenth/twentieth-century mathematical journals cited throughout Altshiller-Court's historical notes.
+:card_image: hero.svg
+:media_style: vector
 
 .. _historical-and-bibliographical-notes-bibkey-abbreviations-a-books-b-periodicals:
 

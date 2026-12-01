@@ -7,6 +7,7 @@
 :page: 64
 :folios: 0083
 :pages: 64
+:excerpt: Ten circumcircle exercises applying the bisector–arc-midpoint apparatus and Problem of Pappus (§§ 79–84), including equal internal-and-external bisector criteria.
 
 .. _ch03-art-084-exercises:
 

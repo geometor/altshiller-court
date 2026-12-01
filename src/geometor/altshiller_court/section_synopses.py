@@ -58,7 +58,7 @@ SECTION_SYNOPSES: dict[tuple[str, str], SectionSynopsis] = {
             "Introduces the constructive :term:`method of similitude <similitude>` (**§§ 23–30**): when all "
             "conditions save one linear dimension determine the shape (*species*) of a figure, a convenient "
             "similar prototype is constructed first and then scaled to satisfy the remaining boundary or "
-            "metric condition (:cite:`Euclid VI <euclid:elements>`)."
+            "metric condition (:ref:`Euclid, Book VI <euclid:book-vi>`)."
         ),
         highlights=(
             ("**§§ 23–25 — Principle of Auxiliary Similar Prototypes**: Suppressing one linear datum converts "
@@ -71,7 +71,7 @@ SECTION_SYNOPSES: dict[tuple[str, str], SectionSynopsis] = {
             "two intersecting lines to straight-line loci passing through their vertex."),
         ),
         geometor_note=(
-            "Models scaling transformations in ``geometor/fundamentals`` and ``geometor/elements`` Book VI, "
+            "Models scaling transformations in ``geometor/fundamentals`` and ``geometor/elements`` :ref:`Book VI <euclid:book-vi>`, "
             "where rational scale factors preserve exact algebraic field membership."
         ),
     ),
@@ -111,7 +111,7 @@ SECTION_SYNOPSES: dict[tuple[str, str], SectionSynopsis] = {
         highlights=(
             ("**§§ 111–113 — Harmonic Bisector Traces**: The internal and external bisectors of :math:`\\angle A` "
             "are perpendicular and divide the opposite side :math:`BC` :term:`harmonically <harmonic-division>` "
-            "in the ratio :math:`c : b` (:cite:`Euclid VI.3 <euclid:elements>`)."),
+            "in the ratio :math:`c : b` (:ref:`Euclid VI.3 <euclid:vi.3>`)."),
             ("**§§ 114–115 — Circumcircle Arc Midpoints**: The internal and external bisectors of :math:`\\angle A` "
             "pass through the diametrically opposite midpoints of the arcs :math:`BC` on the "
             ":term:`circumcircle <circumcircle>`."),
@@ -377,7 +377,7 @@ SECTION_SYNOPSES: dict[tuple[str, str], SectionSynopsis] = {
             "and center distance."),
         ),
         geometor_note=(
-            "Bridges Euclidean circle tangency (``geometor/elements`` Book IV) with projective Brianchon "
+            "Bridges Euclidean circle tangency (``geometor/elements`` :ref:`Book IV <euclid:book-iv>`) with projective Brianchon "
             "degeneracies in ``geometor/pappus``."
         ),
     ),
@@ -607,7 +607,7 @@ SECTION_SYNOPSES: dict[tuple[str, str], SectionSynopsis] = {
         highlights=(
             ("**§§ 410–415 — Signed Secant Product**: For any line through :math:`P` meeting :math:`(O, R)` in "
             ":math:`A, B`, the signed product :math:`PA \\cdot PB = PO^2 - R^2` depends solely on :math:`P` "
-            "(:cite:`Euclid III.35–36 <euclid:elements>`): positive outside (equal to :math:`PT^2`), zero on, "
+            "(:ref:`Euclid III.35 <euclid:iii.35>`–:ref:`III.36 <euclid:iii.36>`): positive outside (equal to :math:`PT^2`), zero on, "
             "and negative inside (:math:`-\\text{half-min-chord}^2`)."),
             ("**§§ 416–420 — Orthogonal Circle Power Criterion**: The power of the center of one circle with "
             "respect to a second circle equals the square of its own radius if and only if the two circles "

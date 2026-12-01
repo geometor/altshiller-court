@@ -6,7 +6,9 @@
 :page: 34
 :folios: 0053, 0054, 0055, 0056, 0057
 :pages: 34–38
-:excerpt: Introduces the constructive method of similitude  (§§ 23–30): when all conditions save one linear dimension determine the shape (species) of a figure, a convenient similar prototype is constructed first and then scaled to satisfy the remaining boundary or metric condition (Euclid VI ).
+:excerpt: Introduces the constructive method of similitude  (§§ 23–30): when all conditions save one linear dimension determine the shape (species) of a figure, a convenient similar prototype is constructed first and then scaled to satisfy the remaining boundary or metric condition (Euclid, Book VI ).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch02-similitude-and-homothecy-a-similitude:
 
@@ -19,7 +21,7 @@ Section A — Similitude
    :alt: Triangle ABC with prototype dashed square P0 Q0 R0 S0 scaled by ray BQ0 into inscribed square PQRS
    :caption: Method of Similitude: Prototype Square Scaled from Homothetic Center B into △ABC
 
-Introduces the constructive :term:`method of similitude <similitude>` (**§§ 23–30**): when all conditions save one linear dimension determine the shape (*species*) of a figure, a convenient similar prototype is constructed first and then scaled to satisfy the remaining boundary or metric condition (:cite:`Euclid VI <euclid:elements>`).
+Introduces the constructive :term:`method of similitude <similitude>` (**§§ 23–30**): when all conditions save one linear dimension determine the shape (*species*) of a figure, a convenient similar prototype is constructed first and then scaled to satisfy the remaining boundary or metric condition (:ref:`Euclid, Book VI <euclid:book-vi>`).
 
 Principal Theorems, Constructions & Identities
 ----------------------------------------------
@@ -31,7 +33,7 @@ Principal Theorems, Constructions & Identities
 Constructive & Symbolic Connections
 -----------------------------------
 
-Models scaling transformations in ``geometor/fundamentals`` and ``geometor/elements`` Book VI, where rational scale factors preserve exact algebraic field membership.
+Models scaling transformations in ``geometor/fundamentals`` and ``geometor/elements`` :ref:`Book VI <euclid:book-vi>`, where rational scale factors preserve exact algebraic field membership.
 
 Transcribed Source Folios (1952 Second Edition)
 -----------------------------------------------

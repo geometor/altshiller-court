@@ -7,6 +7,8 @@
 :folios: 0097, 0098, 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106
 :pages: 78–87
 :excerpt: Derives the classic metric relations linking the inradius r, exradii r_a, r_b, r_c, circumradius R, semiperimeter s, and area S (§§ 131–155), highlighted by Carnot's  and Euler's  theorems.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-d-c-tritangent-circles-c-tritangent-radii:
 

@@ -7,6 +7,8 @@
 :folios: 0263, 0264, 0265, 0266
 :pages: 244–247
 :excerpt: Introduces projective duality relative to a reference triangle (§§ 547–557): the trilinear polar  of a point and the trilinear pole of a transversal line.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-a-poles-and-polars-with-respect-to-a-triangle:
 

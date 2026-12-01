@@ -7,6 +7,7 @@
 :page: 23
 :folios: 0042
 :pages: 23
+:excerpt: Nine triangle constructions deploying the side-sum auxiliary triangle BCD (§ 17) to combine b + c with sides, angles, altitudes, and medians.
 
 .. _ch01-art-017-exercises:
 

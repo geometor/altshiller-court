@@ -7,6 +7,8 @@
 :folios: 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184
 :pages: 158–165
 :excerpt: Presents Giovanni Ceva's  1678 concurrency theorem (§§ 326–344, Ceva 1678 ), pairing Menelaus collinearity with cevian concurrency and culminating in Desargues'  two-triangle theorem.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch06-transversals-d-ceva-s-theorem:
 

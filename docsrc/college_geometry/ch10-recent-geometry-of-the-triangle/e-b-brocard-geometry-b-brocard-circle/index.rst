@@ -7,6 +7,8 @@
 :folios: 0298, 0299, 0300, 0301, 0302, 0303
 :pages: 279–284
 :excerpt: Unites O, K, Omega, Omega' on the seven-point Brocard circle  (§§ 666–683), introducing Brocard's first and second triangles and the Steiner and Tarry points .
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-e-b-brocard-geometry-b-brocard-circle:
 

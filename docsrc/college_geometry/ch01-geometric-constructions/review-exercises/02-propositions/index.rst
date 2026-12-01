@@ -7,6 +7,7 @@
 :page: 30
 :folios: 0049, 0050, 0051
 :pages: 30, 31, 32
+:excerpt: Thirty-one deductive Chapter I review theorems (Exercises 28–58), including Euclidean quadratic identities, equilateral-triangle circumcircle sums, and Blanchet's theorem.
 
 .. _ch01-review-propositions:
 

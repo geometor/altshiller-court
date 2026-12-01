@@ -7,6 +7,7 @@
 :page: 32
 :folios: 0051, 0052
 :pages: 32, 33
+:excerpt: Nine advanced Chapter I review locus investigations (Exercises 59–67) tracking variable chords, moving circles, proportional transversals, and fixed-point envelopes.
 
 .. _ch01-review-loci:
 

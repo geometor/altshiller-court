@@ -7,6 +7,8 @@
 :folios: 0220, 0221, 0222, 0223, 0224, 0225, 0226, 0227, 0228, 0229, 0230, 0231, 0232, 0233, 0234, 0235, 0236
 :pages: 201–217
 :excerpt: Develops the theory of coaxal pencils of circles  (§§ 440–490), Poncelet's  limiting points, conjugate orthogonal pencils, and John Casey's  generalized Ptolemy theorem (§ 471).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch08-circles-g-coaxal-circles:
 

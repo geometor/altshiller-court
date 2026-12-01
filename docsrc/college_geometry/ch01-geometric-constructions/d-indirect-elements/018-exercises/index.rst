@@ -7,6 +7,7 @@
 :page: 24
 :folios: 0043
 :pages: 24
+:excerpt: Six triangle constructions applying the side-difference auxiliary triangle BCD (§ 18) to combine b − c with base, angles, altitudes, and angle bisectors.
 
 .. _ch01-art-018-exercises:
 

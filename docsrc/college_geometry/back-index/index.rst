@@ -6,6 +6,9 @@
 :page: 310
 :folios: 0329
 :pages: 310–[back cover]
+:excerpt: Alphabetical analytical subject index keyed to §§ 1–699, terminal blank leaf, and the 2007 Dover back cover (Folios 0329–0334, pp. 310–[back cover]).
+:card_image: hero.svg
+:media_style: vector
 
 .. _back-index:
 .. _back-index-en:

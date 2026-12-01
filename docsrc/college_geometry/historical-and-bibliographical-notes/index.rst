@@ -6,6 +6,9 @@
 :page: 295
 :folios: 0314
 :pages: 295–309
+:excerpt: Altshiller-Court's historiographical apparatus (Folios 0314–0328, pp. 295–309): abbreviations of foundational treatises and periodicals, article-by-article historical attributions spanning §§ 4–697, and the alphabetical List of Names.
+:card_image: hero.svg
+:media_style: vector
 
 .. _historical-and-bibliographical-notes:
 .. _historical-and-bibliographical-notes-en:
@@ -16,8 +19,8 @@ Historical and Bibliographical Notes
 .. rubric:: Books & Periodicals Key, Article-by-Article Historical Attributions (§§ 4–697), and Alphabetical List of Names
 
 .. picture:: hero.svg
-   :alt: Triangle ABC with altitudes AD, BE, CF meeting at orthocenter H, reflection H' on circumcircle, and Euler line OGH
-   :caption: Altitudes, Orthocenter H = X(4), Circumcircle Reflection H', and Euler Line O–G–H
+   :alt: Calibrated Fig. 46 diagram of the classical Problem of Pappus linking ancient Greek analysis to modern synthetic geometry
+   :caption: Fig. 46 — The Problem of Pappus: secant insertion through the arc midpoint (§§ 83–84)
 
 Altshiller-Court's historiographical apparatus (Folios ``0314``–``0328``, pp. ``295``–``309``): abbreviations of foundational treatises and periodicals, article-by-article historical attributions spanning §§ 4–697, and the alphabetical List of Names.
 

@@ -7,6 +7,8 @@
 :folios: 0172, 0173, 0174, 0175, 0176, 0177
 :pages: 153–158
 :excerpt: Proves Menelaus of Alexandria's  Sphaerica transversal theorem and its converse (§§ 310–325), turning collinearity proofs across synthetic geometry into concise products of three signed ratios.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch06-transversals-c-menelaus-theorem:
 

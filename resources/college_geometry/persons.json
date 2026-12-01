@@ -638,7 +638,7 @@
     "name": "Euclid of Alexandria",
     "dates": "fl. c. 300 BC",
     "role": "Author of the Elements",
-    "bio": "Compiler of the thirteen books of the Elements, whosecompass-and-straightedge postulates and Books I–VI propositions form the explicit axiomatic bedrock of College Geometry.",
+    "bio": "Compiler of the thirteen books of the :ref:`Elements <euclid:heath-edition>`, whose compass-and-straightedge postulates and :ref:`Books I <euclid:book-i>`–:ref:`VI <euclid:book-vi>` propositions form the explicit axiomatic bedrock of College Geometry.",
     "works": [
       "Elements (Στοιχεῖα)",
       "Data (Δεδομένα)",
@@ -1571,7 +1571,7 @@
     "name": "Simson, Robert",
     "dates": "1687–1768",
     "role": "Scottish Geometer, University of Glasgow",
-    "bio": "Restorer of Euclid's Elements (1756), Euclid's Data, and Apollonius's Plane Loci (1749; cited by Altshiller-Court in § 11). Though the 'Simson line' (Ch. V, § 282) bears his name through Poncelet/Servois attribution, it was first published by William Wallace in 1799.",
+    "bio": "Restorer of :ref:`Euclid's Elements <euclid:heath-edition>` (1756), :ref:`Euclid's Data <euclid:euclid-data-codex>`, and Apollonius's Plane Loci (1749; cited by Altshiller-Court in § 11). Though the 'Simson line' (Ch. V, § 282) bears his name through Poncelet/Servois attribution, it was first published by William Wallace in 1799.",
     "works": [
       "Apollonii Pergaei Locorum Planorum Libri II (1749)",
       "The Elements of Euclid (1756)"
@@ -1730,7 +1730,7 @@
     "name": "Thales of Miletus",
     "dates": "c. 624 – c. 546 BC",
     "role": "Ionian Natural Philosopher & Geometer",
-    "bio": "Founder of deductive Greek geometry; credited with Thales' theorem that a diameter subtends a right angle at any point on the circle (§ 11, Locus 5; Euclid III.31) and proportional intercepts on parallel lines.",
+    "bio": "Founder of deductive Greek geometry; credited with Thales' theorem that a diameter subtends a right angle at any point on the circle (§ 11, Locus 7; :ref:`Euclid III.31 <euclid:iii.31>`) and proportional intercepts on parallel lines.",
     "works": [],
     "articles": [
       11,

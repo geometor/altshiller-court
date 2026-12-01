@@ -7,6 +7,8 @@
 :folios: 0193, 0194, 0195, 0196
 :pages: 174–177
 :excerpt: Develops the geometry of orthogonal circles  (§§ 363–372)—pairs of circles whose tangents (and radii) at their points of intersection meet at right angles.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch08-circles-b-orthogonal-circles:
 

@@ -51,6 +51,7 @@ class CodexItem:
     children: list[CodexItem] = field(default_factory=list)
     child_collection_type: str | None = None
     excerpt: str | None = None
+    card_image: str | None = None
 
     def all_folios(self) -> list[tuple[str, str]]:
         """Ordered unique ``(folio_id, page_str)`` pairs spanned by this item and its children."""
@@ -300,6 +301,141 @@ CHAPTER_SECTION_META_BY_INDEX: dict[int, tuple[str, str, dict[str, tuple[str, st
     3: ("ch03", "III", CH03_SECTION_META),
 }
 
+ITEM_EXCERPTS: dict[str, str] = {
+    "ch01-art-001": (
+        "Standard symbolic notation for polygon vertices, side lengths, perimeter 2p, altitudes, medians, "
+        "angle bisectors, circum-/inradii, circles (A, r), and line intersections M = (PQ, RS)."
+    ),
+    "ch01-art-002": (
+        "Nine foundational Euclidean ruler-and-compass constructions presupposed throughout the treatise, "
+        "from segment division and fourth/mean proportionals to quadrature and circle tangents."
+    ),
+    "ch01-art-002-exercises": (
+        "Twenty-four foundational construction exercises applying § 1 notation and § 2 Euclidean operations "
+        "to triangles, right triangles, and proportional segment constructions."
+    ),
+    "ch01-art-003": (
+        "Pedagogical counsel urging students to translate symbolic problem statements into full verbal "
+        "formulations so geometric relations remain concrete and memorable."
+    ),
+    "ch01-art-004": (
+        "Pappus's four-stage discovery procedure for ruler-and-compass problems—Analysis, Construction, "
+        "Proof, and Discussion (diorismos)—tracing assumed configurations back to known data."
+    ),
+    "ch01-art-010": (
+        "Practical drafting and reasoning guidelines for executing the four-part analytic method cleanly, "
+        "separating freehand analysis sketches from rigorous constructions and discussions."
+    ),
+    "ch01-art-010-exercises": (
+        "Fourteen construction exercises applying the four-part analytic method to lines, circles, "
+        "parallelograms, and triangles with prescribed intercepts, angles, and chords."
+    ),
+    "ch01-art-011": (
+        "The method of intersecting geometric loci and catalog of twelve fundamental linear and circular "
+        "loci—including mediators, angle bisectors, capable arcs, and the Apollonian circle."
+    ),
+    "ch01-art-011-exercises": (
+        "Four locus-determination exercises tracing cross-join intersections, variable secants, and "
+        "midpoint paths derived from the twelve fundamental loci of § 11."
+    ),
+    "ch01-art-014-exercises": (
+        "Twenty-three locus-intersection constructions spanning triangles, circles, proportional distances, "
+        "tangency conditions, and chord-midpoint constraints."
+    ),
+    "ch01-art-016": (
+        "Structural observation on the perimeter-unfolded auxiliary triangle AEF of § 15, showing how its "
+        "angles B/2, C/2, and 90° + A/2 unlock further perimeter-given triangle constructions."
+    ),
+    "ch01-art-016-exercises": (
+        "Two triangle constructions applying the perimeter-unfolded auxiliary triangle AEF (§§ 15–16) to "
+        "perimeter 2p paired with angles and altitudes."
+    ),
+    "ch01-art-017-exercises": (
+        "Nine triangle constructions deploying the side-sum auxiliary triangle BCD (§ 17) to combine "
+        "b + c with sides, angles, altitudes, and medians."
+    ),
+    "ch01-art-018-exercises": (
+        "Six triangle constructions applying the side-difference auxiliary triangle BCD (§ 18) to combine "
+        "b − c with base, angles, altitudes, and angle bisectors."
+    ),
+    "ch01-art-019-exercises": (
+        "Three triangle constructions exploiting the companion side-difference auxiliary triangle BCE "
+        "(§ 19) with side difference b − c, altitude h_c, and angles."
+    ),
+    "ch01-art-021": (
+        "Formal definition of a geometric datum—a triad of triangle elements such as (b + c, h_b + h_c, A) "
+        "in right triangle BGH where any two elements uniquely determine the third."
+    ),
+    "ch01-art-021-exercises": (
+        "Six triangle constructions applying the altitude-sum datum (b + c, h_b + h_c, A) of §§ 20–21 "
+        "alongside angles, sides, and perimeter."
+    ),
+    "ch01-art-022-exercises": (
+        "Four triangle constructions applying the altitude-difference datum (b − c, h_c − h_b, A) of § 22 "
+        "paired with angles, sides, and perimeter."
+    ),
+    "ch01-supplementary-exercises": (
+        "Sixteen challenging multi-step constructions synthesizing Chapter I's analytic method, geometric "
+        "loci, and indirect-element auxiliary triangles."
+    ),
+    "ch01-review-constructions": (
+        "Twenty-seven comprehensive Chapter I review constructions spanning circles, inscribed polygons, "
+        "triangles, and quadrilaterals."
+    ),
+    "ch01-review-propositions": (
+        "Thirty-one deductive Chapter I review theorems (Exercises 28–58), including Euclidean quadratic "
+        "identities, equilateral-triangle circumcircle sums, and Blanchet's theorem."
+    ),
+    "ch01-review-loci": (
+        "Nine advanced Chapter I review locus investigations (Exercises 59–67) tracking variable chords, "
+        "moving circles, proportional transversals, and fixed-point envelopes."
+    ),
+    "ch03-art-055": (
+        "Resolves endpoint-ordering symmetry in segment division (§ 54), showing that an unordered ratio "
+        "p : q yields two symmetric pairs of internal and external division points on AB."
+    ),
+    "ch03-art-056": (
+        "Positional analysis of segment midpoint M relative to internal and external division points C, D, "
+        "showing how ratio p : q governs which endpoint lies nearer to C and D."
+    ),
+    "ch03-art-059": (
+        "Canonical definitions of harmonic division, harmonic conjugates, and harmonic segment pairs "
+        "(A, B; C, D) dividing one another internally and externally in the same ratio."
+    ),
+    "ch03-art-064": (
+        "Derives the exact distance MO between midpoints M of AB and O of CD for harmonic conjugates "
+        "generated by ratio p : q on segment AB = a."
+    ),
+    "ch03-art-065": (
+        "Positional corollary confirming that the midpoint M of segment AB lies strictly outside the "
+        "harmonic conjugate segment CD whenever p ≠ q."
+    ),
+    "ch03-art-067-exercises": (
+        "Three exercises applying harmonic division, midpoint-distance relations, and quadratic segment "
+        "constructions (§§ 54–67) to collinear harmonic segments."
+    ),
+    "ch03-art-072-exercises": (
+        "Fifteen triangle-construction exercises combining the circumcircle datum (a, A, R) with side "
+        "sums, differences, ratios, products, and sums of squares."
+    ),
+    "ch03-art-078-exercises": (
+        "Six triangle-construction exercises applying the circumdiameter, altitude, internal angle "
+        "bisector, and median theorems of §§ 73–78."
+    ),
+    "ch03-art-084-exercises": (
+        "Ten circumcircle exercises applying the bisector–arc-midpoint apparatus and Problem of Pappus "
+        "(§§ 79–84), including equal internal-and-external bisector criteria."
+    ),
+    "ch03-art-086-exercises": (
+        "Four concluding circumcircle exercises exploiting the side-product formula bc = 2Rh_a (§ 85) "
+        "and area relation abc = 4RS (§ 86)."
+    ),
+}
+
+ITEM_CARD_IMAGES: dict[str, str] = {
+    "ch01-art-011": "locus-07/0031.g1.svg",
+}
+
 
 def _exercise_range_suffix(blocks: list[FolioBlock]) -> str:
     nums: list[int] = []
@@ -503,10 +639,14 @@ def decompose_chapter_folios(
             else:
                 current_item.blocks.append(blk)
 
-        # Finalize exercise range titles & § 11 Locus sub-collection
+        # Finalize exercise range titles, curated excerpts/card images, & § 11 Locus sub-collection
         for item in section.items:
             if "Exercises" in item.title or section.slug == "review-exercises":
                 item.title = item.title + _exercise_range_suffix(item.blocks)
+            if not item.excerpt and item.anchor in ITEM_EXCERPTS:
+                item.excerpt = ITEM_EXCERPTS[item.anchor]
+            if not item.card_image and item.anchor in ITEM_CARD_IMAGES:
+                item.card_image = ITEM_CARD_IMAGES[item.anchor]
             if item.slug == "011-important-loci":
                 _split_important_loci(item)
 

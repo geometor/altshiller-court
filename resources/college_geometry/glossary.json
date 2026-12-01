@@ -113,7 +113,7 @@
     "headword": "Circumcenter",
     "language": "Triangle Geometry (§§ 68–86, § 202)",
     "translation": "O = X(3) — Center of the circumscribed circle",
-    "definition": "The unique point O = X(3) equidistant from the three vertices of a triangle ABC, constructed as the concurrency point of the three perpendicular bisectors (mediators) of sides BC, CA, AB (Euclid IV.5; §§ 68–73). Lies on the Euler line O–G–N–H with HG = 2 GO (§ 202) and is the isogonal conjugate of the orthocenter H = X(4).",
+    "definition": "The unique point O = X(3) equidistant from the three vertices of a triangle ABC, constructed as the concurrency point of the three perpendicular bisectors (mediators) of sides BC, CA, AB (:ref:`Euclid IV.5 <euclid:iv.5>`; §§ 68–73). Lies on the Euler line O–G–N–H with HG = 2 GO (§ 202) and is the isogonal conjugate of the orthocenter H = X(4).",
     "occurrences": [
       {
         "volume": "college_geometry",
@@ -385,7 +385,7 @@
     "headword": "fourth proportional and mean proportional",
     "language": "Basic Constructions (§ 2)",
     "translation": "a : b = c : x and a : x = x : b",
-    "definition": "Classical Euclidean ruler-and-compass proportion constructions (Elements VI.12 and VI.13): given three segments a, b, c, the fourth proportional satisfies x = bc/a via parallel intercepts; given two segments p, q, the mean (geometric) proportional satisfies x² = pq via the altitude to the hypotenuse of a semicircle.",
+    "definition": "Classical Euclidean ruler-and-compass proportion constructions (:ref:`Elements VI.12 <euclid:vi.12>` and :ref:`VI.13 <euclid:vi.13>`): given three segments a, b, c, the fourth proportional satisfies x = bc/a via parallel intercepts; given two segments p, q, the mean (geometric) proportional satisfies x² = pq via the altitude to the hypotenuse of a semicircle.",
     "occurrences": [
       {
         "volume": "college_geometry",
@@ -663,7 +663,7 @@
     "headword": "mediator (perpendicular bisector)",
     "language": "Triangle & Locus Geometry (§ 11)",
     "translation": "Perpendicular bisector of a segment",
-    "definition": "The line perpendicular to a given segment AB at its midpoint—the locus of all points equidistant from A and B (§ 11, Locus 3; Euclid I.10, I.11). The three mediators of a triangle concur at the circumcenter O = X(3).",
+    "definition": "The line perpendicular to a given segment AB at its midpoint—the locus of all points equidistant from A and B (§ 11, Locus 4; :ref:`Euclid I.10 <euclid:i.10>`, :ref:`I.11 <euclid:i.11>`). The three mediators of a triangle concur at the circumcenter O = X(3).",
     "occurrences": [
       {
         "volume": "college_geometry",
@@ -992,7 +992,7 @@
     "headword": "capable arc (locus of constant subtended angle)",
     "language": "Locus Geometry (§ 11, Locus 7)",
     "translation": "Arc AMB subtending given ∠α on chord AB",
-    "definition": "Set of points on a given side of segment AB at which AB subtends a given angle α (Euclid III.21, III.33); when α = 90°, the two symmetric arcs unite into the circle on diameter AB (Thales' locus, Euclid III.31).",
+    "definition": "Set of points on a given side of segment AB at which AB subtends a given angle α (:ref:`Euclid III.21 <euclid:iii.21>`, :ref:`III.33 <euclid:iii.33>`); when α = 90°, the two symmetric arcs unite into the circle on diameter AB (Thales' locus, :ref:`Euclid III.31 <euclid:iii.31>`).",
     "occurrences": [
       {
         "volume": "college_geometry",

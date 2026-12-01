@@ -7,6 +7,8 @@
 :folios: 0170, 0171
 :pages: 151–152
 :excerpt: Introduces signed directed segments  on an oriented line (§§ 306–307, Möbius , Chasles ), eliminating case-splitting between internal and external points of division.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch06-transversals-a-introductory:
 

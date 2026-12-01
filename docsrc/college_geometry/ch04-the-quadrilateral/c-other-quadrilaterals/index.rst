@@ -7,6 +7,8 @@
 :folios: 0154, 0155, 0156, 0157, 0158
 :pages: 135–139
 :excerpt: Examines quadrilaterals circumscribed about an incircle (circumscriptible) and quadrilaterals simultaneously inscribed and circumscribed (bicentric, §§ 268–281).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch04-the-quadrilateral-c-other-quadrilaterals:
 
@@ -31,7 +33,7 @@ Principal Theorems, Constructions & Identities
 Constructive & Symbolic Connections
 -----------------------------------
 
-Bridges Euclidean circle tangency (``geometor/elements`` Book IV) with projective Brianchon degeneracies in ``geometor/pappus``.
+Bridges Euclidean circle tangency (``geometor/elements`` :ref:`Book IV <euclid:book-iv>`) with projective Brianchon degeneracies in ``geometor/pappus``.
 
 Transcribed Source Folios (1952 Second Edition)
 -----------------------------------------------

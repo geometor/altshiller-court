@@ -7,6 +7,8 @@
 :folios: 0203, 0204, 0205, 0206, 0207, 0208, 0209
 :pages: 184–190
 :excerpt: Extends Chapter II's centers of similitude  to systems of two and three circles (§§ 394–409), culminating in Gaspard Monge's  theorem on axes of similitude.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch08-circles-d-centers-of-similitude:
 

@@ -7,6 +7,7 @@
 :page: 61
 :folios: 0080
 :pages: 61
+:excerpt: Six triangle-construction exercises applying the circumdiameter, altitude, internal angle bisector, and median theorems of §§ 73–78.
 
 .. _ch03-art-078-exercises:
 

@@ -7,6 +7,7 @@
 :page: 10
 :folios: 0029, 0030
 :pages: 10, 11
+:excerpt: Fourteen construction exercises applying the four-part analytic method to lines, circles, parallelograms, and triangles with prescribed intercepts, angles, and chords.
 
 .. _ch01-art-010-exercises:
 

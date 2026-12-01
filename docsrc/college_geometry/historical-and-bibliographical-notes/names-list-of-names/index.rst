@@ -7,6 +7,8 @@
 :folios: 0326, 0327, 0328
 :pages: 307–309
 :excerpt: Alphabetical prosopographical index across Folios 0326–0328 (pp. 307–309) mapping every geometer named in College Geometry to page numbers in the text and historical notes.
+:card_image: hero.svg
+:media_style: vector
 
 .. _historical-and-bibliographical-notes-names-list-of-names:
 

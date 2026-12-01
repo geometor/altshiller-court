@@ -34,7 +34,7 @@ Structural & Diplomatic Observations
 Mathematical & Constructive Commentary
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-- **Item 55**: Classical Euclidean quadratic identity (*Elements* II.9 and II.10), :math:`AD^2 + DB^2 = 2(AC^2 + CD^2)`, the one-dimensional specialization of Apollonius's median theorem (§ 11, Locus 10).
+- **Item 55**: Classical Euclidean quadratic identity (:ref:`Elements II.9 <euclid:ii.9>` and :ref:`II.10 <euclid:ii.10>`), :math:`AD^2 + DB^2 = 2(AC^2 + CD^2)`, the one-dimensional specialization of Apollonius's median theorem (§ 11, Locus 10).
 - **Item 57**: The familiar five-square dissection proving :math:`\text{area}(\text{inner square}) = \frac{1}{5}\,\text{area}(ABCD)`.
 - **Item 58**: Blanchet's theorem—for any :term:`cevian` pair :math:`BM, CN` concurring on altitude :math:`AD`, the altitude :math:`AD` bisects :math:`\angle MDN` (a harmonic-bundle projection property revisited in Chapter VII).
 

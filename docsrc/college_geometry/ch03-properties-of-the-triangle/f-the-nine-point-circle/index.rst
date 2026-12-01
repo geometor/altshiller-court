@@ -7,6 +7,8 @@
 :folios: 0122, 0123, 0124, 0125, 0126, 0127
 :pages: 103–108
 :excerpt: Presents two jewels of nineteenth-century synthetic geometry (§§ 206–219): the nine-point circle  (Euler , Brianchon , Poncelet ) and Feuerbach's theorem  (§ 215, Feuerbach 1822 ).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-f-the-nine-point-circle:
 

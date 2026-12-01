@@ -34,7 +34,7 @@ Structural & Diplomatic Observations
 Mathematical & Constructive Commentary
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Note two signature conventions of Altshiller-Court (§ 1): (1) :math:`2p` denotes the perimeter so that :math:`p` is the semiperimeter (where many British texts write :math:`2s` and :math:`s`); (2) :math:`(A, r)` and :math:`M = (PQ, RS)` correspond directly to ``model.construct_circle_by_center_and_point`` and line-line intersection nodes in ``geometor.model``. The three § 2 items on this page invoke :cite:`Euclid VI.9, VI.10, and VI.12 <euclid:elements>`.
+Note two signature conventions of Altshiller-Court (§ 1): (1) :math:`2p` denotes the perimeter so that :math:`p` is the semiperimeter (where many British texts write :math:`2s` and :math:`s`); (2) :math:`(A, r)` and :math:`M = (PQ, RS)` correspond directly to ``model.construct_circle_by_center_and_point`` and line-line intersection nodes in ``geometor.model``. The three § 2 items on this page invoke :ref:`Euclid VI.9 <euclid:vi.9>`, :ref:`VI.10 <euclid:vi.10>`, and :ref:`VI.12 <euclid:vi.12>`.
 
 Scan Quality & Verification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -62,7 +62,7 @@ Structural & Diplomatic Observations
 Mathematical & Constructive Commentary
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Raw OCR omitted Exercise 7 (:math:`A, h_a, t_a`) and garbled Exercise 5 (:math:`m_a`), Exercise 14 (:math:`\angle ABD`), Exercise 21 (:math:`AB^2 : AC^2 = BD : DC`), and Exercise 23 (:math:`x^2 : a^2 = p : q`); all verified against ``0021.png``. The § 2 constructions correspond to :cite:`Euclid VI.13, II.14, I.47, and III.17 <euclid:elements>`.
+Raw OCR omitted Exercise 7 (:math:`A, h_a, t_a`) and garbled Exercise 5 (:math:`m_a`), Exercise 14 (:math:`\angle ABD`), Exercise 21 (:math:`AB^2 : AC^2 = BD : DC`), and Exercise 23 (:math:`x^2 : a^2 = p : q`); all verified against ``0021.png``. The § 2 constructions correspond to :ref:`Euclid VI.13 <euclid:vi.13>`, :ref:`II.14 <euclid:ii.14>`, :ref:`I.47 <euclid:i.47>`, and :ref:`III.17 <euclid:iii.17>`.
 
 Scan Quality & Verification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~

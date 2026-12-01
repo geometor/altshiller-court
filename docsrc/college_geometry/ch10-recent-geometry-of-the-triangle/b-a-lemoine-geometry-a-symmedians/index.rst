@@ -7,6 +7,8 @@
 :folios: 0266, 0267, 0268, 0269, 0270, 0271
 :pages: 247–252
 :excerpt: Develops the theory of symmedians  (§§ 558–571, Maurice d'Ocagne , Émile Lemoine ): the reflections of the medians of a triangle across the corresponding internal angle bisectors.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-b-a-lemoine-geometry-a-symmedians:
 

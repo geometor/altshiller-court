@@ -18,7 +18,7 @@ Structural & Diplomatic Observations
 Mathematical & Constructive Commentary
 --------------------------------------
 
-Altshiller-Court's four-part schema in § 4 restates for modern collegiate instruction the classical Greek method of *analysis* and *synthesis* preserved by :person:`Pappus of Alexandria <pappus>` in :cite:`Collection, Book VII <pappus:collection:VII>` (with *Discussion* corresponding to Greek *diorismos*, and the opening example invoking :cite:`Euclid I.1 <euclid:elements>`).
+Altshiller-Court's four-part schema in § 4 restates for modern collegiate instruction the classical Greek method of *analysis* and *synthesis* preserved by :person:`Pappus of Alexandria <pappus>` in :cite:`Collection, Book VII <pappus:collection:VII>` (with *Discussion* corresponding to Greek *diorismos*, and the opening example invoking :ref:`Euclid I.1 <euclid:i.1>`).
 
 Scan Quality & Verification
 ---------------------------

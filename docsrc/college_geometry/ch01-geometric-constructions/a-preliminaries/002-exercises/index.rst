@@ -7,6 +7,7 @@
 :page: 2
 :folios: 0021
 :pages: 2
+:excerpt: Twenty-four foundational construction exercises applying § 1 notation and § 2 Euclidean operations to triangles, right triangles, and proportional segment constructions.
 
 .. _ch01-art-002-exercises:
 

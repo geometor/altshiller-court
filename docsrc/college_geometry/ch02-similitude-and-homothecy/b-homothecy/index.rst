@@ -7,6 +7,8 @@
 :folios: 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071
 :pages: 38–52
 :excerpt: Develops central dilation or homothecy  mathcal{H}(S, k) (§§ 31–53) as a point-to-point geometric transformation preserving parallelism, angles, and ratio of lengths, culminating in the centers of similitude  and circle of similitude of two circles.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch02-similitude-and-homothecy-b-homothecy:
 

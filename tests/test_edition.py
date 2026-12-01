@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import zlib
 from pathlib import Path
 
 from geometor.altshiller_court.compile_edition import (
@@ -223,10 +224,32 @@ def test_euclid_style_collection_hierarchy_and_xrefs() -> None:
             )
             defined_labels[lbl] = rst_path
 
+    # Load canonical local euclid InterSphinx std:label inventory when present
+    euclid_inv_path = REPO_ROOT.parent / "euclid" / "docs" / "objects.inv"
+    euclid_labels: set[str] = set()
+    if euclid_inv_path.is_file():
+        with euclid_inv_path.open("rb") as inv_f:
+            for _ in range(4):
+                inv_f.readline()
+            for inv_ln in zlib.decompress(inv_f.read()).decode("utf-8").splitlines():
+                parts = inv_ln.split(" ", 4)
+                if len(parts) >= 5 and parts[1] == "std:label":
+                    euclid_labels.add(parts[0].lower())
+
+    euclid_ref_count = 0
     for rst_path in docsrc_rst_files:
         txt = rst_path.read_text(encoding="utf-8")
         for m in REF_ROLE_RE.finditer(txt):
             raw = m.group(1)
             tm = re.search(r"<([^>]+)>", raw)
             target = (tm.group(1) if tm else raw).strip().lower()
+            if target.startswith("euclid:"):
+                euclid_ref_count += 1
+                euclid_lbl = target.split(":", 1)[1]
+                if euclid_labels:
+                    assert euclid_lbl in euclid_labels, (
+                        f"Broken euclid InterSphinx :ref:`{raw}` in {rst_path}"
+                    )
+                continue
             assert target in defined_labels, f"Broken :ref:`{raw}` in {rst_path}"
+    assert euclid_ref_count >= 20
