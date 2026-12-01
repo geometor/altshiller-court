@@ -13,9 +13,6 @@
 § 59. Definitions
 =================
 
-.. folio:: 0073
-   :page: 54
-
 .. picture:: 0072.g1.svg
    :alt: Fig. 39 — Internal and external division of segment AB in ratio p : q via parallel lines AF and GBH
    :caption: FIG. 39
@@ -31,4 +28,5 @@ See :ref:`Commentary on § 59. Definitions <ch03-art-059-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

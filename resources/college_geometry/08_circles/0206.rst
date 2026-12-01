@@ -1,0 +1,61 @@
+:folio: 0206
+:page: 187
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 187
+:language: en
+:status: ok
+
+and, similarly:
+
+.. math::
+
+   SQ : SB = QQ' : BB';
+
+hence, multiplying:
+
+.. math::
+
+   \frac{SP \cdot SQ}{SA \cdot SB} = \frac{PP' \cdot QQ'}{AA' \cdot BB'}.
+
+Now the left-hand side of this equality is equal to unity; hence:
+
+.. math::
+
+   (1) \qquad PP' \cdot QQ' = AA' \cdot BB'.
+
+Since the right-hand side of (1) does not depend upon the choice of the secant :math:`SPP'`, the proposition is proved.
+
+**399. Remark.** If the circles have a common tangent passing through :math:`S` and touching the circles in :math:`T, T'`, we may consider the tangent :math:`STT'` as a limiting position of the secant :math:`SP`, for which the two segments :math:`PP', QQ'` coincide in :math:`TT'`; hence:
+
+.. math::
+
+   TT'^2 = PP' \cdot QQ'.
+
+This formula may also be derived directly, in the same manner as formula (1).
+
+**400. Theorem.** *The product of the distances of a center of similitude of two circles from two antihomologous points relative to the center of similitude considered, is constant.*
+
+We have (Fig. 106):
+
+.. math::
+
+   SP : SP' = SQ : SQ', \quad \text{or} \quad SP \cdot SQ' = SP' \cdot SQ.
+
+On the other hand we have:
+
+.. math::
+
+   SP \cdot SQ = SA \cdot SB, \quad SP' \cdot SQ' = SA' \cdot SB';
+
+hence:
+
+.. math::
+
+   SA \cdot SB \cdot SA' \cdot SB' = SP \cdot SQ \cdot SP' \cdot SQ' = SP^2 \cdot SQ'^2.
+
+Since the left-hand side of this equality does not depend upon the particular pair of antihomologous points :math:`P, Q'` considered, the proposition is proved.
+
+**401. Corollary.** *Two pairs of antihomologous points relative to the same center of similitude are cyclic, or collinear.*
+
+**402. Definition.** The circle having for diameter the segment determined by the centers of similitude of two circles is called the *circle of similitude* of the two given circles.

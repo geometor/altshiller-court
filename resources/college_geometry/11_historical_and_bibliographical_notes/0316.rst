@@ -1,0 +1,40 @@
+:folio: 0316
+:page: 297
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 297
+:language: en
+:status: ok
+
+*(Continuation of Article Notes from p. 296.)*
+
+- **§ 43**: I. Alexandrov, *Geometrical Construction Problems* (Russian 1st ed., 1882; French trans., 1899; German trans., 1903; 1934), p. 78, art. 289; J. S. MacKay (1843–1914), *Edinb.*, II (1883–1884), pp. 5, 27; Frank Morley (1860–1937), *ET.*, LXIX (1898), p. 93, Q. 9367.
+- **§ 44**: I. Alexandrov, *op. cit.*, p. 99, art. 371; *Mathesis* (1929), p. 379, note 37.
+- **§ 47**: *LHr.*, p. 39, art. 28.
+- **§§ 51–52**: *LHr.*, p. 45, art. 29; *Cn.*, p. 81, prob. 48.
+- **§ 53**: *LHr.*, p. 44, art. 30; Cochez, *ET.*, III (1903), p. 50, Q. 15017.
+- **§ 54**: Construction given by Pappus of Alexandria, *Mathematical Collection* (3rd century A.D.).
+- **§ 59**: Etymology of "harmonic points" from Greek usage: if :math:`1/a, 1/b, 1/c` form an arithmetic progression, :math:`b` is the harmonic mean of :math:`a` and :math:`c` (printed "of :math:`a` and :math:`b`"); segment :math:`CD` is the harmonic mean of :math:`AD, BD` (art. 346).
+- **§ 62**: *Pt.*, Sec. I, chap. I, art. 30, p. 16; *JME.* (1881), p. 311, Q. 290.
+- **§ 67**: *LHr.*, p. 199, ex. 8; geometrical resolution of quadratic equations known to the Greeks.
+- **§ 70**: Sanjana, *ET.*, V (1904), p. 61, Q. 15238.
+- **§ 73**: J. Mention, *NA.*, IX (1850), p. 326.
+- **§ 76**: *Cn.*, p. 65, prob. 20; R. Ivengur, *ET.*, LXI (1894), p. 64, Q. 11986.
+- **§ 77**: A. Emmerich, *Mathesis* (1901), p. 162, note 14.
+- **§ 78**: *Bull.*, IX (1908–1909), pp. 297–299, Q. 1444.
+- **§ 81**: E. N. Barisien, *Bull.*, III (1897–1898), p. 114, Q. 342.
+- **§ 83**: *JME.* (1882), p. 15, Q. 352.
+- **§ 84**: Considered by Pappus in *Mathematical Collection*; *LHr.*, p. 241, remark 2.
+- **§§ 85, 86**: Formulas occur in the works of the Hindu astronomer Brahmagupta (7th century).
+- **§ 88**: Known to Archimedes; explicitly given by Heron of Alexandria, *Mechanica*, p. 190 (1st century A.D.).
+- **§ 90**: *Cn.*, p. 13, prob. 5; A. E. A. Williams, *ET.*, LXIII (1895), p. 49, Q. 12550.
+- **§§ 91, 92**: *NA.* (1863), pp. 93 and 419.
+- **§ 93**: Anonymous, *Bull.*, XI (1905–1906), p. 232, Q. 1669.
+- **§ 95**: O. Delhez, *Mathesis* (1926), p. 95, note 10.
+- **§ 98**: Term "complementary point" proposed by Hain, *Grunert's Archiv* (1885), p. 214.
+- **§§ 100, 101**: Ch. H. Nagel (1803–1882), *Untersuchungen ueber die wichtigsten zum Dreieck gehoerigen Kreise* (1836); term "anticomplementary point" proposed by Longchamps, *JME.* (1886), p. 131.
+- **§ 104**: Charruit, *Bull.*, VIII (1902–1903), p. 119, Q. 437.
+- **§ 108**: *Crt.*, p. 321, art. 281.
+- **§ 109**: A. M. Nesbit, *ET.*, XXIII (1913), pp. 36–37, Q. 17309; special case of a more general formula in *Crt.*, pp. 316–317, art. 274, th. 26.
+- **§ 110**: Georges Dostor, *NA.* (1883), p. 369.
+- **§§ 112, 113**: A. Lascases, *NA.* (1859), pp. 171, 265, Q. 477; *ET.*, LXIV (1896), p. 58, Q. 12801.

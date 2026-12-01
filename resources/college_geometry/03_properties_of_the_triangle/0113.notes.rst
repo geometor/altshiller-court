@@ -1,0 +1,11 @@
+Folio 0113 (Page 94) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``94    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 175, 176, 177``
+- **Folio continuity**: Opens section ``E. ALTITUDES`` and subsection ``a. THE ORTHOCENTER``, presenting §§ 175–177 and Fig. 65 completely, ending cleanly at the bottom of the page.
+- **Articles**: Section *E. Altitudes*, subsection *a. The Orthocenter*, §§ 175, 176, 177.
+- **Figures**:
+  - **Fig. 65**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`. Altitudes :math:`AD`, :math:`BE`, :math:`CF` concur at orthocenter :math:`H` and extend to meet the circumcircle at :math:`D'`, :math:`E'`, :math:`F'`. Both the orthic triangle :math:`DEF` and the circumcircle-intersection triangle :math:`D'E'F'` are drawn, together with the circumradius :math:`AO`.
+- **Hyphenations resolved**: None (note that Fig. 65 splits the second sentence of § 175 between "The" and "points"; joined smoothly in the RST transcription).
+- **Mathematical notes**: Proves concurrency of altitudes via cyclic quadrilaterals :math:`BCEF` and :math:`AEHF` (§ 175), defines the orthocenter :math:`H` (§ 176), and establishes the constant altitude-segment product :math:`AH \cdot HD = BH \cdot HE = CH \cdot HF` (§ 177).

@@ -1,0 +1,36 @@
+:folio: 0099
+:page: 80
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 80
+:language: en
+:status: ok
+
+**137. Corollary.** *The sum of the reciprocals of the exradii of a triangle is equal to the sum of the reciprocals of the altitudes.*
+
+**138. Theorem.** *If on an arbitrary line the segments* :math:`DP = r`, :math:`DQ = r_a` *are laid off in opposite senses, and the harmonic conjugate* :math:`A` *of* :math:`D` *with respect to* :math:`P, Q` *is constructed (§ 60), the segment* :math:`AD` *is equal to the altitude* :math:`h_a` *of the triangle relative to the same side as the exradius considered.*
+
+.. FIG. 54 — Harmonic division of altitude AD by feet P, Q of perpendiculars from I, I_a, and feet R, S from I_b, I_c
+
+The feet :math:`P, Q` of the perpendiculars dropped from the points :math:`I, I_a` (Fig. 54) upon the altitude :math:`AD` of the triangle :math:`ABC` divide the segment :math:`AD` harmonically (§ 61), and :math:`DP = r`, :math:`DQ = r_a`; hence the proposition.
+
+**139. Corollary I.** *Given any two of the three segments in one of the groups:*
+
+.. math::
+
+   r, r_a, h_a; \quad r, r_b, h_b; \quad r, r_c, h_c,
+
+*the third segment of the group may be constructed.*
+
+For, given any three of the four harmonic points :math:`A, P, D, Q`, the fourth point is determined (§ 60).
+
+**140. Corollary II.** *The point* :math:`D` *obviously divides the segment* :math:`QP` *internally in the ratio* :math:`QD : DP = r_a : r`; *hence (§ 58):*
+
+.. math::
+
+   \begin{aligned}
+   h_a &= 2(r_a + r) r_a r : (r_a^2 - r^2) \\
+       &= 2 r r_a : (r_a - r).
+   \end{aligned}
+
+We have analogous formulas for :math:`h_b` and :math:`h_c`.

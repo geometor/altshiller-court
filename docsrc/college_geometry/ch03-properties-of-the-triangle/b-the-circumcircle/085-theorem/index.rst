@@ -13,9 +13,6 @@
 § 85. Theorem
 =============
 
-.. folio:: 0083
-   :page: 64
-
 .. enunciation::
 
    *The product of two sides of a* :g:`*triangle* <0079.g1:< A B C >>` *is equal to the* :g:`*altitude* <0079.g1:/ A D />` *to the third side multiplied by the* :g:`*circumdiameter* <0079.g1:/ A K />`\ *.*
@@ -43,4 +40,5 @@ See :ref:`Commentary on § 85. Theorem <ch03-art-085-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

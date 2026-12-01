@@ -1,0 +1,39 @@
+:folio: 0181
+:page: 162
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 162 (Nagel Line & Cevian Ratio Identity, §§ 338–340)
+:language: en
+:status: ok
+
+.. rubric:: Fig. 92
+
+**338. Corollary I.** *The Nagel point* :math:`M` *of triangle* :math:`ABC` *and its incenter* :math:`I` *are collinear with the centroid* :math:`G` *of* :math:`ABC`, *and satisfy* :math:`2\,IG = GM`.
+
+**339. Corollary II.** *The Nagel point of a triangle is the incenter of its anticomplementary triangle.*
+
+**340. Theorem.** *If* :math:`LMN` *is the cevian triangle of a point* :math:`S` *with respect to triangle* :math:`ABC`, *then:*
+
+.. math::
+
+   \frac{SL}{AL} + \frac{SM}{BM} + \frac{SN}{CN} = 1.
+
+Because segments :math:`SL` and :math:`AL` are proportional to the perpendicular distances from :math:`S` and :math:`A` to side :math:`BC`, we have:
+
+.. math::
+
+   SL : AL = \text{area } SBC : \text{area } ABC,
+
+and similarly:
+
+.. math::
+
+   SM : BM = \text{area } SCA : \text{area } ABC, \qquad SN : CN = \text{area } SAB : \text{area } ABC.
+
+Summing these three equalities and noting that
+
+.. math::
+
+   \text{area } SBC + SCA + SAB = \text{area } ABC
+
+yields the identity. The relation holds both in magnitude and in sign for every position of :math:`S` relative to triangle :math:`ABC`.

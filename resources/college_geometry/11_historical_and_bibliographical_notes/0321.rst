@@ -1,0 +1,39 @@
+:folio: 0321
+:page: 302
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 302
+:language: en
+:status: ok
+
+*(Continuation of Article Notes from p. 301.)*
+
+- **§ 343**: Girard Desargues (1593–1662); published in 1648 by a follower who credited Desargues (see D. E. Smith, Note 207, p. 307). Also stated without attribution by F. J. Servois, "Solutions peu connues ...," p. 23 (Paris, 1804), and by Poncelet, *Pt.*, p. 89 (credited to Desargues).
+- **§ 344**: Term "homological" proposed by Poncelet.
+- **§ 345**: See chap. iii, arts. 54–62.
+- **§§ 346, 347**: *Pt.*, Sec. I, chap. i, art. 30, p. 16.
+- **§ 348**: See notes 59, 54.
+- **§§ 351, 352**: *Pt.*, Sec. I, chap. i, art. 27, p. 14.
+- **§ 353**: *LHr.*, p. 94, rem. 1.
+- **§ 354**: Term *harmonic pencil* used by Brianchon (1817).
+- **§ 355**: Pappus' *Collection*.
+- **§ 358**: *Pt.*, Sec. I, chap. ii., art. 76, pp. 41–42.
+- **§ 360**: *Cn.*, p. 104, th. 21.
+- **§ 362**: P. H. Schoute, *Academy of Amsterdam*, III, p. 59; J. Griffiths, *ET.*, LX (1894), p. 113, Q. 12113.
+- **§ 363**: Orthogonal circles studied in the early 19th century by Gaultier, Poncelet, Durrande, Steiner, and others.
+- **§ 368**: *Pt.*, p. 43, art. 79.
+- **§ 372**: N. A.-C., *Monthly* (1934), p. 500.
+- **§§ 373–392**:
+  - *Origins*: Theory of poles and polars developed from harmonic points and pencils, with polar-line properties already occurring in Apollonius and Pappus.
+  - *17th century*: Expanded by Girard Desargues, *Brouillon projet d'une atteinte aux événemens des rencontres d'un cone avec un plan* (Paris, 1639), and by his follower Philippe de la Hire.
+  - *19th century*: Major synthesis within projective geometry of conics in the first half of the 19th century.
+  - *Terminology*: *pole* (art. 372) introduced by F. J. Servois, *GAM.*, I (1810–1811), p. 337; *polar line* proposed by J. D. Gergonne, *GAM.*, III (1812–1813), p. 297.
+- **§§ 386, 387**: J. B. Durrande, *GAM.*, XVI (1825–1826), p. 112.
+- **§§ 393, 394, 395**: *LHr.*, p. 41, rem. 8; centers of similitude of two circles known in Greek antiquity (see R. C. Archibald, *Monthly*, 1915, pp. 6–12; 1916, pp. 159–161).
+- **§ 397**: *Pt.*, p. 130, art. 242.
+- **§ 398**: Rebuffel, *Bull.*, V (1899–1900), p. 113.
+- **§§ 400, 401**: *Pt.*, pp. 139, 140, art. 262; *Chl.*, pp. 504–505, art. 725.
+- **§§ 402, 404**: *Chl.*, p. 520, art. 743; also *GAM.*, XI (1820–1821), p. 364, and XX (1829–1830), p. 305.
+- **§§ 405, 406, 407**: Gaspar Monge, *Géométrie descriptive*, pp. 54–55 (1798).
+- **§ 409**: *Chl.*, p. 541, art. 770.
+- **§ 410**: Power of a point with respect to a circle first investigated by Louis *(continues on p. 303)*.

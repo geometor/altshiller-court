@@ -1,0 +1,49 @@
+:folio: 0089
+:page: 70
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 70
+:language: en
+:status: ok
+
+9. The centroids of the four triangles formed by taking three vertices of a quadrilateral at a time form a quadrilateral homothetic to the original quadrilateral. Find the center and ratio of this homothecy.
+10. Let :math:`A', B', C'` be the orthogonal projections of a point :math:`P` onto the sides of :math:`\triangle ABC`, and let :math:`A'', B'', C''` be the midpoints of :math:`B'C', C'A', A'B'`, respectively. Perpendiculars are dropped from :math:`A'', B'', C''` onto :math:`BC, CA, AB`. Prove that these perpendiculars are concurrent. *Hint.* The two triples of perpendiculars correspond in the homothetic triangles :math:`\triangle A'B'C'` and :math:`\triangle A''B''C''`.
+11. Let :math:`K, K'` be two isotomic points on side :math:`BC` of :math:`\triangle ABC`, and let :math:`AK` meet side :math:`B'C'` of the complementary triangle at :math:`K''`. Prove that :math:`K'K''` passes through the centroid :math:`G` of :math:`\triangle ABC` with :math:`K'G : GK'' = 2 : 1`. *Hint.* Consider :math:`\triangle AKK'`.
+12. Let :math:`L, L'` and :math:`M, M'` be pairs of isotomic points on sides :math:`AC` and :math:`AB` of :math:`\triangle ABC`, and let :math:`L'', M''` be the intersections of :math:`BL, CM` with sides :math:`A'C', A'B'` of the complementary triangle :math:`\triangle A'B'C'`. Prove that :math:`\triangle AL'M'` and :math:`\triangle A'L''M''` are inversely homothetic, and identify other pairs of homothetic triangles in the configuration.
+13. Construct a triangle given an angle, the sum of the two sides enclosing that angle, and the median to one of those sides (:math:`A, b + c, m_c`).
+
+**§ 106. Theorem.** *Twice the square of a median of a triangle equals the sum of the squares of the two adjacent sides minus half the square of the third side.*
+
+This was established in deriving locus 10 of § 11. In standard notation:
+
+.. math::
+
+   2 m_a^2 = b^2 + c^2 - \tfrac{1}{2} a^2, \qquad 2 m_b^2 = c^2 + a^2 - \tfrac{1}{2} b^2,
+
+.. math::
+
+   2 m_c^2 = a^2 + b^2 - \tfrac{1}{2} c^2.
+
+**§ 107. Theorem.** *The sum of the squares of the three medians of a triangle equals three-fourths of the sum of the squares of its three sides* (§ 106).
+
+**§ 108. Corollary.** *The sum of the squares of the distances from the centroid of a triangle to its three vertices equals one-third of the sum of the squares of the sides.*
+
+**§ 109. Theorem.** *For any point :math:`M` in the plane of :math:`\triangle ABC` with centroid :math:`G`:*
+
+.. math::
+
+   MA^2 + MB^2 + MC^2 = GA^2 + GB^2 + GC^2 + 3 MG^2.
+
+Letting :math:`D` be the midpoint of :math:`AG`, apply the median formula (§ 106) to :math:`\triangle MBC`, :math:`\triangle MDA'`, and :math:`\triangle MAG`:
+
+.. math::
+
+   MB^2 + MC^2 = 2 MA'^2 + \tfrac{1}{2} BC^2,
+
+.. math::
+
+   MD^2 + MA'^2 = 2 MG^2 + \tfrac{1}{2} DA'^2,
+
+.. math::
+
+   MA^2 + MG^2 = 2 MD^2 + \tfrac{1}{2} AG^2.

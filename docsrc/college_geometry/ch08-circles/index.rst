@@ -4,7 +4,7 @@
 :title: Chapter VIII: Circles
 :folio: 0191
 :page: 172
-:folios: 0191–0248
+:folios: 0191
 :pages: 172–229
 
 .. _ch08-circles:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

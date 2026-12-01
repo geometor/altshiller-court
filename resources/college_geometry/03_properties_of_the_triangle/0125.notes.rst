@@ -1,0 +1,11 @@
+Folio 0125 (Page 106) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``106    PROPERTIES OF THE TRIANGLE    [Ch. III, § 215``
+- **Folio continuity**: Continues the proof of Feuerbach's Theorem (§ 215) from p. 105 with Fig. 70, breaking mid-sentence at the bottom of the page ("collinear with the midpoints") which continues on p. 107.
+- **Articles**: § 215 (continued).
+- **Figures**:
+  - **Fig. 70**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`, horizontal base :math:`BC` marked with :math:`D, X, U, A', X_a`. Incircle :math:`(I)` tangent to :math:`BC` at :math:`X` (with radius :math:`IX`), altitude :math:`AD` bearing Euler point :math:`P`, internal angle bisector :math:`AIU`, circumradius :math:`AO`, perpendicular :math:`OA'`. Second tangent :math:`UTV` from :math:`U` to :math:`(I)` touching at :math:`T` and meeting nine-point diameter :math:`PA'` perpendicularly at :math:`V`. Secant :math:`A'TK` meeting :math:`(I)` again at :math:`K`, line :math:`PMK` meeting :math:`(I)` at :math:`M` and :math:`K`, and diameter :math:`TM` of :math:`(I)` parallel to :math:`A'VP`.
+- **Hyphenations resolved**: ``re- / spect`` → ``respect``, ``alti- / tude`` → ``altitude``.
+- **Mathematical notes**: Classic elementary proof of Feuerbach's Theorem (due to Fontené / Gallatly / Altshiller-Court's presentation): shows :math:`A'V \cdot A'P = A'T \cdot A'K`, establishing that :math:`K` lies on both :math:`(I)` and :math:`(N)` and that :math:`K` is the point of tangency via parallel diameters :math:`TM \parallel A'P`.

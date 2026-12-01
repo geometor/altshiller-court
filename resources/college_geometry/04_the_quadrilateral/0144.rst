@@ -1,0 +1,35 @@
+:folio: 0144
+:page: 125
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The General Quadrilateral — p. 125 (§§ 241–245, Fig. 75)
+:language: en
+:status: ok
+
+Under what conditions does this parallelogram become a rectangle, a rhombus, or a square?
+
+.. enunciation::
+
+   **242. Theorem.** *The two bimedians joining the midpoints of opposite sides of a quadrilateral and the segment joining the midpoints of its diagonals concur at a point that bisects all three segments.*
+
+The segments :math:`PR` and :math:`QS` (Fig. 74) bisect each other at a point :math:`J`, being the diagonals of parallelogram :math:`PQRS` (§ 240). Let :math:`U` and :math:`V` be the midpoints of diagonals :math:`AC` and :math:`BD`. Since both :math:`PV` and :math:`RU` are parallel to :math:`AD` and equal to :math:`\tfrac{1}{2} AD`, figure :math:`PURV` is a parallelogram; consequently its diagonal :math:`UV` is bisected by the midpoint :math:`J` of its other diagonal :math:`PR`.
+
+**243. Definition.** The common point :math:`J` (§ 242) is called the *centroid* of the quadrilateral :math:`ABCD`.
+
+.. enunciation::
+
+   **244. Theorem.** *The four lines connecting each vertex of a quadrilateral to the centroid of the triangle formed by the remaining three vertices are concurrent.*
+
+.. [FIG. 75 — Quadrilateral ABCD with diagonals AC, BD, midpoints P, Q, R, S, dashed sub-triangle medians and bimedians PR, QS meeting at J, homothetic centroid quadrilateral A'B'C'D', and midpoint S' on A'D' and QS]
+
+Let :math:`ABCD` be the given quadrilateral (Fig. 75), and let :math:`A', B', C', D'` denote the centroids of triangles :math:`BCD, CDA, DAB, ABC`, respectively. By § 88:
+
+.. math::
+
+   PC' : PD = PD' : PC = 1 : 3;
+
+it follows that :math:`C'D' \parallel CD` and :math:`C'D' : CD = 1 : 3`.
+
+Applying the same reasoning to each side shows that the sides of quadrilateral :math:`A'B'C'D'` are parallel and proportional (in the constant ratio :math:`1 : 3`) to the corresponding sides of :math:`ABCD`. Hence the two quadrilaterals are homothetic, and the four lines :math:`AA', BB', CC', DD'` concur at their homothetic center.
+
+**245. Remark.** (a) The homothetic center of quadrilaterals :math:`ABCD` and :math:`A'B'C'D'` (§ 244) coincides with the centroid :math:`J` of :math:`ABCD`.

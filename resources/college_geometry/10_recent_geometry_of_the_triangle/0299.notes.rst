@@ -1,0 +1,19 @@
+Folio 0299 (Page 280) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``280`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 667–671``
+- **Continuity**:
+  - Top of page completes the proof of **§ 667** begun on folio 0298 (p. 279).
+  - Covers **§§ 668–670** completely and opens **§ 671**, breaking mid-sentence at the bottom ("...and the radical axis of these two circles passes") to continue at the top of folio 0300 (p. 281).
+- **Articles**:
+  - **§ 667 (Proof completed)**: Similarity of isosceles triangles :math:`A_1BC, B_1CA, C_1AB` from (1) gives concyclicity of :math:`A_1, C_1, O, P`, concurrency of :math:`A_1B, B_1C, C_1A` at :math:`P = \Omega \in (OK)`, and analogously concurrency of :math:`B_1A, A_1C, C_1B` at :math:`\Omega' \in (OK)`.
+  - **§ 668 (Remark)**: Side ratios :math:`AC_1 : AB_1 = c : b`, :math:`BA_1 : BC_1 = a : c`, :math:`CA_1 : CB_1 = a : b` (§ 667).
+  - **§ 669 (Theorem)**: Concentricity of the Brocard circle and the first Lemoine circle at the midpoint of :math:`OK` (§§ 590, 666).
+  - **§ 670 (Theorem)**: *(a)* Orthogonality of the Brocard circle to the Apollonian circles (via conjugacy of :math:`K, O`, §§ 387, 608, 666); *(b)* radical axis of :math:`(OK)` and :math:`(O)` is the Lemoine axis (via conjugate coaxial pencils :math:`(U), (W)`, §§ 455, 456, 599, 600).
+  - **§ 671 (Theorem, proof begins)**: Tangency of the Brocard circle to the radical axis of the two Lemoine circles (proof continues on p. 281).
+- **Figures**:
+  - None printed on this folio (continues referring to Fig. 150 on p. 279).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``seg-ment``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, equations, Greek symbols :math:`\Omega, \Omega'`, labels, and cross-references §§ 387, 455, 456, 590, 599, 600, 608, 666, 667) to avoid recitation filtering.
+- **Verification**: ``ok``

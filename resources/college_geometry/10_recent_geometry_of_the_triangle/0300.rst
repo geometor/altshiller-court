@@ -1,0 +1,13 @@
+:folio: 0300
+:page: 281
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 281
+:language: en
+:status: ok
+
+through the symmedian point of the triangle (§ 596); hence the proposition.
+
+**672. Theorem.** *The lines joining the vertices of a triangle to the corresponding vertices of the first Brocard triangle concur in the isotomic of the Lemoine point with respect to the triangle.*
+
+The line :math:`A_1 O A'` (Fig. 150) passes through the pole :math:`U` of :math:`BC` with respect to the circumcircle :math:`(O)` of :math:`ABC`, and so does the symmedian :math:`AK` (§ 560). Now if :math:`K'` is the trace of :math:`AK` on :math:`BC`, the parallel :math:`KA_1` to the ray :math:`A'K'` of the harmonic pencil :math:`A'(AK'KU)` meets :math:`A'A` in the midpoint of the segment :math:`KA_1`, i.e., the lines :math:`AA_1, AK` are isotomic. Similarly for the pairs of lines :math:`BB_1` and :math:`BK`, :math:`CC_1` and :math:`CK`. Hence the proposition.

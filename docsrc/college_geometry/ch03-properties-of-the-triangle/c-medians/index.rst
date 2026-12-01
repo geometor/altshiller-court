@@ -36,3 +36,8 @@ Following the midline theorem (:ref:`§ 87 <ch03-art-087>`) and concurrency of t
 * **§§ 103–110 — Apollonius' Median Theorem & Leibniz Sum**: Establishes :person:`Apollonius' <apollonius>` identity :math:`b^2 + c^2 = 2m_a^2 + \tfrac{1}{2}a^2`, the sum of squares :math:`m_a^2 + m_b^2 + m_c^2 = \tfrac{3}{4}(a^2 + b^2 + c^2)`, and :math:`PA^2 + PB^2 + PC^2 = GA^2 + GB^2 + GC^2 + 3PG^2`.
 
 In ``geometor/etc`` and ``geometor/model``, the centroid :math:`G = X(2) = \tfrac{1}{3}(A + B + C)` has exact rational coordinates over :math:`\mathbb{Q}(A, B, C)` and anchors the :math:`-2 : 1` homothecy driving the :term:`Euler line <euler-line>` and :term:`nine-point circle <nine-point-circle>`.
+
+.. toctree::
+   :hidden:
+
+   summary

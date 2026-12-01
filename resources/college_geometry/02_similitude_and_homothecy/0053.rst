@@ -1,0 +1,35 @@
+:folio: 0053
+:page: 34
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 34
+:language: en
+:status: ok
+
+Chapter II: Similitude and Homothecy
+====================================
+
+A. Similitude
+-------------
+
+**§ 23. Method of Similitude.** By omitting one condition of a problem, one can sometimes construct a figure similar to the required figure. From that auxiliary similar figure together with the omitted condition, an element is derived that solves the proposed problem. The following examples illustrate this method.
+
+**§ 24. Problem.** *Construct a square given the sum of its side and its diagonal.*
+
+Since all squares are similar, construct an arbitrary auxiliary square with side :math:`a'` and diagonal :math:`d'`, and let :math:`a, d` denote the corresponding elements of the required square. By similitude:
+
+.. math::
+
+   a : a' = d : d', \qquad \text{or} \qquad (a + d) : (a' + d') = a : a'.
+
+Because :math:`a + d` is given, three terms of the final proportion are known; hence :math:`a` is constructed as a fourth proportional, reducing the problem to constructing a square from its side.
+
+**§ 25. Problem.** *Construct a triangle similar to a given triangle and equivalent to a given square.*
+
+Disregarding the area condition, draw a triangle :math:`A'B'C'` similar to the required triangle :math:`ABC`. Letting :math:`a' = B'C'`, :math:`h'` be the altitude to :math:`B'C'`, and :math:`m'` be the side of a square equivalent in area to :math:`\triangle A'B'C'`, we have :math:`m'^2 = a' \cdot \tfrac{1}{2} h'`, so :math:`m'` can be constructed as a third proportional.
+
+The side :math:`a = BC` is then found from the proportion
+
+.. math::
+
+   a : a' = m : m',

@@ -1,0 +1,10 @@
+Folio 0115 (Page 96) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``96    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 181, 182``
+- **Folio continuity**: Completes § 181 from p. 95, presents § 182 completely, and begins Exercises 1–3 at the bottom of the page; the exercises continue on p. 97.
+- **Articles**: §§ 181 (continued), 182, Exercises (1–3).
+- **Figures**: None printed on this page (refers to Fig. 66 on p. 95).
+- **Hyphenations resolved**: ``tri- / angle`` → ``triangle`` (in § 182 and Ex. 1), ``construc- / tion`` → ``construction`` (in § 182).
+- **Mathematical notes**: Completes the six-point orthocenter circle proof (:math:`HU^2 = AU^2 - AH \cdot HD`, § 181), constructs a triangle from its three altitudes :math:`(h_a, h_b, h_c)` via similarity and reciprocal triangle inequality (§ 182), and introduces exercises on the orthocenter.

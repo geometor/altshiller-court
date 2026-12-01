@@ -23,3 +23,8 @@ Circumcircle envelope and datum (a, A, R) (§§ 68–72, Figs. 41–43), circumd
 .. collection::
    :type: item
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

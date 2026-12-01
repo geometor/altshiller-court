@@ -1,0 +1,12 @@
+Folio 0090 (Page 71) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Concludes the proof of § 109 from folio ``0089`` (p. 70), states § 110 (the :math:`OG^2` formula), and concludes the Medians section with Exercises 1–7; continues onto folio ``0091`` (p. 72). Running header: ``Ch. III, §§ 109, 110]   MEDIANS   71``.
+- **Articles present**: §§ 109 (proof conclusion), 110 (*Corollary*: :math:`OG^2 = R^2 - \tfrac{1}{9}(a^2 + b^2 + c^2)`), and *Exercises* 1–7.
+- **Figures**: None on this page.
+- **Typographical details**:
+  - Exercise 4 lacks a terminal period in the print scan (``locus of the midpoint of the chord is a circle``).
+  - Exercise 5 prints the fraction inline as ``4 S^3(a^2 + b^2 + c^2)/9 a^2b^2c^2`` (meaning :math:`\frac{4 S^3 (a^2 + b^2 + c^2)}{9 a^2 b^2 c^2}`).
+- **Hyphenations resolved**: ``circum-center`` → ``circumcenter``; ``dis-tances`` → ``distances``.
+- **Encoding note**: Split across two chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

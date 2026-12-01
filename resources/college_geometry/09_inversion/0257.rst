@@ -1,0 +1,27 @@
+:folio: 0257
+:page: 238
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 238 (§§ 535–536, Fig. 131)
+:language: en
+:status: ok
+
+Circle :math:`CDA` inverts into the line :math:`C'D'` (§ 523), while circle :math:`CDB` inverts into the circle :math:`C'D'B` (§ 525). Because :math:`\angle C'BD'` is a right angle, :math:`C'D'` is a diameter of circle :math:`C'D'B` and therefore cuts it orthogonally; hence circles :math:`(CDA)` and :math:`(CDB)` are orthogonal (§ 532 a).
+
+*Otherwise.* Let :math:`p` be the power of :math:`C` with respect to circle :math:`ABD`. The inversion :math:`(C, p)` maps circle :math:`ABD` into itself (§ 526 e), and lines :math:`CA, CB, CD` meet :math:`ABD` again in the inverses :math:`A', B', D'` of :math:`A, B, D`. Circle :math:`CAB` inverts into line :math:`A'B'`, which must be a diameter of :math:`ABD` because circles :math:`ABC` and :math:`ABD` are orthogonal. Meanwhile circles :math:`CDA` and :math:`CDB` invert into lines :math:`D'A'` and :math:`D'B'`; since these lines meet at a right angle on the diameter :math:`A'B'`, circles :math:`CDA` and :math:`CDB` are orthogonal.
+
+**536. Ptolemy's Theorem and Its Extension.** *For any quadrilateral, the sum of the products of the two pairs of opposite sides equals the product of the diagonals if the quadrilateral is cyclic, and strictly exceeds it if the quadrilateral is not cyclic.*
+
+.. FIG. 131: Apex O with rays OAA', OBB', OCC', quadrilateral OABC with diagonal AC, and inverse triangle A'B'C'.
+
+Consider quadrilateral :math:`OABC` (Fig. 131), and let :math:`A', B', C'` be the inverses of :math:`A, B, C` under the inversion :math:`(O, k)`. By formula (f) of § 520:
+
+.. math::
+
+   \frac{AB}{OA \cdot OB} = \frac{A'B'}{k}, \qquad \frac{BC}{OB \cdot OC} = \frac{B'C'}{k}, \qquad \frac{AC}{OA \cdot OC} = \frac{A'C'}{k}.
+
+Whenever :math:`OABC` is not cyclic, the inverse images :math:`A', B', C'` are noncollinear (§ 525), so by the triangle inequality:
+
+.. math::
+
+   \text{(1)} \qquad A'B' + B'C' > A'C';

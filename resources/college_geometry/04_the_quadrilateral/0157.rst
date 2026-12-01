@@ -1,0 +1,56 @@
+:folio: 0157
+:page: 138
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: Other Quadrilaterals — p. 138 (§§ 278–281, Exercises)
+:language: en
+:status: ok
+
+.. enunciation::
+
+   **278. Theorem.** *In a cyclic orthodiagonal quadrilateral, the distance from the circumcenter to any side equals one-half the length of the opposite side.*
+
+Because segment :math:`OM` (Fig. 81) and bimedian :math:`PR` (connecting the midpoints :math:`P, R` of opposite sides :math:`AB, CD`) bisect each other at centroid :math:`J` (§ 242), figure :math:`PMRO` is a parallelogram, so :math:`OP = MR`. Since :math:`OP` is perpendicular to chord :math:`AB`, and :math:`MR` is the median to the hypotenuse :math:`CD` of right triangle :math:`CMD`, we obtain :math:`OP = \tfrac{1}{2} CD`.
+
+.. enunciation::
+
+   **279. Theorem.** *In a cyclic orthodiagonal quadrilateral, the sum of the squares of two opposite sides equals the square of the circumdiameter.*
+
+Indeed, in right triangle :math:`AOP` (Fig. 81), applying § 278 gives:
+
+.. math::
+
+   OA^2 = AP^2 + OP^2 = \tfrac{1}{4} AB^2 + \tfrac{1}{4} CD^2.
+
+.. enunciation::
+
+   **280. Corollary I.** *In parallelogram* :math:`PMRO` *(Fig. 81) we have (§ 245):*
+
+.. math::
+
+   PR^2 + OM^2 = OP^2 + PM^2 + MR^2 + RO^2 = 2(OP^2 + OR^2),
+
+and combining this with § 279 yields:
+
+.. math::
+
+   PR^2 = \tfrac{1}{2}(AB^2 + CD^2) - OM^2 = 2OA^2 - OM^2.
+
+This expression determines the diameter of the circle of § 277 and shows that the circle depends solely upon the circumradius and the intersection point :math:`M` of the diagonals.
+
+.. enunciation::
+
+   **281. Corollary II.** *In any cyclic orthodiagonal quadrilateral, the sum of the squares of its four sides equals eight times the square of its circumradius.*
+
+EXERCISES
+~~~~~~~~~
+
+1. Prove that the segment joining the midpoints of the diagonals of a cyclic orthodiagonal quadrilateral equals the distance between the circumcenter and the point of intersection of the diagonals.
+2. If the diagonals of cyclic quadrilateral :math:`ABCD` are perpendicular, and :math:`E` is the point diametrically opposite :math:`D` on its circumcircle, prove that :math:`AE = CB`.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. Construct a quadrilateral given the lengths of its four sides and the sum of one pair of opposite angles.
+2. Construct a quadrilateral given the positions of the orthogonal projections of the intersection of its diagonals onto all four sides.
+3. Circumscribe about a given quadrilateral a rhombus similar to a given rhombus.

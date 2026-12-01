@@ -1,0 +1,23 @@
+:folio: 0239
+:page: 220
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 220 (§§ 502–505)
+:language: en
+:status: ok
+
+Because the ratio of the radii of any two of the three variable circles remains constant, their centers of similitude — and therefore their circle of similitude — remain fixed. The three fixed circles of similitude are coaxal and orthogonal to the orthogonal circle :math:`(R)` of the three variable circles (§ 496); hence :math:`(R)` describes the coaxal pencil conjugate to the pencil determined by those three circles of similitude.
+
+**503. Theorem.** *With three noncollinear given points as centers it is possible to describe three circles so that a given line shall be an axis of similitude of the three circles.*
+
+Let :math:`Y` and :math:`Z` be the intersections (traces) of the given line with the sidelines :math:`AC` and :math:`AB` of triangle :math:`ABC`, let :math:`Y'` and :math:`Z'` be the harmonic conjugates of :math:`Y` and :math:`Z` with respect to :math:`CA` and :math:`AB`, and let :math:`(YY')` and :math:`(ZZ')` denote the circles on :math:`YY'` and :math:`ZZ'` as diameters.
+
+Choose a circle :math:`(A)` of arbitrary radius centered at :math:`A`, and construct circles :math:`(B)` and :math:`(C)` with centers :math:`B` and :math:`C` coaxal respectively with :math:`(A), (ZZ')` and with :math:`(A), (YY')`. Then :math:`(A), (B), (C)` satisfy the required condition.
+
+Indeed, :math:`(ZZ')` is coaxal with :math:`(A), (B)` and divides their line of centers :math:`AB` harmonically; hence :math:`(ZZ')` is the circle of similitude of :math:`(A), (B)` (§ 481), and :math:`Z` is a center of similitude of :math:`(A), (B)`. Likewise :math:`Y` is a center of similitude of :math:`(A), (C)`; thus the given line :math:`YZ` is an axis of similitude (§ 407). Observe also that the trace :math:`X` of :math:`YZ` on :math:`BC` is a center of similitude of :math:`(B), (C)`, whose circle of similitude :math:`(XX')` has diameter :math:`XX'`, where :math:`X'` is the harmonic conjugate of :math:`X` with respect to :math:`B, C`.
+
+**504. Remark.** Since the radius of :math:`(A)` was chosen arbitrarily, the three circles may be constructed in infinitely many ways, the radii of the various triples remaining mutually proportional.
+
+**505. Theorem.** *Given three circles* :math:`(A), (B), (C)`, *if* :math:`(D), (E)` *are the radical circles of* :math:`(A), (B)` *and* :math:`(A), (C)` *respectively, the radical axis of* :math:`(D), (E)` *coincides with the radical axis of* :math:`(B), (C)`.
+
+Since :math:`(D)` is coaxal with :math:`(A), (B)` and :math:`(E)` is coaxal with :math:`(A), (C)`, the radical center :math:`R` of :math:`(A), (B), (C)` has equal powers with respect to :math:`(D)` and :math:`(E)` (each equal to the power of :math:`R` for :math:`(A)`). Therefore the radical axes of :math:`(D), (E)` and of :math:`(B), (C)` are the perpendiculars from :math:`R` to the lines :math:`DE` and :math:`BC`. Because :math:`D` and :math:`E` are the midpoints of :math:`AB` and :math:`AC` (§ 486), :math:`DE` is parallel to :math:`BC`, and the two radical axes coincide.

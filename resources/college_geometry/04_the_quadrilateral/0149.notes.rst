@@ -1,0 +1,29 @@
+Folio 0149 (Page 130) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0148 (Page 129, §§ 255–256)
+- **Current Folio** (``0149.rst``): Page ``130``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0150 (Page 131)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``130 / THE QUADRILATERAL / [Ch. IV, §§ 256, 257``
+- **Article Numbers**: Completes § 256 (uniqueness up to reflection across :math:`BC`) and presents § 257 (Remark on the three cyclic quadrilaterals formed by permuting side lengths :math:`a, b, c, d`, the third diagonal :math:`z`, and Ptolemy's second theorem :math:`x : y = (ad + bc) : (ab + cd)`).
+- **Cross-References on Page**: Fig. 77; §§ 255 (equation (3)), 256.
+- **Hyphenations Resolved**: None on this page.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every identity (:math:`BD' = CA' = z`, :math:`xz = ad + bc`, :math:`yz = ab + cd`, :math:`x : y = (ad + bc) : (ab + cd)`) and figure label.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 77** (upper-middle center of page): Single circumcircle containing cyclic quadrilateral :math:`ABCD` drawn solid with side labels :math:`AB = a`, :math:`BC = b`, :math:`CD = c`, :math:`DA = d` (:math:`A` at top, :math:`D` right, :math:`C` lower-right, :math:`B` lower-left). Point :math:`A'` lies on arc :math:`BA` with dashed chords :math:`BA' = d` and :math:`A'D = a` forming :math:`A'BCD`. Point :math:`D'` lies on arc :math:`AD` with dotted chords :math:`AD' = c` and :math:`D'C = d` forming :math:`ABCD'`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0149.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

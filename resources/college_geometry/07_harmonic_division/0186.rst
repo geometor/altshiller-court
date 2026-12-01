@@ -1,0 +1,58 @@
+:folio: 0186
+:page: 167
+:book: Chapter VII
+:section: 07_harmonic_division
+:title: Chapter VII: Harmonic Division — p. 167 (Harmonic Relations & Common Harmonic Pair, §§ 346–350)
+:language: en
+:status: ok
+
+.. math::
+
+   \text{(e)} \qquad
+   \begin{cases}
+   AC + CB = AB = AD + DB = 2\,AO, \\
+   AC - CB = (AO + OC) - (CO + OB) = 2\,OC, \\
+   AD - DB = (AO + OD) - (DO + OB) = 2\,OD.
+   \end{cases}
+
+Substituting relations (e) into (d) yields formula (c).
+
+**347. Converse Theorem.** *If* :math:`O` *is the midpoint of segment* :math:`AB`, *and* :math:`C, D` *are two points on line* :math:`AB` *satisfying* :math:`OC \cdot OD = OA^2` *both in magnitude and in sign, then* :math:`(ABCD)` *forms a harmonic range.*
+
+Indeed, substituting relations (e) into the hypothesis recovers (d), from which (b) follows directly.
+
+**348. Theorem.** *When all segments of a harmonic range* :math:`(ABCD)` *are measured from one of its points, say* :math:`B`, *we have, both in magnitude and in sign:*
+
+.. math::
+
+   \text{(f)} \qquad \frac{2}{BA} = \frac{1}{BC} + \frac{1}{BD}.
+
+Rewriting formula (b) (§ 345) via :math:`AC = AB + BC` and :math:`AD = AB + BD` gives
+
+.. math::
+
+   \frac{AB + BC}{CB} = -\frac{AB + BD}{DB};
+
+hence
+
+.. math::
+
+   -1 + (BA : BC) = 1 - (BA : BD),
+
+from which (f) follows immediately.
+
+**349. Converse Theorem.** If four collinear points :math:`A, B, C, D` satisfy relation (f) for their directed segments :math:`BA, BC, BD`, then the four points form a harmonic range.
+
+This converse follows immediately by reversing the algebraic steps of § 348.
+
+**350. Problem.** *Construct a pair of points that harmonically separates each of two given pairs of collinear points.*
+
+Take the two given pairs :math:`A, B` and :math:`C, D` (Fig. 94) together with an arbitrary point :math:`X` off the line :math:`AB`, and draw the two circles :math:`XAB` and :math:`XCD`, which intersect again at a second point :math:`Y`. Let :math:`R` be the intersection of line :math:`XY` with line :math:`AB`, and let :math:`RZ` be a tangent from :math:`R` to circle :math:`XAB`. The circle centered at :math:`R` with radius :math:`RZ` intersects line :math:`AB` in the two required points :math:`P, Q`.
+
+Indeed, by power of a point:
+
+.. math::
+
+   RP^2 = RZ^2 = RX \cdot RY = RA \cdot RB = RC \cdot RD;
+
+since :math:`R` is the midpoint of :math:`PQ`, the pair :math:`P, Q` harmonically separates both :math:`A, B` and :math:`C, D` (§ 346).

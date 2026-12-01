@@ -1,0 +1,28 @@
+Folio 0142 (Page 123) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0141 (Page 122, Review Exercises 92–106)
+- **Current Folio** (``0142.rst``): Page ``123``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0143 (Page 124, Chapter IV: The Quadrilateral)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. III] / MISCELLANEOUS EXERCISES / 123``
+- **Exercises**: Miscellaneous Exercises 107–114, concluding Chapter III (*Properties of the Triangle*). The lower half of the page is blank.
+- **Hyphenations Resolved**: ``differ-ence`` → ``difference``; ``con-sists`` → ``consists``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every geometric hypothesis and construction datum.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0142.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

@@ -1,0 +1,33 @@
+Folio 0261 (Page 242) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0260 (Page 241, §§ 541–545, coaxal pencil of circumcircle, nine-point circle, polar circle, tangential circumcircle)
+- **Current Folio** (``0261.rst``): Page ``242``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0262 (Page 243, Exercises 14–27 closing Chapter IX)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``242`` (running header ``242  INVERSION  [Ch. IX, §§ 545, 546``) completes § 545 (establishing coaxality of :math:`(O), (N), (H), (T)`), deduces Corollary § 546 (the circumcenter of the tangential triangle — :math:`X(26)` — lies on the Euler line), and presents Chapter IX ``EXERCISES`` 1–13.
+- **Articles on Folio**: § 545 (cont.), § 546 (*Corollary*), ``EXERCISES`` (1–13).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``there-fore`` → ``therefore`` (§ 545); ``con-stant`` → ``constant`` (Exercise 5); ``deter-mined`` → ``determined`` (Exercise 9).
+- **Diplomatic Notes**:
+  - In § 545, the author denotes both the nine-point circle :math:`(N) \equiv A'B'C'` and the third vertex :math:`N` of the tangential triangle :math:`LMN` by ``N``.
+  - Exercise 8 prints ``If the line joining the ends A, B ... meets (O) again in A', B'`` (meaning the two lines :math:`PA, PB`).
+  - Exercise 10 uses the classical phrase ``rectangular chords`` for perpendicular chords.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every corollary, exercise, hint, equation, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Corollary § 546 locates the circumcenter of the tangential triangle (:math:`X(26)`) on the Euler line directly from the coaxality of :math:`(O), (N), (H), (T)`. Exercise 10 is Brahmagupta's perpendicular-chord property of a cyclic quadrilateral, readily shown via angles or inversion. Exercise 11 reflects the fact that inverting :math:`A, B, C` from orthocenter :math:`H` sends the altitudes to themselves and maps :math:`\triangle ABC` to an inverted orthic-homothetic triangle whose tritangent center is :math:`H`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0261.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

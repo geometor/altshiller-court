@@ -1,0 +1,29 @@
+Folio 0147 (Page 128) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0146 (Page 127, §§ 250–253, Exercises 1–4)
+- **Current Folio** (``0147.rst``): Page ``128``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0148 (Page 129)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``128 / THE QUADRILATERAL / [Ch. IV, §§ 254, 255``
+- **Article Numbers**: §§ 254 and 255 (*Ptolemy's Theorem*, proof continuing onto p. 129).
+- **Hyphenations Resolved**: None on this page.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving all side/diagonal notations (:math:`a, b, c, d, x, y`), angle bisector reflections, and figure citations.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 76a** (left of pair, mid-lower page): Cyclic quadrilateral :math:`ABCD` inscribed in a circle (:math:`A` at top, :math:`B` lower-left, :math:`C` lower-right, :math:`D` right), with solid diagonals :math:`AC, BD` and dashed internal bisector of :math:`\angle BAC`. Ray :math:`m` from :math:`A` (reflection of :math:`AD` across the bisector) meets line :math:`CB` produced beyond :math:`B` at :math:`O`. Equal single angle arcs mark :math:`\angle OAB = \angle CAD`; equal double angle arcs mark :math:`\angle AOB = \angle ACD`.
+- **Fig. 76b** (right of pair, mid-lower page): Non-cyclic quadrilateral :math:`ABCD` where :math:`A, B, D` lie on the circle and :math:`C` lies inside it. Dashed internal bisector of :math:`\angle BAC` extends downward from :math:`A`; ray :math:`m` carries point :math:`O` outside the circle (such that :math:`\triangle AOB \sim \triangle ACD`), with solid segment :math:`OB` and dashed segment :math:`OC` showing non-collinearity of :math:`O, B, C`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0147.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

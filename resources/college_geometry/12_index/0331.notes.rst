@@ -1,0 +1,9 @@
+Folio 0331 (Page 312) — Diplomatic & Index Notes
+================================================
+
+- **Status**: ``ok``
+- **Encoding**: Subject index entries (letters I–P) with italicized definition-page markers encoded in structured scholarly RST lists from visual inspection of ``0331.png``.
+- **Running header**: ``312    INDEX``
+- **Folio continuity**: Continues ``INDEX`` from p. 311 (two-column layout covering ``Inversely homothetic figures`` through ``Pole (of Simson line)``; concludes on p. 313, folio ``0332``).
+- **Entries**: Letters I (cont.), L, M, N, O, and P (through ``Pole (of Simson line)``).
+- **Typographic notes**: Preserves the exact distinction between italicized and roman page numbers printed in the scan (e.g., ``Limiting points``, ``Line of centers``, ``Orthodiagonal quadrilateral``, and ``Orthopole`` are printed without italicized page numbers).

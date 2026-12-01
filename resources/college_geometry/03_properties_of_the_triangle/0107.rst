@@ -1,0 +1,56 @@
+:folio: 0107
+:page: 88
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 88
+:language: en
+:status: ok
+
+.. FIG. 59 — Triangle ABC with sides AB, AC produced to Z_a, Y_a; bisector AIUI_a; dashed incircle radii IX, IY, IZ and contact triangle XYZ; dashed excircle radii I_a X_a, I_a Y_a, I_a Z_a
+
+We have (Fig. 59):
+
+.. math::
+
+   AZ_a = AY_a, \quad BX_a = BZ_a, \quad CX_a = CY_a.
+
+Now:
+
+.. math::
+
+   \begin{aligned}
+   AZ_a + AY_a &= AB + AC + BZ_a + CY_a \\
+               &= AB + AC + BX_a + CX_a \\
+               &= AB + AC + BC = 2p;
+   \end{aligned}
+
+hence:
+
+.. math::
+
+   AZ_a = AY_a = p.
+
+Similarly:
+
+.. math::
+
+   BX_b = BZ_b = CX_c = CY_c = p.
+
+**159. Corollary.** *We have* (Fig. 59):
+
+.. math::
+
+   \begin{aligned}
+   BX_a &= BZ_a = AZ_a - AB = p - c, \\
+   CX_a &= CY_a = AY_a - AC = p - b.
+   \end{aligned}
+
+Similarly for the other two sides of the triangle.
+
+**160. Theorem.** *The points of contact of a side of a triangle with the incircle and the excircle relative to this side are two isotomic points (§ 105).*
+
+Indeed, we have (§§ 157, 159):
+
+.. math::
+
+   BX = p - b, \quad CX_a = p - b.

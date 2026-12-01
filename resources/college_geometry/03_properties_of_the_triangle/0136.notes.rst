@@ -1,0 +1,29 @@
+Folio 0136 (Page 117) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0135 (Page 116, Review Exercises 11–22)
+- **Current Folio** (``0136.rst``): Page ``117``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0137 (Page 118)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. III] / REVIEW EXERCISES / 117``
+- **Exercises**: Review Exercises 23–41 under ``TRITANGENT CIRCLES`` (continuing from p. 116 and continuing onto p. 118).
+- **Hyphenations Resolved**: ``circum-diameter`` → ``circumdiameter``; ``direc-tions`` → ``directions``; ``circum-circle`` → ``circumcircle``.
+- **Diplomatic Notes**: Terminal periods are omitted in the printed scan after Ex. 25 (``b ± c``), Ex. 28 (``ABC``), Ex. 30 (``r_a``), and Ex. 34 (``r`` before ``Hint.``). Cross-reference on page: § 144 a (Ex. 30).
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every formula, hint, contact-point notation (:math:`D, U, Y, F, Z, Z_a, X`), and geometric hypothesis.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0136.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

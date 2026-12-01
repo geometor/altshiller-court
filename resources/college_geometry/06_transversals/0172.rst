@@ -1,0 +1,52 @@
+:folio: 0172
+:page: 153
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 153 (§ 308 concluded, Exercises 1–4, Section C: Menelaus' Theorem § 309)
+:language: en
+:status: ok
+
+or, multiplying these two relations by :math:`BC, CA`, respectively, and adding:
+
+.. math::
+
+   \begin{aligned}
+   PA^2 \cdot BC + PB^2 \cdot CA &= PC^2(BC + CA) + CA^2 \cdot BC + BC^2 \cdot CA \\
+                                 &= PC^2(BC + CA) + BC \cdot CA(CA + BC) \\
+                                 &= (PC^2 + BC \cdot CA)(BC + CA) \\
+                                 &= (PC^2 + BC \cdot CA)(-AB),
+   \end{aligned}
+
+which is the required formula (1).
+
+(b) If :math:`P` lies on the line :math:`ABC`, we have, applying the formula (1) to any point :math:`Q` of the perpendicular to :math:`ABC` at the point :math:`P`:
+
+.. math::
+
+   (2) \qquad QA^2 \cdot BC + QB^2 \cdot CA + QC^2 \cdot AB + BC \cdot CA \cdot AB = 0.
+
+Now :math:`QA^2 = QP^2 + PA^2`, :math:`QB^2 = QP^2 + PB^2`, :math:`QC^2 = QP^2 + PC^2`. Substituting into (2) and remembering that :math:`AB + BC + CA = 0` we obtain the formula (1).
+
+EXERCISES
+~~~~~~~~~
+
+1. Apply Stewart's formula to derive expressions for the lengths of the medians, the internal angle bisectors, etc., of a triangle.
+2. Prove that in a right triangle, the sum of the squares of the distances from the right-angle vertex to the two trisection points of the hypotenuse equals :math:`\frac{5}{9}` of the square of the hypotenuse.
+3. Let :math:`H, G, O, I` denote respectively the orthocenter, centroid, circumcenter, and incenter of a triangle with circumradius :math:`R` and inradius :math:`r`. Prove that:
+
+   .. math::
+
+      HI^2 + 2\,OI^2 = 3(IG^2 + 2\,OG^2), \qquad 3\!\left(IG^2 + \frac{1}{2}\,HG^2\right) - IH^2 = 2R(R - 2r).
+
+4. Let a line through vertex :math:`A` of an equilateral triangle :math:`ABC` intersect side :math:`BC` at :math:`F` and the circumcircle at :math:`M`. Prove that:
+
+   .. math::
+
+      \frac{1}{MF} = \frac{1}{MB} + \frac{1}{MC}.
+
+C. MENELAUS' THEOREM
+--------------------
+
+**309. Observation.** A transversal cuts either two interior sides of a triangle and the extension of the third side (Fig. 87 *a*), or the extensions of all three sides (Fig. 87 *b*).
+
+The point of intersection (trace) of the transversal on a sideline, paired with the two vertices lying on that sideline, determines two segments. The resulting six segments on the three sidelines of the triangle partition into two sets of three nonconsecutive segments—meaning no two segments within the same set share a common endpoint.

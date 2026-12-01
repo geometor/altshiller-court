@@ -1,0 +1,47 @@
+:folio: 0109
+:page: 90
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 90
+:language: en
+:status: ok
+
+**164. Theorem.** :math:`Y_b Y_c = Z_b Z_c = a.` (Fig. 60.)
+
+We have:
+
+.. math::
+
+   Y_b Y_c = CY_c - CY_b = p - CX_b = p - (p - a);
+
+hence the proposition.
+
+**165. Suggestion.** The six points :math:`B, C, X, X_a, X_b, X_c` on the side :math:`BC` determine :math:`6 \cdot \tfrac{5}{2} = 15` segments. The student is advised to list these segments, with their values, in terms of the sides of the triangle. The same thing may be done for the segments on the other sides of :math:`ABC`.
+
+**166. Datum.** Let the parallel to :math:`BC` through :math:`I` meet :math:`I_a X_a`, produced, in :math:`J` (Fig. 61). We have (§ 73):
+
+.. math::
+
+   \angle J I_a I = \angle X I I_a = \tfrac{1}{2}(B - C).
+
+Thus, considering the right triangle :math:`J I I_a`, we have the datum:
+
+.. math::
+
+   b - c, \quad B - C, \quad r_a + r.
+
+.. FIG. 61 — Triangle ABC with bisectors A I I_a and I_c A I_b, perpendiculars to BC at X_c, X, X_a, X_b, and dashed parallels IJ and I_c J' forming right triangles J I I_a and I_b I_c J'
+
+**167. Datum.** Let the parallel to :math:`BC` through :math:`I_c` meet :math:`I_b X_b` in :math:`J'` (Fig. 61). We have (§ 80):
+
+.. math::
+
+   \angle I_b I_c J' = \tfrac{1}{2}(B - C).
+
+Thus, considering the right triangle :math:`I_b I_c J'`, we have the datum:
+
+.. math::
+
+   b + c, \quad B - C, \quad r_b - r_c.
+
+**168. Theorem.** *The ratio of the area of a triangle to the area of the triangle determined by the points of contact of the sides with the incircle is equal to the ratio of the circumdiameter of the given triangle to its inradius.*

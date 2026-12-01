@@ -1,0 +1,9 @@
+Folio 0092 (Page 73) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Concludes § 114 from folio ``0091`` (p. 72), states § 115 (Steiner–Lehmus corollary) and Exercises 1–4, opens subsection *b. Tritangent Centers* with §§ 116–118; continues § 118 (and Fig. 50) onto folio ``0093`` (p. 74). Running header: ``Ch. III, §§ 114–118]   TRITANGENT CIRCLES   73``.
+- **Articles present**: §§ 114 (proof conclusion), 115 (*Corollary*: Steiner–Lehmus theorem, with *Note* excluding external bisectors), Exercises 1–4, and subsection *b. Tritangent Centers* with §§ 116 (*Theorem*: incenter :math:`I`), 117 (*Theorem*: concurrency of two external and one internal bisector), and 118 (*Definitions*: excenters :math:`I_a, I_b, I_c` and excircles :math:`(I_a), (I_b), (I_c)`, begun).
+- **Figures**: None printed on this page (§ 118 references **Fig. 50**, printed on folio ``0093``, p. 74).
+- **Hyphenations resolved**: None.
+- **Encoding note**: Split across two chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

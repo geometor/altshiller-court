@@ -1,0 +1,18 @@
+Folio 0199 (Page 180) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``180`` | ``CIRCLES`` | ``[Ch. VIII, §§ 382–386``
+- **Continuity**: Opens cleanly at the top of page 180 with ``§ 382. Definition`` and finishes cleanly at the bottom with the proof of ``§ 386. Theorem``. References ``Fig. 104``, which is printed on the following page (folio ``0200``, p. 181).
+- **Articles Covered**:
+  - ``§ 382. Definition`` (*conjugate lines* for a circle, plus remark).
+  - ``§ 383. Theorem`` (Dual statements *(a)* and *(b)*: range of points maps to pencil of polars, pencil of lines maps to range of poles).
+  - ``§ 384. Corollary`` (Dual statements *(a)* and *(b)* for constructing poles and polars).
+  - ``§ 385. Theorem`` (Conjugate lines meeting outside a circle form a harmonic pencil :math:`P(TT'QR)` with the tangents, citing ``§§ 382, 379, 373`` and ``Fig. 103``).
+  - ``§ 386. Theorem`` (Diametrically opposite points of one of two orthogonal circles are conjugate with respect to the other, citing ``§ 368`` and forward-referencing ``Fig. 104``).
+- **Figures**:
+  - **Fig. 103**: Circle with horizontal diameter extended rightward to an external point :math:`P`; tangents :math:`PT'` (upper) and :math:`PT` (lower); chord of contact :math:`T'T` extended downward; internal point :math:`Q` on :math:`T'T` and external point :math:`R` on the extension of :math:`T'T` below :math:`T`, with rays :math:`PQ` and :math:`PR` illustrating the harmonic pencil :math:`P(TT'QR)`.
+- **Diplomatic & Orthographic Notes**:
+  - ``384. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**384. Corollary.**``.
+  - Note the wording *"diametric opposite :math:`R` of :math:`P` on :math:`(C')`"* in ``§ 386``, preserved faithfully.
+- **Hyphenations Resolved**: None.
+- **Verification Status**: ``ok``

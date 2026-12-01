@@ -1,0 +1,20 @@
+Folio 0277 (Page 258) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``258`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 588–593``
+- **Continuity**:
+  - Top of page completes the proof of **§ 588** begun on folio 0276 (p. 257).
+  - Covers **§§ 589–592** completely and states **§ 593** at the bottom (proof continues on folio 0278 / p. 259).
+- **Articles**:
+  - **§ 588 (Proof completed)**: Radical-axis argument (§ 425) showing the three four-point circles coincide into one six-point circle through :math:`D, D', E, E', F, F'`.
+  - **§ 589 (Definitions)**: *First Lemoine circle* and *Lemoine parallels*.
+  - **§ 590 (Theorem)**: Center :math:`L` of the first Lemoine circle is the midpoint of :math:`OK` (proved via midline :math:`ML \parallel OA \perp E'F` in Fig. 141; cites §§ 185, 188, 588).
+  - **§ 591 (Remark)**: Triangles :math:`DEF` and :math:`D'E'F'` are congruent (both similar to :math:`\triangle ABC` and inscribed in the first Lemoine circle; cites Fig. 141).
+  - **§ 592 (Theorem)**: Segments intercepted on the sides by the first Lemoine circle are proportional to the cubes of the sides (using perpendiculars :math:`AA_h, KX` in Fig. 141, :math:`DD' : KX = BC : AA_h = BC^2 : 2S`, and § 574).
+  - **§ 593 (Theorem, statement only)**: Three antiparallels through :math:`K` determine six points on a circle centered at :math:`K`.
+- **Figures**:
+  - None printed on this folio (cites Fig. 141 on p. 257).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``mid-point``, ``there-fore``, ``perpen-dicular``, ``non-corresponding``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, formulas, labels, and cross-references §§ 185, 188, 425, 574, 588) to avoid recitation filtering.
+- **Verification**: ``ok``

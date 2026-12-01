@@ -13,9 +13,6 @@
 § 74. Corollary
 ===============
 
-.. folio:: 0079
-   :page: 60
-
 .. enunciation::
 
    *In the right triangle* :g:`ADU <0079.g1:< A D U >>` *we have* :math:`AD = h_a`\ *,* :math:`AU = t_a`\ *, and angle* :math:`DAU = \tfrac{1}{2}(B - C)`\ *, i.e., we have the datum:*
@@ -35,4 +32,5 @@ See :ref:`Commentary on § 74. Corollary <ch03-art-074-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

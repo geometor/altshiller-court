@@ -1,0 +1,11 @@
+Folio 0063 (Page 44) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes the Exercises (nos. 9–12) begun on folio ``0062`` (p. 43), covers § 45 in full, and begins § 46 (which continues onto folio ``0064``, p. 45, where Fig. 32 appears). Running header: ``44   SIMILITUDE AND HOMOTHECY   [Ch. II, §§ 45, 46``.
+- **Articles present**: Exercises 9–12 (end of set); §§ 45 (*Problem*: inscribe a triangle with sides parallel to a second given triangle), 46 (*Problem*: inscribe a parallelogram with given angle and side ratio, start).
+- **Figures**:
+  - **Fig. 31** (in § 45): Triangle :math:`ABC` with horizontal base :math:`BC` (lateral lines extended slightly past :math:`B, C`), inscribed triangle :math:`DEF` (:math:`D` on :math:`BC`, :math:`E` on :math:`AC`, :math:`F` on :math:`AB`), homothetic auxiliary triangle :math:`D'E'F'` (:math:`E'` on :math:`AC`, :math:`F'` on :math:`AB` produced below :math:`B`, :math:`D'` below :math:`BC`), and dashed line :math:`ADD'` through homothetic center :math:`A`.
+  - Text of § 46 cites **Fig. 32**, printed on folio ``0064`` (p. 45).
+- **Hyphenations resolved**: ``re-spectively`` → ``respectively``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

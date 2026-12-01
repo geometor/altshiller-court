@@ -1,0 +1,24 @@
+:folio: 0307
+:page: 288
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 288
+:language: en
+:status: ok
+
+*(Continuation of § 693 from p. 287.)*
+
+- *Diagram*: **Fig. 154** shows :math:`\triangle ABC`, line :math:`m` with projections :math:`A', B', C'`, intersection :math:`K = AA' \cap BC`, and perpendiculars :math:`A'A'', B'B'', C'C''` meeting at orthopole :math:`M`, alongside a parallel line :math:`m'` with projections :math:`V, W` and translated perpendiculars :math:`VV', WW'` concurring at orthopole :math:`M'`.
+- *Justification*: :math:`\triangle M'VW` (Fig. 154) is obtained from :math:`\triangle MB'C'` by translating :math:`B'` and :math:`C'` along direction :math:`B'V` through distance :math:`B'V = C'W`.
+- *Note*: The perpendicular distance from :math:`m` to its orthopole :math:`M` equals the perpendicular distance from :math:`m'` to its orthopole :math:`M'`.
+
+**§ 694. Theorem.** *The orthopole of any circumdiameter of* :math:`\triangle ABC` *lies on the nine-point circle of* :math:`\triangle ABC`.
+
+- *Proof*: Let the perpendiculars :math:`AA', BB', CC'` from :math:`A, B, C` onto a circumdiameter :math:`d` meet the circumcircle :math:`(O)` again at :math:`A_1, B_1, C_1` (Fig. 155).
+- The perpendiculars from :math:`A_1, B_1, C_1` to sides :math:`BC, CA, AB` respectively meet :math:`(O)` in a common point :math:`P`, the pole of the Simson line perpendicular to :math:`d` (§ 288).
+- Because :math:`A'` bisects chord :math:`AA_1`, :math:`A'` is equidistant from the altitude :math:`AA_h` and the perpendicular :math:`A_1 P` to :math:`BC`. Consequently, the perpendicular :math:`p` from :math:`A'` to :math:`BC` bisects segment :math:`PH` (joining :math:`P` to orthocenter :math:`H`) at point :math:`D`.
+- By the same argument, the perpendiculars :math:`q` (from :math:`B'` to :math:`CA`) and :math:`r` (from :math:`C'` to :math:`AB`) also pass through :math:`D`; therefore :math:`D = pqr` is the orthopole of :math:`d`.
+- Because the midpoint :math:`D` of :math:`PH` lies on the nine-point circle of :math:`\triangle ABC` (§ 291), the proposition is proved.
+- *Side consequence*: This reasoning independently establishes the existence of the orthopole of any circumdiameter :math:`d`, and thereby (via § 693) of any line in the plane.
+
+**§ 695. Corollary.** The line :math:`s` through :math:`D` parallel to :math:`A_1 A`—equivalently, perpendicular to :math:`d` (Fig. 155)—is the Simson line of the *(continues on p. 289)*.

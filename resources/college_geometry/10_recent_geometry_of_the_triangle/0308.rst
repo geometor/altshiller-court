@@ -1,0 +1,21 @@
+:folio: 0308
+:page: 289
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 289
+:language: en
+:status: ok
+
+*(Continuation of § 695 from p. 288.)*
+
+- point :math:`P` (§ 289). Because every line parallel to :math:`d` has its orthopole lying on :math:`s` (§ 693), we conclude: *the orthopole of any line for a given triangle lies on the Simson line perpendicular to that line.*
+
+**§ 696. Remark.**
+
+- *Diagram*: **Fig. 155** depicts :math:`\triangle ABC` in circumcircle :math:`(O)`, altitude :math:`AA_h` with orthocenter :math:`H`, circumdiameter :math:`d` with projections :math:`A', B', C'` and reflected circumcircle points :math:`A_1, B_1, C_1`, Simson pole :math:`P`, projection :math:`U` of :math:`A_1` onto :math:`BC`, Simson line :math:`s \parallel AA_1` through :math:`U`, perpendicular :math:`p` through :math:`A'` to :math:`BC` intersecting :math:`s` at :math:`D`, parallel secant :math:`m \parallel d` cutting :math:`(O)` at :math:`Q, Q'` and :math:`AA_1` at :math:`X`, orthopole :math:`M` on :math:`s`, perpendicular :math:`QL` from :math:`Q` to :math:`BC` cutting :math:`(O)` at :math:`K`, and point :math:`I` on the parallel :math:`IA_1` through :math:`A_1` to :math:`BC`.
+- **(a) Construction of orthopole :math:`D` of a circumdiameter :math:`d`**: Drop the perpendicular from :math:`A` to :math:`d`, meeting :math:`d` at :math:`A'` and circumcircle :math:`(O)` again at :math:`A_1`. Let :math:`U` be the projection of :math:`A_1` onto :math:`BC`. Then the line :math:`s` through :math:`U` parallel to :math:`AA_1` intersects the perpendicular to :math:`BC` through :math:`A'` at the orthopole :math:`D`.
+- **(b) Construction of orthopole :math:`M` of any line :math:`m \parallel d`**: Let :math:`X` be the intersection of :math:`m` with :math:`AA_1`. Then :math:`M` is the intersection on :math:`s` (§ 693) of the perpendicular to :math:`BC` drawn through :math:`X`.
+
+**§ 697. Theorem.** *When a line* :math:`m` *cuts the circumcircle of* :math:`\triangle ABC` *in two points, the Simson lines of those two intersection points concur at the orthopole of* :math:`m` *for* :math:`\triangle ABC`.
+
+- *Proof (start)*: Let line :math:`m` meet circumcircle :math:`(O)` at :math:`Q` and :math:`Q'` (Fig. 155). Let the perpendicular :math:`QL` from :math:`Q` to :math:`BC` meet :math:`(O)` again at :math:`K`, and meet the line :math:`IA_1` drawn through :math:`A_1` parallel to :math:`BC` at point :math:`I` *(continues on p. 290)*.

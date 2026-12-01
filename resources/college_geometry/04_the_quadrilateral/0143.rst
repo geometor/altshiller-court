@@ -1,0 +1,29 @@
+:folio: 0143
+:page: 124
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Quadrilateral — p. 124 (§§ 240–241, Fig. 74)
+:language: en
+:status: ok
+
+4 · THE QUADRILATERAL
+=====================
+
+A. THE GENERAL QUADRILATERAL
+----------------------------
+
+.. enunciation::
+
+   **240. Theorem.** *The midpoints of the four sides of a quadrilateral form the vertices of a parallelogram.*
+
+In the given quadrilateral :math:`ABCD` (Fig. 74), the segment :math:`PS` connecting the midpoints :math:`P, S` of sides :math:`AB, AD` and the segment :math:`QR` connecting the midpoints :math:`Q, R` of sides :math:`CB, CD` are each parallel to diagonal :math:`BD` and equal to :math:`\tfrac{1}{2} BD`. Thus :math:`PS` and :math:`QR` are equal and parallel, establishing the theorem.
+
+.. [FIG. 74 — Quadrilateral ABCD with diagonals AC, BD, Varignon parallelogram PQRS, diagonal midpoints U, V, parallelogram PVRU, and concurrent dashed bimedians PR, QS, UV meeting at J]
+
+.. enunciation::
+
+   **241. Corollary.** *(a) The perimeter of the midpoint parallelogram* :math:`PQRS` *equals the sum of the diagonals of the given quadrilateral (Fig. 74).*
+
+   *(b) The area of parallelogram* :math:`PQRS` *equals one-half the area of the given quadrilateral.*
+
+The proof is left to the student.

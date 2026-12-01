@@ -1,0 +1,30 @@
+:folio: 0070
+:page: 51
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 51
+:language: en
+:status: ok
+
+and since :math:`O'B' = OB`, the point :math:`B'` traces a circle :math:`(B')`. Because :math:`\triangle ABC` stays similar to a fixed triangle, the ratio
+
+.. math::
+
+   AC : AB' = AC : AB
+
+remains constant; hence the locus of :math:`C` is a circle :math:`(O'')` homothetic to the locus of :math:`B'`, establishing the theorem.
+
+As an exercise, prove that :math:`\triangle AOO''`, where :math:`O''` denotes the center of :math:`(O'')`, is directly similar to the given triangle.
+
+*(Fig. 38)*
+
+*Note.* If the given circle :math:`(O)`—the locus of vertex :math:`B`—is rigidly rotated about the fixed point :math:`A` through the given angle :math:`\angle BAC`, its image is the circle :math:`(B')` traced by :math:`B'`. The locus of :math:`C` is then the circle corresponding to :math:`(B')` under the homothecy :math:`(A, AC : AB)`.
+
+The same observation applies to the preceding theorem (§ 51). Likewise, the remarks of § 52 regarding the assignments of the angles of :math:`\triangle ABC` carry over here.
+
+**Exercises**
+
+1. Construct a triangle similar to a given triangle such that one vertex coincides with a given point while the other two vertices lie on two given straight lines.
+2. Inscribe in a given triangle a triangle similar to a second given triangle when one of its vertices is given.
+3. Construct a triangle similar to a given triangle with its three vertices lying on three given straight lines.
+4. In a variable triangle :math:`\triangle APQ`, vertex :math:`A` is fixed and :math:`P` moves along a fixed line :math:`CD`; line :math:`AP` intersects a fixed line parallel to :math:`CD` at :math:`R`, with :math:`PQ = AR`, and :math:`\angle APQ` stays constant. Prove that the locus of :math:`Q` is a straight line.

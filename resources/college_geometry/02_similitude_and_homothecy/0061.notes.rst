@@ -1,0 +1,11 @@
+Folio 0061 (Page 42) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 41 on folio ``0060`` (p. 41); continues § 43 onto folio ``0062`` (p. 43). Running header: ``42   SIMILITUDE AND HOMOTHECY   [Ch. II, §§ 42, 43``.
+- **Articles present**: §§ 42 (*Problem*: locus of :math:`D` inside :math:`\triangle ABC` satisfying :math:`CN \cdot AC = BM \cdot AB`) and 43 (*Problem*: draw secant :math:`DE` across :math:`AB, AC` with :math:`BD = DE = EC`, construction of auxiliary homothetic quadrilateral :math:`BAFG`).
+- **Figures**:
+  - **Fig. 28** (in § 42): Triangle :math:`ABC` with horizontal base :math:`BC`, interior point :math:`D`, dashed perpendiculars :math:`DM \perp AB` and :math:`DN \perp AC`, segment :math:`AD` with midpoint :math:`O`, vertical mediator :math:`m` of :math:`BC` through :math:`O`, and parallel vertical locus line through :math:`D`.
+  - **Fig. 29** (in § 43): Triangle :math:`ABC` with base :math:`BC` extended to :math:`G`, secant :math:`DE` (:math:`D` on :math:`AB`, :math:`E` on :math:`AC`), dashed line :math:`BEF`, parallel segments :math:`AF \parallel DE` and :math:`FG \parallel AC`, and point :math:`L` on :math:`AC` with dashed parallel :math:`LF \parallel BC`.
+- **Hyphenations resolved**: None.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

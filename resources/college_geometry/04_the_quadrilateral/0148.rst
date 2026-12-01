@@ -1,0 +1,47 @@
+:folio: 0148
+:page: 129
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Cyclic Quadrilateral — p. 129 (§§ 255–256)
+:language: en
+:status: ok
+
+Whether or not :math:`O` lies on :math:`BC`, triangles :math:`AOB` and :math:`ACD` are similar, giving:
+
+.. math::
+
+   (1) \qquad AO : AC = AB : AD = OB : CD.
+
+Furthermore, triangles :math:`OAC` and :math:`BAD` are similar because :math:`\angle OAC = \angle BAD` and their including sides are proportional by (1); hence:
+
+.. math::
+
+   (2) \qquad OC : BD = AC : AD.
+
+When :math:`ABCD` is cyclic (Fig. 76 a), :math:`O, B, C` are collinear with :math:`OC = OB + BC`. Using :math:`BC = b` together with :math:`OB = ac : d` and :math:`OC = xy : d` from (1) and (2), substitution and simplification give:
+
+.. math::
+
+   (3) \qquad xy = ac + bd,
+
+which establishes the direct proposition.
+
+When :math:`ABCD` is not cyclic (Fig. 76 b), the triangle inequality gives :math:`OC < OB + BC`, and the same substitutions yield:
+
+.. math::
+
+   xy < ac + bd,
+
+so in any noncyclic quadrilateral the product of the diagonals is strictly smaller than the sum of the products of the opposite sides. Combined with the direct theorem, this proves the converse: *If the product of the diagonals of a quadrilateral equals the sum of the products of its opposite sides, then the quadrilateral is cyclic.*
+
+.. enunciation::
+
+   **256. Problem.** *Construct a cyclic quadrilateral given its four sides* :math:`a, b, c, d`\ *.*
+
+The proof of § 255 suggests the following construction. Suppose :math:`b` and :math:`d` are opposite sides. Along a straight line mark off :math:`CB = b` and :math:`BO = ac : d` (Fig. 76 a). One locus for vertex :math:`A` is the circle :math:`(B, a)`. From equation (1) of § 255 we have :math:`AO = ax : d`, so:
+
+.. math::
+
+   AO : AC = (ax : d) : x = a : d,
+
+which yields an Apollonian circle as a second locus for :math:`A`. Once :math:`A` is located, triangle :math:`ACD` can be completed by choosing :math:`D` on the side of :math:`AC` opposite :math:`B`, yielding the desired cyclic quadrilateral :math:`ABCD`.

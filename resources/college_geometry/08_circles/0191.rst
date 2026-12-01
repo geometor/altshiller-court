@@ -1,0 +1,29 @@
+:folio: 0191
+:page: 172
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 172 (Section A: Inverse Points, §§ 358–359)
+:language: en
+:status: ok
+
+VIII · CIRCLES
+==============
+
+A. INVERSE POINTS
+-----------------
+
+**358. Definition.** Two points collinear with the center of a given circle such that the product of their signed distances from the center equals the square of the radius are called *inverse points* with respect to (or for) the circle (Fig. 97).
+
+Two inverse points lie on the same side of the center of the circle.
+
+Of two distinct inverse points, one lies inside the circle and the other lies outside the circle.
+
+If a point lies on the circle itself, its inverse coincides with that point.
+
+**359. Theorem.** *Two inverse points divide the diameter passing through them harmonically. Conversely.*
+
+Let :math:`P, Q` (Fig. 97) be two inverse points, :math:`A, B` the endpoints of the diameter through :math:`P, Q`, and :math:`O` the center of the circle. By definition, :math:`OP \cdot OQ = OB^2`, whence :math:`(ABPQ) = -1` (§ 346).
+
+Conversely, if :math:`(ABPQ) = -1`, then by § 347 we have :math:`OP \cdot OQ = OB^2`, so :math:`P, Q` are inverse points for the circle.
+
+.. rubric:: Fig. 97

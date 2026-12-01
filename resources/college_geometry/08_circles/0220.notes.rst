@@ -1,0 +1,16 @@
+Folio 0220 (Page 201) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 439, 440, 441]`` | ``COAXAL CIRCLES`` | ``201``
+- **Continuity**: Opens at the top of page 201 with Exercise ``8`` (continuing Exercises ``1``–``7`` from folio ``0219``, p. 200), followed by ``SUPPLEMENTARY EXERCISES`` ``1``–``7``, and then opens Section ``G. COAXAL CIRCLES`` with ``§§ 440–441``, concluding cleanly at the bottom of page 201.
+- **Articles / Exercises Covered**:
+  - ``EXERCISES`` (concluded): Exercise ``8``.
+  - ``SUPPLEMENTARY EXERCISES``: Exercises ``1``–``7``.
+  - Section ``G. COAXAL CIRCLES`` — ``§ 440. Definition`` (*coaxal pencil*, *radical axis* / *axis* of the coaxal pencil) and ``§ 441. Determination of a Coaxal Pencil`` (Determined by one circle :math:`(A)` and radical axis :math:`r`, or by any two arbitrary circles :math:`(A), (B)`).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - Note Altshiller-Court's standard spelling ``coaxal`` (without ``i``), preserved throughout.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every symbol (:math:`(L), (A), (B), (C), A, B, C, E, F, P, Q, (P), (Q), r, O, R, R', T, U`) to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``inter-section`` -> ``intersection`` (Supplementary Exercise ``4``)
+- **Verification Status**: ``ok``

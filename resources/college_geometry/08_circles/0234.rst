@@ -1,0 +1,41 @@
+:folio: 0234
+:page: 215
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Coaxal Circles — p. 215 (§§ 484–488)
+:language: en
+:status: ok
+
+**484. Theorem.** *The locus of a point* :math:`M` *whose powers with respect to two given circles are equal in magnitude and opposite in sign is a circle coaxal with the given circles.*
+
+The ratio of the powers of the variable point :math:`M` for the two given circles is constant, namely equal to :math:`-1`; hence the proposition (§ 475).
+
+**485. Definition.** The locus of :math:`M` (§ 484) is called the *radical circle* of the two given circles.
+
+**486. Remark.** If :math:`(A, a)`, :math:`(B, b)` are the given circles, we have, for any point :math:`M` of the radical circle :math:`(L)`:
+
+.. math::
+
+   MA^2 - a^2 = -(MB^2 - b^2), \qquad \text{or} \qquad MA^2 + MB^2 = a^2 + b^2;
+
+hence (locus 10, § 11) the center :math:`L` of :math:`(L)` is the midpoint of :math:`AB`, and the square of the radius of :math:`(L)` is given by the formula:
+
+.. math::
+
+   \text{(1)} \qquad \tfrac{1}{2}(a^2 + b^2) - \tfrac{1}{4}AB^2, \qquad \text{or} \qquad \tfrac{1}{2}\!\left(a^2 + b^2 - \tfrac{1}{2}AB^2\right).
+
+**487. Discussion.** (a) If the given circles intersect, their radical circle is always real, because a circle coaxal with them can always be drawn with center at the midpoint of their line of centers.
+
+(b) If :math:`(A, a)` and :math:`(B, b)` do not intersect, the radical circle :math:`(L)` is real whenever the midpoint :math:`L` of :math:`AB` lies outside the segment bounded by the limiting points of the coaxal pencil determined by :math:`(A)` and :math:`(B)`. This always holds when :math:`A` and :math:`B` lie on the same side of the radical axis, and may or may not hold when :math:`A` and :math:`B` lie on opposite sides of the radical axis.
+
+Formula (1) (§ 486) provides a direct algebraic criterion: :math:`(L)` is a real circle, a point-circle, or imaginary according as :math:`a^2 + b^2 - \tfrac{1}{2}AB^2` is positive, zero, or negative.
+
+(c) If :math:`a^2 + b^2 = AB^2`, the square of the radius of :math:`(L)` equals :math:`\tfrac{1}{4}AB^2`; that is, if the two given circles are orthogonal, their radical circle coincides with the circle having their line of centers :math:`AB` as diameter.
+
+**488. Theorem.** *If the two chords determined on a transversal by two given circles are harmonic, the midpoints of these chords lie on the radical circle of the given circles. Conversely.*
+
+If :math:`CD, EF` are the two chords determined by the circles :math:`(A), (B)` on the same transversal, and :math:`P` is the midpoint of :math:`CD`, the powers of :math:`P` for the circles :math:`(A), (B)` are, respectively:
+
+.. math::
+
+   PC \cdot PD = -PC^2, \qquad PE \cdot PF.

@@ -1,0 +1,29 @@
+Folio 0138 (Page 119) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0137 (Page 118, Review Exercises 42–53)
+- **Current Folio** (``0138.rst``): Page ``119``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0139 (Page 120)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. III] / REVIEW EXERCISES / 119``
+- **Sections & Exercises**: Review Exercises 54–62 (concluding *Altitudes*); subsection ``THE NINE-POINT CIRCLE`` (Review Exercises 63–67, continuing onto p. 120).
+- **Hyphenations Resolved**: ``cir-cumcircle`` → ``circumcircle``; ``ortho-centers`` → ``orthocenters``.
+- **Diplomatic Note**: In Ex. 62, the period after ``C'`` before ``Prove that:`` is omitted in the printed scan.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every identity (including :math:`(180^\circ : 7), (360^\circ : 7), (720^\circ : 7)` in Ex. 58 and :math:`\sqrt{DD' : a} + \sqrt{EE' : b} + \sqrt{FF' : c} = (R + r) : R` in Ex. 62) and all point notations.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0138.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

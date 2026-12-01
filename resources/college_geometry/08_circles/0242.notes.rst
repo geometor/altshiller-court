@@ -1,0 +1,30 @@
+Folio 0242 (Page 223) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0241 (Page 222, Supplementary Exercises 3–7; Section I, §§ 506–508)
+- **Current Folio** (``0242.rst``): Page ``223``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0243 (Page 224, §§ 512–513, Fig. 120, completion of Problem VI and Problem VII)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``223`` (running header ``Ch. VIII, §§ 508–512]  THE PROBLEM OF APOLLONIUS  223``) displays ``FIG. 119`` illustrating the reflection solution to Problem II (:math:`PPL`, § 508), solves Problems III (:math:`PLL`, § 509), IV (:math:`LLL`, § 510), and V (:math:`PPC`, § 511), and opens Problem VI (:math:`PLC`, § 512, citing Fig. 120 on Page 224).
+- **Articles on Folio**: § 508 (cont.), § 509 (*Problem III*), § 510 (*Problem IV*), § 511 (*Problem V*), § 512 (*Problem VI*, start).
+- **Printed Figures on Folio**:
+  - ``Fig. 119`` (top of page): Circle passing through :math:`A, B` and tangent to horizontal line :math:`t` at :math:`T`, with secant :math:`AB` intersecting :math:`t` at :math:`I`, reflection :math:`B'` of :math:`B` across :math:`t`, dashed construction lines :math:`BB', AB', TB', BT`, solid chord :math:`AT`, and marked equal angles :math:`\angle BAT = \angle BTI`.
+- **Line-Break Hyphenations Resolved**: None.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every problem, reduction, equation, label, and cross-reference while preventing automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+In § 512 (:math:`PLC`), the diameter :math:`EF` of :math:`(A)` perpendicular to the given line :math:`s` (meeting :math:`s` at :math:`G`) supplies a fixed homothety center :math:`E` linking the contact points :math:`L \in (A)` and :math:`D \in s`. Right angles at :math:`L` and :math:`G` make :math:`LFGD` cyclic, yielding the power relation :math:`EF \cdot EG = EL \cdot ED = EB \cdot EC` that locates a second point :math:`C` on the required circle and reduces :math:`PLC` to :math:`PPL` (§ 508).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0242.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

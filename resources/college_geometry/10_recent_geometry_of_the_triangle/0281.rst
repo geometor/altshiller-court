@@ -1,0 +1,33 @@
+:folio: 0281
+:page: 262
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 262
+:language: en
+:status: ok
+
+*Otherwise.* Because the circles :math:`(L), (M), (N)` are orthogonal to the circumcircle :math:`(O)` of :math:`\triangle ABC` (§ 599), their centers :math:`L, M, N` are the traces on sides :math:`BC, CA, AB` of the tangents to :math:`(O)` at :math:`A, B, C`. Since :math:`L, M, N` are collinear (§ 319) and lie along the Lemoine axis of :math:`\triangle ABC` (§ 576), the circles :math:`(L), (M), (N)` are coaxial (§ 458). This coaxial pencil is of the intersecting type, because the conjugate coaxial pencil determined by :math:`(O)` and the line :math:`LMN` is of the nonintersecting type, as the Lemoine axis :math:`LMN` does not cut the circumcircle (§ 577).
+
+**601. Definition.** The two points :math:`J, J'` common to the three Apollonian circles of a triangle are called the *isodynamic points* of the triangle.
+
+**602. Theorem.** *The isodynamic points of a triangle lie on its Brocard diameter.*
+
+The radical axis :math:`JJ'` of the three Apollonian circles is perpendicular to their line of centers—that is, to the Lemoine axis—and passes through the circumcenter :math:`O` (§ 428 a), which proves the theorem (§ 579).
+
+**603. Corollary.** *The isodynamic points are inverses of each other with respect to the circumcircle and divide the Brocard diameter harmonically (§ 448).*
+
+**604. Theorem.** *The Apollonian circles of a triangle are the pairwise circles of similitude of the three circles centered at the vertices of the triangle with radii proportional to the respective altitudes.*
+
+By § 598 (Fig. 143),
+
+.. math::
+
+   BU : CU = AB : AC = h_b : h_c = kh_b : kh_c,
+
+for any arbitrary factor :math:`k`. Hence :math:`U` is the internal center of similitude of the circles :math:`(B, kh_b)` and :math:`(C, kh_c)`, and :math:`U'` is their external center of similitude. Likewise, :math:`V, V'` and :math:`W, W'` are the centers of similitude for the pairs :math:`(C, kh_c), (A, kh_a)` and :math:`(A, kh_a), (B, kh_b)`.
+
+**605. Remark.** The properties proved in §§ 599 and 600 follow directly from the preceding theorem (§§ 496 ff., § 604).
+
+**606. Theorem.** *The common chord of the circumcircle and any Apollonian circle of a triangle coincides with the corresponding symmedian of the triangle.*
+
+Because the circumcircle :math:`(O)` (Fig. 144) and an Apollonian circle, say :math:`(L)`, intersect orthogonally (§ 599), their common chord is the polar of the center :math:`L` of :math:`(L)` with respect to :math:`(O)`, which is the corresponding symmedian (§ 561).

@@ -1,0 +1,9 @@
+Folio 0322 (Page 303) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Historical attributions and bibliographical citations encoded in structured scholarly RST lists from visual inspection of ``0322.png``.
+- **Running header**: ``HISTORICAL AND BIBLIOGRAPHICAL NOTES    303``
+- **Folio continuity**: Completes § 410 from p. 302 and covers §§ 412–518 (continues on p. 304, folio ``0323``).
+- **Entries**: §§ 410 (end), 412, 421–422, 425, 429, 434, 436, 437, 438, 439, 440, 447, 448, 453–457, 460, 463, 464–466, 471–472, 477/480, 481, 491–492, 494, 495, 496, 499–501, 502–503, 505, 508, 516, 518.
+- **Typographic notes**: In § 463 the printed date ``(1828)`` is a clear misprint for ``1928`` (*Mathesis* began in 1881; vol. XLII is 1928). In § 508 note *JME.* (1874) precedes the 1877 date listed on p. 295.

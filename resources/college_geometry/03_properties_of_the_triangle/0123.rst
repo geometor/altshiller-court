@@ -1,0 +1,41 @@
+:folio: 0123
+:page: 104
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 104
+:language: en
+:status: ok
+
+**208. Definition.** The circle :math:`(N)` (§ 207) is often referred to as the *nine-point circle*, and the point :math:`N` as the *nine-point center* of the given triangle.
+
+**209. Theorem.** *(a) The radius of the nine-point circle is equal to half the circumradius of the triangle.*
+
+*(b) The nine-point center lies on the Euler line, midway between the circumcenter and the orthocenter.*
+
+We have (§ 195):
+
+.. math::
+
+   OA' = \tfrac{1}{2} AH = AP = PH;
+
+hence :math:`APA'O` and :math:`PHA'O` are parallelograms. From the first it follows that the diameter :math:`PA'` of the circle :math:`(N)` is equal to the circumradius :math:`AO` of :math:`ABC`, and from the second that the diagonal :math:`HO` passes through the midpoint :math:`N` of the diagonal :math:`PA'` and is bisected by :math:`N`.
+
+OTHERWISE. The triangles :math:`ABC, A'B'C'` correspond to each other in the homothecy :math:`(G, -2)` (§ 98); hence the circumradius of :math:`ABC` is equal to twice that of :math:`A'B'C'` and the circumcenters :math:`O, N` of :math:`ABC, A'B'C'` lie on opposite sides of :math:`G`. Thus :math:`OG : GN = 2`. Now (§ 201) :math:`2 OG = GH`; hence :math:`ON = NH`.
+
+**210. Remark.** The two pairs of points :math:`O` and :math:`N`, :math:`G` and :math:`H` separate each other harmonically.
+
+Indeed, the points :math:`N, O` divide the segment :math:`HG` internally and externally in the ratio :math:`2 : 1`.
+
+Consequently, the nine-point circle :math:`(N)` corresponds to the circumcircle :math:`(O)` in the homothecy :math:`(H, 2 : 1)`, as well as in the homothecy :math:`(G, -2 : 1)`.
+
+**211. Theorem.** *The circumcenter of the tangential triangle of a given triangle lies on the Euler line of the given triangle.*
+
+The circumcenter :math:`O''` of the tangential triangle :math:`(T)` of :math:`ABC` and the circumcenter :math:`N` of the orthic triangle :math:`DEF` of :math:`ABC` are corresponding points in the homothecy in which :math:`(T)` and :math:`DEF` correspond to each other (§ 191). Now the center of this homothecy lies on the Euler line (§ 205), and so does the point :math:`N` (§ 209 b); hence :math:`O''` also lies on this line.
+
+**212. Corollary.** *Let* :math:`p` *be the inradius of* :math:`DEF`, *and* :math:`R, q`, *the circumradii of the triangles* :math:`ABC, (T)`. *The homothetic ratio of the triangles* :math:`(T), DEF` *is equal to the ratio* :math:`R : P` *of their inradii, and also to the ratio* :math:`q : \tfrac{1}{2} R` *of their circumradii; hence:*
+
+.. math::
+
+   R : p = q : \tfrac{1}{2} R, \quad \text{or} \quad R^2 = 2 pq.
+
+As an exercise, state this result verbally.

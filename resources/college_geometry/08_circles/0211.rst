@@ -1,0 +1,43 @@
+:folio: 0211
+:page: 192
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 192
+:language: en
+:status: ok
+
+point with respect to a circle, as defined in § 413, remains valid for this point-circle.
+
+**416. Theorem.** *(a) When two circles are orthogonal, the square of either circle's radius equals the power of its center with respect to the other circle.*
+
+*(b) Conversely, if the square of a circle's radius equals the power of its center with respect to another circle, the two circles are orthogonal.*
+
+If the two circles :math:`(A, a)` and :math:`(B, b)` are orthogonal, then (§ 363):
+
+.. math::
+
+   AB^2 = a^2 + b^2;
+
+hence:
+
+.. math::
+
+   a^2 = AB^2 - b^2, \quad b^2 = AB^2 - a^2,
+
+establishing the direct theorem.
+
+Conversely, if:
+
+.. math::
+
+   a^2 = AB^2 - b^2, \quad \text{then} \quad AB^2 = a^2 + b^2,
+
+showing that the two circles are orthogonal (§ 363).
+
+**417. Corollary.** *For a point exterior to a given circle, its power with respect to that circle equals the square of the radius of the circle centered at the given point and orthogonal to the given circle.*
+
+**418. Definition.** When the common chord of two intersecting circles :math:`(A), (B)` is a diameter of :math:`(B)`, the circle :math:`(B)` is said to *be bisected* by :math:`(A)`, and :math:`(A)` is said to *bisect* :math:`(B)` (Fig. 109).
+
+.. [Fig. 109]
+
+**419. Theorem.** *When one circle is bisected by another circle, the square of the radius of the bisected circle equals the negative of the power of its center with respect to the bisecting circle.*

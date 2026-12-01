@@ -1,0 +1,23 @@
+:folio: 0124
+:page: 105
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 105
+:language: en
+:status: ok
+
+**213. Theorem.** *The circumcenter of* :math:`\triangle ABC` *lies on the Euler line of its incircle contact triangle* :math:`XYZ`.
+
+Because :math:`\triangle ABC` is the tangential triangle of :math:`\triangle XYZ`, the result follows immediately from § 211.
+
+*Note.* The same theorem holds for the contact triangles of the three excircles.
+
+**214. Theorem.** *The orthogonal projections* :math:`J, J'` *of the orthocenter* :math:`H` *onto the internal and external bisectors of angle* :math:`A` *lie on the line* :math:`A'N` *joining the midpoint* :math:`A'` *of* :math:`BC` *to the nine-point center* :math:`N`.
+
+.. FIG. 69 — Triangle ABC in circumcircle (O) with midpoint A' of BC, perpendicular OA', altitudes BE, CF meeting at H, circle (AH) on diameter AH passing through A, E, H, F and projections J, J' of H onto the bisectors AJ, AJ', and line J' J N A' perpendicular to EF
+
+Let :math:`J, J'` be the feet of the perpendiculars dropped from :math:`H` onto the bisectors :math:`AJ, AJ'` of :math:`\angle A` (Fig. 69). Both :math:`J` and :math:`J'` lie on the circle :math:`(AH)` with diameter :math:`AH`, where they form the endpoints of the diameter of the circumcircle :math:`(AH)` of :math:`\triangle AEF` perpendicular to :math:`EF` (§ 79). Because the circle on diameter :math:`BC` (center :math:`A'`, § 175) and the nine-point circle (center :math:`N`, § 207) both pass through :math:`E` and :math:`F`, their centers :math:`A'` and :math:`N` lie on the perpendicular bisector :math:`JJ'` of :math:`EF`, proving the claim.
+
+**215. Feuerbach's Theorem.** *The nine-point circle of a triangle is tangent to each of its four tritangent circles.*
+
+In :math:`\triangle ABC` (Fig. 70), the incenter :math:`I` and excenter :math:`I_a` harmonically separate vertex :math:`A` and the trace :math:`U` of the internal bisector :math:`AI` on :math:`BC` (§ 120). Projecting orthogonally onto :math:`BC`, the contact points :math:`X, X_a` of :math:`(I)` and :math:`(I_a)` with :math:`BC` harmonically separate :math:`U` and the foot :math:`D` of altitude :math:`AD` (§ 61).

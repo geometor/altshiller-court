@@ -1,0 +1,29 @@
+:folio: 0311
+:page: 292
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 292
+:language: en
+:status: ok
+
+*(Continuation of Chapter X Supplementary Exercises from p. 291.)*
+
+5. A variable triangle shares a fixed circumcircle and a fixed centroid. Prove that the locus of its Lemoine point is a circle.
+6. A variable triangle shares a fixed circumcircle and a fixed symmedian point. Prove that the locus of its centroid is a circle.
+7. Given two pairs of isogonal conjugates :math:`(P, P')` and :math:`(Q, Q')` for a triangle, prove that :math:`R = PQ \cap P'Q'` and :math:`R' = PQ' \cap P'Q` are also isogonal conjugates.
+8. Prove that the isogonal conjugate of the Nagel point lies on the line joining the circumcenter and the incenter.
+9. Prove that the reciprocal transversals of two perpendicular circumdiameters of a triangle meet on the polar of the circumcenter with respect to the nine-point circle.
+10. Prove that the reflection across a side of a triangle of the corresponding vertex of its cosymmedian triangle equals the isogonal conjugate of the foot of the perpendicular from the circumcenter onto that symmedian.
+11. Construct a triangle given, in position, the traces (second intersections) of its medians on its circumcircle.
+12. Construct a triangle given, in position, its second Brocard triangle.
+13. Prove that reflecting the circumcircle traces of a triangle's medians across the corresponding sides produces a triangle homothetic to the second Brocard triangle.
+14. Prove that lines joining corresponding vertices of the first and second Brocard triangles concur at the centroid of the triangle.
+15. Let :math:`M` be any point in the plane of :math:`\triangle ABC`; let :math:`MA, MB, MC` cut the circumcircle again at :math:`A', B', C'`, and let :math:`D, E, F` be the orthogonal projections of :math:`M` onto :math:`BC, CA, AB`. Prove that :math:`\triangle A'B'C'` and :math:`\triangle DEF` are directly similar and that :math:`M` in :math:`\triangle A'B'C'` corresponds to the isogonal conjugate of :math:`M` in :math:`\triangle DEF`. Use this result to prove the existence of cosymmedian triangles such that the sides of each are proportional to the medians of the other.
+16. Prove that the circumcenter of a triangle is the centroid of the antipedal triangle of its Lemoine point.
+17. Prove that the trilinear polar of any point on the circumcircle passes through the symmedian point.
+18. Prove that:
+    (a) the line joining the Lemoine point and orthocenter of a triangle passes through the Lemoine point of its orthic triangle;
+    (b) for an orthocentric group of four triangles, the four lines joining each symmedian point to the corresponding orthocenter are concurrent.
+19. In :math:`\triangle ABC`, the midpoint :math:`A'` of :math:`BC` is also the midpoint of the segment :math:`MN` intercepted on a line through :math:`A'` by two isogonal lines :math:`AM, AN`. If :math:`BN` and :math:`CN` meet :math:`AM` in :math:`E` and :math:`F`, prove that the tangents at :math:`B` and :math:`C` to circles :math:`(ABE)` and :math:`(ACF)` intersect on :math:`AN`.
+20. Let :math:`D, E` be the orthogonal projections of vertex :math:`A` of :math:`\triangle ABC` onto side :math:`BC` and onto the perpendicular bisector :math:`A'E` of :math:`BC`. Prove that line :math:`DE` passes through vertex :math:`A_2` of the second Brocard triangle and satisfies :math:`4\, EA_2 \cdot AA' = AB^2 + AC^2`.
+21. If a triangle has fixed Brocard points and its Brocard angle equals half of one angle of the triangle, prove that its vertices move along straight lines.

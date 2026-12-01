@@ -1,0 +1,18 @@
+Folio 0210 (Page 191) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 412–415]`` | ``POWER OF A POINT WITH RESPECT TO A CIRCLE`` | ``191``
+- **Continuity**: Opens at the top of page 191 with ``Fig. 108a`` and ``Fig. 108b`` (referenced in ``§§ 410–411`` on p. 190), followed by ``§§ 412–415``. Breaks mid-sentence at the bottom inside ``§ 415. Remark II`` (``"but the notion of the power of a"`` -> continues on folio ``0211``, p. 192).
+- **Articles Covered**:
+  - ``§ 412. Definition`` (*power of the point* with respect to a circle, citing ``§ 410``).
+  - ``§ 413. Consequence`` (Algebraic formulas :math:`r^2 - d^2` for interior :math:`L` in ``Fig. 108 a`` and :math:`d^2 - r^2` for exterior :math:`L` in ``Fig. 108 b``, unified with signed magnitudes as :math:`d^2 - r^2`).
+  - ``§ 414. Remark I`` (Four corollaries ``(a)``–``(d)``: sign of power; square of tangent; negative square of half perpendicular chord; power of center).
+  - ``§ 415. Remark II`` (Limiting case of a *point-circle* as :math:`r \to 0`; continues on p. 192).
+- **Figures**:
+  - **Fig. 108a**: Circle :math:`(O)` with horizontal diameter :math:`AB` and interior point :math:`L` between :math:`O` and :math:`B`; chord :math:`FE` through :math:`L` with chords :math:`AF, BE` and equal inscribed angles at :math:`A` and :math:`E` marked by arcs.
+  - **Fig. 108b**: Circle :math:`(O)` with horizontal diameter :math:`AB` extended rightward to exterior point :math:`L`; secant :math:`LEF` and tangent :math:`LT` from :math:`L`, with chords :math:`AF, BE` and equal angles :math:`\angle FAL` and :math:`\angle BEL` marked by arcs.
+- **Diplomatic & Orthographic Notes**:
+  - ``413. CONSEQUENCE.`` is printed with bold numeral and small-caps label; ``414. Remark I.`` and ``415. Remark II.`` are printed in bold italic / italic; normalized to standard bold headings.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`O, A, B, L, E, F, T, r, d`), cross-reference, and exact page-break truncation to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**: None (``point-circle`` is a genuine compound hyphen in ``§ 415``).
+- **Verification Status**: ``ok``

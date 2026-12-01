@@ -13,9 +13,6 @@
 Constructions (1–27)
 ====================
 
-.. folio:: 0048
-   :page: 29
-
 1. In a given circle to draw a diameter such that it shall subtend a :term:`given angle <subtended-angle-locus>` at a given point.
 2. Draw a line on which two given circles shall intercept chords of given lengths.
 3. Place two given circles so that their common internal (or external) tangents shall form an angle of given magnitude.
@@ -29,9 +26,6 @@ Constructions (1–27)
 11. In a given triangle to inscribe an equilateral triangle of given area.
 12. With a given radius to draw a circle so that it shall pass through a given point and intercept on a given line a chord of given length.
 13. Draw a circle tangent to two concentric circles and passing through a given point.
-
-.. folio:: 0049
-   :page: 30
 
 14. Construct a right triangle given the altitude to the hypotenuse and the distance of the vertex of the right angle from the trace on a leg of the internal bisector of the opposite acute angle.
 15. Construct a rectangle so that one of its vertices shall coincide with a vertex of a given triangle and the remaining three vertices shall lie on the three circles having for diameters the sides of the triangle.
@@ -55,4 +49,5 @@ See :ref:`Commentary on Constructions (1–27) <ch01-review-constructions-commen
 .. toctree::
    :hidden:
 
+   summary
    commentary

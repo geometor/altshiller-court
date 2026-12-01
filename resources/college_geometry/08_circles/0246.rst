@@ -1,0 +1,30 @@
+:folio: 0246
+:page: 227
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Exercises & Supplementary Exercises — p. 227 (§ 517 cont.)
+:language: en
+:status: ok
+
+circle :math:`(A, m)`; hence :math:`(M, MB)` may be constructed (§ 511), which determines the required point :math:`M`.
+
+EXERCISES
+---------
+
+1. Given a point :math:`A` outside a circle :math:`(O)`, construct a circle tangent to line :math:`OA` and to circle :math:`(O)` whose center lies on a tangent drawn from :math:`A` to :math:`(O)`.
+2. Construct a circle that intercepts chords of prescribed lengths on three given circles.
+3. Construct a triangle given its base, the altitude to that base, and the sum (or difference) of the other two sides.
+4. Construct a triangle given its base, the sum (or difference) of the other two sides, and the angle between the median and the base.
+5. Construct a triangle given its base, the corresponding altitude, and the sum of the medians to the other two sides (:math:`a, h_a, m_b + m_c`).
+6. Given a point :math:`P` on side :math:`AB` of triangle :math:`ABC`, locate a point :math:`Q` on side :math:`AC` such that :math:`PQ` equals the sum of the distances from :math:`P` and :math:`Q` to line :math:`BC`.
+7. On a given line, locate a point such that the sum of the tangent lengths from that point to two given circles equals a prescribed length.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. If :math:`G` is the centroid of triangle :math:`ABC`, prove that the powers of vertices :math:`A, B, C` with respect to circles :math:`GBC, GCA, GAB`, respectively, are equal.
+2. On the circumcircle of triangle :math:`ABC`, locate a point :math:`M` such that :math:`MA^2 = MB \cdot MC`.
+3. In triangle :math:`ABC`, let :math:`A'` be the midpoint of :math:`BC` and :math:`P` the pole of :math:`BC` with respect to the circumcircle. A line through the midpoint of :math:`A'P` parallel to :math:`BC` meets lines :math:`AB` and :math:`AC` produced in :math:`Q` and :math:`R`; prove that :math:`A, P, Q, R` are concyclic.
+4. Through two given points :math:`P, Q` on the circumcircle :math:`(O)` of triangle :math:`ABC`, draw the two circles tangent to side :math:`BC` at :math:`A', A''`, and define :math:`B', B''` on :math:`CA` and :math:`C', C''` on :math:`AB` analogously. Assuming :math:`A', B', C'` lie outside :math:`(O)` and :math:`A'', B'', C''` lie inside :math:`(O)`, prove that the four triads of points :math:`(A', B', C')`, :math:`(A', B'', C'')`, :math:`(A'', B', C'')`, :math:`(A'', B'', C')` are collinear, and that the four triads of lines :math:`(AA'', BB'', CC'')`, :math:`(AA'', BB', CC')`, :math:`(AA', BB'', CC')`, :math:`(AA', BB', CC'')` are concurrent.
+5. Prove that the ratio of the distances of the centers of two circles from their radical axis equals the ratio of the distances of the radical axis from its poles with respect to those two circles.
+6. Three circles with centers :math:`A, B, C` pass through a common point :math:`D` and meet pairwise again in :math:`A', B', C'`. The common chord :math:`DC'` of circles :math:`(A), (B)` meets circle :math:`(C)` again in :math:`C''`, with :math:`A'', B''` defined analogously on :math:`(A)` and :math:`(B)`. Prove that :math:`A'A'', B'B'', C'C''` have lengths equal to twice the respective altitudes of triangle :math:`ABC`.

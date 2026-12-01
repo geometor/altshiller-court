@@ -1,0 +1,29 @@
+:folio: 0194
+:page: 175
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 175 (Orthogonal Circles, §§ 365–369)
+:language: en
+:status: ok
+
+**365. Theorem.** *(a) If two circles are orthogonal, the circle constructed on their line of centers as diameter passes through their points of intersection.*
+
+*(b) Conversely. If the circle constructed on the line of centers of two circles as diameter passes through their common points, the two circles are orthogonal.*
+
+**366. Theorem.** *When two circles are orthogonal, the radius of either circle drawn to a point of intersection is tangent to the other circle.*
+
+Let :math:`C` be a common point of two orthogonal circles :math:`(A)` and :math:`(B)`. The tangent to :math:`(B)` at :math:`C` is perpendicular to radius :math:`BC`, and therefore coincides with radius :math:`AC` of :math:`(A)` (§ 364 a).
+
+**367. Converse Theorem.** *If two intersecting circles are such that the radius of one circle drawn to a common point is tangent to the second circle, then the two circles are orthogonal.*
+
+Because the two radii drawn to that common point are perpendicular, the two circles are orthogonal (§ 364 b).
+
+**368. Theorem.** *If two circles are orthogonal, any two points on one circle that are collinear with the center of the other circle are inverse points with respect to the second circle.*
+
+Let :math:`(A)` and :math:`(B)` (Fig. 99) be two orthogonal circles, let :math:`E, F` be two points on :math:`(B)` collinear with the center :math:`A` of :math:`(A)`, and let :math:`C, D` be the endpoints of diameter :math:`AEF` of :math:`(A)`.
+
+.. rubric:: Fig. 99
+
+Let :math:`M` be a common point of :math:`(A)` and :math:`(B)`. Because :math:`AM` is tangent to :math:`(B)` (§ 366), we have :math:`AM^2 = AE \cdot AF`. Since :math:`AM = AC = AD`, it follows from § 347 that :math:`(CDEF) = -1`, whence :math:`E, F` are inverse points for :math:`(A)` (§ 359).
+
+**369. Converse Theorem.** *If two points on one circle are inverse points with respect to a second circle, then the two circles are orthogonal.*

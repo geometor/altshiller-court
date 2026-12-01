@@ -1,0 +1,9 @@
+Folio 0096 (Page 77) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 122 on folio ``0095`` (p. 76), presents §§ 123–129 cleanly from top to bottom; continues onto folio ``0097`` (p. 78). Running header: ``Ch. III, §§ 123–129]   TRITANGENT CIRCLES   77``.
+- **Articles present**: §§ 123 (*Theorem*: six vertex-pair circles centered at circumcircle arc midpoints, referencing Fig. 52), 124 (*Corollary*: compass-only construction of tritangent centers), 125 (*Theorem*: locus of tritangent centers for fixed base and circumcircle), 126 (*Theorem*: circumcircle as six-midpoint circle of the tritangent centers, referencing Fig. 52), 127 (*Theorem*: :math:`AI \cdot AI_a = AB \cdot AC`), 128 (*Observation*: same-side vs. opposite-side placement relative to the vertex), and 129 (*Problem*: construct triangle from :math:`a, t_a, b + c = s`).
+- **Figures**: None printed on this page (§§ 123 and 126 cite **Fig. 52** on folio ``0095``, p. 76).
+- **Hyphenations resolved**: ``cir-cumcircle`` → ``circumcircle``; ``posi-tion`` → ``position``; ``con-sidered`` → ``considered``; ``op-posite`` → ``opposite``.
+- **Encoding note**: Split across two chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

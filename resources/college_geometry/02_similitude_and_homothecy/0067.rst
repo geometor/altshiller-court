@@ -1,0 +1,21 @@
+:folio: 0067
+:page: 48
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 48
+:language: en
+:status: ok
+
+**§ 50. Problem.** *Through a point of intersection of two circles, draw a line such that the chords cut off on it by the two circles have a prescribed ratio.*
+
+Let :math:`A` (Fig. 36) be a common point of the given circles :math:`(E)` and :math:`(F)`, and take an arbitrary point :math:`M` on :math:`(E)`. Along line :math:`AM`, construct :math:`M'` such that
+
+*(Fig. 36)*
+
+:math:`AM' : AM = -k`, where :math:`k` is the prescribed ratio. As :math:`M` moves around :math:`(E)`, the point :math:`M'` traces the circle :math:`(E')`, the image of :math:`(E)` under the homothecy :math:`(A, -k)`. Letting :math:`B` denote the second intersection of :math:`(E')` and :math:`(F)`, the line :math:`AB` is the desired secant.
+
+The circles :math:`(E')` and :math:`(F)` share the point :math:`A` and cannot be mutually tangent (§ 47); therefore the second intersection :math:`B` always exists.
+
+When the sign of :math:`k` is left unspecified, :math:`M` and :math:`M'` may lie either on the same side or on opposite sides of :math:`A`, yielding two solutions. If, moreover, it is not specified which of the two given circles comes first in forming the ratio :math:`k`, the problem admits four solutions.
+
+As an exercise, construct a complete diagram showing all circles involved in this problem.

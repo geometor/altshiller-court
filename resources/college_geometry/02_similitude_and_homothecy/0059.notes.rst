@@ -1,0 +1,9 @@
+Folio 0059 (Page 40) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 34 on folio ``0058`` (p. 39) and ends immediately after the theorem statement of § 37, whose proof begins on folio ``0060`` (p. 41). Running header: ``40   SIMILITUDE AND HOMOTHECY   [Ch. II, §§ 35, 36, 37``.
+- **Articles present**: §§ 35 (*Definitions*: corresponding/homologous/homothetic points, direct vs. inverse homothecy, :math:`k = -1` central symmetry, notation :math:`(S, k)`), 36 (*Generalizations* to arbitrary point sets :math:`(F)` and continuous curves :math:`(C)`), and 37 (*Theorem* statement: homothetic image of a straight line is a parallel straight line).
+- **Figures**: None on this page.
+- **Hyphenations resolved**: ``nega-tive`` → ``negative``; ``con-structed`` → ``constructed``; ``consist-ing`` → ``consisting``; ``con-struct`` → ``construct``; ``de-scribes`` → ``describes``.
+- **Encoding note**: Dense prose split across chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

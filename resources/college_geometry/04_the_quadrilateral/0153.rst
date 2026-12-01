@@ -1,0 +1,33 @@
+:folio: 0153
+:page: 134
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: The Cyclic Quadrilateral — p. 134 (§§ 266–267, Exercises 1–6)
+:language: en
+:status: ok
+
+.. enunciation::
+
+   **266. Theorem.** *Among the four triangles formed by the vertices of a cyclic quadrilateral, select the three triangles sharing a given vertex. The three excenters corresponding to that vertex in these three triangles, together with the incenter of the fourth triangle, form the vertices of a rectangle.*
+
+Denote the excenters of triangles :math:`ABC`, :math:`BCD`, :math:`CDA`, and :math:`DAB` by :math:`D_a, D_b, D_c`; :math:`A_b, A_c, A_d`; :math:`B_a, B_c, B_d`; and :math:`C_a, C_b, C_d`, respectively, so that :math:`A_b` is the excenter opposite :math:`B` in :math:`\triangle BCD`, and similarly for the rest (Fig. 79).
+
+On circle :math:`(F, FB)`, the pairs :math:`(D', D_a)` and :math:`(A', A_d)` are diametrically opposite (§ 122); consequently :math:`D'A'D_a A_d` is a rectangle, placing :math:`A_d` on line :math:`C'D'` and :math:`D_a` on line :math:`B'A'` (§ 265). Applying the same argument to circle :math:`(H, HA)` places :math:`B_c` on :math:`D'C'` and :math:`C_b` on :math:`A'B'`, yielding two collinear quadruples: :math:`A', B', C_b, D_a` and :math:`C', D', A_d, B_c`.
+
+Similarly, circles :math:`(E, EA)` and :math:`(G, GC)` place two additional excenters on each of lines :math:`A'D'` and :math:`B'C'`. Repeating these considerations establishes the theorem.
+
+.. enunciation::
+
+   **267. Theorem.** *The sixteen tritangent centers of the four triangles formed by the vertices of a cyclic quadrilateral lie four by four on eight lines, partitioned into two mutually perpendicular sets of four parallel lines.*
+
+This result encapsulates the preceding two theorems (§§ 265, 266).
+
+EXERCISES
+~~~~~~~~~
+
+1. Prove that in a cyclic quadrilateral, the distances from the intersection of the diagonals to any pair of opposite sides are proportional to the lengths of those sides.
+2. In cyclic quadrilateral :math:`ABCD`, let the perpendicular to :math:`AB` at :math:`A` intersect :math:`CD` at :math:`A'`, and let the perpendicular to :math:`CD` at :math:`C` intersect :math:`AB` at :math:`C'`. Prove that :math:`A'C' \parallel BD`.
+3. Inscribe in a given circle a quadrilateral given the lengths of its diagonals and the angle between them.
+4. Prove that the perpendicular dropped from the intersection of two opposite sidelines (produced) of a cyclic quadrilateral onto the segment joining the midpoints of those two sides passes through the anticenter of the quadrilateral.
+5. Prove that the anticenter of a cyclic quadrilateral coincides with the orthocenter of the triangle formed by the midpoints of the two diagonals and the point of intersection of the diagonals.
+6. Prove that the anticenter of a cyclic quadrilateral is collinear with the two reflections of the circumcenter across a pair of opposite sides.

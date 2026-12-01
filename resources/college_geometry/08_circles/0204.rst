@@ -1,0 +1,29 @@
+:folio: 0204
+:page: 185
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 185
+:language: en
+:status: ok
+
+.. [Fig. 105]
+
+**394. Definitions.** The point :math:`S` (§ 393) is the *external* or *direct center of similitude*, while :math:`S'` is the *internal* or *indirect center of similitude* of the two circles.
+
+The external center of similitude lies on the line joining the endpoints of any two parallel radii pointing in the same direction (i.e., lying on the same side of the line of centers). Likewise, the internal center of similitude lies on the line joining the endpoints of any two parallel radii pointing in opposite directions (i.e., on opposite sides of the line of centers).
+
+The centers of the two circles and their two centers of similitude form two harmonically separated pairs of points.
+
+**395. Remark.** (a) When two circles are tangent to one another, their point of tangency is a center of similitude.
+
+(b) Two congruent circles possess only one finite center of similitude, namely the midpoint of their line of centers.
+
+(c) For two concentric circles, their common center is their sole center of similitude.
+
+**396. Theorem.** *(a) If two circles admit external common tangents, those tangents pass through the external center of similitude (Fig. 105).*
+
+*(b) If two circles admit internal common tangents, those tangents pass through the internal center of similitude.*
+
+Indeed, in both cases any common tangent to the two circles connects the endpoints of two parallel radii.
+
+**397. Definitions.** (a) Let a secant drawn through one center of similitude, say the external center :math:`S`, of two circles :math:`(O), (O')` (Fig. 106) intersect :math:`(O)` in :math:`P, Q` and :math:`(O')` in :math:`P', Q'`. Because :math:`S` is a homothetic center of the

@@ -13,9 +13,6 @@
 § 82. Corollary II
 ==================
 
-.. folio:: 0082
-   :page: 63
-
 .. enunciation::
 
    *The altitude* :g:`AD <0081.g1:/ A D />` *of* :g:`ABC <0081.g1:< A B C >>` *is also an altitude of the triangle* :g:`UAU' <0081.g1:< U A U' >>`\ *; hence:*
@@ -37,4 +34,5 @@ See :ref:`Commentary on § 82. Corollary II <ch03-art-082-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

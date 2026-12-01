@@ -1011,8 +1011,8 @@
       ]
     }
   ],
-  "folios": [
-    {
+  "folios": {
+    "0001": {
       "folio": "0001",
       "pdf_page": 1,
       "printed_page": "[cover]",
@@ -1021,9 +1021,10 @@
       "section": "Dover Front Cover",
       "is_blank": false,
       "is_cover": true,
-      "articles": []
+      "articles": [],
+      "kind": "archive_boilerplate"
     },
-    {
+    "0002": {
       "folio": "0002",
       "pdf_page": 2,
       "printed_page": "[iii]",
@@ -1032,9 +1033,10 @@
       "section": "Title Page",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0003": {
       "folio": "0003",
       "pdf_page": 3,
       "printed_page": "[iv]",
@@ -1043,9 +1045,10 @@
       "section": "Copyright & Cataloging Page",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0004": {
       "folio": "0004",
       "pdf_page": 4,
       "printed_page": "[v]",
@@ -1054,9 +1057,10 @@
       "section": "Dedication ('To My Wife')",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0005": {
       "folio": "0005",
       "pdf_page": 5,
       "printed_page": "[vi]",
@@ -1065,9 +1069,10 @@
       "section": "Blank Verso",
       "is_blank": true,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "blank"
     },
-    {
+    "0006": {
       "folio": "0006",
       "pdf_page": 6,
       "printed_page": "vii",
@@ -1076,9 +1081,10 @@
       "section": "Preface",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0007": {
       "folio": "0007",
       "pdf_page": 7,
       "printed_page": "viii",
@@ -1087,9 +1093,10 @@
       "section": "Preface (concluded)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0008": {
       "folio": "0008",
       "pdf_page": 8,
       "printed_page": "ix",
@@ -1098,9 +1105,10 @@
       "section": "Acknowledgments",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0009": {
       "folio": "0009",
       "pdf_page": 9,
       "printed_page": "[x]",
@@ -1109,9 +1117,10 @@
       "section": "Blank Verso",
       "is_blank": true,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "blank"
     },
-    {
+    "0010": {
       "folio": "0010",
       "pdf_page": 10,
       "printed_page": "xi",
@@ -1120,9 +1129,10 @@
       "section": "Contents (Chapters I–III)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0011": {
       "folio": "0011",
       "pdf_page": 11,
       "printed_page": "xii",
@@ -1131,9 +1141,10 @@
       "section": "Contents (Chapters III–VI)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0012": {
       "folio": "0012",
       "pdf_page": 12,
       "printed_page": "xiii",
@@ -1142,9 +1153,10 @@
       "section": "Contents (Chapters VII–X)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0013": {
       "folio": "0013",
       "pdf_page": 13,
       "printed_page": "xiv",
@@ -1153,9 +1165,10 @@
       "section": "Contents (Chapter X concluded, Notes, Index)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0014": {
       "folio": "0014",
       "pdf_page": 14,
       "printed_page": "xv",
@@ -1164,9 +1177,10 @@
       "section": "To the Instructor",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0015": {
       "folio": "0015",
       "pdf_page": 15,
       "printed_page": "[xvi]",
@@ -1175,9 +1189,10 @@
       "section": "Blank Verso",
       "is_blank": true,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "blank"
     },
-    {
+    "0016": {
       "folio": "0016",
       "pdf_page": 16,
       "printed_page": "xvii",
@@ -1186,9 +1201,10 @@
       "section": "To the Student",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0017": {
       "folio": "0017",
       "pdf_page": 17,
       "printed_page": "xviii",
@@ -1197,9 +1213,10 @@
       "section": "To the Student (continued)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0018": {
       "folio": "0018",
       "pdf_page": 18,
       "printed_page": "xix",
@@ -1208,9 +1225,10 @@
       "section": "To the Student (concluded)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "front_matter"
     },
-    {
+    "0019": {
       "folio": "0019",
       "pdf_page": 19,
       "printed_page": "[xx]",
@@ -1219,9 +1237,10 @@
       "section": "Blank Verso before Chapter I",
       "is_blank": true,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "blank"
     },
-    {
+    "0020": {
       "folio": "0020",
       "pdf_page": 20,
       "printed_page": "1",
@@ -1233,9 +1252,10 @@
       "articles": [
         1,
         2
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0021": {
       "folio": "0021",
       "pdf_page": 21,
       "printed_page": "2",
@@ -1247,9 +1267,10 @@
       "articles": [
         2,
         3
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0022": {
       "folio": "0022",
       "pdf_page": 22,
       "printed_page": "3",
@@ -1261,9 +1282,10 @@
       "articles": [
         4,
         5
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0023": {
       "folio": "0023",
       "pdf_page": 23,
       "printed_page": "4",
@@ -1275,9 +1297,10 @@
       "articles": [
         5,
         6
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0024": {
       "folio": "0024",
       "pdf_page": 24,
       "printed_page": "5",
@@ -1288,9 +1311,10 @@
       "is_cover": false,
       "articles": [
         6
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0025": {
       "folio": "0025",
       "pdf_page": 25,
       "printed_page": "6",
@@ -1302,9 +1326,10 @@
       "articles": [
         6,
         7
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0026": {
       "folio": "0026",
       "pdf_page": 26,
       "printed_page": "7",
@@ -1315,9 +1340,10 @@
       "is_cover": false,
       "articles": [
         8
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0027": {
       "folio": "0027",
       "pdf_page": 27,
       "printed_page": "8",
@@ -1328,9 +1354,10 @@
       "is_cover": false,
       "articles": [
         9
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0028": {
       "folio": "0028",
       "pdf_page": 28,
       "printed_page": "9",
@@ -1342,9 +1369,10 @@
       "articles": [
         9,
         10
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0029": {
       "folio": "0029",
       "pdf_page": 29,
       "printed_page": "10",
@@ -1355,9 +1383,10 @@
       "is_cover": false,
       "articles": [
         10
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0030": {
       "folio": "0030",
       "pdf_page": 30,
       "printed_page": "11",
@@ -1369,9 +1398,10 @@
       "articles": [
         10,
         11
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0031": {
       "folio": "0031",
       "pdf_page": 31,
       "printed_page": "12",
@@ -1382,9 +1412,10 @@
       "is_cover": false,
       "articles": [
         11
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0032": {
       "folio": "0032",
       "pdf_page": 32,
       "printed_page": "13",
@@ -1395,9 +1426,10 @@
       "is_cover": false,
       "articles": [
         11
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0033": {
       "folio": "0033",
       "pdf_page": 33,
       "printed_page": "14",
@@ -1408,9 +1440,10 @@
       "is_cover": false,
       "articles": [
         11
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0034": {
       "folio": "0034",
       "pdf_page": 34,
       "printed_page": "15",
@@ -1421,9 +1454,10 @@
       "is_cover": false,
       "articles": [
         11
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0035": {
       "folio": "0035",
       "pdf_page": 35,
       "printed_page": "16",
@@ -1434,9 +1468,10 @@
       "is_cover": false,
       "articles": [
         11
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0036": {
       "folio": "0036",
       "pdf_page": 36,
       "printed_page": "17",
@@ -1448,9 +1483,10 @@
       "articles": [
         11,
         12
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0037": {
       "folio": "0037",
       "pdf_page": 37,
       "printed_page": "18",
@@ -1462,9 +1498,10 @@
       "articles": [
         12,
         13
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0038": {
       "folio": "0038",
       "pdf_page": 38,
       "printed_page": "19",
@@ -1476,9 +1513,10 @@
       "articles": [
         13,
         14
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0039": {
       "folio": "0039",
       "pdf_page": 39,
       "printed_page": "20",
@@ -1489,9 +1527,10 @@
       "is_cover": false,
       "articles": [
         14
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0040": {
       "folio": "0040",
       "pdf_page": 40,
       "printed_page": "21",
@@ -1503,9 +1542,10 @@
       "articles": [
         14,
         15
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0041": {
       "folio": "0041",
       "pdf_page": 41,
       "printed_page": "22",
@@ -1518,9 +1558,10 @@
         15,
         16,
         17
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0042": {
       "folio": "0042",
       "pdf_page": 42,
       "printed_page": "23",
@@ -1532,9 +1573,10 @@
       "articles": [
         17,
         18
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0043": {
       "folio": "0043",
       "pdf_page": 43,
       "printed_page": "24",
@@ -1546,9 +1588,10 @@
       "articles": [
         18,
         19
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0044": {
       "folio": "0044",
       "pdf_page": 44,
       "printed_page": "25",
@@ -1560,9 +1603,10 @@
       "articles": [
         19,
         20
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0045": {
       "folio": "0045",
       "pdf_page": 45,
       "printed_page": "26",
@@ -1574,9 +1618,10 @@
       "articles": [
         20,
         21
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0046": {
       "folio": "0046",
       "pdf_page": 46,
       "printed_page": "27",
@@ -1588,9 +1633,10 @@
       "articles": [
         21,
         22
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0047": {
       "folio": "0047",
       "pdf_page": 47,
       "printed_page": "28",
@@ -1601,9 +1647,10 @@
       "is_cover": false,
       "articles": [
         22
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0048": {
       "folio": "0048",
       "pdf_page": 48,
       "printed_page": "29",
@@ -1612,9 +1659,10 @@
       "section": "D. Indirect Elements / Review Exercises (1–67)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0049": {
       "folio": "0049",
       "pdf_page": 49,
       "printed_page": "30",
@@ -1623,9 +1671,10 @@
       "section": "Review Exercises (1–67)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0050": {
       "folio": "0050",
       "pdf_page": 50,
       "printed_page": "31",
@@ -1634,9 +1683,10 @@
       "section": "Review Exercises (1–67)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0051": {
       "folio": "0051",
       "pdf_page": 51,
       "printed_page": "32",
@@ -1645,9 +1695,10 @@
       "section": "Review Exercises (1–67)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0052": {
       "folio": "0052",
       "pdf_page": 52,
       "printed_page": "33",
@@ -1656,9 +1707,10 @@
       "section": "Review Exercises (1–67)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0053": {
       "folio": "0053",
       "pdf_page": 53,
       "printed_page": "34",
@@ -1671,9 +1723,10 @@
         23,
         24,
         25
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0054": {
       "folio": "0054",
       "pdf_page": 54,
       "printed_page": "35",
@@ -1685,9 +1738,10 @@
       "articles": [
         26,
         27
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0055": {
       "folio": "0055",
       "pdf_page": 55,
       "printed_page": "36",
@@ -1699,9 +1753,10 @@
       "articles": [
         28,
         29
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0056": {
       "folio": "0056",
       "pdf_page": 56,
       "printed_page": "37",
@@ -1712,9 +1767,10 @@
       "is_cover": false,
       "articles": [
         30
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0057": {
       "folio": "0057",
       "pdf_page": 57,
       "printed_page": "38",
@@ -1726,9 +1782,10 @@
       "articles": [
         31,
         32
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0058": {
       "folio": "0058",
       "pdf_page": 58,
       "printed_page": "39",
@@ -1740,9 +1797,10 @@
       "articles": [
         33,
         34
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0059": {
       "folio": "0059",
       "pdf_page": 59,
       "printed_page": "40",
@@ -1755,9 +1813,10 @@
         35,
         36,
         37
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0060": {
       "folio": "0060",
       "pdf_page": 60,
       "printed_page": "41",
@@ -1771,9 +1830,10 @@
         39,
         40,
         41
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0061": {
       "folio": "0061",
       "pdf_page": 61,
       "printed_page": "42",
@@ -1785,9 +1845,10 @@
       "articles": [
         42,
         43
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0062": {
       "folio": "0062",
       "pdf_page": 62,
       "printed_page": "43",
@@ -1798,9 +1859,10 @@
       "is_cover": false,
       "articles": [
         44
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0063": {
       "folio": "0063",
       "pdf_page": 63,
       "printed_page": "44",
@@ -1812,9 +1874,10 @@
       "articles": [
         45,
         46
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0064": {
       "folio": "0064",
       "pdf_page": 64,
       "printed_page": "45",
@@ -1823,9 +1886,10 @@
       "section": "B. Homothecy",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0065": {
       "folio": "0065",
       "pdf_page": 65,
       "printed_page": "46",
@@ -1837,9 +1901,10 @@
       "articles": [
         47,
         48
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0066": {
       "folio": "0066",
       "pdf_page": 66,
       "printed_page": "47",
@@ -1850,9 +1915,10 @@
       "is_cover": false,
       "articles": [
         49
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0067": {
       "folio": "0067",
       "pdf_page": 67,
       "printed_page": "48",
@@ -1863,9 +1929,10 @@
       "is_cover": false,
       "articles": [
         50
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0068": {
       "folio": "0068",
       "pdf_page": 68,
       "printed_page": "49",
@@ -1876,9 +1943,10 @@
       "is_cover": false,
       "articles": [
         51
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0069": {
       "folio": "0069",
       "pdf_page": 69,
       "printed_page": "50",
@@ -1890,9 +1958,10 @@
       "articles": [
         52,
         53
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0070": {
       "folio": "0070",
       "pdf_page": 70,
       "printed_page": "51",
@@ -1901,9 +1970,10 @@
       "section": "B. Homothecy",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0071": {
       "folio": "0071",
       "pdf_page": 71,
       "printed_page": "52",
@@ -1912,9 +1982,10 @@
       "section": "B. Homothecy",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0072": {
       "folio": "0072",
       "pdf_page": 72,
       "printed_page": "53",
@@ -1926,9 +1997,10 @@
       "articles": [
         54,
         55
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0073": {
       "folio": "0073",
       "pdf_page": 73,
       "printed_page": "54",
@@ -1942,9 +2014,10 @@
         57,
         58,
         59
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0074": {
       "folio": "0074",
       "pdf_page": 74,
       "printed_page": "55",
@@ -1961,9 +2034,10 @@
         64,
         65,
         66
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0075": {
       "folio": "0075",
       "pdf_page": 75,
       "printed_page": "56",
@@ -1974,9 +2048,10 @@
       "is_cover": false,
       "articles": [
         67
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0076": {
       "folio": "0076",
       "pdf_page": 76,
       "printed_page": "57",
@@ -1989,9 +2064,10 @@
         68,
         60,
         70
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0077": {
       "folio": "0077",
       "pdf_page": 77,
       "printed_page": "58",
@@ -2003,9 +2079,10 @@
       "articles": [
         71,
         72
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0078": {
       "folio": "0078",
       "pdf_page": 78,
       "printed_page": "59",
@@ -2016,9 +2093,10 @@
       "is_cover": false,
       "articles": [
         73
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0079": {
       "folio": "0079",
       "pdf_page": 79,
       "printed_page": "60",
@@ -2031,9 +2109,10 @@
         74,
         75,
         76
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0080": {
       "folio": "0080",
       "pdf_page": 80,
       "printed_page": "61",
@@ -2045,9 +2124,10 @@
       "articles": [
         77,
         78
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0081": {
       "folio": "0081",
       "pdf_page": 81,
       "printed_page": "62",
@@ -2060,9 +2140,10 @@
         79,
         80,
         81
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0082": {
       "folio": "0082",
       "pdf_page": 82,
       "printed_page": "63",
@@ -2075,9 +2156,10 @@
         82,
         83,
         84
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0083": {
       "folio": "0083",
       "pdf_page": 83,
       "printed_page": "64",
@@ -2089,9 +2171,10 @@
       "articles": [
         85,
         86
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0084": {
       "folio": "0084",
       "pdf_page": 84,
       "printed_page": "65",
@@ -2103,9 +2186,10 @@
       "articles": [
         87,
         88
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0085": {
       "folio": "0085",
       "pdf_page": 85,
       "printed_page": "66",
@@ -2119,9 +2203,10 @@
         90,
         91,
         92
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0086": {
       "folio": "0086",
       "pdf_page": 86,
       "printed_page": "67",
@@ -2134,9 +2219,10 @@
         93,
         94,
         95
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0087": {
       "folio": "0087",
       "pdf_page": 87,
       "printed_page": "68",
@@ -2152,9 +2238,10 @@
         99,
         100,
         101
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0088": {
       "folio": "0088",
       "pdf_page": 88,
       "printed_page": "69",
@@ -2168,9 +2255,10 @@
         103,
         104,
         105
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0089": {
       "folio": "0089",
       "pdf_page": 89,
       "printed_page": "70",
@@ -2184,9 +2272,10 @@
         107,
         108,
         109
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0090": {
       "folio": "0090",
       "pdf_page": 90,
       "printed_page": "71",
@@ -2197,9 +2286,10 @@
       "is_cover": false,
       "articles": [
         110
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0091": {
       "folio": "0091",
       "pdf_page": 91,
       "printed_page": "72",
@@ -2213,9 +2303,10 @@
         112,
         113,
         114
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0092": {
       "folio": "0092",
       "pdf_page": 92,
       "printed_page": "73",
@@ -2229,9 +2320,10 @@
         116,
         117,
         118
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0093": {
       "folio": "0093",
       "pdf_page": 93,
       "printed_page": "74",
@@ -2243,9 +2335,10 @@
       "articles": [
         119,
         120
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0094": {
       "folio": "0094",
       "pdf_page": 94,
       "printed_page": "75",
@@ -2257,9 +2350,10 @@
       "articles": [
         121,
         122
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0095": {
       "folio": "0095",
       "pdf_page": 95,
       "printed_page": "76",
@@ -2268,9 +2362,10 @@
       "section": "D.b. Tritangent Circles — b. Tritangent Centers",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0096": {
       "folio": "0096",
       "pdf_page": 96,
       "printed_page": "77",
@@ -2287,9 +2382,10 @@
         127,
         128,
         129
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0097": {
       "folio": "0097",
       "pdf_page": 97,
       "printed_page": "78",
@@ -2302,9 +2398,10 @@
         130,
         131,
         132
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0098": {
       "folio": "0098",
       "pdf_page": 98,
       "printed_page": "79",
@@ -2318,9 +2415,10 @@
         134,
         135,
         136
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0099": {
       "folio": "0099",
       "pdf_page": 99,
       "printed_page": "80",
@@ -2334,9 +2432,10 @@
         138,
         139,
         140
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0100": {
       "folio": "0100",
       "pdf_page": 100,
       "printed_page": "81",
@@ -2348,9 +2447,10 @@
       "articles": [
         142,
         143
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0101": {
       "folio": "0101",
       "pdf_page": 101,
       "printed_page": "82",
@@ -2361,9 +2461,10 @@
       "is_cover": false,
       "articles": [
         144
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0102": {
       "folio": "0102",
       "pdf_page": 102,
       "printed_page": "83",
@@ -2377,9 +2478,10 @@
         146,
         147,
         148
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0103": {
       "folio": "0103",
       "pdf_page": 103,
       "printed_page": "84",
@@ -2391,9 +2493,10 @@
       "articles": [
         149,
         150
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0104": {
       "folio": "0104",
       "pdf_page": 104,
       "printed_page": "85",
@@ -2405,9 +2508,10 @@
       "articles": [
         151,
         152
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0105": {
       "folio": "0105",
       "pdf_page": 105,
       "printed_page": "86",
@@ -2419,9 +2523,10 @@
       "articles": [
         153,
         154
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0106": {
       "folio": "0106",
       "pdf_page": 106,
       "printed_page": "87",
@@ -2434,9 +2539,10 @@
         156,
         157,
         158
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0107": {
       "folio": "0107",
       "pdf_page": 107,
       "printed_page": "88",
@@ -2448,9 +2554,10 @@
       "articles": [
         159,
         160
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0108": {
       "folio": "0108",
       "pdf_page": 108,
       "printed_page": "89",
@@ -2463,9 +2570,10 @@
         161,
         162,
         163
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0109": {
       "folio": "0109",
       "pdf_page": 109,
       "printed_page": "90",
@@ -2480,9 +2588,10 @@
         166,
         167,
         168
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0110": {
       "folio": "0110",
       "pdf_page": 110,
       "printed_page": "91",
@@ -2496,9 +2605,10 @@
         170,
         171,
         172
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0111": {
       "folio": "0111",
       "pdf_page": 111,
       "printed_page": "92",
@@ -2510,9 +2620,10 @@
       "articles": [
         173,
         174
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0112": {
       "folio": "0112",
       "pdf_page": 112,
       "printed_page": "93",
@@ -2521,9 +2632,10 @@
       "section": "D.d. Tritangent Circles — d. Points of Contact",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0113": {
       "folio": "0113",
       "pdf_page": 113,
       "printed_page": "94",
@@ -2536,9 +2648,10 @@
         175,
         176,
         177
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0114": {
       "folio": "0114",
       "pdf_page": 114,
       "printed_page": "95",
@@ -2552,9 +2665,10 @@
         179,
         180,
         181
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0115": {
       "folio": "0115",
       "pdf_page": 115,
       "printed_page": "96",
@@ -2565,9 +2679,10 @@
       "is_cover": false,
       "articles": [
         182
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0116": {
       "folio": "0116",
       "pdf_page": 116,
       "printed_page": "97",
@@ -2581,9 +2696,10 @@
         184,
         185,
         186
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0117": {
       "folio": "0117",
       "pdf_page": 117,
       "printed_page": "98",
@@ -2601,9 +2717,10 @@
         192,
         193,
         194
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0118": {
       "folio": "0118",
       "pdf_page": 118,
       "printed_page": "99",
@@ -2614,9 +2731,10 @@
       "is_cover": false,
       "articles": [
         195
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0119": {
       "folio": "0119",
       "pdf_page": 119,
       "printed_page": "100",
@@ -2631,9 +2749,10 @@
         198,
         199,
         200
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0120": {
       "folio": "0120",
       "pdf_page": 120,
       "printed_page": "101",
@@ -2644,9 +2763,10 @@
       "is_cover": false,
       "articles": [
         201
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0121": {
       "folio": "0121",
       "pdf_page": 121,
       "printed_page": "102",
@@ -2660,9 +2780,10 @@
         202,
         204,
         205
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0122": {
       "folio": "0122",
       "pdf_page": 122,
       "printed_page": "103",
@@ -2674,9 +2795,10 @@
       "articles": [
         206,
         207
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0123": {
       "folio": "0123",
       "pdf_page": 123,
       "printed_page": "104",
@@ -2691,9 +2813,10 @@
         210,
         211,
         212
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0124": {
       "folio": "0124",
       "pdf_page": 124,
       "printed_page": "105",
@@ -2706,9 +2829,10 @@
         213,
         214,
         215
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0125": {
       "folio": "0125",
       "pdf_page": 125,
       "printed_page": "106",
@@ -2717,9 +2841,10 @@
       "section": "F. The Nine-Point Circle (incl. Feuerbach's Theorem § 215)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0126": {
       "folio": "0126",
       "pdf_page": 126,
       "printed_page": "107",
@@ -2733,9 +2858,10 @@
         217,
         218,
         219
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0127": {
       "folio": "0127",
       "pdf_page": 127,
       "printed_page": "108",
@@ -2744,9 +2870,10 @@
       "section": "F. The Nine-Point Circle (incl. Feuerbach's Theorem § 215)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0128": {
       "folio": "0128",
       "pdf_page": 128,
       "printed_page": "109",
@@ -2763,9 +2890,10 @@
         224,
         225,
         226
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0129": {
       "folio": "0129",
       "pdf_page": 129,
       "printed_page": "110",
@@ -2777,9 +2905,10 @@
       "articles": [
         227,
         228
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0130": {
       "folio": "0130",
       "pdf_page": 130,
       "printed_page": "111",
@@ -2790,9 +2919,10 @@
       "is_cover": false,
       "articles": [
         229
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0131": {
       "folio": "0131",
       "pdf_page": 131,
       "printed_page": "112",
@@ -2805,9 +2935,10 @@
         230,
         231,
         232
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0132": {
       "folio": "0132",
       "pdf_page": 132,
       "printed_page": "113",
@@ -2819,9 +2950,10 @@
       "articles": [
         233,
         234
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0133": {
       "folio": "0133",
       "pdf_page": 133,
       "printed_page": "114",
@@ -2835,9 +2967,10 @@
         237,
         238,
         239
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0134": {
       "folio": "0134",
       "pdf_page": 134,
       "printed_page": "115",
@@ -2846,9 +2979,10 @@
       "section": "G. The Orthocentric Quadrilateral / Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0135": {
       "folio": "0135",
       "pdf_page": 135,
       "printed_page": "116",
@@ -2857,9 +2991,10 @@
       "section": "Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0136": {
       "folio": "0136",
       "pdf_page": 136,
       "printed_page": "117",
@@ -2868,9 +3003,10 @@
       "section": "Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0137": {
       "folio": "0137",
       "pdf_page": 137,
       "printed_page": "118",
@@ -2879,9 +3015,10 @@
       "section": "Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0138": {
       "folio": "0138",
       "pdf_page": 138,
       "printed_page": "119",
@@ -2890,9 +3027,10 @@
       "section": "Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0139": {
       "folio": "0139",
       "pdf_page": 139,
       "printed_page": "120",
@@ -2901,9 +3039,10 @@
       "section": "Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0140": {
       "folio": "0140",
       "pdf_page": 140,
       "printed_page": "121",
@@ -2912,9 +3051,10 @@
       "section": "Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0141": {
       "folio": "0141",
       "pdf_page": 141,
       "printed_page": "122",
@@ -2923,9 +3063,10 @@
       "section": "Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0142": {
       "folio": "0142",
       "pdf_page": 142,
       "printed_page": "123",
@@ -2934,9 +3075,10 @@
       "section": "Review & Miscellaneous Exercises",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0143": {
       "folio": "0143",
       "pdf_page": 143,
       "printed_page": "124",
@@ -2948,9 +3090,10 @@
       "articles": [
         240,
         241
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0144": {
       "folio": "0144",
       "pdf_page": 144,
       "printed_page": "125",
@@ -2964,9 +3107,10 @@
         243,
         244,
         245
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0145": {
       "folio": "0145",
       "pdf_page": 145,
       "printed_page": "126",
@@ -2980,9 +3124,10 @@
         248,
         247,
         249
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0146": {
       "folio": "0146",
       "pdf_page": 146,
       "printed_page": "127",
@@ -2996,9 +3141,10 @@
         251,
         252,
         253
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0147": {
       "folio": "0147",
       "pdf_page": 147,
       "printed_page": "128",
@@ -3010,9 +3156,10 @@
       "articles": [
         254,
         255
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0148": {
       "folio": "0148",
       "pdf_page": 148,
       "printed_page": "129",
@@ -3023,9 +3170,10 @@
       "is_cover": false,
       "articles": [
         256
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0149": {
       "folio": "0149",
       "pdf_page": 149,
       "printed_page": "130",
@@ -3036,9 +3184,10 @@
       "is_cover": false,
       "articles": [
         257
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0150": {
       "folio": "0150",
       "pdf_page": 150,
       "printed_page": "131",
@@ -3049,9 +3198,10 @@
       "is_cover": false,
       "articles": [
         258
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0151": {
       "folio": "0151",
       "pdf_page": 151,
       "printed_page": "132",
@@ -3067,9 +3217,10 @@
         262,
         263,
         264
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0152": {
       "folio": "0152",
       "pdf_page": 152,
       "printed_page": "133",
@@ -3080,9 +3231,10 @@
       "is_cover": false,
       "articles": [
         265
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0153": {
       "folio": "0153",
       "pdf_page": 153,
       "printed_page": "134",
@@ -3094,9 +3246,10 @@
       "articles": [
         266,
         267
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0154": {
       "folio": "0154",
       "pdf_page": 154,
       "printed_page": "135",
@@ -3109,9 +3262,10 @@
         268,
         269,
         270
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0155": {
       "folio": "0155",
       "pdf_page": 155,
       "printed_page": "136",
@@ -3124,9 +3278,10 @@
         271,
         272,
         273
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0156": {
       "folio": "0156",
       "pdf_page": 156,
       "printed_page": "137",
@@ -3139,9 +3294,10 @@
         274,
         275,
         277
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0157": {
       "folio": "0157",
       "pdf_page": 157,
       "printed_page": "138",
@@ -3155,9 +3311,10 @@
         279,
         280,
         281
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0158": {
       "folio": "0158",
       "pdf_page": 158,
       "printed_page": "139",
@@ -3166,9 +3323,10 @@
       "section": "C. Other Quadrilaterals (Circumscriptible & Bicentric)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0159": {
       "folio": "0159",
       "pdf_page": 159,
       "printed_page": "140",
@@ -3179,9 +3337,10 @@
       "is_cover": false,
       "articles": [
         282
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0160": {
       "folio": "0160",
       "pdf_page": 160,
       "printed_page": "141",
@@ -3193,9 +3352,10 @@
       "articles": [
         283,
         284
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0161": {
       "folio": "0161",
       "pdf_page": 161,
       "printed_page": "142",
@@ -3211,9 +3371,10 @@
         288,
         289,
         290
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0162": {
       "folio": "0162",
       "pdf_page": 162,
       "printed_page": "143",
@@ -3225,9 +3386,10 @@
       "articles": [
         291,
         292
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0163": {
       "folio": "0163",
       "pdf_page": 163,
       "printed_page": "144",
@@ -3236,9 +3398,10 @@
       "section": "The Simson Line (Wallace-Simson Theorems & Exercises)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0164": {
       "folio": "0164",
       "pdf_page": 164,
       "printed_page": "145",
@@ -3249,9 +3412,10 @@
       "is_cover": false,
       "articles": [
         293
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0165": {
       "folio": "0165",
       "pdf_page": 165,
       "printed_page": "146",
@@ -3265,9 +3429,10 @@
         295,
         296,
         297
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0166": {
       "folio": "0166",
       "pdf_page": 166,
       "printed_page": "147",
@@ -3279,9 +3444,10 @@
       "articles": [
         298,
         299
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0167": {
       "folio": "0167",
       "pdf_page": 167,
       "printed_page": "148",
@@ -3297,9 +3463,10 @@
         303,
         304,
         305
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0168": {
       "folio": "0168",
       "pdf_page": 168,
       "printed_page": "149",
@@ -3308,9 +3475,10 @@
       "section": "The Simson Line (Wallace-Simson Theorems & Exercises)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0169": {
       "folio": "0169",
       "pdf_page": 169,
       "printed_page": "150",
@@ -3319,9 +3487,10 @@
       "section": "The Simson Line (Wallace-Simson Theorems & Exercises)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0170": {
       "folio": "0170",
       "pdf_page": 170,
       "printed_page": "151",
@@ -3333,9 +3502,10 @@
       "articles": [
         306,
         307
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0171": {
       "folio": "0171",
       "pdf_page": 171,
       "printed_page": "152",
@@ -3346,9 +3516,10 @@
       "is_cover": false,
       "articles": [
         308
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0172": {
       "folio": "0172",
       "pdf_page": 172,
       "printed_page": "153",
@@ -3359,9 +3530,10 @@
       "is_cover": false,
       "articles": [
         309
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0173": {
       "folio": "0173",
       "pdf_page": 173,
       "printed_page": "154",
@@ -3374,9 +3546,10 @@
         310,
         311,
         312
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0174": {
       "folio": "0174",
       "pdf_page": 174,
       "printed_page": "155",
@@ -3392,9 +3565,10 @@
         316,
         317,
         318
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0175": {
       "folio": "0175",
       "pdf_page": 175,
       "printed_page": "156",
@@ -3408,9 +3582,10 @@
         320,
         322,
         323
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0176": {
       "folio": "0176",
       "pdf_page": 176,
       "printed_page": "157",
@@ -3421,9 +3596,10 @@
       "is_cover": false,
       "articles": [
         324
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0177": {
       "folio": "0177",
       "pdf_page": 177,
       "printed_page": "158",
@@ -3432,9 +3608,10 @@
       "section": "C. Menelaus' Theorem / D. Ceva's Theorem (incl. Gergonne § 331, Nagel § 333, Desargues § 343)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0178": {
       "folio": "0178",
       "pdf_page": 178,
       "printed_page": "159",
@@ -3445,9 +3622,10 @@
       "is_cover": false,
       "articles": [
         326
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0179": {
       "folio": "0179",
       "pdf_page": 179,
       "printed_page": "160",
@@ -3465,9 +3643,10 @@
         332,
         333,
         334
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0180": {
       "folio": "0180",
       "pdf_page": 180,
       "printed_page": "161",
@@ -3480,9 +3659,10 @@
         335,
         336,
         337
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0181": {
       "folio": "0181",
       "pdf_page": 181,
       "printed_page": "162",
@@ -3495,9 +3675,10 @@
         339,
         340,
         338
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0182": {
       "folio": "0182",
       "pdf_page": 182,
       "printed_page": "163",
@@ -3510,9 +3691,10 @@
         341,
         342,
         343
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0183": {
       "folio": "0183",
       "pdf_page": 183,
       "printed_page": "164",
@@ -3523,9 +3705,10 @@
       "is_cover": false,
       "articles": [
         344
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0184": {
       "folio": "0184",
       "pdf_page": 184,
       "printed_page": "165",
@@ -3534,9 +3717,10 @@
       "section": "D. Ceva's Theorem (incl. Gergonne § 331, Nagel § 333, Desargues § 343)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0185": {
       "folio": "0185",
       "pdf_page": 185,
       "printed_page": "166",
@@ -3548,9 +3732,10 @@
       "articles": [
         345,
         346
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0186": {
       "folio": "0186",
       "pdf_page": 186,
       "printed_page": "167",
@@ -3564,9 +3749,10 @@
         348,
         349,
         350
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0187": {
       "folio": "0187",
       "pdf_page": 187,
       "printed_page": "168",
@@ -3575,9 +3761,10 @@
       "section": "Harmonic Ranges, Pencils, and Complete Quadrangles",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0188": {
       "folio": "0188",
       "pdf_page": 188,
       "printed_page": "169",
@@ -3590,9 +3777,10 @@
         351,
         352,
         353
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0189": {
       "folio": "0189",
       "pdf_page": 189,
       "printed_page": "170",
@@ -3606,9 +3794,10 @@
         355,
         356,
         357
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0190": {
       "folio": "0190",
       "pdf_page": 190,
       "printed_page": "171",
@@ -3617,9 +3806,10 @@
       "section": "Harmonic Ranges, Pencils, and Complete Quadrangles",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0191": {
       "folio": "0191",
       "pdf_page": 191,
       "printed_page": "172",
@@ -3631,9 +3821,10 @@
       "articles": [
         358,
         359
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0192": {
       "folio": "0192",
       "pdf_page": 192,
       "printed_page": "173",
@@ -3646,9 +3837,10 @@
         360,
         361,
         362
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0193": {
       "folio": "0193",
       "pdf_page": 193,
       "printed_page": "174",
@@ -3660,9 +3852,10 @@
       "articles": [
         363,
         364
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0194": {
       "folio": "0194",
       "pdf_page": 194,
       "printed_page": "175",
@@ -3677,9 +3870,10 @@
         367,
         368,
         369
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0195": {
       "folio": "0195",
       "pdf_page": 195,
       "printed_page": "176",
@@ -3692,9 +3886,10 @@
         370,
         371,
         372
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0196": {
       "folio": "0196",
       "pdf_page": 196,
       "printed_page": "177",
@@ -3705,9 +3900,10 @@
       "is_cover": false,
       "articles": [
         373
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0197": {
       "folio": "0197",
       "pdf_page": 197,
       "printed_page": "178",
@@ -3722,9 +3918,10 @@
         376,
         377,
         378
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0198": {
       "folio": "0198",
       "pdf_page": 198,
       "printed_page": "179",
@@ -3737,9 +3934,10 @@
         379,
         380,
         381
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0199": {
       "folio": "0199",
       "pdf_page": 199,
       "printed_page": "180",
@@ -3754,9 +3952,10 @@
         384,
         385,
         386
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0200": {
       "folio": "0200",
       "pdf_page": 200,
       "printed_page": "181",
@@ -3769,9 +3968,10 @@
         387,
         388,
         389
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0201": {
       "folio": "0201",
       "pdf_page": 201,
       "printed_page": "182",
@@ -3784,9 +3984,10 @@
         390,
         391,
         392
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0202": {
       "folio": "0202",
       "pdf_page": 202,
       "printed_page": "183",
@@ -3795,9 +3996,10 @@
       "section": "C. Poles and Polars",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0203": {
       "folio": "0203",
       "pdf_page": 203,
       "printed_page": "184",
@@ -3808,9 +4010,10 @@
       "is_cover": false,
       "articles": [
         393
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0204": {
       "folio": "0204",
       "pdf_page": 204,
       "printed_page": "185",
@@ -3824,9 +4027,10 @@
         395,
         396,
         397
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0205": {
       "folio": "0205",
       "pdf_page": 205,
       "printed_page": "186",
@@ -3837,9 +4041,10 @@
       "is_cover": false,
       "articles": [
         398
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0206": {
       "folio": "0206",
       "pdf_page": 206,
       "printed_page": "187",
@@ -3853,9 +4058,10 @@
         400,
         401,
         402
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0207": {
       "folio": "0207",
       "pdf_page": 207,
       "printed_page": "188",
@@ -3870,9 +4076,10 @@
         405,
         406,
         407
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0208": {
       "folio": "0208",
       "pdf_page": 208,
       "printed_page": "189",
@@ -3884,9 +4091,10 @@
       "articles": [
         408,
         409
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0209": {
       "folio": "0209",
       "pdf_page": 209,
       "printed_page": "190",
@@ -3898,9 +4106,10 @@
       "articles": [
         410,
         411
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0210": {
       "folio": "0210",
       "pdf_page": 210,
       "printed_page": "191",
@@ -3914,9 +4123,10 @@
         413,
         414,
         415
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0211": {
       "folio": "0211",
       "pdf_page": 211,
       "printed_page": "192",
@@ -3930,9 +4140,10 @@
         417,
         418,
         419
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0212": {
       "folio": "0212",
       "pdf_page": 212,
       "printed_page": "193",
@@ -3943,9 +4154,10 @@
       "is_cover": false,
       "articles": [
         420
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0213": {
       "folio": "0213",
       "pdf_page": 213,
       "printed_page": "194",
@@ -3958,9 +4170,10 @@
         421,
         422,
         423
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0214": {
       "folio": "0214",
       "pdf_page": 214,
       "printed_page": "195",
@@ -3975,9 +4188,10 @@
         426,
         427,
         428
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0215": {
       "folio": "0215",
       "pdf_page": 215,
       "printed_page": "196",
@@ -3989,9 +4203,10 @@
       "articles": [
         429,
         430
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0216": {
       "folio": "0216",
       "pdf_page": 216,
       "printed_page": "197",
@@ -4003,9 +4218,10 @@
       "articles": [
         431,
         432
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0217": {
       "folio": "0217",
       "pdf_page": 217,
       "printed_page": "198",
@@ -4018,9 +4234,10 @@
         433,
         434,
         435
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0218": {
       "folio": "0218",
       "pdf_page": 218,
       "printed_page": "199",
@@ -4033,9 +4250,10 @@
         436,
         437,
         438
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0219": {
       "folio": "0219",
       "pdf_page": 219,
       "printed_page": "200",
@@ -4046,9 +4264,10 @@
       "is_cover": false,
       "articles": [
         439
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0220": {
       "folio": "0220",
       "pdf_page": 220,
       "printed_page": "201",
@@ -4060,9 +4279,10 @@
       "articles": [
         440,
         441
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0221": {
       "folio": "0221",
       "pdf_page": 221,
       "printed_page": "202",
@@ -4077,9 +4297,10 @@
         444,
         445,
         446
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0222": {
       "folio": "0222",
       "pdf_page": 222,
       "printed_page": "203",
@@ -4091,9 +4312,10 @@
       "articles": [
         447,
         448
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0223": {
       "folio": "0223",
       "pdf_page": 223,
       "printed_page": "204",
@@ -4106,9 +4328,10 @@
         449,
         450,
         451
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0224": {
       "folio": "0224",
       "pdf_page": 224,
       "printed_page": "205",
@@ -4120,9 +4343,10 @@
       "articles": [
         452,
         453
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0225": {
       "folio": "0225",
       "pdf_page": 225,
       "printed_page": "206",
@@ -4135,9 +4359,10 @@
         454,
         455,
         456
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0226": {
       "folio": "0226",
       "pdf_page": 226,
       "printed_page": "207",
@@ -4153,9 +4378,10 @@
         460,
         461,
         462
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0227": {
       "folio": "0227",
       "pdf_page": 227,
       "printed_page": "208",
@@ -4167,9 +4393,10 @@
       "articles": [
         463,
         464
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0228": {
       "folio": "0228",
       "pdf_page": 228,
       "printed_page": "209",
@@ -4181,9 +4408,10 @@
       "articles": [
         465,
         466
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0229": {
       "folio": "0229",
       "pdf_page": 229,
       "printed_page": "210",
@@ -4196,9 +4424,10 @@
         467,
         468,
         469
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0230": {
       "folio": "0230",
       "pdf_page": 230,
       "printed_page": "211",
@@ -4210,9 +4439,10 @@
       "articles": [
         470,
         471
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0231": {
       "folio": "0231",
       "pdf_page": 231,
       "printed_page": "212",
@@ -4226,9 +4456,10 @@
         473,
         474,
         475
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0232": {
       "folio": "0232",
       "pdf_page": 232,
       "printed_page": "213",
@@ -4243,9 +4474,10 @@
         478,
         479,
         480
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0233": {
       "folio": "0233",
       "pdf_page": 233,
       "printed_page": "214",
@@ -4258,9 +4490,10 @@
         481,
         482,
         483
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0234": {
       "folio": "0234",
       "pdf_page": 234,
       "printed_page": "215",
@@ -4275,9 +4508,10 @@
         486,
         487,
         488
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0235": {
       "folio": "0235",
       "pdf_page": 235,
       "printed_page": "216",
@@ -4289,9 +4523,10 @@
       "articles": [
         489,
         490
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0236": {
       "folio": "0236",
       "pdf_page": 236,
       "printed_page": "217",
@@ -4305,9 +4540,10 @@
         492,
         493,
         494
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0237": {
       "folio": "0237",
       "pdf_page": 237,
       "printed_page": "218",
@@ -4322,9 +4558,10 @@
         497,
         498,
         499
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0238": {
       "folio": "0238",
       "pdf_page": 238,
       "printed_page": "219",
@@ -4337,9 +4574,10 @@
         500,
         501,
         502
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0239": {
       "folio": "0239",
       "pdf_page": 239,
       "printed_page": "220",
@@ -4352,9 +4590,10 @@
         503,
         504,
         505
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0240": {
       "folio": "0240",
       "pdf_page": 240,
       "printed_page": "221",
@@ -4363,9 +4602,10 @@
       "section": "H. Three Circles (Radical Center & Circles of Antisimilitude)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0241": {
       "folio": "0241",
       "pdf_page": 241,
       "printed_page": "222",
@@ -4378,9 +4618,10 @@
         506,
         507,
         508
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0242": {
       "folio": "0242",
       "pdf_page": 242,
       "printed_page": "223",
@@ -4394,9 +4635,10 @@
         510,
         511,
         512
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0243": {
       "folio": "0243",
       "pdf_page": 243,
       "printed_page": "224",
@@ -4407,9 +4649,10 @@
       "is_cover": false,
       "articles": [
         513
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0244": {
       "folio": "0244",
       "pdf_page": 244,
       "printed_page": "225",
@@ -4421,9 +4664,10 @@
       "articles": [
         514,
         515
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0245": {
       "folio": "0245",
       "pdf_page": 245,
       "printed_page": "226",
@@ -4435,9 +4679,10 @@
       "articles": [
         516,
         517
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0246": {
       "folio": "0246",
       "pdf_page": 246,
       "printed_page": "227",
@@ -4446,9 +4691,10 @@
       "section": "I. The Problem of Apollonius (Ten Problems I–X & Gergonne's Solution)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0247": {
       "folio": "0247",
       "pdf_page": 247,
       "printed_page": "228",
@@ -4457,9 +4703,10 @@
       "section": "I. The Problem of Apollonius (Ten Problems I–X & Gergonne's Solution)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0248": {
       "folio": "0248",
       "pdf_page": 248,
       "printed_page": "229",
@@ -4468,9 +4715,10 @@
       "section": "I. The Problem of Apollonius (Ten Problems I–X & Gergonne's Solution)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0249": {
       "folio": "0249",
       "pdf_page": 249,
       "printed_page": "230",
@@ -4482,9 +4730,10 @@
       "articles": [
         518,
         519
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0250": {
       "folio": "0250",
       "pdf_page": 250,
       "printed_page": "231",
@@ -4496,9 +4745,10 @@
       "articles": [
         520,
         521
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0251": {
       "folio": "0251",
       "pdf_page": 251,
       "printed_page": "232",
@@ -4510,9 +4760,10 @@
       "articles": [
         522,
         523
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0252": {
       "folio": "0252",
       "pdf_page": 252,
       "printed_page": "233",
@@ -4525,9 +4776,10 @@
         524,
         525,
         526
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0253": {
       "folio": "0253",
       "pdf_page": 253,
       "printed_page": "234",
@@ -4539,9 +4791,10 @@
       "articles": [
         527,
         528
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0254": {
       "folio": "0254",
       "pdf_page": 254,
       "printed_page": "235",
@@ -4553,9 +4806,10 @@
       "articles": [
         529,
         530
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0255": {
       "folio": "0255",
       "pdf_page": 255,
       "printed_page": "236",
@@ -4568,9 +4822,10 @@
         531,
         532,
         533
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0256": {
       "folio": "0256",
       "pdf_page": 256,
       "printed_page": "237",
@@ -4582,9 +4837,10 @@
       "articles": [
         534,
         535
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0257": {
       "folio": "0257",
       "pdf_page": 257,
       "printed_page": "238",
@@ -4595,9 +4851,10 @@
       "is_cover": false,
       "articles": [
         536
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0258": {
       "folio": "0258",
       "pdf_page": 258,
       "printed_page": "239",
@@ -4608,9 +4865,10 @@
       "is_cover": false,
       "articles": [
         537
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0259": {
       "folio": "0259",
       "pdf_page": 259,
       "printed_page": "240",
@@ -4624,9 +4882,10 @@
         539,
         540,
         541
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0260": {
       "folio": "0260",
       "pdf_page": 260,
       "printed_page": "241",
@@ -4640,9 +4899,10 @@
         543,
         544,
         545
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0261": {
       "folio": "0261",
       "pdf_page": 261,
       "printed_page": "242",
@@ -4653,9 +4913,10 @@
       "is_cover": false,
       "articles": [
         546
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0262": {
       "folio": "0262",
       "pdf_page": 262,
       "printed_page": "243",
@@ -4664,9 +4925,10 @@
       "section": "Theory and Applications of Circular Inversion",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0263": {
       "folio": "0263",
       "pdf_page": 263,
       "printed_page": "244",
@@ -4677,9 +4939,10 @@
       "is_cover": false,
       "articles": [
         547
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0264": {
       "folio": "0264",
       "pdf_page": 264,
       "printed_page": "245",
@@ -4693,9 +4956,10 @@
         549,
         550,
         551
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0265": {
       "folio": "0265",
       "pdf_page": 265,
       "printed_page": "246",
@@ -4711,9 +4975,10 @@
         554,
         556,
         557
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0266": {
       "folio": "0266",
       "pdf_page": 266,
       "printed_page": "247",
@@ -4725,9 +4990,10 @@
       "articles": [
         558,
         559
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0267": {
       "folio": "0267",
       "pdf_page": 267,
       "printed_page": "248",
@@ -4740,9 +5006,10 @@
         560,
         561,
         562
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0268": {
       "folio": "0268",
       "pdf_page": 268,
       "printed_page": "249",
@@ -4756,9 +5023,10 @@
         564,
         565,
         566
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0269": {
       "folio": "0269",
       "pdf_page": 269,
       "printed_page": "250",
@@ -4771,9 +5039,10 @@
         567,
         568,
         569
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0270": {
       "folio": "0270",
       "pdf_page": 270,
       "printed_page": "251",
@@ -4785,9 +5054,10 @@
       "articles": [
         570,
         571
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0271": {
       "folio": "0271",
       "pdf_page": 271,
       "printed_page": "252",
@@ -4798,9 +5068,10 @@
       "is_cover": false,
       "articles": [
         572
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0272": {
       "folio": "0272",
       "pdf_page": 272,
       "printed_page": "253",
@@ -4815,9 +5086,10 @@
         575,
         576,
         577
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0273": {
       "folio": "0273",
       "pdf_page": 273,
       "printed_page": "254",
@@ -4833,9 +5105,10 @@
         581,
         582,
         583
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0274": {
       "folio": "0274",
       "pdf_page": 274,
       "printed_page": "255",
@@ -4847,9 +5120,10 @@
       "articles": [
         584,
         585
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0275": {
       "folio": "0275",
       "pdf_page": 275,
       "printed_page": "256",
@@ -4861,9 +5135,10 @@
       "articles": [
         586,
         587
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0276": {
       "folio": "0276",
       "pdf_page": 276,
       "printed_page": "257",
@@ -4874,9 +5149,10 @@
       "is_cover": false,
       "articles": [
         588
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0277": {
       "folio": "0277",
       "pdf_page": 277,
       "printed_page": "258",
@@ -4891,9 +5167,10 @@
         591,
         592,
         593
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0278": {
       "folio": "0278",
       "pdf_page": 278,
       "printed_page": "259",
@@ -4906,9 +5183,10 @@
         594,
         595,
         596
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0279": {
       "folio": "0279",
       "pdf_page": 279,
       "printed_page": "260",
@@ -4920,9 +5198,10 @@
       "articles": [
         597,
         598
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0280": {
       "folio": "0280",
       "pdf_page": 280,
       "printed_page": "261",
@@ -4934,9 +5213,10 @@
       "articles": [
         599,
         600
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0281": {
       "folio": "0281",
       "pdf_page": 281,
       "printed_page": "262",
@@ -4952,9 +5232,10 @@
         604,
         605,
         606
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0282": {
       "folio": "0282",
       "pdf_page": 282,
       "printed_page": "263",
@@ -4971,9 +5252,10 @@
         611,
         612,
         613
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0283": {
       "folio": "0283",
       "pdf_page": 283,
       "printed_page": "264",
@@ -4986,9 +5268,10 @@
         614,
         615,
         616
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0284": {
       "folio": "0284",
       "pdf_page": 284,
       "printed_page": "265",
@@ -5003,9 +5286,10 @@
         619,
         620,
         621
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0285": {
       "folio": "0285",
       "pdf_page": 285,
       "printed_page": "266",
@@ -5018,9 +5302,10 @@
         622,
         623,
         624
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0286": {
       "folio": "0286",
       "pdf_page": 286,
       "printed_page": "267",
@@ -5034,9 +5319,10 @@
         626,
         627,
         628
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0287": {
       "folio": "0287",
       "pdf_page": 287,
       "printed_page": "268",
@@ -5049,9 +5335,10 @@
         629,
         630,
         631
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0288": {
       "folio": "0288",
       "pdf_page": 288,
       "printed_page": "269",
@@ -5064,9 +5351,10 @@
         632,
         634,
         635
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0289": {
       "folio": "0289",
       "pdf_page": 289,
       "printed_page": "270",
@@ -5079,9 +5367,10 @@
         636,
         637,
         638
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0290": {
       "folio": "0290",
       "pdf_page": 290,
       "printed_page": "271",
@@ -5096,9 +5385,10 @@
         641,
         642,
         643
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0291": {
       "folio": "0291",
       "pdf_page": 291,
       "printed_page": "272",
@@ -5111,9 +5401,10 @@
         644,
         645,
         646
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0292": {
       "folio": "0292",
       "pdf_page": 292,
       "printed_page": "273",
@@ -5125,9 +5416,10 @@
       "articles": [
         648,
         647
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0293": {
       "folio": "0293",
       "pdf_page": 293,
       "printed_page": "274",
@@ -5138,9 +5430,10 @@
       "is_cover": false,
       "articles": [
         649
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0294": {
       "folio": "0294",
       "pdf_page": 294,
       "printed_page": "275",
@@ -5155,9 +5448,10 @@
         652,
         653,
         654
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0295": {
       "folio": "0295",
       "pdf_page": 295,
       "printed_page": "276",
@@ -5171,9 +5465,10 @@
         656,
         657,
         658
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0296": {
       "folio": "0296",
       "pdf_page": 296,
       "printed_page": "277",
@@ -5186,9 +5481,10 @@
         659,
         660,
         661
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0297": {
       "folio": "0297",
       "pdf_page": 297,
       "printed_page": "278",
@@ -5202,9 +5498,10 @@
         663,
         664,
         665
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0298": {
       "folio": "0298",
       "pdf_page": 298,
       "printed_page": "279",
@@ -5216,9 +5513,10 @@
       "articles": [
         666,
         667
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0299": {
       "folio": "0299",
       "pdf_page": 299,
       "printed_page": "280",
@@ -5232,9 +5530,10 @@
         669,
         670,
         671
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0300": {
       "folio": "0300",
       "pdf_page": 300,
       "printed_page": "281",
@@ -5248,9 +5547,10 @@
         673,
         674,
         675
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0301": {
       "folio": "0301",
       "pdf_page": 301,
       "printed_page": "282",
@@ -5264,9 +5564,10 @@
         677,
         678,
         679
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0302": {
       "folio": "0302",
       "pdf_page": 302,
       "printed_page": "283",
@@ -5280,9 +5581,10 @@
         681,
         682,
         683
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0303": {
       "folio": "0303",
       "pdf_page": 303,
       "printed_page": "284",
@@ -5293,9 +5595,10 @@
       "is_cover": false,
       "articles": [
         684
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0304": {
       "folio": "0304",
       "pdf_page": 304,
       "printed_page": "285",
@@ -5307,9 +5610,10 @@
       "articles": [
         685,
         686
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0305": {
       "folio": "0305",
       "pdf_page": 305,
       "printed_page": "286",
@@ -5322,9 +5626,10 @@
         687,
         688,
         689
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0306": {
       "folio": "0306",
       "pdf_page": 306,
       "printed_page": "287",
@@ -5338,9 +5643,10 @@
         691,
         692,
         693
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0307": {
       "folio": "0307",
       "pdf_page": 307,
       "printed_page": "288",
@@ -5352,9 +5658,10 @@
       "articles": [
         694,
         695
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0308": {
       "folio": "0308",
       "pdf_page": 308,
       "printed_page": "289",
@@ -5366,9 +5673,10 @@
       "articles": [
         696,
         697
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0309": {
       "folio": "0309",
       "pdf_page": 309,
       "printed_page": "290",
@@ -5380,9 +5688,10 @@
       "articles": [
         698,
         699
-      ]
+      ],
+      "kind": "body"
     },
-    {
+    "0310": {
       "folio": "0310",
       "pdf_page": 310,
       "printed_page": "291",
@@ -5391,9 +5700,10 @@
       "section": "G. The Orthopole / Supplementary Exercises & Blank Verso",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0311": {
       "folio": "0311",
       "pdf_page": 311,
       "printed_page": "292",
@@ -5402,9 +5712,10 @@
       "section": "Supplementary Exercises & Blank Verso",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0312": {
       "folio": "0312",
       "pdf_page": 312,
       "printed_page": "293",
@@ -5413,9 +5724,10 @@
       "section": "Supplementary Exercises & Blank Verso",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0313": {
       "folio": "0313",
       "pdf_page": 313,
       "printed_page": "[294]",
@@ -5424,9 +5736,10 @@
       "section": "Supplementary Exercises & Blank Verso",
       "is_blank": true,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "blank"
     },
-    {
+    "0314": {
       "folio": "0314",
       "pdf_page": 314,
       "printed_page": "295",
@@ -5435,9 +5748,10 @@
       "section": "Abbreviations: A. Books & B. Periodicals",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0315": {
       "folio": "0315",
       "pdf_page": 315,
       "printed_page": "296",
@@ -5446,9 +5760,10 @@
       "section": "Abbreviations: A. Books & B. Periodicals / Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0316": {
       "folio": "0316",
       "pdf_page": 316,
       "printed_page": "297",
@@ -5457,9 +5772,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0317": {
       "folio": "0317",
       "pdf_page": 317,
       "printed_page": "298",
@@ -5468,9 +5784,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0318": {
       "folio": "0318",
       "pdf_page": 318,
       "printed_page": "299",
@@ -5479,9 +5796,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0319": {
       "folio": "0319",
       "pdf_page": 319,
       "printed_page": "300",
@@ -5490,9 +5808,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0320": {
       "folio": "0320",
       "pdf_page": 320,
       "printed_page": "301",
@@ -5501,9 +5820,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0321": {
       "folio": "0321",
       "pdf_page": 321,
       "printed_page": "302",
@@ -5512,9 +5832,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0322": {
       "folio": "0322",
       "pdf_page": 322,
       "printed_page": "303",
@@ -5523,9 +5844,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0323": {
       "folio": "0323",
       "pdf_page": 323,
       "printed_page": "304",
@@ -5534,9 +5856,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0324": {
       "folio": "0324",
       "pdf_page": 324,
       "printed_page": "305",
@@ -5545,9 +5868,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0325": {
       "folio": "0325",
       "pdf_page": 325,
       "printed_page": "306",
@@ -5556,9 +5880,10 @@
       "section": "Historical and Bibliographical Notes (§§ 4–697)",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0326": {
       "folio": "0326",
       "pdf_page": 326,
       "printed_page": "307",
@@ -5567,9 +5892,10 @@
       "section": "List of Names",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0327": {
       "folio": "0327",
       "pdf_page": 327,
       "printed_page": "308",
@@ -5578,9 +5904,10 @@
       "section": "List of Names",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0328": {
       "folio": "0328",
       "pdf_page": 328,
       "printed_page": "309",
@@ -5589,9 +5916,10 @@
       "section": "List of Names",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0329": {
       "folio": "0329",
       "pdf_page": 329,
       "printed_page": "310",
@@ -5600,9 +5928,10 @@
       "section": "Subject Index",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0330": {
       "folio": "0330",
       "pdf_page": 330,
       "printed_page": "311",
@@ -5611,9 +5940,10 @@
       "section": "Subject Index",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0331": {
       "folio": "0331",
       "pdf_page": 331,
       "printed_page": "312",
@@ -5622,9 +5952,10 @@
       "section": "Subject Index",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0332": {
       "folio": "0332",
       "pdf_page": 332,
       "printed_page": "313",
@@ -5633,9 +5964,10 @@
       "section": "Subject Index",
       "is_blank": false,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "body"
     },
-    {
+    "0333": {
       "folio": "0333",
       "pdf_page": 333,
       "printed_page": "[314]",
@@ -5644,9 +5976,10 @@
       "section": "Blank Leaf and Dover Back Cover",
       "is_blank": true,
       "is_cover": false,
-      "articles": []
+      "articles": [],
+      "kind": "blank"
     },
-    {
+    "0334": {
       "folio": "0334",
       "pdf_page": 334,
       "printed_page": "[back cover]",
@@ -5655,7 +5988,8 @@
       "section": "Blank Leaf and Dover Back Cover",
       "is_blank": false,
       "is_cover": true,
-      "articles": []
+      "articles": [],
+      "kind": "archive_boilerplate"
     }
-  ]
+  }
 }

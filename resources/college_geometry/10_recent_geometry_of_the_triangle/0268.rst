@@ -1,0 +1,35 @@
+:folio: 0268
+:page: 249
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 249
+:language: en
+:status: ok
+
+**563. Definition.** The tangents drawn to the circumcircle of a triangle at its vertices are sometimes called the *external symmedians* of the triangle.
+
+**564. Theorem.** *(a) Any symmedian of a triangle bisects every antiparallel to the opposite side of the triangle.*
+
+Indeed, every antiparallel to :math:`BC` with respect to :math:`AB, AC` (Fig. 135) is parallel to the circumcircle tangent :math:`AT_a` (§§ 185, 191), from which the result follows (§ 351).
+
+*(b) Conversely, if a segment whose endpoints lie on two sides of a triangle is bisected by the corresponding symmedian, then that segment is antiparallel to the third side with respect to those two sides.*
+
+Indeed, the construction problem of § 41 has a unique solution.
+
+**565. Theorem.** *The perpendicular distances from any point on a symmedian of a triangle to the two including sides are proportional to those sides.*
+
+Let :math:`x, y` be the distances from the foot :math:`S` of the symmedian :math:`AS` (Fig. 136) to the sides :math:`AC, AB` of :math:`\triangle ABC`. Because the triangles :math:`ASC` and :math:`ASB` share a common altitude from :math:`A`, we obtain
+
+.. math::
+
+   bx : cy = \operatorname{area} ASC : \operatorname{area} ASB = SC : SB = b^2 : c^2 \qquad (\S\,561),
+
+and therefore
+
+.. math::
+
+   x : y = b : c.
+
+Since the distances from any point on :math:`AS` to :math:`AC` and :math:`AB` remain in the same ratio as :math:`x : y`, the theorem is proved.
+
+**566. Remark.** The property of § 565 holds equally for every point on an external symmedian of the triangle; the proof is entirely analogous.

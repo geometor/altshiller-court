@@ -1,0 +1,33 @@
+:folio: 0266
+:page: 247
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 247
+:language: en
+:status: ok
+
+incenter to the circumcenter; the excenters of the triangle are the harmonic associates of the incenter.
+
+3. Construct the harmonic associates of the centroid. Does the centroid have a trilinear polar?
+
+4. If :math:`L, M, N` are the traces of the lines :math:`AP, BP, CP` on the sides :math:`BC, CA, AB` of the triangle :math:`ABC`, and :math:`L', M', N'` the traces, on the same sides, of the trilinear polar of :math:`P` for :math:`ABC`, show that the midpoints of the segments :math:`LL', MM', NN'` are collinear.
+
+5. If :math:`A'` is the point of intersection of the side :math:`BC` of the triangle :math:`ABC` with the trilinear polar :math:`p` of a point :math:`P` on the circumcircle of :math:`ABC`, show that the circle :math:`APA'` passes through the midpoint of :math:`BC`.
+
+6. Show that with the vertices of a given triangle as centers, three circles can be drawn whose centers of similitude in pairs are the feet of three given concurrent cevians.
+
+7. Given concurrent cevians :math:`AP, BP, CP` of :math:`\triangle ABC` with feet :math:`L, M, N`, and a point :math:`P'` on the trilinear polar of :math:`P` with respect to :math:`\triangle ABC`, let :math:`AP', BP', CP'` intersect :math:`MN, NL, LM` at :math:`X, Y, Z`, respectively. Prove that :math:`\triangle XYZ` circumscribes :math:`\triangle ABC`.
+
+B. LEMOINE GEOMETRY
+===================
+
+a. SYMMEDIANS
+-------------
+
+**558. Definition.** The reflection of a median of a triangle across the internal angle bisector from the same vertex is called a *symmedian* of the triangle.
+
+Every triangle possesses three symmedians. Note that a median and its corresponding symmedian are likewise reflections of one another across the external angle bisector at that vertex.
+
+**559. Theorem.** *The points where a median and the corresponding symmedian meet the circumcircle of a triangle define a chord parallel to the side opposite that vertex.*
+
+Indeed, in Fig. 134, on the circumcircle of :math:`\triangle ABC`, the arc :math:`PQ` cut off by the median :math:`AP` and the symmedian :math:`AQ` shares its midpoint :math:`M` with the arc subtended by side :math:`BC`. Consequently :math:`QP \parallel BC`, providing an immediate ruler-and-compass construction for the symmedians of a triangle.

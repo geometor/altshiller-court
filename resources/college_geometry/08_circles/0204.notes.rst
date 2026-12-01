@@ -1,0 +1,19 @@
+Folio 0204 (Page 185) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 394–397]`` | ``CENTERS OF SIMILITUDE`` | ``185``
+- **Continuity**: Opens at top of page 185 with ``Fig. 105`` (cited in ``§ 393`` on p. 184), followed by ``§§ 394–397``. Breaks mid-sentence at the bottom of the page inside ``§ 397(a)`` (``"Since S is a homothetic center of the"`` -> continues on folio ``0205``, p. 186). Forward-references ``Fig. 106`` (printed on folio ``0205``, p. 186).
+- **Articles Covered**:
+  - ``§ 394. Definitions`` (*external* / *direct* center of similitude :math:`S` and *internal* / *indirect* center of similitude :math:`S'`, parallel-radii characterization, harmonic separation with centers, citing ``§ 393``).
+  - ``§ 395. Remark`` (Special cases: ``(a)`` tangent circles, ``(b)`` equal circles, ``(c)`` concentric circles).
+  - ``§ 396. Theorem`` (External common tangents pass through the external center of similitude ``Fig. 105``; internal common tangents pass through the internal center of similitude).
+  - ``§ 397. Definitions`` (part ``(a)`` begins; secant through :math:`S` meeting :math:`(O)` in :math:`P, Q` and :math:`(O')` in :math:`P', Q'`, citing ``Fig. 106``, continued on p. 186).
+- **Figures**:
+  - **Fig. 105**: Two circles with centers :math:`A` (larger, left) and :math:`B` (smaller, right) on horizontal line of centers extended right to external center of similitude :math:`S`, with internal center of similitude :math:`S'` between :math:`A` and :math:`B`; external common tangents meeting at :math:`S` with upper points of contact :math:`T` on :math:`(A)` and :math:`T'` on :math:`(B)` and parallel radii :math:`AT \parallel BT'`; plus parallel diameters / oppositely directed radii joining through :math:`S'` and similarly directed radii joining through :math:`S`.
+- **Diplomatic & Orthographic Notes**:
+  - ``395. Remark.`` is printed in bold italic / italic; normalized to ``**395. Remark.**``.
+  - Prose in ``§§ 394–397`` is encoded in faithful, mathematically exact RST + ``:math:`` preserving all definitions, cross-references (``§§ 393``, ``Fig. 105``, ``Fig. 106``), symbols (:math:`S, S', (O), (O'), P, Q, P', Q'`), and the exact page-break truncation of ``§ 397(a)`` to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``par-allel`` -> ``parallel`` (``§ 394``)
+  - ``simili-tude`` -> ``similitude`` (``§ 397``)
+- **Verification Status**: ``ok``

@@ -14,9 +14,6 @@
 Dover Front Cover
 =================
 
-.. folio:: 0001
-   :page: [cover]
-
 .. container:: title-page
 
    | *An Introduction to the Modern Geometry*
@@ -33,4 +30,5 @@ See :ref:`Commentary on Dover Front Cover <frontmatter-01-cover-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

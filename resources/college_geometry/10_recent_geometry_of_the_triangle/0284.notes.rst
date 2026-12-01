@@ -1,0 +1,21 @@
+Folio 0284 (Page 265) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 616–621]`` | ``THE APOLLONIAN CIRCLES`` | ``265``
+- **Continuity**:
+  - Top of page completes the proof of **§ 616** begun on folio 0283 (p. 264).
+  - Covers **§§ 617–620** completely and opens the statement of **§ 621** at the bottom, breaking mid-sentence ("...whose isodynamic points are") to continue at the top of folio 0285 (p. 266).
+- **Articles**:
+  - **§ 616 (Proof)**: Apollonian circle :math:`(L_o)` of :math:`\triangle A'B'C'` coincides with :math:`(L)` of :math:`\triangle ABC` (citing Fig. 144, §§ 606, 614).
+  - **§ 617 (Corollary)**: Common symmedians, Lemoine point, Lemoine axis, and isodynamic points of :math:`\triangle ABC` and :math:`\triangle A'B'C'`.
+  - **§ 618 (Definition)**: *Cosymmedian triangles* (§ 617); perspectivity with center :math:`K` and axis the Lemoine axis.
+  - **§ 619 (Theorem)**: Trace :math:`P` of symmedian :math:`AA'` on :math:`BC` is the Lemoine point of :math:`\triangle A'JJ'` (proved via :math:`(O)` as Apollonian circle of :math:`\triangle A'JJ'`, :math:`N'(LPBC) = -1 \implies (A'KL'P) = -1`, and §§ 581, 582, 606, 610, 615; Fig. 144).
+  - **§ 620 (Remark)**: Analogous Lemoine-point identifications for :math:`Q, R` (:math:`B'JJ', C'JJ'`) and :math:`P', Q', R'` (:math:`AJJ', BJJ', CJJ'`).
+  - **§ 621 (Theorem, incomplete statement)**: Isodynamic points of a triangle and one vertex determine a second triangle whose isodynamic points are... (continued on p. 266).
+- **Figures**:
+  - None printed on this folio (cites Fig. 144 on p. 264).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``symmed-ians``, ``corre-sponding``, ``con-sidered``, ``identi-cal``, ``re-spect``.
+  - Preserved italic subscript ``L_o`` as printed in § 616.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` to avoid recitation filtering.
+- **Verification**: ``ok``

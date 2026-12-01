@@ -1,0 +1,16 @@
+:folio: 0262
+:page: 243
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 243 (Exercises 14–21)
+:language: en
+:status: ok
+
+14. Prove that the product of the powers of a center of similitude of two circles with respect to the two circles equals the fourth power of the radius of the corresponding circle of antisimilitude.
+15. If circle :math:`(B)` passes through the center :math:`A` of circle :math:`(A)`, prove that the radical axis of :math:`(A)` and :math:`(B)` is the inverse of :math:`(B)` under inversion in circle :math:`(A)`.
+16. Prove that the circle of similitude and the radical axis of two circles are mutually inverse with respect to either circle of antisimilitude of the two given circles.
+17. Consider two orthogonal circles and a pair of perpendicular diameters (one in each circle). Of the four lines joining the endpoints of one diameter to the endpoints of the other, prove that two pass through one intersection point of the circles and the other two pass through their second intersection point.
+18. (a) Prove that the inverse of the circumcircle :math:`(O)` of triangle :math:`ABC` with respect to the incircle :math:`(I)` as circle of inversion is the nine-point circle of the intouch triangle :math:`XYZ` formed by the points of tangency of :math:`(I)` with the sides of :math:`ABC`. (b) Deduce Euler's formula :math:`d^2 = R^2 - 2Rr` by inversion. (c) State and prove by inversion the analogous results for the excircles.
+19. Given four points in the plane, invert each triple of points with respect to the fourth point; prove that the four resulting inverse triangles are mutually similar.
+20. Construct a circle passing through two given points and intersecting a given circle at a prescribed angle.
+21. Invert the theorem that the altitudes of a triangle are concurrent. *Hint.* Take the orthocenter as the pole of inversion.

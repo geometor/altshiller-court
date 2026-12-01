@@ -1,0 +1,9 @@
+Folio 0330 (Page 311) — Diplomatic & Index Notes
+================================================
+
+- **Status**: ``ok``
+- **Encoding**: Subject index entries (letters C–I) with italicized definition-page markers encoded in structured scholarly RST lists from visual inspection of ``0330.png``.
+- **Running header**: ``INDEX    311``
+- **Folio continuity**: Continues ``INDEX`` from p. 310 (two-column layout covering ``Coaxal circles`` through ``Inverse points``; continues on p. 312, folio ``0331``).
+- **Entries**: Letters C (cont.), D, E, F, G, H, and I (through ``Inverse points``).
+- **Typographic notes**: Preserves the two source misprints under letter F: ``Feuuerbach points`` and ``Feerbach's theorem`` (both for Feuerbach).

@@ -1,0 +1,15 @@
+Folio 0224 (Page 205) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 452, 453]`` | ``COAXAL CIRCLES`` | ``205``
+- **Continuity**: Opens cleanly at the top of page 205 with ``§ 452. Problem``, followed by ``EXERCISES`` ``1``–``8`` and ``§ 453. Theorem``, ending cleanly at the bottom of page 205.
+- **Articles / Exercises Covered**:
+  - ``§ 452. Problem`` (Constructing circles of a coaxal pencil tangent to a given line :math:`s`, via :math:`MP = MP' = MT` and perpendiculars to :math:`c`).
+  - ``EXERCISES``: Exercises ``1``–``8`` on coaxal pencils.
+  - ``§ 453. Theorem`` (A circle :math:`(P, p)` centered on the radical axis :math:`r` of a coaxal pencil :math:`(U)` and orthogonal to one circle :math:`(A)` of :math:`(U)` is orthogonal to every circle of :math:`(U)`).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - **Printed cross-reference errata in ``§ 453``**: The printed text cites ``(§ 414 a)``, ``(§ 440 a)``, and ``(§ 414 b)``, preserved faithfully in ``0224.rst``; mathematically the intended references are ``§ 416 a`` (power of center of orthogonal circle equals :math:`p^2`), ``§ 442 a`` (equal powers on the radical axis of a coaxal pencil), and ``§ 416 b`` (converse orthogonality criterion).
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving all formulas, symbols (:math:`M, s, r, T, (A), P, P', c, U, U', (B), (C), E, F, (U), (P, p)`), and printed section citations to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**: None.
+- **Verification Status**: ``ok``

@@ -1,0 +1,41 @@
+:folio: 0091
+:page: 72
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 72
+:language: en
+:status: ok
+
+D. Tritangent Circles
+---------------------
+
+a. Bisectors
+~~~~~~~~~~~~
+
+**§ 111. Theorem.** *The angle between two internal (respectively, external) angle bisectors of a triangle equals a right angle plus (respectively, minus) half the third angle.*
+
+If :math:`I` is the intersection of the internal bisectors :math:`BI` and :math:`CI` of :math:`\triangle ABC`, then
+
+.. math::
+
+   \angle BIC = 180^\circ - \tfrac{1}{2} B - \tfrac{1}{2} C = 90^\circ + \tfrac{1}{2} A.
+
+The proof for external bisectors is analogous.
+
+**§ 112. Theorem.** *The foot of the perpendicular dropped from a vertex of a triangle onto any bisector drawn from a second vertex lies on the side of the medial triangle opposite the first vertex.*
+
+Let :math:`P` be the foot of the perpendicular from :math:`A` onto a bisector :math:`BP` through :math:`B`, and let :math:`Q` be the intersection of :math:`AP` with side :math:`BC`. Right triangles :math:`\triangle BPA` and :math:`\triangle BPQ` are congruent, so :math:`P` is the midpoint of :math:`AQ`, establishing the theorem.
+
+**§ 113. Corollary.** *The feet of the four perpendiculars dropped from one vertex of a triangle onto the four internal and external bisectors of the other two angles are collinear.*
+
+**§ 114. Theorem.** *In any triangle, the greater of two angles has the shorter internal angle bisector.*
+
+In :math:`\triangle ABC`, suppose :math:`\angle B > \angle C` (Fig. 49), and let :math:`BD` and :math:`CE` be the internal bisectors of :math:`\angle B` and :math:`\angle C`. Along
+
+*(Fig. 49)*
+
+segment :math:`AD`, choose :math:`F` so that :math:`\angle FBD = \angle ACE = \angle ECB`. Let :math:`H` and :math:`G` be the intersections of :math:`BD` and :math:`BF` with bisector :math:`CE`. Since :math:`\triangle FBD` and :math:`\triangle FGC` are equiangular, they are similar; therefore:
+
+.. math::
+
+   \text{(a)} \qquad BF : CF = BD : CG.

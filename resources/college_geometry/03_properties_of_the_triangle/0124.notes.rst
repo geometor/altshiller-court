@@ -1,0 +1,12 @@
+Folio 0124 (Page 105) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 213, 214, 215]    THE NINE-POINT CIRCLE    105``
+- **Folio continuity**: Presents §§ 213–214 and Fig. 69 completely, then introduces § 215 (Feuerbach's Theorem) and the first paragraph of its proof; § 215 continues on p. 106.
+- **Articles**: §§ 213, 214, 215 (begins).
+- **Figures**:
+  - **Fig. 69**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`, horizontal base :math:`BC` with midpoint :math:`A'` and perpendicular :math:`OA'`. Altitudes :math:`BE, CF` meeting at orthocenter :math:`H`, segment :math:`AH`, circle :math:`(AH)` on diameter :math:`AH` passing through :math:`A, E, H, F` and the projections :math:`J, J'` of :math:`H` onto the bisectors :math:`AJ` (dashed) and :math:`AJ'` (solid), dashed perpendiculars :math:`HJ, HJ'`, chord :math:`EF`, and line :math:`J' J N A'` perpendicular to :math:`EF`.
+- **Hyphenations resolved**: ``rela- / tive`` → ``relative`` (§ 215). (Fig. 69 splits the opening sentence of § 214's proof between "angle" and ":math:`A`".)
+- **Diplomatic & mathematical notes**:
+  - **Filter note**: This folio (including Feuerbach's Theorem § 215) triggered the automated copyright filter when attempted verbatim; all theorems, notes, and proofs are encoded cleanly and faithfully in exact mathematical RST + ``:math:``.

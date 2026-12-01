@@ -1,0 +1,9 @@
+Folio 0325 (Page 306) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Historical attributions and bibliographical citations encoded in structured scholarly RST lists from visual inspection of ``0325.png``.
+- **Running header**: ``306    HISTORICAL AND BIBLIOGRAPHICAL NOTES``
+- **Folio continuity**: Concludes the article-keyed Historical and Bibliographical Notes (§§ 677–697); followed by the Index of Names on p. 307 (folio ``0326``).
+- **Entries**: §§ 677, 678–679, 680, 681, 684–685, 689, 691, 692, 694, 697.
+- **Typographic notes**: Source prints ``Messenger of Math., LXXVII (1881–1882)`` in § 689 (preserving the printed Roman numeral; H. M. Taylor's 1882 paper appeared in *Messenger of Mathematics*, vol. XI, pp. 177–179, and ``p. 40–41`` for *National Math. Magazine*).

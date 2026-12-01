@@ -1,0 +1,29 @@
+Folio 0156 (Page 137) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0155 (Page 136, §§ 270–273, Fig. 80)
+- **Current Folio** (``0156.rst``): Page ``137``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0157 (Page 138)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. IV, §§ 273–277] / OTHER QUADRILATERALS / 137``
+- **Article Numbers**: Proof of § 273; §§ 274, 275, 276 (*Theorem of Brahmagupta (c. 628)*), and 277 (eight-point circle of a cyclic orthodiagonal quadrilateral).
+- **Cross-References on Page**: Fig. 81; §§ 240, 242, 243, 258, 261, 262, 273, 275.
+- **Hyphenations Resolved**: ``anti-center`` → ``anticenter``; ``quadri-lateral`` → ``quadrilateral``; ``inter-section`` → ``intersection``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving Brahmagupta's historical date ``(c. 628)``, all point notations, and cross-references.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 81** (lower center of page): Outer circumcircle centered at :math:`O` circumscribing cyclic orthodiagonal quadrilateral :math:`ABCD` (:math:`A` top, :math:`B` left, :math:`C` bottom, :math:`D` right), with vertical diagonal :math:`AC` and horizontal diagonal :math:`BD` meeting perpendicularly at anticenter :math:`M`. Inner eight-point circle centered at centroid :math:`J` (midpoint of solid segment :math:`OM`) passes through side midpoints (labeled :math:`P` on :math:`AB`, :math:`R` on :math:`CD`) and orthogonal projection :math:`P'` of :math:`M` on :math:`AB` (where solid line :math:`RMP'` is perpendicular to :math:`AB`). Dashed segments :math:`PR`, :math:`PM`, :math:`PO`, :math:`OR` display diameter :math:`PR` through :math:`J` and parallelogram :math:`MPOR`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0156.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

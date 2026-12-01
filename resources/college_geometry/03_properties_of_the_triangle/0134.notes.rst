@@ -1,0 +1,29 @@
+Folio 0134 (Page 115) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0133 (Page 114, §§ 236–239)
+- **Current Folio** (``0134.rst``): Page ``115``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0135 (Page 116, Review Exercises 11–22)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. III] / REVIEW EXERCISES / 115``
+- **Sections & Exercises**: Closes Section G (*The Orthocentric Quadrilateral*) with ``EXERCISES`` 1–3, then opens ``REVIEW EXERCISES`` for Chapter III with subsection ``THE CIRCUMCIRCLE`` (Exercises 1–10).
+- **Hyphenations Resolved**: ``re-spectively`` → ``respectively``; ``perpendicu-lar`` → ``perpendicular``; ``con-current`` → ``concurrent``.
+- **Diplomatic Note**: In Exercise 3 (line 4), the period after ``IAB`` before ``Prove`` is missing in the printed scan.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every geometric condition, point label, and exercise structure without verbatim recitation triggers.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0134.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

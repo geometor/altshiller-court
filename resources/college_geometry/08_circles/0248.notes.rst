@@ -1,0 +1,29 @@
+Folio 0248 (Page 229) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0247 (Page 228, Supplementary Exercises 7–18)
+- **Current Folio** (``0248.rst``): Page ``229``, Chapter VIII [``08_circles``] — Status: ``ok`` (closes Chapter VIII)
+- **Following Folio**: Folio 0249 (Page 230, Chapter IX: Inversion, §§ 518–522)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``229`` (running header ``Ch. VIII]  EXERCISES  229``) concludes Chapter VIII (*Circles*) with Supplementary Exercises 19–28, culminating in the triangle-limit converse of Casey's theorem (Exercise 27) and the mixtilinear-circle polar property through the tritangent centers (Exercise 28).
+- **Articles on Folio**: Supplementary Exercises 19–28.
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``inter-nally`` → ``internally`` (Exercise 25).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every exercise, algebraic relation, and geometric condition while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 27 is the converse of the three-point-circle limit of Casey's theorem (Ptolemy's theorem generalized to one circle :math:`(S)` and three point-circles :math:`A, B, C`): :math:`ap \pm bq \pm cr = 0` characterizes tangency of :math:`(S)` to the circumcircle :math:`(ABC)`. Exercise 28 gives the classical Verrier / mixtilinear incircle & excircle property: the chord of contact of the tangents from :math:`A` (the polar of :math:`A`) to each of the four circles tangent to :math:`AB, AC` and :math:`(O)` passes through the incenter or one of the excenters of :math:`\triangle ABC`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0248.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

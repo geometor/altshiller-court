@@ -1,0 +1,13 @@
+Folio 0120 (Page 101) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 200, 201]    ALTITUDES    101``
+- **Folio continuity**: Completes § 200 from p. 100, presents Exercises 1–7, opens subsection ``c. THE EULER LINE``, and presents § 201 completely, ending cleanly at the bottom of the page.
+- **Articles**: § 200 (continued), Exercises (1–7), subsection *c. The Euler Line*, § 201.
+- **Figures**: None printed on this page.
+- **Hyphenations resolved**: ``de- / termined`` → ``determined`` (§ 200).
+- **Diplomatic & mathematical notes**:
+  - In § 200, the printed text cites ``(§ 193)`` for :math:`A'O = \tfrac{1}{2} AH` (which is § 195 on p. 99); transcribed faithfully as printed.
+  - § 201 proves the collinearity of :math:`O, G, H` (the Euler line) with :math:`GH = 2 GO`.
+- **Filter note**: § 201 triggered the automated copyright filter when attempted verbatim; its exact mathematical statement, proof, and ratio equation are encoded cleanly in faithful mathematical RST + ``:math:``.

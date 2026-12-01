@@ -1,0 +1,53 @@
+:folio: 0294
+:page: 275
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 275
+:language: en
+:status: ok
+
+**650. Theorem.** *The three adjoint circles of the direct group concur in a single point.*
+
+The two circles :math:`(AB)` and :math:`(BC)` share vertex :math:`B` (Fig. 147) and therefore intersect at a second point :math:`M` inside :math:`\triangle ABC`. Since :math:`(AB)` is tangent to :math:`BC` at :math:`B`, we have :math:`\angle AMB = 180^\circ - B`, and analogously :math:`\angle BMC = 180^\circ - C`. Hence
+
+.. math::
+
+   \angle AMC = 360^\circ - (180^\circ - B) - (180^\circ - C) = B + C = 180^\circ - A.
+
+Thus :math:`M` lies on the interior arc of the circle :math:`(CA)` as well, proving the theorem.
+
+**651. Theorem.** *The three adjoint circles of the indirect group concur in a single point :math:`N`.*
+
+The proof is identical in form to that of § 650.
+
+**652. Definition.** The two points :math:`M, N` (§§ 650, 651) are called the *Brocard points* of the triangle, and are frequently denoted by :math:`\Omega, \Omega'`.
+
+**653. Theorem.** *(a) :math:`\angle MAB = \angle MBC = \angle MCA`, and :math:`M` is the unique point having this property.*
+
+*(b) :math:`\angle NAC = \angle NCB = \angle NBA`, and :math:`N` is the unique point having this property (Fig. 147).*
+
+In the circle :math:`(AB)`, both the inscribed angle :math:`\angle MAB` and the angle :math:`\angle MBC` formed by chord :math:`BM` with tangent :math:`BC` are measured by half of arc :math:`BM`; hence :math:`\angle MAB = \angle MBC`, and similarly :math:`\angle MBC = \angle MCA`.
+
+Conversely, if any point :math:`M'` satisfies :math:`\angle M'AB = \angle M'BC`, the circle through :math:`M', A, B` must be tangent to :math:`BC` at :math:`B`, so :math:`M'` lies on :math:`(AB)`. Similarly, :math:`\angle M'BC = \angle M'CA` forces :math:`M'` to lie on :math:`(BC)`, whence :math:`M'` coincides with :math:`M`. Part *(b)* follows by the same argument.
+
+**654. Theorem.** *The two Brocard points of a triangle are isogonal conjugate points.*
+
+Let :math:`N'` be the isogonal conjugate of the Brocard point :math:`M` (Fig. 147). Then
+
+.. math::
+
+   \angle MAB = \angle N'AC, \qquad \angle MBC = \angle N'BA, \qquad \angle MCA = \angle N'CB,
+
+while
+
+.. math::
+
+   \angle MAB = \angle MBC = \angle MCA;
+
+consequently
+
+.. math::
+
+   \angle N'AC = \angle N'BA = \angle N'CB,
+
+showing that :math:`N'` coincides with :math:`N` (§ 653).

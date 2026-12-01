@@ -1,0 +1,46 @@
+:folio: 0155
+:page: 136
+:book: Chapter IV
+:section: 04_the_quadrilateral
+:title: Chapter IV: Other Quadrilaterals — p. 136 (§§ 270–273, Fig. 80)
+:language: en
+:status: ok
+
+This forms three isosceles triangles :math:`APQ`, :math:`BCP`, and :math:`DCQ`. Consequently, the internal angle bisectors of :math:`\angle A`, :math:`\angle B`, and :math:`\angle D` coincide with the perpendicular bisectors (mediators) of the sides of :math:`\triangle PQC`, and therefore concur at the circumcenter :math:`O` of :math:`\triangle PQC`.
+
+.. [FIG. 80 — Circumscriptible quadrilateral ABCD with inscribed circle (O) and dashed auxiliary triangle PQC where BP = BC, DQ = DC, AP = AQ]
+
+Because point :math:`O` lies on the internal bisectors of :math:`\angle A, \angle B, \angle D`, it must lie in the interior of :math:`ABCD` and is equidistant from all four sides of :math:`ABCD`, completing the proof.
+
+**271. Definition.** A quadrilateral whose diagonals are mutually perpendicular is called *orthodiagonal*.
+
+.. enunciation::
+
+   **272. Theorem.** *In an orthodiagonal quadrilateral, the sum of the squares of one pair of opposite sides equals the sum of the squares of the other pair of opposite sides, and conversely.*
+
+Suppose diagonals :math:`AC` and :math:`BD` of quadrilateral :math:`ABCD` intersect perpendicularly at :math:`O`. Then:
+
+.. math::
+
+   \begin{aligned}
+   AB^2 + CD^2 &= AO^2 + BO^2 + CO^2 + DO^2, \\
+   AD^2 + BC^2 &= AO^2 + DO^2 + BO^2 + CO^2,
+   \end{aligned}
+
+whence:
+
+.. math::
+
+   (1) \qquad AB^2 + CD^2 = AD^2 + BC^2.
+
+Conversely, if relation (1) holds, then:
+
+.. math::
+
+   AB^2 - AD^2 = BC^2 - CD^2,
+
+which implies that line :math:`AC` is perpendicular to :math:`BD` (§ 11, locus 12).
+
+.. enunciation::
+
+   **273. Theorem.** *In an orthodiagonal quadrilateral, the two segments connecting the midpoints of the pairs of opposite sides are equal.*

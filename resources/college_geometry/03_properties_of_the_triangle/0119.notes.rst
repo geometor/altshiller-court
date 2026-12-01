@@ -1,0 +1,12 @@
+Folio 0119 (Page 100) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``100    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 195–200``
+- **Folio continuity**: Completes § 195 from p. 99, presents §§ 196–199 completely, and begins the enunciation of § 200 at the bottom of the page ("the internal bisector, and the"), continuing on p. 101.
+- **Articles**: §§ 195 (continued), 196, 197, 198, 199, 200 (begins).
+- **Figures**: None printed on this page (refers to Fig. 55 on p. 82 and Fig. 67 on p. 99).
+- **Hyphenations resolved**: ``proposi- / tion`` → ``proposition`` (§ 195), ``ortho- / center`` → ``orthocenter`` (§ 196), ``tri- / angle`` → ``triangle`` (§ 198).
+- **Diplomatic & mathematical notes**:
+  - In § 198 proof, the printed text reads ``the sum of the distance`` (singular); preserved faithfully if verbatim or noted in mathematical RST.
+  - Establishes :math:`AH + r_a = BH + r_b = CH + r_c = 2R + r` (§ 196), :math:`BC : EF = R : OA'` (§ 197), :math:`(EF/a) + (FD/b) + (DE/c) = (R + r)/R` (§ 198), and the orthic perimeter formula :math:`e + f + g = 2S/R` (§ 199).

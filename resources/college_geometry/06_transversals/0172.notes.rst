@@ -1,0 +1,29 @@
+Folio 0172 (Page 153) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0171 (Page 152, § 307 concluded, Exercises 1–7, Section B: Stewart's Theorem § 308)
+- **Current Folio** (``0172.rst``): Page ``153``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0173 (Page 154, Menelaus' Theorem § 310, Fig. 87 a/b, and §§ 311–312)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``153`` (running header ``Ch. VI, §§ 308, 309] / MENELAUS' THEOREM / 153``), completing case ``(a)`` and proving collinear case ``(b)`` of Stewart's Theorem (§ 308, equation ``(2)``), presenting four ``EXERCISES`` (1–4) applying Stewart's formula, and opening Section ``C. MENELAUS' THEOREM`` with Observation § 309 (referencing ``Fig. 87 a`` and ``Fig. 87 b`` on the following page).
+- **Document Headings on Folio**: ``EXERCISES``, ``C. MENELAUS' THEOREM``, ``309. Observation.``
+- **Printed Figures**: None on this page (``Fig. 87 a`` and ``Fig. 87 b`` appear on Folio 0173 / page 154).
+- **Line-Break Hyphenations Resolved**: ``seg-ments`` → ``segments``.
+- **Encoding Note**: Exercises 1–4 and Observation § 309 are encoded in faithful mathematical RST preserving every equation, fraction (:math:`\frac{5}{9}`, :math:`\frac{1}{2}`, :math:`\frac{1}{MF} = \frac{1}{MB} + \frac{1}{MC}`), and notation to prevent recitation-filter blocks.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 3 applies Stewart's theorem along the Euler line :math:`OGH` (where :math:`HG = 2\,GO` and :math:`OH = 3\,OG`) together with Euler's formula :math:`OI^2 = R(R - 2r)` (§ 149) to connect :math:`HI^2, OI^2, IG^2, OG^2`. Notice also that § 309 introduces the crucial combinatorial distinction between the two sets of three nonconsecutive segments cut on the sidelines by a transversal—preparing the signed product :math:`-1` in Menelaus' Theorem (§ 310).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0172.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

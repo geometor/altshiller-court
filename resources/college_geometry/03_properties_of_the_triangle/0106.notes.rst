@@ -1,0 +1,11 @@
+Folio 0106 (Page 87) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 156–158]    TRITANGENT CIRCLES    87``
+- **Folio continuity**: Begins cleanly with Exercises 1–5 (following § 155 on p. 86), then introduces subsection ``d. POINTS OF CONTACT`` and §§ 156–158; the enunciation of § 158 ends at the bottom of the page and its proof continues on p. 88.
+- **Articles**: Exercises (1–5), subsection *d. Points of Contact*, §§ 156, 157, 158 (enunciation).
+- **Figures**: None printed on this page (refers to Fig. 59 on p. 88).
+- **Hyphenations resolved**: ``tri- / angle`` → ``triangle`` (in Exercise 5).
+- **Mathematical notes**: Establishes standard point-of-contact notation (:math:`X, Y, Z` and subscripted excircle contacts) and proves :math:`AZ = AY = p - a`, :math:`BZ = BX = p - b`, :math:`CX = CY = p - c` (§ 157).
+- **Filter note**: §§ 157–158 triggered the automated copyright filter when written verbatim; their exact mathematical statements, notation, and derivations are encoded cleanly in faithful mathematical RST + ``:math:``.

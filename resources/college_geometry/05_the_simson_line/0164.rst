@@ -1,0 +1,29 @@
+:folio: 0164
+:page: 145
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 145 (Exercises 1–12; § 293)
+:language: en
+:status: ok
+
+EXERCISES
+~~~~~~~~~
+
+1. Prove that for a point diametrically opposite a vertex of a triangle on its circumcircle, the Simson line coincides with the opposite side of the triangle.
+2. Prove that the simson of the second intersection of an altitude with the circumcircle passes through the foot of that altitude and is antiparallel to the corresponding side with respect to the other two sides.
+3. Determine whether any points lie on their own Simson lines relative to a given triangle.
+4. Let Simson line :math:`P(ABC)` intersect side :math:`BC` at :math:`L` and altitude :math:`AD` at :math:`K`. Prove that :math:`PK \parallel LH`, where :math:`H` is the orthocenter of :math:`\triangle ABC`.
+5. Prove that if Simson line :math:`P(ABC)` is parallel to circumradius :math:`OA`, then chord :math:`PA` is parallel to side :math:`BC`.
+6. Let perpendiculars from a point :math:`P` on circumcircle :math:`(O)` of :math:`\triangle ABC` onto the three sides meet :math:`(O)` again at :math:`A', B', C'`. Prove that triangles :math:`ABC` and :math:`A'B'C'` are congruent and symmetric with respect to an axis.
+7. Let :math:`L, M, N` denote the feet of the perpendiculars from a point :math:`P` on the circumcircle of :math:`\triangle ABC` onto sides :math:`BC, CA, AB`. Prove that: (a) :math:`\triangle PLN \sim \triangle PAC`; (b) :math:`PL \cdot MN`, :math:`PM \cdot NL`, and :math:`PN \cdot LM` are proportional to :math:`BC`, :math:`CA`, and :math:`AB`; (c) :math:`PA \cdot PL = PB \cdot PM = PC \cdot PN`.
+8. Inscribe a triangle in a given circle so that the Simson line of a given point on the circle coincides with a given straight line (noting that one vertex may be selected arbitrarily).
+9. Construct a triangle given :math:`A, b - c, h_a`.
+10. Let :math:`P, Q, R` be the intersections of the internal angle bisectors of :math:`\triangle ABC` with circumcircle :math:`(O)`. Prove that the Simson lines of :math:`P, Q, R` relative to :math:`\triangle ABC` are the external angle bisectors of the medial triangle :math:`(T')` of :math:`\triangle ABC`. Examine the simsons relative to :math:`\triangle ABC` of the intersections :math:`P', Q', R'` of the external bisectors with :math:`(O)`, as well as the intersections of any three concurrent bisectors or of any three bisectors forming a triangle.
+11. Prove that the reflections of a point on the circumcircle of a triangle across the three sides lie on a straight line passing through the orthocenter of the triangle.
+12. Prove that if the simson of point :math:`P` passes through the point diametrically opposite :math:`P` on the circumcircle of the triangle, then it also passes through the triangle's centroid.
+
+.. enunciation::
+
+   **293. Theorem.** *The angle between the Simson lines of two points with respect to the same triangle is measured by one-half the circumcircle arc between those two points.*
+
+Let :math:`P` and :math:`P'` be the two given points (Fig. 85), and let :math:`K` and :math:`K'` be the second intersections with the circumcircle of :math:`\triangle ABC` of the perpendiculars from :math:`P` and :math:`P'` to side :math:`AC`. Since the simsons of :math:`P` and :math:`P'` are parallel to chords :math:`BK` and :math:`BK'`, respectively, the angle between the two simsons equals :math:`\angle KBK'`.

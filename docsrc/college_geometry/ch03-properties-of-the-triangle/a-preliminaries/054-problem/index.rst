@@ -13,9 +13,6 @@
 § 54. Problem
 =============
 
-.. folio:: 0072
-   :page: 53
-
 .. enunciation::
 
    *Divide a given segment,* :g:`AB <0072.g1:/ A B />`\ *, internally and externally in a given ratio* :math:`p : q`\ *.*
@@ -37,4 +34,5 @@ See :ref:`Commentary on § 54. Problem <ch03-art-054-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

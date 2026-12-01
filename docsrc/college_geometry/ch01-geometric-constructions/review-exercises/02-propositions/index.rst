@@ -13,9 +13,6 @@
 Propositions (28–58)
 ====================
 
-.. folio:: 0049
-   :page: 30
-
 28. The circle through the vertices :math:`A, B, C` of a parallelogram :math:`ABCD` meets :math:`DA, DC` in the points :math:`A', C'`. Prove that :math:`A'D : A'C' = A'C : A'B`.
 29. Of the three lines joining the vertices of an equilateral triangle to a point on its :term:`circumcircle`, one is equal to the sum of the other two.
 30. Three parallel lines drawn through the vertices of a triangle :math:`ABC` meet the respectively opposite sides in the points :math:`X, Y, Z`. Show that:
@@ -26,9 +23,6 @@ Propositions (28–58)
 
 31. If the distance between two points is equal to the sum (or the difference) of the tangents from these points to a given circle, show that the line joining the two points is tangent to the circle.
 32. Two parallel lines :math:`AE, BD` through the vertices :math:`A, B` of the triangle :math:`ABC` meet a line through the vertex :math:`C` in the points :math:`E, D`. If the parallel through :math:`E` to :math:`BC` meets :math:`AB` in :math:`F`, show that :math:`DF` is parallel to :math:`AC`.
-
-.. folio:: 0050
-   :page: 31
 
 33. A variable chord :math:`AB` of a given circle is parallel to a fixed diameter passing through a given point :math:`P`. Show that the sum of the squares of the distances of :math:`P` from the ends of :math:`AB` is constant and equal to twice the square of the distance of :math:`P` from the midpoint of the arc :math:`AB`.
 34. The points :math:`A', B', C'` divide the sides :math:`BC, CA, AB` of the triangle :math:`ABC` internally in the same ratio, :math:`k`. Show that the three triangles :math:`AB'C', BC'A', CA'B'` are equivalent, and find the ratio of the areas :math:`ABC, A'B'C'`.
@@ -45,9 +39,6 @@ Propositions (28–58)
 45. :math:`AB, CD` are two chords of the same circle, and the lines joining :math:`A, B` to the midpoint of :math:`CD` make equal angles with :math:`CD`. Show that the lines joining :math:`C, D` to the midpoint of :math:`AB` make equal angles with :math:`AB`.
 46. Three pairs of circles :math:`(B), (C)`; :math:`(C), (A)`; :math:`(A), (B)` touch each other in :math:`D, E, F`. The lines :math:`DE, DF` meet the circle :math:`(A)` again in the points :math:`G, H`. Show that :math:`GH` passes through the center of :math:`(A)` and is parallel to the line of centers of the circles :math:`(B)` and :math:`(C)`.
 47. The :term:`mediators <mediator>` of the sides :math:`AC, AB` of the triangle :math:`ABC` meet the sides :math:`AB, AC` in :math:`P, Q`. Prove that the points :math:`B, C, P, Q` lie on a circle which passes through the :term:`circumcenter <circumcircle>` (i.e., the center of the circumscribed circle) of :math:`ABC`.
-
-.. folio:: 0051
-   :page: 32
 
 48. :math:`MNP, M'N'P'` are two tangents to the same circle :math:`PQP'`, and :math:`AM, BN, AM', BN'` are perpendiculars to them respectively from the two given points :math:`A, B`. If :math:`MP : PN = M'P' : P'N'`, prove that the two tangents are parallel.
 49. :math:`ABC` is a triangle inscribed in a circle; :math:`DE` is the diameter bisecting :math:`BC` at :math:`G`; from :math:`E` a perpendicular :math:`EK` is drawn to one of the sides, and the perpendicular from the vertex :math:`A` on :math:`DE` meets :math:`DE` in :math:`H`. Show that :math:`EK` touches the circle :math:`GHK`.
@@ -68,4 +59,5 @@ See :ref:`Commentary on Propositions (28–58) <ch01-review-propositions-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

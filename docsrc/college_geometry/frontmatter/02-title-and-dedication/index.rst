@@ -14,9 +14,6 @@
 Title, Copyright, and Dedication
 ================================
 
-.. folio:: 0002
-   :page: [iii]
-
 .. rubric:: An Introduction to the Modern Geometry of the Triangle and the Circle
 
 .. container:: title-page
@@ -27,9 +24,6 @@ Title, Copyright, and Dedication
    |
    | :cite:`Dover Publications, Inc. <court:1952>`
    | Mineola, New York
-
-.. folio:: 0003
-   :page: [iv]
 
 Copyright
 ~~~~~~~~~
@@ -61,9 +55,6 @@ Library of Congress Cataloging-in-Publication Data
 | Manufactured in the United States of America
 | Dover Publications, Inc., 31 East 2nd Street, Mineola, N.Y. 11501
 
-.. folio:: 0004
-   :page: [v]
-
 .. epigraph::
 
    *To My Wife*
@@ -75,4 +66,5 @@ See :ref:`Commentary on Title, Copyright, and Dedication <frontmatter-02-title-a
 .. toctree::
    :hidden:
 
+   summary
    commentary

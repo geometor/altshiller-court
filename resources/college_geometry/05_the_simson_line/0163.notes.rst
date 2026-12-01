@@ -1,0 +1,30 @@
+Folio 0163 (Page 144) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0162 (Page 143, §§ 290–292, Fig. 83)
+- **Current Folio** (``0163.rst``): Page ``144``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0164 (Page 145)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``144 / THE SIMSON LINE / [Ch. V, § 292``
+- **Article Numbers**: Completes § 292 (*De la Hire's Problem*, numbered equations (2)–(4), construction via § 67, and existence discussion).
+- **Cross-References on Page**: Fig. 84; § 67.
+- **Hyphenations Resolved**: ``quadri-lateral`` → ``quadrilateral``; ``per-pendicular`` → ``perpendicular``.
+- **Diplomatic Note**: In the penultimate paragraph, the printed text states ``AT = s \sin \tfrac{1}{2} A``. In right triangle :math:`ATR` (with right angle at :math:`T`, hypotenuse :math:`AR = s`, and :math:`\angle TAR = \tfrac{1}{2}A`), the adjacent leg is actually :math:`AT = s \cos \tfrac{1}{2} A` (whereas :math:`RT = s \sin \tfrac{1}{2} A`). The printed formula is preserved in ``0163.rst`` and the trigonometric slip is documented here.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving equations (2)–(4), construction steps, and existence analysis.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 84** (upper center of page): Circumcircle of :math:`\triangle ABC` (:math:`A` upper-left, horizontal base :math:`BC` across middle), altitude :math:`AD \perp BC`, internal angle bisector :math:`AWP` meeting :math:`BC` at :math:`W` and the circumcircle at bottom pole :math:`P`. Orthogonal projections :math:`R` (on :math:`AB` produced below :math:`B`), :math:`S` (on :math:`AC`), and :math:`M` (on :math:`BC`) form kite :math:`ASPR` (right angles at :math:`R, S`) and Simson line :math:`RTMS` meeting :math:`AWP` perpendicularly at :math:`T`. Vertical segment :math:`PM` is perpendicular to :math:`BC`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0163.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

@@ -1,0 +1,39 @@
+:folio: 0229
+:page: 210
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 210
+:language: en
+:status: ok
+
+9. Let the tangents to the circumcircle of an acute-angled triangle :math:`ABC` at the vertices :math:`A, B, C` meet the opposite sides :math:`BC, CA, AB` at :math:`U, V, W`, respectively. Prove that the three circles having :math:`AU, BV, CW` as diameters form a coaxal pencil whose radical axis is the Euler line of triangle :math:`ABC`.
+
+10. Suppose a variable circle moves so that the polar of a fixed point with respect to it remains a fixed line. Prove that the polar of any other fixed point with respect to this variable circle passes through a fixed point.
+
+11. For a given coaxal pencil of circles, take a fixed point on the radical axis and join it to the pole of the radical axis with respect to a variable circle of the pencil. Prove that this joining line meets the variable circle in two points lying on a fixed circle.
+
+**467. Theorem.** *The radical axes of a fixed circle (not belonging to a given coaxal pencil) with all the circles of that coaxal pencil are concurrent at a point lying on the radical axis of the pencil.*
+
+Let :math:`(A), (B)` be two circles of a coaxal pencil :math:`(U)`, and let :math:`(S)` be a circle not in :math:`(U)`. The radical axes of the three pairs of circles:
+
+.. math::
+
+   (1) \qquad (S),\ (A); \quad (A),\ (B); \quad (S),\ (B)
+
+are concurrent at a point :math:`I` (§ 425). For any other circle :math:`(C)` of :math:`(U)`, the radical axes of the three pairs:
+
+.. math::
+
+   (2) \qquad (S),\ (A); \quad (A),\ (C); \quad (S),\ (C)
+
+are likewise concurrent at some point :math:`I'`. Because the first two radical axes in (2) coincide with the first two in (1), :math:`I'` coincides with :math:`I`, proving the theorem.
+
+**468. Remark.** (a) Whenever :math:`I` lies exterior to :math:`(S)`, :math:`I` is the center of a circle orthogonal to :math:`(S)` that belongs to the coaxal pencil :math:`(W)` conjugate to :math:`(U)`.
+
+(b) The circle :math:`(S)` determines an analogous point :math:`J` with respect to the conjugate pencil :math:`(W)`, lying on the radical axis of :math:`(W)`—which coincides with the line of centers of :math:`(U)` (§ 457). The points :math:`I` and :math:`J` are conjugate with respect to :math:`(S)` (§ 465).
+
+**469. Problem.** *Construct a circle belonging to a given coaxal pencil and orthogonal to a given circle not in the pencil.*
+
+Let :math:`(S)` be the given circle, :math:`(U)` the given coaxal pencil, :math:`c` its line of centers, and :math:`(W)` its conjugate pencil. Intersect the radical axis of :math:`(S)` and any circle :math:`(K)` of :math:`(W)` with the radical axis :math:`c` of :math:`(W)` to obtain :math:`J`. The circle of :math:`(U)` centered at :math:`J` solves the problem (§ 468 b).
+
+The problem admits a unique solution whenever :math:`J` lies exterior to :math:`(S)`.

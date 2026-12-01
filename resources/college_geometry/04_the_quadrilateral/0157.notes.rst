@@ -1,0 +1,30 @@
+Folio 0157 (Page 138) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0156 (Page 137, §§ 273–277, Fig. 81)
+- **Current Folio** (``0157.rst``): Page ``138``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0158 (Page 139)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``138 / THE QUADRILATERAL / [Ch. IV, §§ 278–281``
+- **Article Numbers & Sections**: §§ 278, 279, 280 (*Corollary I*), 281 (*Corollary II*); ``EXERCISES`` 1–2 (closing Section C); opens ``SUPPLEMENTARY EXERCISES`` 1–3 (continuing onto p. 139).
+- **Cross-References on Page**: Fig. 81; §§ 242, 245 (printed), 277, 278, 279.
+- **Diplomatic Note**: In § 280, the book cites ``(§ 245)`` for the parallelogram law :math:`PR^2 + OM^2 = OP^2 + PM^2 + MR^2 + RO^2`, which is a printed cross-reference slip for ``§ 247`` (p. 126). The printed citation ``(§ 245)`` is preserved in ``0157.rst`` and flagged here.
+- **Hyphenations Resolved**: ``cir-cumdiameter`` → ``circumdiameter``; ``ortho-diagonal`` → ``orthodiagonal``; ``inter-section`` → ``intersection``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every identity (:math:`OA^2 = \tfrac{1}{4}AB^2 + \tfrac{1}{4}CD^2`, :math:`PR^2 = 2OA^2 - OM^2`) and exercise.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text references Fig. 81 from p. 137).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0157.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

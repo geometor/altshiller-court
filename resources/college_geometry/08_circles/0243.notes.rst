@@ -1,0 +1,31 @@
+Folio 0243 (Page 224) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0242 (Page 223, §§ 508–512, Fig. 119, Problems II–VI)
+- **Current Folio** (``0243.rst``): Page ``224``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0244 (Page 225, §§ 513–516, completion of Problem VII and Problems VIII–X)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``224`` (running header ``224  CIRCLES  [Ch. VIII, §§ 512, 513``) finishes Problem VI (:math:`PLC`, § 512) with ``FIG. 120`` (noting the four total solutions via endpoints :math:`E` and :math:`F`) and presents the main construction of Problem VII (:math:`PCC`, § 513) with ``FIG. 121``, deriving :math:`SA \cdot SB = SM \cdot SN` to locate a second point :math:`B` on the required circle (sentence completes on Page 225).
+- **Articles on Folio**: § 512 (cont.), § 513 (*Problem VII*, start).
+- **Printed Figures on Folio**:
+  - ``Fig. 120`` (upper middle): Circle :math:`(A)` with vertical diameter :math:`EF` extended to meet horizontal tangent line :math:`s` at :math:`G`; circle :math:`(I)` tangent externally to :math:`(A)` at :math:`L` and to :math:`s` at :math:`D`, with radius :math:`ID \perp s`, line of centers :math:`ALI`, ray :math:`ELD`, secant :math:`ECB`, and dashed segments :math:`FL, FD`.
+  - ``Fig. 121`` (lower middle): Two circles :math:`(C)` and :math:`(D)` on horizontal line of centers :math:`CDS` meeting at external center of similitude :math:`S`; tangent circle :math:`(O)` touching :math:`(C)` at :math:`M` and :math:`(D)` at :math:`N`, with lines of centers :math:`CMO, DNO`, collinearity :math:`SMN`, and secant :math:`SAB` through given point :math:`A` and second point :math:`B` on :math:`(O)`.
+- **Line-Break Hyphenations Resolved**: None.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every equation, construction step, label, and cross-reference while preventing automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Both :math:`PLC` (§ 512) and :math:`PCC` (§ 513) exploit the invariance of the product of distances from a center of similitude to antihomologous points (:math:`EF \cdot EG = EL \cdot ED = EB \cdot EC` and :math:`SA \cdot SB = SM \cdot SN`), transforming each problem into finding a second point on the required circle and reducing to :math:`PPL` or :math:`PPC`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0243.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

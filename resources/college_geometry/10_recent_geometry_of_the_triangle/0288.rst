@@ -1,0 +1,36 @@
+:folio: 0288
+:page: 269
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 269
+:language: en
+:status: ok
+
+**632. Corollary.** *The lines :math:`PQ` and :math:`RS` are antiparallel with respect to the sides of :math:`\angle PAQ`.*
+
+**633. Remark.** *The center of the circle :math:`PQRS` (§ 631) is the midpoint of :math:`MN` (Fig. 145).*
+
+Indeed, the center of this circle is the intersection of the mediators of :math:`QR` and :math:`PS`, and both of these mediators pass through the midpoint :math:`O` of :math:`MN`.
+
+**634. Theorem.** *If two lines are antiparallel with respect to an angle, then the perpendiculars dropped to them from the vertex of the angle are isogonal conjugates in that angle.*
+
+Let :math:`PQ` and :math:`RS` be two antiparallels in :math:`\angle PAQ` (Fig. 145), and let :math:`U, V` be the feet of the perpendiculars from :math:`A` onto :math:`PQ, RS`. Since the right triangles :math:`AUP` and :math:`ARV` satisfy :math:`\angle P = \angle R`, it follows that :math:`\angle PAU = \angle RAV`, which proves the theorem.
+
+EXERCISES
+~~~~~~~~~
+
+1. Let the isogonal conjugate of the line through :math:`A` parallel to :math:`BC` in :math:`\triangle ABC` meet :math:`BC` at :math:`M`, and let the symmedian :math:`AS` meet :math:`BC` at :math:`S`. Prove that :math:`BM : CM = BS : CS`.
+
+2. *(a)* Prove that if :math:`M` and :math:`N` are the traces on :math:`BC` of two isogonal lines :math:`AM` and :math:`AN`, then :math:`CM \cdot CN : BM \cdot BN = b^2 : c^2`. *(b)* Deduce that the isogonal conjugates of the three lines joining the vertices of a triangle to the intersections of the opposite sides with a transversal meet those sides in three collinear points.
+
+3. Prove that the isogonal conjugate of the line connecting a given point to the vertex of an angle is the mediator of the segment joining the reflections of that point across the two sides of the angle.
+
+4. Two perspective triangles :math:`ABC` and :math:`A'B'C'` are inscribed in the same circle :math:`(O)`. If :math:`A'', B'', C''` denote the traces on :math:`BC, CA, AB` of the isogonal conjugates of :math:`A'A, B'B, C'C`, prove that the lines :math:`AA'', BB'', CC''` are concurrent.
+
+5. Let :math:`P` be the common point of the circumcircles of the four triangles formed by four given lines (§ 297). Prove that the isogonal conjugates of the six lines connecting :math:`P` to the six intersections of the four lines are parallel.
+
+6. Given two isogonal conjugate lines through a vertex of a triangle, prove that the product of the segment bounded on one line by that vertex and the opposite side with the chord intercepted on the other line by the circumcircle equals the product of the two sides of the triangle meeting at that vertex.
+
+7. Prove that the four perpendiculars drawn to the sides of an angle at four concyclic points bound a parallelogram whose opposite vertices lie on a pair of isogonal conjugate lines for that angle.
+
+**635. Theorem.** *The isogonal conjugates of the three lines connecting any given point to the vertices of a triangle are concurrent.*

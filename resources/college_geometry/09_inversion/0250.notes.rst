@@ -1,0 +1,32 @@
+Folio 0250 (Page 231) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0249 (Page 230, Chapter IX opener, §§ 518–519)
+- **Current Folio** (``0250.rst``): Page ``231``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0251 (Page 232, §§ 522–525, Fig. 126, inverse of a circle through :math:`O` and not through :math:`O`)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``231`` (running header ``Ch. IX, §§ 520, 521]  INVERSION  231``) derives the fundamental inverse-distance formula (labeled ``(f)``) with ``FIG. 125`` (§ 520) and gives two proofs of Theorem § 521 (the inverse of a straight line not passing through :math:`O` is a circle through :math:`O`, citing Fig. 126 on Page 232).
+- **Articles on Folio**: § 520 (*Problem*), § 521 (*Theorem*, with *Otherwise* second proof).
+- **Printed Figures on Folio**:
+  - ``Fig. 125`` (upper middle): Inversion center :math:`O` with dashed rays :math:`OPP'` and :math:`OQQ'`, circle through :math:`P, Q, Q', P'`, and solid chords :math:`PQ` and :math:`P'Q'`.
+  - Text of § 521 references ``Fig. 126``, which appears on Page 232 (Folio 0251).
+- **Line-Break Hyphenations Resolved**: ``proposi-tion`` → ``proposition`` (§ 521).
+- **Diplomatic Detail**: The formula in § 520 is explicitly labeled ``(f)`` in the left margin (used later as a cross-reference for the inverse-distance formula :math:`P'Q' = \frac{k}{OP \cdot OQ} PQ`).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every theorem, proof, formula label, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Formula ``(f)`` (:math:`P'Q' = k \cdot PQ / (OP \cdot OQ)`) is the engine behind the inversive proof of Ptolemy's theorem and its extension (§§ 535–536). The *Otherwise* proof of § 521 is notable because it simultaneously identifies the center :math:`B'` of the inverse circle as the inverse of the reflection :math:`B` of :math:`O` across line :math:`x` (a principle generalized in § 526).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0250.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

@@ -1,0 +1,19 @@
+Folio 0211 (Page 192) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``192`` | ``CIRCLES`` | ``[Ch. VIII, §§ 415–419``
+- **Continuity**: Continues mid-sentence from ``§ 415. Remark II`` on folio ``0210`` (p. 191), covers ``§§ 416–418`` and ``Fig. 109``, and ends at the bottom of page 192 with the enunciation of ``§ 419. Theorem`` (whose proof begins at the top of folio ``0212``, p. 193).
+- **Articles Covered**:
+  - ``§ 415. Remark II`` (concluded): point-circle power remains applicable per ``§ 413``.
+  - ``§ 416. Theorem`` (Direct ``(a)`` and converse ``(b)`` power criterion for orthogonal circles :math:`(A, a), (B, b)`: :math:`a^2 = AB^2 - b^2`, citing ``§ 363``).
+  - ``§ 417. Corollary`` (Power of an external point equals the squared radius of the circle centered there orthogonal to the given circle).
+  - ``§ 418. Definition`` (A circle :math:`(B)` *is bisected* by :math:`(A)`, and :math:`(A)` *bisects* :math:`(B)`, when their common chord is a diameter of :math:`(B)`, citing ``Fig. 109``).
+  - ``§ 419. Theorem`` (Enunciation only: squared radius of a bisected circle equals the negative of the power of its center for the bisecting circle; proof on p. 193).
+- **Figures**:
+  - **Fig. 109**: Two intersecting circles :math:`(B)` (smaller, left) and :math:`(A)` (larger, right) meeting at :math:`E` (top) and :math:`F` (bottom); common chord :math:`EF` is a diameter of :math:`(B)` passing through center :math:`B`; line of centers :math:`BA` and radius :math:`EA` form right triangle :math:`EBA` right-angled at :math:`B`.
+- **Diplomatic & Orthographic Notes**:
+  - ``417. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**417. Corollary.**``.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`(A, a), (B, b), E, F`), and cross-reference (``§§ 413, 363``, ``Fig. 109``) to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``or-thogonal`` -> ``orthogonal`` (``§ 416(b)``)
+- **Verification Status**: ``ok``

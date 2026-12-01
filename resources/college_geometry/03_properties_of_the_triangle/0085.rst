@@ -1,0 +1,43 @@
+:folio: 0085
+:page: 66
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 66
+:language: en
+:status: ok
+
+**§ 89. Definition.** The point :math:`G` is called the *centroid* of :math:`\triangle ABC`.
+
+**§ 90. Problem.** *Construct a triangle given its three medians* (:math:`m_a, m_b, m_c`).
+
+Extend the midline :math:`C'B'` (Fig. 48) and lay off :math:`B'K = B'C'`. Because the diagonals of :math:`AKCC'` bisect each other, :math:`AKCC'` is a parallelogram, giving :math:`AK = CC' = m_c`.
+
+Likewise, :math:`A'BB'K` is a parallelogram, since :math:`A'B` is equal and parallel to :math:`B'K`; therefore:
+
+.. math::
+
+   A'K = BB' = m_b.
+
+Consequently, :math:`\triangle AA'K` has the three given medians as its sides and can be constructed directly.
+
+To recover the required triangle, observe that :math:`C'B'K` bisects :math:`AA'` at :math:`L`, making :math:`KL` a median of :math:`\triangle AA'K`, which is therefore known. Furthermore:
+
+.. math::
+
+   C'L = LB' = \tfrac{1}{3} KL;
+
+this determines :math:`B'` and :math:`C'`, from which :math:`\triangle ABC` is readily completed.
+
+**§ 91. Theorem.** *A new triangle is constructed having the medians of a given triangle as its sides. Then the medians of the second triangle equal three-fourths of the corresponding sides of the original triangle.*
+
+*(Fig. 48)*
+
+By § 90 we have :math:`C'L = \tfrac{1}{3} KL` (Fig. 48); consequently:
+
+.. math::
+
+   KL = \tfrac{3}{4} KC' = \tfrac{3}{4} BC = \tfrac{3}{4} a.
+
+Since :math:`KL` represents any median of :math:`\triangle AA'K`, the proposition is proved.
+
+**§ 92. Consequence.** Starting from a triangle :math:`1`, form triangle :math:`2` from the medians of :math:`1`, triangle :math:`3` from the medians of :math:`2`, and so on. Then all triangles of odd rank :math:`1, 3, 5, \ldots` are similar to one another, and all triangles of even rank :math:`2, 4, 6, \ldots` are similar to one another. In

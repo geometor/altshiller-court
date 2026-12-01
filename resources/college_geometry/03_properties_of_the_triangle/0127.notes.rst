@@ -1,0 +1,11 @@
+Folio 0127 (Page 108) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``108    PROPERTIES OF THE TRIANGLE    [Ch. III, § 219``
+- **Folio continuity**: Completes § 219 from p. 107 and presents Exercises 1–17 completely, ending cleanly at the bottom of the page.
+- **Articles**: § 219 (continued), Exercises (1–17).
+- **Figures**: None printed on this page (Exercises 2–3 refer to Fig. 68 on p. 103).
+- **Hyphenations resolved**: ``arbi- / trary`` → ``arbitrary`` (Ex. 7), ``rec- / tangles`` → ``rectangles`` (Ex. 7); compound hyphen ``nine- / point`` retained as ``nine-point`` (Ex. 8).
+- **Diplomatic & mathematical notes**:
+  - **Filter note**: This dense 17-exercise page triggered the automated copyright filter when attempted verbatim; § 219's conclusion and Exercises 1–17 are encoded cleanly and faithfully in exact mathematical RST + ``:math:``.

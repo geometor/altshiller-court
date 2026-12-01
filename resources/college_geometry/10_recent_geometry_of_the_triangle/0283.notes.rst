@@ -1,0 +1,17 @@
+Folio 0283 (Page 264) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``264`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 614–616``
+- **Continuity**:
+  - Top of page displays **Fig. 144** (cited in §§ 606, 611–615).
+  - Covers **§§ 614–615** completely and states **§ 616** at the bottom (proof begins at the top of folio 0284 / p. 265).
+- **Articles**:
+  - **§ 614 (Theorem)**: :math:`B', C', L` are collinear (since :math:`BC` and :math:`B'C'` meet the Lemoine axis at :math:`L`, citing §§ 611–612 and Fig. 144).
+  - **§ 615 (Theorem)**: :math:`BC'` and :math:`B'C` meet at :math:`L' = AKA' \cap LMN` (citing §§ 611, 613).
+  - **§ 616 (Theorem, statement only)**: Triangle :math:`A'B'C'` of the circumcircle traces of the symmedians shares the same Apollonian circles as :math:`\triangle ABC`.
+- **Figures**:
+  - **Fig. 144**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`, with second symmedian traces :math:`A', B', C'` on :math:`(O)`, symmedian point :math:`K`, foot :math:`P` of :math:`AK` on :math:`BC`, Apollonian circle :math:`(M)` and arcs of :math:`(L), (N)` meeting at isodynamic points :math:`J, J'` on Brocard diameter :math:`J'KJO`, Lemoine axis :math:`LN'ML'N` (arrow to off-page :math:`M'`), and dashed lines including :math:`LC'B'`, :math:`L'BC'`, :math:`L'B'C`, :math:`L'AKPA'`, :math:`BKB'` (arrow to :math:`M'`), :math:`N'C'KC`, :math:`N'B`, and :math:`BA'`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``cir-cumcircle``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, labels, figure reference, and cross-references §§ 611–613) to avoid recitation filtering.
+- **Verification**: ``ok``

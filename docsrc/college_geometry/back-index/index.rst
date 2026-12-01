@@ -4,7 +4,7 @@
 :title: Index
 :folio: 0329
 :page: 310
-:folios: 0329–0334
+:folios: 0329
 :pages: 310–[back cover]
 
 .. _back-index:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Index <back-index-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

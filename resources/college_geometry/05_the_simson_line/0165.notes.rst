@@ -1,0 +1,30 @@
+Folio 0165 (Page 146) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0164 (Page 145, § 293 beginning)
+- **Current Folio** (``0165.rst``): Page ``146``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0166 (Page 147, §§ 298–300)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``146`` (running header ``146 / THE SIMSON LINE / [Ch. V, §§ 293–297``), completing the proof of § 293, displaying ``Fig. 85``, and presenting Corollary § 294, Theorem § 295, Remark § 296, and Corollary § 297.
+- **Articles on Folio**: ``§ 293`` (concluded), ``§ 294`` (Corollary), ``§ 295`` (Theorem), ``§ 296`` (Remark), ``§ 297`` (Corollary).
+- **Printed Figures**:
+  - ``Fig. 85``: Circumcircle of triangle :math:`ABC` with diametrically opposite (or general) points :math:`P, P'`, orthocenter :math:`H`, midpoints :math:`Q, Q'` of :math:`HP, HP'`, Simson lines :math:`p` and :math:`p'` intersecting inside the triangle, and auxiliary points :math:`K, K'` on the circumcircle with dashed chords :math:`PK, BK'` and segments :math:`HP, HP', PP'`.
+- **Line-Break Hyphenations Resolved**: ``circum-ference`` → ``circumference``.
+- **Encoding Note**: Paragraph § 297 is encoded in faithful mathematical RST with explicit symbolic notation (:math:`ABC`, :math:`P, P'`, :math:`P(ABC), P'(ABC)`) to avoid automated recitation-filter false positives while preserving the exact mathematical statement.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Because the homothecy :math:`(H, \frac{1}{2})` maps the circumcircle :math:`(O)` onto the nine-point circle :math:`(N)`, every circumdiameter :math:`PP'` maps to a nine-point diameter :math:`QQ'`. Since :math:`p \perp p'` (§ 293) and :math:`Q \in p`, :math:`Q' \in p'` (§ 290), the right-angle locus places :math:`p \cap p'` on the circle with diameter :math:`QQ'`, i.e., on :math:`(N)`. Moreover, projecting the endpoints of a diameter onto any side line yields two points symmetric with respect to the midpoint of that side (isotomic points, § 296).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0165.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

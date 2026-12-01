@@ -1,0 +1,10 @@
+Folio 0065 (Page 46) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes the Exercises (nos. 10–11) begun on folio ``0064`` (p. 45), presents § 47 in full, and states § 48 (whose solution and Fig. 34 follow on folio ``0066``, p. 47). Running header: ``46   SIMILITUDE AND HOMOTHECY   [Ch. II, §§ 47, 48``.
+- **Articles present**: Exercises 10–11 (end of set); §§ 47 (*Theorem*: the homothetic of a circle is a circle, with *Note* on corresponding centers, ratio of radii, and tangency at :math:`S`), 48 (*Problem* statement: locus of :math:`M = (AP, BQ)` for variable diameter :math:`PQ` and fixed :math:`A, B` collinear with center :math:`O`).
+- **Figures**:
+  - **Fig. 33** (in § 47): Homothetic center :math:`S` at left; line of centers :math:`SO'O` horizontal; smaller circle :math:`(O')` and larger circle :math:`(O)` with ray :math:`SA'A` cutting them at homologous points :math:`A', A` and parallel radii :math:`O'A' \parallel OA`.
+- **Hyphenations resolved**: ``de-scribes`` → ``describes``; ``con-struction`` → ``construction``; ``homo-thetic`` → ``homothetic``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

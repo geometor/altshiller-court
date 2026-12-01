@@ -1,0 +1,19 @@
+:folio: 0071
+:page: 52
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 52
+:language: en
+:status: ok
+
+5. A variable regular hexagon keeps one vertex fixed while its center traces a straight line. Prove that each remaining vertex traces a straight line and that all these locus lines are concurrent.
+6. Construct a triangle similar to a given triangle so that one vertex coincides with a given point and the remaining two vertices lie on two given circles.
+7. Construct a triangle similar to a given triangle whose three vertices lie on three given circles.
+8. Construct a triangle similar to a given triangle so that one vertex coincides with a given point, a second lies on a given circle, and the third lies on a given straight line.
+
+**Supplementary Exercises**
+
+1. The cevians :math:`AL, BL, CL` joining the vertices of :math:`\triangle ABC` to a point :math:`L` intersect the opposite sides at :math:`A', B', C'`, respectively. Parallels through :math:`A'` to :math:`BB'` and :math:`CC'` meet :math:`AC` and :math:`AB` at :math:`P` and :math:`Q`, while parallels through :math:`A'` to :math:`AC` and :math:`AB` meet :math:`BB'` and :math:`CC'` at :math:`R` and :math:`S`. Prove that :math:`P, Q, R, S` are collinear.
+2. In a rhombus :math:`ABCD`, let :math:`P, Q, R, S` be the circumcenters of :math:`\triangle BCD`, :math:`\triangle CDA`, :math:`\triangle DAB`, and :math:`\triangle ABC`, respectively. Show that the midpoints of :math:`AP, BQ, CR, DS` are the vertices of a rhombus similar to :math:`ABCD`.
+3. Given its circumcircle with center :math:`O`, construct :math:`\triangle ABC` so that the areas satisfy :math:`\triangle OBC : \triangle OCA : \triangle OAB = p : q : r`, where :math:`p, q, r` are given segments.
+4. Locate points :math:`D` on side :math:`AB` and :math:`E` on side :math:`AC` of :math:`\triangle ABC` such that :math:`AD : DE : EC = p : q : r`, where :math:`p, q, r` are given segments.

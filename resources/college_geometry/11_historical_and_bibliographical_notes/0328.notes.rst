@@ -1,0 +1,9 @@
+Folio 0328 (Page 309) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Name index entries (letters S–Y) encoded in structured scholarly RST lists from visual inspection of ``0328.png``.
+- **Running header**: ``LIST OF NAMES    309``
+- **Folio continuity**: Concludes ``LIST OF NAMES`` (two-column layout covering Simpson–Youngman) and Section 11 (Historical and Bibliographical Notes). Followed by the general ``INDEX`` on p. 310 (folio ``0329``).
+- **Entries**: 26 name entries across letters S–Y.
+- **Typographic notes**: Note that ``Wallace, William (1768–1843)`` and ``Terquem, O.`` appear here with corrected death year and spelling (compared to ``1768–1873`` on p. 300 and ``Terguem`` on p. 298). Preserves ``Thompson, Wm.`` (for Thomson, Lord Kelvin) and print ordering ``Varignon`` before ``Van Aubel``.

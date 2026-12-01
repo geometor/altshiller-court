@@ -1,0 +1,34 @@
+:folio: 0215
+:page: 196
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 196
+:language: en
+:status: ok
+
+When a circle :math:`(M, m)` is orthogonal to both :math:`(A)` and :math:`(B)`, the power of :math:`M` with respect to each circle equals :math:`m^2` (§ 416 a); consequently, :math:`M` lies on the radical axis of :math:`(A)` and :math:`(B)`.
+
+Similarly, if :math:`(M, m)` is orthogonal to :math:`(A)`, the power of :math:`M` for :math:`(A)` is :math:`m^2`. If :math:`M` also lies on the radical axis of :math:`(A)` and :math:`(B)`, then the power of :math:`M` for :math:`(B)` likewise equals :math:`m^2` (§ 416 a), whence :math:`(M, m)` is orthogonal to :math:`(B)` (§ 416 b).
+
+**429. Theorem.** *The polars of a point on the radical axis of two given circles, taken with respect to those two circles, meet on the radical axis.*
+
+Let :math:`Q` denote the intersection of the polars of a point :math:`P` on the radical axis :math:`u` of two circles :math:`(A), (B)` with respect to :math:`(A)` and :math:`(B)`. Because :math:`P` and :math:`Q` are conjugate points for both :math:`(A)` and :math:`(B)`, the circle on diameter :math:`PQ` is orthogonal to both :math:`(A)` and :math:`(B)` (§ 387). Hence its center—the midpoint :math:`O` of :math:`PQ`—lies on :math:`u` (§ 428). Since two of the three collinear points :math:`P, O, Q` lie on :math:`u`, the third point :math:`Q` also lies on :math:`u`, establishing the theorem.
+
+This argument holds whether or not the two circles intersect. In the intersecting case with common points :math:`E, F`, the result is immediate because both polars of :math:`P` pass through the harmonic conjugate of :math:`P` with respect to :math:`E, F`.
+
+**430. Corollary.** *If the four tangents are drawn to two circles from a point on their radical axis, the two chords of contact intersect on the radical axis.*
+
+EXERCISES
+---------
+
+1. Prove that increasing or decreasing the squares of the radii of two circles by the same quantity leaves their radical axis unchanged.
+
+2. Prove that if secants are drawn to each of two circles from a point on their radical axis, the four points of intersection are concyclic; and state and prove the converse.
+
+3. Prove that the locus of a point whose difference of powers with respect to two given circles is constant is a straight line parallel to their radical axis.
+
+4. A circle of given radius is drawn in the plane of a fixed circle so that their radical axis passes through a fixed point. Prove that the locus of the center of the variable circle is a circle.
+
+5. Prove that the orthic axis of a triangle coincides with the radical axis of its circumcircle and its nine-point circle.
+
+6. As a point moves along a fixed line perpendicular to the line of centers of two given circles, prove that the intersection of its polars with respect to the two circles traces a straight line parallel to the given line.

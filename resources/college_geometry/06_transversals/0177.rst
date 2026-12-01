@@ -1,0 +1,51 @@
+:folio: 0177
+:page: 158
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 158 (§ 324 concluded, Exercises 1–8, Section D: Ceva's Theorem § 325)
+:language: en
+:status: ok
+
+and, similarly:
+
+.. math::
+
+   \text{area } BE'F' : \text{area } D'E'F' = G'B : G'D'.
+
+From the reciprocal transversals :math:`EF, E'F'` we have:
+
+.. math::
+
+   GC = G'B, \qquad GD = G'D';
+
+hence:
+
+.. math::
+
+   \text{area } CEF : \text{area } DEF = \text{area } BE'F' : \text{area } D'E'F'.
+
+Now:
+
+.. math::
+
+   \text{area } CEF = FEC = FAE' = E'AF = E'F'B;
+
+hence the areas :math:`DEF, D'E'F'` are equal.
+
+EXERCISES
+~~~~~~~~~
+
+1. The median :math:`AA'` of triangle :math:`ABC` intersects side :math:`B'C'` of the medial triangle :math:`A'B'C'` at :math:`P`, and line :math:`CP` intersects :math:`AB` at :math:`Q`. Prove that :math:`AB = 3\,AQ`.
+2. Prove that if a line through the centroid :math:`G` of triangle :math:`ABC` intersects :math:`AB` at :math:`M` and :math:`AC` at :math:`N`, then both in magnitude and in sign: :math:`AN \cdot MB + AM \cdot NC = AM \cdot AN`.
+3. Prove that two perpendicular (orthogonal) Simson lines of a triangle are reciprocal transversals.
+4. Prove that the triangle whose vertices are the points of contact of the sides of a given triangle with the three corresponding excircles has the same area as (is equivalent to) the triangle formed by the points of contact of the sides with the inscribed circle.
+
+5. The sidelines :math:`BC, CA, AB` of triangle :math:`ABC` are cut by two transversals :math:`PQR` and :math:`P'Q'R'` in the respective pairs of points :math:`P, P'`; :math:`Q, Q'`; :math:`R, R'`. Prove that the three points :math:`X = (BC, QR')`, :math:`Y = (CA, RP')`, and :math:`Z = (AB, PQ')` are collinear.
+6. Prove that the orthogonal projections of a point on the circumcircle of a cyclic quadrilateral onto its four sidelines divide those sides into eight segments such that the product of four nonconsecutive segments equals the product of the remaining four. *Hint.* Treat the Simson lines as transversals.
+7. A circle whose center is equidistant from vertices :math:`A` and :math:`B` of triangle :math:`ABC` intersects sides :math:`BC` and :math:`AC` in pairs of points :math:`P, P'` and :math:`Q, Q'`, respectively. Prove that the lines :math:`PQ` and :math:`P'Q'` meet side :math:`AB` in two isotomic points.
+8. Equal segments :math:`AE` and :math:`AF` are laid off along sides :math:`AB` and :math:`AC` of triangle :math:`ABC`. Prove that the median issued from :math:`A` divides segment :math:`EF` in the ratio of the sides :math:`AC` and :math:`AB`.
+
+D. CEVA'S THEOREM
+-----------------
+
+**325. Observation.** If a point :math:`S` lies inside triangle :math:`ABC`, the traces :math:`L, M, N` of lines :math:`AS, BS, CS` on sides :math:`BC, CA, AB` divide all three sides internally (Fig. 91 *a*); if :math:`S` lies outside :math:`ABC`, one of the points :math:`L, M, N` divides its corre-

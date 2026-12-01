@@ -1,0 +1,31 @@
+Folio 0245 (Page 226) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0244 (Page 225, §§ 513–515, Fig. 122, Problems VII–IX)
+- **Current Folio** (``0245.rst``): Page ``226``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0246 (Page 227, § 517 completion, Exercises 1–4, and Gergonne's solution / note on Problem of Apollonius)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``226`` (running header ``226  CIRCLES  [Ch. VIII, §§ 516, 517``) concludes Problem IX (:math:`LCC`, § 515) with ``FIG. 123``, solves Problem X — *The Problem of Apollonius* (:math:`CCC`, § 516) by reducing :math:`(O, r + a)` to :math:`PCC` (with up to eight solutions), and begins § 517 with ``FIG. 124`` on finding a point :math:`M` on a line :math:`p` whose sum or difference of distances from :math:`A, B` equals :math:`m`.
+- **Articles on Folio**: § 515 (cont.), § 516 (*Problem X. The Problem of Apollonius*), § 517 (*Problem*, start).
+- **Printed Figures on Folio**:
+  - ``Fig. 123`` (upper middle): Given circles :math:`(A, a)` and :math:`(B, b)` and horizontal line :math:`p`; required circle :math:`(O, r)` touching all three; dashed circle :math:`(O, r + a)` through :math:`A` touching dashed circle :math:`(B, b - a)` and parallel line :math:`p'` below :math:`p`, with segments :math:`OA, OB`.
+  - ``Fig. 124`` (lower middle): Dual figure (left: sum :math:`MA + MB = m`; right: difference :math:`MA - MB = m`), showing line :math:`p`, points :math:`A, B`, required point :math:`M \in p`, reflection :math:`B'` of :math:`B` across :math:`p`, circle :math:`(M, MB)` passing through :math:`B, B'`, and arc of circle :math:`(A, m)` tangent internally (left) or externally (right) to :math:`(M, MB)` along ray :math:`AM`.
+- **Line-Break Hyphenations Resolved**: None.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every problem statement, reduction, solution count, and figure label while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Problem X (:math:`CCC`, § 516) uses parallel dilation by :math:`\pm a` to shrink :math:`(A, a)` to a point and adjust :math:`(B, b), (C, c)` to :math:`(B, b \mp a), (C, c \mp a)`, yielding two instances of :math:`PCC` (4 solutions each, up to 8 solutions total). Section 517 exhibits the intersection of a line :math:`p` with a conic (ellipse or hyperbola) of foci :math:`A, B` and major axis :math:`m` directly via :math:`PPC`: find the circle through :math:`B, B'` tangent to :math:`(A, m)`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0245.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

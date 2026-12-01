@@ -1,0 +1,14 @@
+Folio 0066 (Page 47) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes § 48 from folio ``0065`` (p. 46) and presents § 49 in full; continues with § 50 on folio ``0067`` (p. 48). Running header: ``Ch. II, §§ 48, 49]   HOMOTHECY   47``.
+- **Articles present**: §§ 48 (solution) and 49 (*Problem*: construct :math:`\triangle ABC` given :math:`a, A, (b + c) : (b - c) = p : q`).
+- **Figures**:
+  - **Fig. 34** (left, for § 48): Circle centered at :math:`O`; horizontal line carrying :math:`B', O, B, A` (:math:`B'` symmetric to :math:`B` across :math:`O`, :math:`A` outside to the right); diameter :math:`PQ`; segment :math:`PB'`; secants :math:`AP` and :math:`QBM` intersecting at :math:`M` with :math:`BM \parallel PB'`.
+  - **Fig. 35** (right, for § 49): Triangle :math:`ABC` with horizontal base :math:`BC`; line :math:`AB` extended upward to :math:`D` and downward past :math:`B` to :math:`E` (so :math:`AD = AE = AC`); segments :math:`CD` and :math:`CE` drawn.
+- **Textual & mathematical notes**:
+  - In § 48, the scan prints ``homothecy (A, AB':AB)`` alongside ``AM:AP = AB:AB'`` (mapping :math:`M \mapsto P`, or inversely :math:`P \mapsto M` with ratio :math:`AB:AB'`).
+  - In § 49, the printed page reads ``the ratio BD:DE is given; hence the two points correspond to each other in the homothecy (B, -p:q)``. Since :math:`BD = c + b` and :math:`BE = b - c` lie on opposite sides of :math:`B`, the intended ratio for the homothecy centered at :math:`B` is :math:`BD : BE = p : q` (``BD:DE`` is a printed typo in the 1952/2007 edition, though :math:`BD : DE = p : (p + q)` is also fixed). The folio retains ``BD : DE`` as printed and notes the correction here.
+- **Hyphenations resolved**: ``tri-angles`` → ``triangles``; ``corre-spond`` → ``correspond``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

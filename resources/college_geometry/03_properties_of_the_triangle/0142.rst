@@ -1,0 +1,16 @@
+:folio: 0142
+:page: 123
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Miscellaneous Exercises — p. 123 (Review Exercises 107–114)
+:language: en
+:status: ok
+
+107. Construct a triangle given three of the six intersection points of its three internal angle bisectors with its incircle.
+108. Construct :math:`\triangle ABC` given altitude :math:`AD` and the ratios :math:`AE : EC` and :math:`AF : FB`, where :math:`E` and :math:`F` are the feet of the other two altitudes.
+109. Construct a triangle given two of its Euler points and its centroid.
+110. Construct a triangle given its base, the median to that base, and the difference of the other two sides.
+111. One vertex of a variable triangle inscribed in a fixed circle is fixed, while the opposite side passes through a fixed point. Prove that: (a) the orthocenter traces a circle; (b) the nine-point circle remains tangent to two fixed concentric circles.
+112. Let the tangent to circle :math:`(O)` at a variable point :math:`M` intersect a fixed diameter :math:`AA'` at :math:`T`. Prove that the locus of the incenter of :math:`\triangle OMT` consists of four straight lines, and determine the loci of the excenters.
+113. For a variable triangle whose circumcircle and the directions of two sides are fixed, determine the locus of its tritangent centers.
+114. A variable line through a vertex divides a given triangle into two sub-triangles. Prove that the second common internal tangent to the incircles of these two sub-triangles passes through the point of contact of the given triangle's incircle corresponding to the chosen vertex. State and prove the analogous property for the excircles corresponding to that vertex.

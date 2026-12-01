@@ -1,0 +1,30 @@
+Folio 0257 (Page 238) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0256 (Page 237, §§ 533–535, Fig. 130)
+- **Current Folio** (``0257.rst``): Page ``238``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0258 (Page 239, §§ 536–539, completion of Ptolemy's inequality, Problem of Apollonius by inversion, and coaxial systems under inversion)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``238`` (running header ``238  INVERSION  [Ch. IX, §§ 535, 536``) completes Theorem § 535 (including a second *Otherwise* proof via self-inversion :math:`(C, p)` of circle :math:`ABD`) and begins § 536 (*Ptolemy's Theorem and Its Extension*) with ``FIG. 131``, writing the inverse-distance identities and the triangle inequality (1) :math:`A'B' + B'C' > A'C'` for non-cyclic :math:`OABC`.
+- **Articles on Folio**: § 535 (cont., plus *Otherwise*), § 536 (*Ptolemy's Theorem and Its Extension*, start).
+- **Printed Figures on Folio**:
+  - ``Fig. 131`` (middle of page): Pole :math:`O` at top emitting rays :math:`OAA'`, :math:`OBB'`, :math:`OCC'`; inner quadrilateral :math:`OABC` with diagonal :math:`AC` and sides :math:`AB, BC`; outer noncollinear inverse points :math:`A', B', C'` joined into triangle :math:`A'B'C'`.
+- **Line-Break Hyphenations Resolved**: ``orthog-onal`` → ``orthogonal`` (§ 535).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every proof, fraction identity, equation label ``(1)``, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The inversive proof of Ptolemy's inequality (§ 536) reduces :math:`AB \cdot OC + BC \cdot OA \ge AC \cdot OB` directly to the Euclidean triangle inequality :math:`A'B' + B'C' \ge A'C'` via formula ``(f)`` (§ 520), with equality if and only if :math:`A', B', C'` are collinear (i.e., :math:`O, A, B, C` are concyclic in order).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0257.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

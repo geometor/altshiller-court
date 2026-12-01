@@ -1,0 +1,41 @@
+:folio: 0110
+:page: 91
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 91
+:language: en
+:status: ok
+
+In the two triangles :math:`ABC, IYZ` (Fig. 59) the angles at :math:`A` and :math:`I` are supplementary; hence:
+
+.. math::
+
+   \text{area } IYZ : \text{area } ABC = r^2 : bc = r^2 a : abc,
+
+and we have analogous relations for the triangles :math:`IZX` and :math:`IXY`. Adding the three relations, we have:
+
+.. math::
+
+   \text{area } XYZ : \text{area } ABC = r^2(a + b + c) : abc;
+
+hence (§§ 132, 86) the stated result.
+
+As an exercise, state and prove analogous propositions relating to the points of contact with excircles.
+
+**169. Problem.** *Construct a triangle given the perimeter, an angle, and the internal bisector of that angle* :math:`(2p, A, t_a)`.
+
+The triangle :math:`A I_a Z_a` (Fig. 59) may be constructed. On :math:`A I_a` lay off :math:`AU = t_a` and draw the circle :math:`(I_a, I_a Z_a)`. The line :math:`AZ_a`, the second tangent from :math:`A` to this circle, and a tangent drawn to it from the point :math:`U` are the three sides of the required triangle.
+
+The problem may have two, one, or no solutions.
+
+**170. Problem.** *Construct a triangle given an angle, the sum of the two including sides, and the inradius* :math:`(A, b + c = s, r)`.
+
+The triangle :math:`AIZ` (Fig. 59) may be constructed. We have thus :math:`AZ = p - a = \tfrac{1}{2}(b + c - a)`, and since :math:`b + c` is given, we have :math:`a`, and the problem is reduced to :math:`(a, A, r)`.
+
+**171. Problem.** *Construct a triangle given the difference of the two lateral sides, a base angle, and the inradius* :math:`(b - c, B, r)`.
+
+The triangle :math:`BIX` (Fig. 59) may be constructed. Producing :math:`BX` by the length :math:`\tfrac{1}{2}(b - c)` we obtain the midpoint :math:`A'` of :math:`BC` (§§ 160, 161); hence the vertex :math:`C`. The two tangents from the points :math:`B, C` to the circle :math:`(I, r)` intersect in the third vertex of the required triangle :math:`ABC`.
+
+**172. Problem.** *Construct a triangle given the difference of two sides, the altitude to one of these sides, and the inradius* :math:`(b - c, h_b, r)`.
+
+The triangle :math:`I X X_a` (Fig. 62) may be constructed. Since the midpoint :math:`A'` of :math:`X X_a` is also the midpoint of :math:`BC`, the perpendicular from :math:`A'` to :math:`AC` is equal to :math:`\tfrac{1}{2} h_b`. Draw the circles :math:`(I, r)` and :math:`(A', \tfrac{1}{2} h_b)`. A common external tangent to these two circles meets :math:`X A' X_a` in the vertex :math:`C` of the required triangle, and the symmetric :math:`B` of :math:`C` with respect to :math:`A'` is a second vertex of the triangle; the third vertex :math:`A` is the trace of the tangent from :math:`B` to :math:`(I, r)` on the common tangent considered.

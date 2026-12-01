@@ -13,9 +13,6 @@
 § 2. Basic Constructions
 ========================
 
-.. folio:: 0020
-   :page: 1
-
 Frequent use will be made of the following constructions:
 
 To divide a given segment into a given number of equal parts.
@@ -23,9 +20,6 @@ To divide a given segment into a given number of equal parts.
 To divide a given segment in a given ratio (i) internally; (ii) externally (§ 54).
 
 To construct the :term:`fourth proportional <fourth-proportional>` to three given segments.
-
-.. folio:: 0021
-   :page: 2
 
 To construct the :term:`mean proportional <fourth-proportional>` to two given segments.
 
@@ -46,4 +40,5 @@ See :ref:`Commentary on § 2. Basic Constructions <ch01-art-002-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

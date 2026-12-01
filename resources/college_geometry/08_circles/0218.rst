@@ -1,0 +1,31 @@
+:folio: 0218
+:page: 199
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 199
+:language: en
+:status: ok
+
+**436. Converse Theorem.** *When two points on two circles are antihomologous, the tangents to the circles at those two points meet on the radical axis of the circles.*
+
+Let the tangent to circle :math:`(A)` at :math:`E` (Fig. 112) intersect the radical axis of circles :math:`(A)` and :math:`(B)` at :math:`R`. The circle :math:`(R, RE)` is orthogonal to both :math:`(A)` and :math:`(B)` (§§ 364 b, 428 b); consequently, the tangents to :math:`(B)` at the two intersection points :math:`F, G` of :math:`(B)` with :math:`(R, RE)` pass through :math:`R` (§ 366).
+
+.. [Fig. 112]
+
+By the direct theorem, the pairs :math:`E, F` and :math:`E, G` are antihomologous points on :math:`(A), (B)`. Because a given point :math:`E` on :math:`(A)` possesses only two antihomologous points on :math:`(B)`, they must be :math:`F` and :math:`G`, establishing the converse for both pairs :math:`E, F` and :math:`E, G`.
+
+**437. Corollary.** *The four points in which a circle orthogonal to two given circles intersects them determine three pairs of straight lines: one pair meets on the radical axis, while the remaining two pairs meet at the two centers of similitude of the given circles.*
+
+**438. Theorem.** *The inverses of a point on the circle of similitude of two given circles, taken with respect to those two circles, are symmetric with respect to their radical axis.*
+
+Let :math:`P, Q` (Fig. 113) be the inverses of a point :math:`W` with respect to the circles :math:`(A, a)` and :math:`(B, b)`; then:
+
+.. math::
+
+   AP \cdot AW = a^2, \quad BQ \cdot BW = b^2;
+
+and since :math:`W` lies on the circle of similitude of :math:`(A, a)` and :math:`(B, b)`, we also have (§ 403):
+
+.. math::
+
+   WA : WB = a : b.

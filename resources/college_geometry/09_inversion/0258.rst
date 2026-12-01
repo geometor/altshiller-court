@@ -1,0 +1,31 @@
+:folio: 0258
+:page: 239
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 239 (§§ 536–537, Fig. 132)
+:language: en
+:status: ok
+
+whence:
+
+.. math::
+
+   \text{(2)} \qquad \frac{AB}{OA \cdot OB} + \frac{BC}{OB \cdot OC} > \frac{AC}{OA \cdot OC},
+
+or equivalently:
+
+.. math::
+
+   \text{(3)} \qquad AB \cdot OC + BC \cdot OA > AC \cdot OB.
+
+When :math:`OABC` is cyclic, the inverse points :math:`A', B', C'` are collinear (§ 523), so in (1), (2), and (3) the inequality sign is replaced by equality.
+
+**537. Theorem.** *If a circle is tangent internally (or externally) to the circumcircle of a triangle and to two sides of the triangle, the line joining its points of contact with the sides passes through the incenter (or corresponding excenter) of the triangle.*
+
+Let circle :math:`PQT` touch the circumcircle :math:`(O)` of triangle :math:`ABC` internally at :math:`T` (Fig. 132) and touch sides :math:`AB, AC` at :math:`P, Q`, and let :math:`I` be the midpoint of :math:`PQ`.
+
+.. FIG. 132: Triangle ABC in circumcircle (O) with internal mixtilinear circle PQT touching AB at P, AC at Q, and (O) at T, midpoint I of PQ, inverse line B'C' cutting AT at T', dashed perpendiculars IP' and IQ', and auxiliary point M on AI.
+
+Let :math:`B', C'` be the inverses of :math:`B, C` in the inversion :math:`(A, AI^2)`; then line :math:`B'C'` is the inverse of :math:`(O)`, and line :math:`AT` meets :math:`B'C'` in the inverse :math:`T'` of :math:`T`.
+
+Let :math:`P', Q'` be the inverses of :math:`P, Q`. Since :math:`AP \cdot AP' = AI^2` and triangle :math:`AIP` has a right angle at :math:`I`, :math:`P'` is the foot of the perpendicular from :math:`I` onto hypotenuse :math:`AP`, and likewise :math:`Q'` is the foot from :math:`I` onto :math:`AQ`. Now circle :math:`P'Q'T'` is the inverse of :math:`PQT` and is therefore tangent to :math:`B'C'` at :math:`T'` (§ 532 b); consequently :math:`I` is the excenter of triangle :math:`AB'C'` opposite :math:`A`.

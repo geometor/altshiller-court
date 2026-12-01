@@ -13,9 +13,6 @@
 § 81. Corollary I
 =================
 
-.. folio:: 0081
-   :page: 62
-
 .. enunciation::
 
    *If the* :g:`*tangent* <0081.g1:/ T A />` *at* :g:`A <0081.g1:A>` *to the* :g:`*circumcircle* <0081.g1:( A B C )>` *meets* :g:`BC <0081.g1:[ B C ]>` *in* :g:`T <0081.g1:T>`\ *, we have* :eq:`TA = TU <0081.g1:/ T A / = 0081.g1:/ T U />` :math:`=` :g:`TU' <0081.g1:/ T U' />`\ *.*
@@ -41,4 +38,5 @@ See :ref:`Commentary on § 81. Corollary I <ch03-art-081-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

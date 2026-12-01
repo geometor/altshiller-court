@@ -23,3 +23,8 @@ The method of intersecting geometric loci (§ 11), twelve fundamental linear and
 .. collection::
    :type: item
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

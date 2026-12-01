@@ -1,0 +1,9 @@
+Folio 0319 (Page 300) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Historical attributions and bibliographical citations encoded in structured scholarly RST lists from visual inspection of ``0319.png``.
+- **Running header**: ``300    HISTORICAL AND BIBLIOGRAPHICAL NOTES``
+- **Folio continuity**: Continues Article Notes from p. 299 covering §§ 236–289 (continues on p. 301, folio ``0320``).
+- **Entries**: §§ 236, 240, 242, 246, 248, 249, 250, 255, 256, 257, 258, 260, 261, 263, 264, 265, 266–267, 268–269, 270, 278–280, 281, 282–283, 284, 286–287, 288–289.
+- **Typographic/historical notes**: Source prints ``Johannes Meuller`` (for Müller) and ``Fr. Viète in 1540`` (§ 256; Viète's birth year was 1540), ``quadrilatere`` without grave accent (§§ 266–267), and ``William Wallace (1768–1873)`` (§§ 282–283; Wallace died in 1843).

@@ -1,0 +1,41 @@
+:folio: 0116
+:page: 97
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 97
+:language: en
+:status: ok
+
+4. Construct :math:`\triangle ABC` given the positions of the feet of the altitudes to the two lateral sides and the line carrying the base.
+5. Let :math:`p, q, r` denote the distances from a point inside :math:`\triangle ABC` to its sides. Prove that:
+
+   .. math::
+
+      (p : h_a) + (q : h_b) + (r : h_c) = 1.
+
+   Determine how the relation must be modified when the point lies outside the triangle.
+6. Prove that the three perpendiculars erected to the sides of a triangle at the isotomic conjugates of the altitude feet are concurrent.
+7. Prove that the altitudes of a triangle can form the sides of a second triangle if and only if the reciprocal of one side of the given triangle is less than the sum and greater than the difference of the reciprocals of the other two sides.
+8. Let the perpendicular at orthocenter :math:`H` to altitude :math:`HC` of :math:`\triangle ABC` meet the circumcircle of :math:`\triangle HBC` at :math:`P`. Prove that :math:`ABPH` is a parallelogram.
+
+Construct a triangle, given:
+
+9. :math:`h_b, h_c, m_a`.
+10. :math:`h_a, m_a, h_b`.
+11. Determine the locus of the orthocenter of a variable triangle with fixed base and constant vertical angle.
+12. To draw the line joining a given point :math:`M` to the inaccessible intersection of two given lines :math:`p, q`, drop perpendiculars :math:`u, v` from :math:`M` onto :math:`p, q` respectively; the required line is the perpendicular from :math:`M` to the line joining points :math:`(uq)` and :math:`(pv)`. Justify this construction.
+
+b. THE ORTHIC TRIANGLE
+----------------------
+
+**183. Definition.** The triangle whose vertices are the feet of the three altitudes of a given triangle is called its *orthic triangle*.
+
+**184. Theorem.** *The three corner triangles cut off from* :math:`\triangle ABC` *by the sides of its orthic triangle are similar to* :math:`\triangle ABC`.
+
+In Fig. 65, :math:`\angle B = \angle AEF` since each is supplementary to :math:`\angle FEC` in the cyclic quadrilateral :math:`BCEF`; similarly :math:`\angle AFE = C`. Thus :math:`\triangle AEF \sim \triangle ABC`, and likewise for :math:`\triangle BDF` and :math:`\triangle CDE`.
+
+**185. Definition.** Two opposite sides of a cyclic quadrilateral are called *antiparallel* with respect to its other two sides.
+
+Thus in Fig. 65, :math:`EF` and :math:`BC` are antiparallel with respect to :math:`AB, AC`; similarly :math:`FD` and :math:`AC` are antiparallel with respect to :math:`AB, BC`.
+
+**186. Theorem.** *Each vertex of a triangle bisects the circumcircle arc bounded by the extended altitudes issued from the other two vertices.*

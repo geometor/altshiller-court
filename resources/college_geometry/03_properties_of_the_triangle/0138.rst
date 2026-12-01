@@ -1,0 +1,30 @@
+:folio: 0138
+:page: 119
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Review Exercises (Altitudes; The Nine-Point Circle) — p. 119 (Review Exercises 54–67)
+:language: en
+:status: ok
+
+54. With standard triangle notation, prove that the angle between lines :math:`C'E` and :math:`B'F` equals :math:`3A` or its supplement :math:`180^\circ - 3A`.
+55. Prove that the reflections :math:`P, Q` of a given point :math:`L` across the sides :math:`Ox, Oy` of a given angle, together with the intersections :math:`P' = (LQ, Ox)` and :math:`Q' = (LP, Oy)`, lie on a circle passing through :math:`O`.
+56. Let the sides of the anticomplementary triangle of :math:`\triangle ABC` intersect the circumcircle of :math:`\triangle ABC` again at :math:`P, Q, R`. Prove that the area of :math:`\triangle PQR` equals four times the area of the orthic triangle of :math:`\triangle ABC`.
+57. Let :math:`B', C'` denote the orthogonal projections onto sides :math:`AB, AC` of :math:`\triangle ABC` of a variable point moving on the circle with diameter :math:`BC`. Show that the locus of the orthocenter of the variable triangle :math:`AB'C'` is the circle having side :math:`EF` of the orthic triangle (opposite vertex :math:`A`) as its diameter.
+58. Prove that: (a) an acute-angled triangle similar to its own orthic triangle must be equilateral; (b) an obtuse-angled triangle similar to its orthic triangle has angles :math:`(180^\circ : 7)`, :math:`(360^\circ : 7)`, and :math:`(720^\circ : 7)`.
+59. In a variable triangle having a fixed base and a fixed circumcircle, prove that the segment joining the feet of the altitudes on the two variable sides has constant length.
+60. Let :math:`A` be a fixed point on the outer of two concentric circles, and let a variable tangent to the inner circle intersect the outer circle at :math:`B` and :math:`C`. Show that the locus of the orthocenter of :math:`\triangle ABC` is a circle.
+61. Through the orthocenter of :math:`\triangle ABC`, draw parallels to :math:`AB` and :math:`AC` intersecting :math:`BC` at :math:`D` and :math:`E`, respectively. Show that the perpendiculars to :math:`BC` at :math:`D` and :math:`E` meet :math:`AB` and :math:`AC` at points :math:`D', E'` which are collinear with the points diametrically opposite :math:`B` and :math:`C` on the circumcircle of :math:`\triangle ABC`.
+62. Let :math:`D, D'` be the orthogonal projections of the midpoint :math:`A'` of :math:`BC` onto circumradii :math:`OB, OC` of :math:`\triangle ABC`, and let :math:`E, E'` and :math:`F, F'` be the corresponding projections for :math:`B'` and :math:`C'`. Prove that:
+
+    .. math::
+
+       \sqrt{DD' : a} + \sqrt{EE' : b} + \sqrt{FF' : c} = (R + r) : R.
+
+THE NINE-POINT CIRCLE
+~~~~~~~~~~~~~~~~~~~~~
+
+63. Through the midpoints of the sides of a triangle, draw parallels to the external bisectors of the respectively opposite angles. Prove that the resulting triangle has the same nine-point circle as the given triangle.
+64. Construct a triangle given the positions of its orthocenter, a point on its nine-point circle, the midpoint of its base, and the indefinite straight line containing the base.
+65. Let the line through the orthocenter of :math:`\triangle ABC` and the midpoint of side :math:`BC` meet the circumcircle of :math:`\triangle ABC` at :math:`A_1` and :math:`A_2`. Show that the orthocenters of triangles :math:`ABC, A_1 BC, A_2 BC` are the vertices of a right triangle.
+66. Let the base :math:`BC` and opposite angle :math:`A` of a variable triangle :math:`ABC` be fixed. Prove that: (a) line :math:`B'Q` maintains a fixed direction; (b) the nine-point circle remains tangent to a fixed circle.
+67. Show that the foot of an altitude of a triangle, the midpoint of the circumdiameter segment lying between that side and the opposite vertex, and the nine-point center are collinear.

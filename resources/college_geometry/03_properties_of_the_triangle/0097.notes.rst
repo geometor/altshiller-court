@@ -1,0 +1,9 @@
+Folio 0097 (Page 78) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 129 on folio ``0096`` (p. 77), concludes subsection *b. Tritangent Centers* with § 130 and Exercises 1–7, and opens subsection *c. Tritangent Radii* with §§ 131–132; continues onto folio ``0098`` (p. 79, where Fig. 53 appears). Running header: ``78   PROPERTIES OF THE TRIANGLE   [Ch. III, §§ 130, 131, 132``.
+- **Articles present**: § 130 (*Problem*: construct :math:`\triangle ABC` from circumcircle intersections :math:`K, L, M` of internal bisectors, referencing Fig. 52), Exercises 1–7, and subsection *c. Tritangent Radii* with §§ 131 (*Notation*: :math:`r, r_a, r_b, r_c`) and 132 (*Theorem*: :math:`S = pr`, citing Fig. 53).
+- **Figures**: None printed on this page (§ 130 cites **Fig. 52** on folio ``0095``, p. 76; § 132 cites **Fig. 53**, printed on folio ``0098``, p. 79).
+- **Hyphenations resolved**: ``sub-tended`` → ``subtended``; ``perpendicu-lar`` → ``perpendicular``; ``join-ing`` → ``joining``; ``tri-angle`` → ``triangle``.
+- **Encoding note**: Split across three short chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

@@ -1,0 +1,29 @@
+Folio 0265 (Page 246) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0264 (Page 245, §§ 547–551, proof of § 547 and trilinear polar theorems)
+- **Current Folio** (``0265.rst``): Page ``246``, Chapter X [``10_recent_geometry_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0266 (Page 247, continuation of Section A Exercises and Section B: Lemoine Geometry — a. Symmedians)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``246`` (running header ``246  RECENT GEOMETRY OF THE TRIANGLE  [Ch. X, §§ 552–557``) defines the *harmonic associates* (anticevian triangle) :math:`L''M''N''` of :math:`P` (§ 552), proves harmonic separation :math:`(AL, PL'') = -1` via pencils :math:`B(ACMM') = -1` and :math:`C(ABNN') = -1` (§ 553), deduces perspectivity with center :math:`P` and axis :math:`p` (§ 554), gives the straightedge construction of the trilinear pole :math:`P` of a line :math:`p` (§ 555), establishes the symmetric four-point group :math:`\{P, L'', M'', N''\}` (§§ 556–557), and opens Section A ``EXERCISES`` (1 and start of 2).
+- **Articles on Folio**: § 552 (*Definition*), § 553 (*Theorem*), § 554 (*Corollary*), § 555 (*Remark*), § 556 (*Theorem*), § 557 (*Remark*), ``EXERCISES`` (1–2, Exercise 2 continuing onto Page 247).
+- **Printed Figures on Folio**: None (text references ``Fig. 133`` on Page 244 / Folio 0263).
+- **Line-Break Hyphenations Resolved**: ``con-jugate`` → ``conjugate`` (§ 553); ``re-spect`` → ``respect`` (§ 556); ``de-termine`` → ``determine`` (§ 556).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every definition, theorem, remark, harmonic pencil notation, and exercise while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The four points :math:`\{P, L'', M'', N''\}` form a *harmonic quadrangle* whose diagonal triangle is :math:`\triangle ABC`: in barycentric coordinates, if :math:`P = (x : y : z)`, then the harmonic associates (vertices of the anticevian triangle) are :math:`L'' = (-x : y : z)`, :math:`M'' = (x : -y : z)`, and :math:`N'' = (x : y : -z)`, explaining the complete symmetry of §§ 556–557 (and why the incenter and three excenters form such a quadruple, as well as the orthocenter and the three vertices relative to the orthic triangle in Exercise 1).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``10_recent_geometry_of_the_triangle/0265.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

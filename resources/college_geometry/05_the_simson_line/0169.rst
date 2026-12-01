@@ -1,0 +1,13 @@
+:folio: 0169
+:page: 150
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: Supplementary Exercises — p. 150 (Supplementary Exercises 10–14)
+:language: en
+:status: ok
+
+10. Construct an equilateral triangle such that its three sides pass, respectively, through three given collinear points, while its circumcircle passes through a fourth given point.
+11. Let the circumradius :math:`OP` of triangle :math:`ABC` intersect the sidelines of the triangle at points :math:`A', B', C'`. Prove that the orthogonal projections :math:`A'', B'', C''` of :math:`A', B', C'` onto the lines :math:`AP, BP, CP` lie on the Simson line of :math:`P` with respect to :math:`ABC`.
+12. Let :math:`L, M, N` be the orthogonal projections of a point :math:`P` on the circumcircle of triangle :math:`ABC` onto the sides :math:`BC, CA, AB`, and let the Simson line :math:`LMN` intersect the altitudes :math:`AD, BE, CF` at :math:`L', M', N'`. Prove that: (a) each of the segments :math:`LM` and :math:`L'M'` is equal in length to the orthogonal projection of side :math:`AB` onto the Simson line; (b) the orthogonal projections of the segments :math:`AL', BM', CN'` onto :math:`LMN` are all equal.
+13. Through two diametrically opposite points of a circle, draw lines parallel respectively to the Simson lines of those points with respect to a given inscribed triangle. Prove that the midpoints of the segments intercepted by these two lines on the three sidelines of the triangle are collinear.
+14. Prove that when three triangles are inscribed in the same circle, the three Simson lines of a variable point on the circle form a triangle of fixed species (similar to a fixed triangle). Examine special cases.

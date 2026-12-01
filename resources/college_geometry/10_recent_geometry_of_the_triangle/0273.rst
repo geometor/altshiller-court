@@ -1,0 +1,41 @@
+:folio: 0273
+:page: 254
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 254
+:language: en
+:status: ok
+
+both that the three symmedians :math:`AD, BE, CF` are concurrent and that their point of intersection :math:`K` is the pole of the line :math:`LMN`.
+
+Note further that because the Lemoine point lies inside the triangle, and hence inside its circumcircle, *the Lemoine axis does not intersect the circumcircle*.
+
+**578. Definition.** The diameter of the circumcircle of a triangle passing through the Lemoine point is called the *Brocard diameter* of the triangle.
+
+**579. Corollary.** *The Brocard diameter of a triangle is perpendicular to the Lemoine axis (§ 375 a).*
+
+**580. Remark.** Because the circumcircle :math:`(O)` of :math:`\triangle ABC` is the incircle of its tangential triangle :math:`DEF`, it follows both that the symmedians :math:`DA, EB, FC` concur (§ 330) and that the Lemoine point of :math:`\triangle ABC` coincides with the Gergonne point of its tangential triangle :math:`DEF`.
+
+**581. Theorem.** *The Lemoine point of a triangle is the trilinear pole, with respect to that triangle, of its Lemoine axis.*
+
+The trace :math:`L` (Fig. 139) of the Lemoine axis :math:`LMN` on side :math:`BC` is harmonically separated by :math:`B` and :math:`C` from the foot :math:`P` of the symmedian :math:`AP` of :math:`\triangle ABC`. The same holds for the corresponding pairs :math:`M, Q` and :math:`N, R`. Consequently, the symmedians :math:`AP, BQ, CR` are concurrent, and their point of concurrency :math:`K` is the trilinear pole of :math:`LMN` for :math:`\triangle ABC`.
+
+**582. Corollary.** *The vertices of the tangential triangle of a given triangle are the harmonic associates of its Lemoine point.*
+
+**583. Theorem.** *The pedal triangle of the Lemoine point has the Lemoine point itself as its centroid.*
+
+Let :math:`X, Y, Z` (Fig. 140) be the orthogonal projections of the symmedian point :math:`K` of :math:`\triangle ABC` onto sides :math:`BC, CA, AB`, and let the line through :math:`Y` parallel to :math:`KZ` intersect :math:`KX` extended at :math:`X'`.
+
+Because the sides of :math:`\triangle KYX'` are respectively perpendicular to those of :math:`\triangle ABC`, the two triangles are similar, so
+
+.. math::
+
+   KY : AC = YX' : AB.
+
+On the other hand, by § 565,
+
+.. math::
+
+   KY : AC = KZ : AB.
+
+Therefore :math:`YX' = KZ`, so :math:`X'YKZ` is a parallelogram, and the diagonal :math:`KX'` bisects :math:`YZ`; hence :math:`XK` lies along a median of :math:`\triangle XYZ`. The same argument applies to :math:`YK` and :math:`ZK`, proving the theorem.

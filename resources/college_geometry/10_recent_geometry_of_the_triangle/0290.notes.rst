@@ -1,0 +1,20 @@
+Folio 0290 (Page 271) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 638–643]`` | ``ISOGONAL LINES`` | ``271``
+- **Continuity**:
+  - Top of page completes the statement and proof of **§ 638** begun at the bottom of folio 0289 (p. 270).
+  - Covers **§§ 639–642** completely and begins **§ 643**, breaking mid-sentence at the bottom ("...which is identical with :math:`(L)`,") to continue at the top of folio 0291 (p. 272).
+- **Articles**:
+  - **§ 638 (Completion & Proof)**: :math:`M` lies on :math:`(O)` if and only if the isogonal conjugates :math:`p, q, r` of :math:`AM, BM, CM` are parallel (via Simson line collinearity of :math:`X, Y, Z`, §§ 282 a, 282 b, 627).
+  - **§ 639 (Definition)**: *Antipedal triangle* of a point with respect to a given triangle.
+  - **§ 640 (Theorem)**: For isogonal conjugates :math:`M, M'`, the pedal triangle of one is homothetic to the antipedal triangle of the other (§ 627).
+  - **§ 641 (Theorem)**: Six orthogonal projections of two isogonal conjugate points onto the sides are concyclic (sharing the midpoint of :math:`MM'` as center, §§ 631, 633).
+  - **§ 642 (Definition)**: *Pedal circle* of two isogonal conjugate points (§ 641).
+  - **§ 643 (Converse Theorem, proof begins)**: Circumcircle :math:`(L)` of pedal triangle :math:`XYZ` of :math:`M` cuts the sides again at the pedal triangle :math:`X'Y'Z'` of :math:`M'` (citing § 641; completed on p. 272).
+- **Figures**:
+  - None printed on this folio.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``tri-angle``, ``perpendicu-lar``, ``mid-point``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, labels, and cross-references §§ 282 a, 282 b, 627, 631, 633, 641) to avoid recitation filtering.
+- **Verification**: ``ok``

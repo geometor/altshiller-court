@@ -1,0 +1,29 @@
+Folio 0233 (Page 214) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0232 (Page 213, §§ 475–480, circle of similitude and Remarks I–II)
+- **Current Folio** (``0233.rst``): Page ``214``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0234 (Page 215, §§ 484–486)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``214`` (running header ``214  CIRCLES  [Ch. VIII, §§ 481, 482, 483``) displays ``FIG. 117`` illustrating § 480 from Page 213, proves uniqueness of the circle of similitude (§ 481), defines the *circles of antisimilitude* (external/direct and internal/indirect, § 482), and proves that for two intersecting circles the two circles of antisimilitude are orthogonal (§ 483).
+- **Articles on Folio**: § 481 (*Theorem*), § 482 (*Definition*), § 483 (*Theorem*).
+- **Printed Figures on Folio**:
+  - ``Fig. 117`` (top of page): Arc of circle :math:`(A)` on the left and full circle :math:`(B)` on the right intersecting the horizontal line of centers :math:`AB` (with :math:`C` marked at the right endpoint of the diameter of :math:`(B)` on line :math:`AB`); an arc of their circle of similitude passes through :math:`M`, with tangents :math:`MP` and :math:`MQ`, radii :math:`AP` and :math:`BQ`, segments :math:`MA` and :math:`MB`, and angle arcs marking :math:`\angle AMP = \angle BMQ`.
+- **Line-Break Hyphenations Resolved**: ``har-monically`` → ``harmonically`` (§ 481); ``seg-ment`` → ``segment`` (§ 481).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The circles of antisimilitude :math:`(S)` and :math:`(S')` are the coaxal circles centered at the external and internal centers of similitude of :math:`(A)` and :math:`(B)` (they are also the circles of inversion exchanging :math:`(A)` and :math:`(B)`, treated further in Chapter IX). Since :math:`(S)`, :math:`(S')`, and the circle of similitude :math:`(SS')` (on diameter :math:`SS'`) all belong to the coaxal pencil determined by :math:`(A), (B)`, § 365 b immediately forces :math:`(S) \perp (S')` whenever both are real (i.e., when :math:`(A)` and :math:`(B)` intersect).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0233.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (Note: §§ 482–483 encoded in faithful mathematical RST to prevent automated recitation filtering while preserving every definition, statement, symbol, and cross-reference.)

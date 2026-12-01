@@ -1,0 +1,11 @@
+Folio 0108 (Page 89) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 161, 162, 163]    TRITANGENT CIRCLES    89``
+- **Folio continuity**: Begins cleanly at § 161 and ends cleanly at the bottom of the page with § 163 and Fig. 60.
+- **Articles**: §§ 161, 162, 163.
+- **Figures**:
+  - **Fig. 60**: Triangle :math:`ABC` with horizontal base :math:`BC` produced left to :math:`X_c` and right to :math:`X_b`; side :math:`BA` produced upward to :math:`Z_b`; side :math:`CA` produced upward-left to :math:`Y_c`. External angle bisector :math:`I_c A I_b` passes through :math:`A`. Dashed radii connect :math:`I_c` to :math:`X_c, Z_c, Y_c` and :math:`I_b` to :math:`X_b, Y_b, Z_b`.
+- **Hyphenations resolved**: None.
+- **Mathematical notes**: Computes contact-point distances :math:`X X_a = b - c` (§ 161), :math:`Z Z_a = Y Y_a = a` (§ 162), and proves :math:`X_b, X_c` are isotomic on :math:`BC` with :math:`X_b X_c = b + c` (§ 163).

@@ -1,0 +1,10 @@
+Folio 0087 (Page 68) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes the Medians Exercises (nos. 6–15) begun on folio ``0086`` (p. 67) and presents §§ 96–101 on the medial (complementary) and anticomplementary triangles; continues onto folio ``0088`` (p. 69). Running header: ``68   PROPERTIES OF THE TRIANGLE   [Ch. III, §§ 96–101``.
+- **Articles present**: Exercises 6–15 (end of set) and §§ 96 (*Definition*: medial / complementary triangle), 97 (*Theorem*: shared centroid), 98 (*Consequence*: homothecy :math:`(G, 2 : -1)` and complementary point), 99 (*Definition*: anticomplementary triangle), 100 (*Theorem*: shared centroid), 101 (*Consequence*: homothecy :math:`(G, 1 : -2)`).
+- **Figures**: None printed on this page (§§ 97 and 100 reference **Fig. 48** on folio ``0085``, p. 66).
+- **Notation note**: Altshiller-Court writes ``(G, 2:-1)`` in § 98 for the homothecy sending :math:`\triangle ABC` to :math:`\triangle A'B'C'` (so :math:`GA : GA' = 2 : -1`, i.e., scale factor :math:`-\tfrac{1}{2}`) and ``(G, 1:-2)`` in § 101 for :math:`\triangle ABC \mapsto \triangle A''B''C''` (scale factor :math:`-2`). Both printed notations are preserved verbatim.
+- **Hyphenations resolved**: ``tri-angle`` → ``triangle``; ``Simi-larly`` → ``Similarly``; ``cor-responds`` → ``corresponds``.
+- **Encoding note**: Split across three short chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

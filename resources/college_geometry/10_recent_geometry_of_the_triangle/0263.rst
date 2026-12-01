@@ -1,0 +1,23 @@
+:folio: 0263
+:page: 244
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 244 (Section A, § 547, Fig. 133)
+:language: en
+:status: ok
+
+CHAPTER X — RECENT GEOMETRY OF THE TRIANGLE
+===========================================
+
+A. POLES AND POLARS WITH RESPECT TO A TRIANGLE
+----------------------------------------------
+
+**547. Harmonic Relations.** (a) Let :math:`P` be a point in the plane of triangle :math:`ABC` (Fig. 133), let :math:`L, M, N` be the traces of cevians :math:`AP, BP, CP` on sidelines :math:`BC, CA, AB`, and let :math:`L', M', N'` be the harmonic conjugates of :math:`L, M, N` with respect to the vertex pairs :math:`(B, C)`, :math:`(C, A)`, :math:`(A, B)`, respectively.
+
+.. FIG. 133: Triangle ABC with cevians APL, BPM, CPN meeting at P, harmonic conjugates L', M', N' lying on the trilinear polar line p, cevian-side intersection D on AP and MN, and anticevian triangle L''M''N'' formed by dashed lines AL', BM', CN'.
+
+**Theorem.** *The points* :math:`L', M', N'` *are collinear.*
+
+(b) Let :math:`p` be a line in the plane of triangle :math:`ABC` intersecting sidelines :math:`BC, CA, AB` in points :math:`L', M', N'`, and let :math:`L, M, N` be the harmonic conjugates of :math:`L', M', N'` with respect to the pairs of vertices :math:`(B, C)`, :math:`(C, A)`, :math:`(A, B)`, respectively.
+
+**Theorem.** *The lines* :math:`AL, BM, CN` *are concurrent.*

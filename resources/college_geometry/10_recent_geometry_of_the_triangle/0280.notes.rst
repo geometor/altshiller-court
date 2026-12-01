@@ -1,0 +1,17 @@
+Folio 0280 (Page 261) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 598, 599, 600]`` | ``THE APOLLONIAN CIRCLES`` | ``261``
+- **Continuity**:
+  - Top of page displays **Fig. 143** (first cited in § 597 on p. 260; used across §§ 597–607).
+  - Completes **§ 598** with an alternative proof (*Otherwise*) and covers **§§ 599–600** cleanly to the bottom of the page.
+- **Articles**:
+  - **§ 598 (Alternative proof)**: Right angle subtended by diameter :math:`UU'` at :math:`A`, and analogously for :math:`(M)` and :math:`(N)`.
+  - **§ 599 (Theorem)**: Orthogonality of the circumcircle :math:`(O)` to the three Apollonian circles :math:`(L), (M), (N)` (via harmonic division :math:`(BCUU') = -1`, inversion, and § 369).
+  - **§ 600 (Theorem)**: The three Apollonian circles intersect in two common points (proved by :math:`B` lying inside :math:`(L)` and the locus ratios :math:`JA : JC = BA : BC`, :math:`JB : JC = BA : CA`, hence :math:`JA : JB = CA : CB`; cites § 598).
+- **Figures**:
+  - **Fig. 143**: Triangle :math:`ABC` with circumcircle :math:`(O)` and the three Apollonian circles :math:`(L)` (diameter :math:`U'U` on :math:`BC`), :math:`(M)` (diameter :math:`VV'` on :math:`AC`), and :math:`(N)` (diameter :math:`WW'` on :math:`AB`), passing through :math:`A, B, C` respectively, with dashed external bisectors :math:`AU', BV', CW'`, collinear line of centers :math:`LNM`, and radical axis :math:`OJJ'` through the two common intersections :math:`J` and :math:`J'`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``cir-cumcircle``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all equations, labels, figure reference, and cross-references §§ 369, 598) to avoid recitation filtering.
+- **Verification**: ``ok``

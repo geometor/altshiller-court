@@ -1,0 +1,47 @@
+:folio: 0178
+:page: 159
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 159 (Ceva's Theorem, §§ 325–326)
+:language: en
+:status: ok
+
+.. rubric:: Fig. 91a
+
+.. rubric:: Fig. 91b
+
+sponding side internally, while the other two points divide their sides externally (Fig. 91 *b*).
+
+The six segments determined on the three sidelines by :math:`L, M, N` partition into two sets, each consisting of three nonconsecutive segments (§ 309).
+
+**326. Ceva's Theorem.** *The three lines connecting the vertices of a triangle to a given point determine six segments on the sides of the triangle such that the product of three nonconsecutive segments equals the product of the remaining three.*
+
+Through vertices :math:`B, C` draw lines :math:`BD, CE` parallel to :math:`ASL` (Fig. 91 *a* and *b*) meeting :math:`CN, BM` at :math:`D, E`, respectively. From pairs of similar triangles we obtain:
+
+.. math::
+
+   \begin{aligned}
+   AN : NB &= AS : BD, \\
+   BL : BC &= LS : CE, \\
+   BC : LC &= BD : LS, \\
+   CM : MA &= CE : AS;
+   \end{aligned}
+
+multiplying these four proportions and canceling yields:
+
+.. math::
+
+   \text{(c)} \qquad \frac{AN}{NB} \cdot \frac{BL}{LC} \cdot \frac{CM}{MA} = 1,
+
+establishing the theorem.
+
+*Otherwise.* Cutting triangles :math:`ALC` and :math:`ALB` (Fig. 91) by the two transversals :math:`BSM` and :math:`CSN`, respectively, Menelaus' theorem yields, both in magnitude and in sign:
+
+.. math::
+
+   \begin{aligned}
+   LB \cdot CM \cdot AS &= -BC \cdot MA \cdot SL, \\
+   AN \cdot BC \cdot LS &= -NB \cdot CL \cdot SA.
+   \end{aligned}
+
+Multiplying these two equations and simplifying again produces formula (c).

@@ -1,0 +1,28 @@
+Folio 0232 (Page 213) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0231 (Page 212, §§ 473–475, ratio of powers to two circles)
+- **Current Folio** (``0232.rst``): Page ``213``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0233 (Page 214, §§ 480–484, Fig. 117)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``213`` (running header ``Ch. VIII, §§ 475–480]  COAXAL CIRCLES  213``) completes the proof of § 475 on the locus of a point whose powers with respect to two given circles have a constant ratio, adds Remark § 476, proves Theorem § 477 (the circle of similitude of two given circles is coaxal with them), deduces Corollary § 478 (harmonic separation of centers of similitude :math:`S, S'` by limiting points :math:`L, L'`), and states Remarks I–II (§§ 479–480, citing Fig. 117 on the following page).
+- **Articles on Folio**: § 475 (cont.), § 476 (*Remark*), § 477 (*Theorem*), § 478 (*Corollary*), § 479 (*Remark I*), § 480 (*Remark II*, start).
+- **Printed Figures on Folio**: None printed on this page (text of § 480 references Fig. 117, which appears on Page 214 / Folio 0233).
+- **Line-Break Hyphenations Resolved**: ``cen-ters`` → ``centers`` (§ 476); ``noninter-secting`` → ``nonintersecting`` (§ 478); ``har-monically`` → ``harmonically`` (§ 478).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+For two circles :math:`(A, a)` and :math:`(B, b)`, any point :math:`P` on their circle of similitude satisfies :math:`PA : PB = a : b`, so :math:`(PA^2 - a^2) : (PB^2 - b^2) = a^2 : b^2`. Because the ratio of powers is constant, the circle of similitude belongs to the coaxal pencil determined by :math:`(A)` and :math:`(B)` (§ 477). Consequently, when the circles are nonintersecting, their limiting points :math:`L, L'` are mutually inverse in the circle of similitude, forcing :math:`(S, S'; L, L') = -1` (§ 478).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0232.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

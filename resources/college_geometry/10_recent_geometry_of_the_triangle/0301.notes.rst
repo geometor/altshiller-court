@@ -1,0 +1,10 @@
+Folio 0301 (Page 282) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical statements, constructions, and proofs encoded in concise structured scholarly notation from visual inspection of ``0301.png``.
+- **Running header**: ``282    RECENT GEOMETRY OF THE TRIANGLE    [Ch. X, §§ 676–679]``
+- **Folio continuity**: Begins cleanly at § 676 and concludes cleanly at the end of § 679.
+- **Articles**: §§ 676, 677, 678, 679.
+- **Figures**: None printed on this page (references Fig. 150 from an earlier folio).
+- **Mathematical notes**: Covers reconstruction of :math:`\triangle ABC` from its first Brocard triangle :math:`A_1 B_1 C_1` via the iterated first Brocard triangle :math:`A'B'C'` and homothety at :math:`G` (§ 676), concurrency of perpendiculars from side midpoints of :math:`A_1 B_1 C_1` to sides of :math:`ABC` at the nine-point center :math:`O'` (§ 677), and definition of the Steiner point :math:`R` on the circumcircle :math:`(O)` (§§ 678–679).

@@ -1,0 +1,10 @@
+Folio 0110 (Page 91) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 168–172]    TRITANGENT CIRCLES    91``
+- **Folio continuity**: Begins with the proof of § 168 (enunciated on p. 90), followed by §§ 169–172 completely, ending cleanly at the bottom of the page.
+- **Articles**: §§ 168 (proof), 169, 170, 171, 172.
+- **Figures**: None printed on this page (refers to Fig. 59 on p. 88 and Fig. 62 on p. 92).
+- **Hyphenations resolved**: ``mid- / point`` → ``midpoint`` (in § 172).
+- **Mathematical notes**: Proves :math:`\text{area } XYZ : \text{area } ABC = r : 2R` (§ 168), and gives four triangle construction problems involving points of contact: :math:`(2p, A, t_a)` (§ 169), :math:`(A, b + c = s, r)` (§ 170), :math:`(b - c, B, r)` (§ 171), and :math:`(b - c, h_b, r)` (§ 172).

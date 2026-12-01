@@ -1,0 +1,28 @@
+Folio 0143 (Page 124) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0142 (Page 123, end of Chapter III)
+- **Current Folio** (``0143.rst``): Page ``124``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0144 (Page 125)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Chapter Opening**: Roman numeral ``IV`` at top-left, title ``THE QUADRILATERAL``, section heading ``A. THE GENERAL QUADRILATERAL``, page number ``124`` centered at bottom.
+- **Article Numbers**: §§ 240 (Varignon's Theorem) and 241 (Corollary).
+- **Hyphenations Resolved**: ``propo-sition`` → ``proposition``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving all vertices, midpoints, and proposition structure.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 74** (centered in the middle of the page): Quadrilateral :math:`ABCD` (with base :math:`BC`, upper-left vertex :math:`A`, upper-right vertex :math:`D`) drawn with solid sides and solid diagonals :math:`AC, BD`. Midpoints :math:`P, Q, R, S` of sides :math:`AB, BC, CD, DA` form the solid Varignon parallelogram :math:`PQRS`. Midpoints :math:`U` of :math:`AC` and :math:`V` of :math:`BD` form a second solid parallelogram :math:`PURV` (with horizontal segments :math:`PU, VR` and sides :math:`PV, UR`). Three dashed segments—bimedians :math:`PR`, :math:`QS`, and diagonal-midpoint segment :math:`UV`—concur and bisect one another at point :math:`J` (used in §§ 242–243 on p. 125).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0143.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

@@ -1,0 +1,9 @@
+Folio 0327 (Page 308) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Name index entries (letters H–S) encoded in structured scholarly RST lists from visual inspection of ``0327.png``.
+- **Running header**: ``308    LIST OF NAMES``
+- **Folio continuity**: Continues ``LIST OF NAMES`` from p. 307 (two-column layout covering H–Servois; concludes on p. 309, folio ``0328``).
+- **Entries**: 55 name entries across letters H–S.
+- **Typographic notes**: Preserves printed variants/misprints: ``Hippocrates of Chios (400 B.C.)`` (vs. ``440 B.C.`` on p. 296), ``Jonescu-Bajor`` (vs. ``Jonescu-Bujor`` on p. 305), ``Newton, Isaac (1640–1727)`` (actual birth year 1642), ``Pappus of Alexandra`` (for Alexandria), and ``Sanjuna`` (vs. ``Sanjana`` on pp. 297, 301).

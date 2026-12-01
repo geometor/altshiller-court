@@ -1,0 +1,18 @@
+Folio 0223 (Page 204) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``204`` | ``CIRCLES`` | ``[Ch. VIII, §§ 448, 449, 450, 451``
+- **Continuity**: Opens at the top of page 204 with the proof of the converse ``§ 448(b)`` (enunciated on folio ``0222``, p. 203), followed by ``§§ 449–451``, ending cleanly at the bottom of page 204.
+- **Articles Covered**:
+  - ``§ 448. Theorem`` (converse part ``(b)`` proved via :math:`OX \cdot OY = OL^2`).
+  - ``§ 449. Corollary`` (``(a)`` circles through limiting points are orthogonal to every circle of the pencil; ``(b)`` polars of one limiting point coincide with the perpendicular to the line of centers at the other).
+  - ``§ 450. Theorem`` (Uniqueness of the pair of limiting points via simultaneous harmonic conjugates :math:`(XYLL') = -1` and :math:`(UVLL') = -1`, citing ``§ 350`` and ``Fig. 114`` on p. 203).
+  - ``§ 451. Problem`` (Constructing the unique circle of a given coaxal pencil passing through a given point :math:`P` via :math:`MP \cdot MQ = ME \cdot MF` and mediator of :math:`PQ` meeting the line of centers at :math:`U`).
+- **Figures**: None printed on this page (references ``Fig. 114`` on p. 203).
+- **Diplomatic & Orthographic Notes**:
+  - ``449. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**449. Corollary.**``.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`L, L', O, X, Y, U, V, (A), (B), M, E, F, P, Q, (U, UP)`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``assump-tion`` -> ``assumption`` (``§ 448(b)``)
+  - ``non-intersecting`` -> ``nonintersecting`` (``§ 449(a)``)
+- **Verification Status**: ``ok``

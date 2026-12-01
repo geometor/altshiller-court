@@ -1,0 +1,30 @@
+Folio 0187 (Page 168) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0186 (Page 167, § 346 concluded and §§ 347–350)
+- **Current Folio** (``0187.rst``): Page ``168``, Chapter VII [``07_harmonic_division``] — Status: ``ok``
+- **Following Folio**: Folio 0188 (Page 169, Exercise 8, Harmonic Pencils §§ 351–353, and Fig. 95)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``168`` (running header ``168 / HARMONIC DIVISION / [Ch. VII, § 350``), displaying ``Fig. 94`` (illustrating Problem § 350), presenting the *Discussion* of Problem § 350 (existence and uniqueness criteria for a common harmonic conjugate pair), and seven ``EXERCISES`` (1–7) on metric identities of harmonic ranges.
+- **Document Headings on Folio**: ``EXERCISES``.
+- **Printed Figures**:
+  - ``Fig. 94``: Two intersecting circles :math:`XAB` (left) and :math:`XCD` (right) meeting at :math:`X` (top) and :math:`Y` (inner); horizontal line :math:`ABCD` cuts them in disjoint segments :math:`AB` and :math:`CD`; vertical radical axis :math:`XY` meets :math:`ABCD` at :math:`R`; a third circle centered at :math:`R` passes through :math:`P` (inside :math:`AB`), :math:`Q` (inside :math:`CD`), and point of tangency :math:`Z` on circle :math:`XAB`.
+- **Line-Break Hyphenations Resolved**: None on this page.
+- **Encoding Note**: The *Discussion* of § 350 and Exercises 1–7 are encoded in faithful mathematical RST preserving every formula, order of range letters (:math:`(ABCD) = -1` vs. :math:`(ACBD) = -1` in Exercise 6), and cross-reference (§ 348).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The *Discussion* of § 350 is the geometric manifestation of the real/complex dichotomy for fixed points of a 1D projective involution: non-overlapping pairs :math:`(A, B)` and :math:`(C, D)` determine a hyperbolic involution with two real fixed points :math:`P, Q`, whereas overlapping (interlaced) pairs determine an elliptic involution with no real common harmonic pair (and concentric segments yield :math:`R = \infty`, with common harmonic pair consisting of their common midpoint and the point at infinity). Notice Exercise 3 combines Exercise 3 of § 307 (:math:`OC^2 + OD^2 = CD^2 + 2\,OC \cdot OD`) directly with Newton's identity :math:`OC \cdot OD = OA^2` (§ 346).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``07_harmonic_division/0187.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

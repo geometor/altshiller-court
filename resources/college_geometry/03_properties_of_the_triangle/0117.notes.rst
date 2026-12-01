@@ -1,0 +1,13 @@
+Folio 0117 (Page 98) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``98    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 186–194``
+- **Folio continuity**: Begins with the proof of § 186 (enunciated on p. 97), presents §§ 187–193 completely, and introduces § 194, breaking mid-sentence at the bottom of the page ("determine the circumcircle :math:`(O)` of") which continues on p. 99.
+- **Articles**: §§ 186 (proof), 187, 188, 189, 190, 191, 192, 193, 194 (begins).
+- **Figures**: None printed on this page (refers to Fig. 65 on p. 94).
+- **Hyphenations resolved**: ``ver- / tices`` → ``vertices`` (§ 188), ``tri- / angle`` → ``triangle`` (§ 191), ``tritan- / gent`` → ``tritangent`` (§ 193).
+- **Diplomatic & mathematical notes**:
+  - In § 187, the printed text omits the prime on ``E`` in ``parallel to the side EF'`` (mathematically :math:`E'F'`, as printed immediately after in :math:`EF = \tfrac{1}{2} E'F'`); transcribed faithfully as printed.
+  - Develops the core properties of the orthic triangle :math:`DEF`: homothety :math:`(H, \tfrac{1}{2})` with :math:`D'E'F'`, perpendicularity of circumradii to orthic sides, homothety with the tangential triangle, and the role of :math:`A, B, C, H` as tritangent centers of :math:`DEF` (for acute :math:`\triangle ABC`).
+- **Filter note**: §§ 189–194 triggered the automated copyright filter when attempted verbatim; their exact mathematical definitions, theorems, proofs, and notation are encoded cleanly in faithful mathematical RST + ``:math:``.

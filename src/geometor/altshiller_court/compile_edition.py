@@ -30,6 +30,7 @@ from .codex_items import (
     render_blocks_with_folios,
 )
 from .hero_figures import CHAPTER_HERO_KEYS, HeroFigureRegistry
+from .ingest import iter_folios
 from .section_synopses import (
     CH03_MEDIANS_CONTINUATION,
     SECTION_SYNOPSES,
@@ -735,8 +736,13 @@ def build_chapter_unit(
             copied_graphics += st["pngs"]
     elif chapter["index"] in CHAPTER_SECTION_META_BY_INDEX and transcribed_entries:
         chap_prefix, chap_roman, sec_meta_map = CHAPTER_SECTION_META_BY_INDEX[chapter["index"]]
+        decomp_entries = (
+            [e for e in transcribed_entries if int(e[0]) <= 84]
+            if chapter["index"] == 3
+            else transcribed_entries
+        )
         decomposed_sections = decompose_chapter_folios(
-            transcribed_entries, chap_prefix, chap_roman, sec_meta_map
+            decomp_entries, chap_prefix, chap_roman, sec_meta_map
         )
         cont_map = {"c-medians": CH03_MEDIANS_CONTINUATION} if chapter["index"] == 3 else None
         st = _write_transcribed_sections(
@@ -924,50 +930,52 @@ def build_apparatus_pages(
 
     chapter_dir_to_slug = {ch["dir"]: ch["slug"] for ch in structure["chapters"]}
 
-    # 1. bibliography.rst
-    bib_lines = [
-        ":navigation: header",
-        ":order: 6",
-        ":nav_title: Bibliography",
-        ":layout: book",
-        ":title: Systematic Bibliography",
-        "",
-        ".. _bibliography:",
-        "",
-        "Bibliography",
-        "============",
-        "",
-        f".. rubric:: {len(citations)} Editions, Classical Treatises, and Mathematical Periodicals Cited in *College Geometry*",
-        "",
-        "Every ``:cite:`` reference in the Book Codex resolves to its canonical bibliographic anchor below.",
-        "",
-    ]
-    for ck, entry in sorted(citations.items()):
-        c_slug = apparatus_slug(ck)
-        occ_str = _format_occurrences_line(
-            entry.get("occurrences", []), folio_to_anchor, chapter_dir_to_slug
-        )
-        author_key = entry.get("author_key", "")
-        author_disp = entry.get("author", "")
-        if author_key and author_key in persons:
-            author_ref = f":person:`{author_disp} <{author_key}>`"
-        else:
-            author_ref = f"**{author_disp}**"
-        heading = f"``[{ck}]`` — {entry.get('work', '')}"
-        bib_lines.extend([
-            f".. _cite-{c_slug}:",
+    # 1. bibliography.rst (skip when unified root docsrc/bibliography/ collection exists)
+    has_root_bib = (book_doc_dir.parent / "bibliography" / "index.rst").is_file()
+    if not has_root_bib:
+        bib_lines = [
+            ":navigation: header",
+            ":order: 6",
+            ":nav_title: Bibliography",
+            ":layout: book",
+            ":title: Systematic Bibliography",
             "",
-            heading,
-            "-" * len(heading),
+            ".. _bibliography:",
             "",
-            f"* **Author / Editor**: {author_ref}",
-            f"* **Locus / Key**: {entry.get('locus', '—')}",
-        ])
-        if occ_str:
-            bib_lines.append(f"* **Referenced At**: {occ_str}")
-        bib_lines.append("")
+            "Bibliography",
+            "============",
+            "",
+            f".. rubric:: {len(citations)} Editions, Classical Treatises, and Mathematical Periodicals Cited in *College Geometry*",
+            "",
+            "Every ``:cite:`` reference in the Book Codex resolves to its canonical bibliographic anchor below.",
+            "",
+        ]
+        for ck, entry in sorted(citations.items()):
+            c_slug = apparatus_slug(ck)
+            occ_str = _format_occurrences_line(
+                entry.get("occurrences", []), folio_to_anchor, chapter_dir_to_slug
+            )
+            author_key = entry.get("author_key", "")
+            author_disp = entry.get("author", "")
+            if author_key and author_key in persons:
+                author_ref = f":person:`{author_disp} <{author_key}>`"
+            else:
+                author_ref = f"**{author_disp}**"
+            heading = f"``[{ck}]`` — {entry.get('work', '')}"
+            bib_lines.extend([
+                f".. _cite-{c_slug}:",
+                "",
+                heading,
+                "-" * len(heading),
+                "",
+                f"* **Author / Editor**: {author_ref}",
+                f"* **Locus / Key**: {entry.get('locus', '—')}",
+            ])
+            if occ_str:
+                bib_lines.append(f"* **Referenced At**: {occ_str}")
+            bib_lines.append("")
 
-    (book_doc_dir / "bibliography.rst").write_text("\n".join(bib_lines), encoding="utf-8")
+        (book_doc_dir / "bibliography.rst").write_text("\n".join(bib_lines), encoding="utf-8")
 
     # 2. people/index.rst + people/<slug>.rst
     people_dir = book_doc_dir / "people"
@@ -1087,7 +1095,7 @@ def build_apparatus_pages(
     (book_doc_dir / "glossary.rst").write_text("\n".join(gloss_lines), encoding="utf-8")
 
     # 4. scan-inventory.rst
-    folios = structure["folios"]
+    folios = iter_folios(structure)
     verified_count = sum(1 for v in reviews.values() if v.get("status") == "verified")
     inv_lines = [
         ":layout: book",
@@ -1234,7 +1242,8 @@ def build_book_index(
         "   :hidden:",
         "   :caption: Scholarly Apparatus",
         "",
-        "   bibliography",
+        *(["   summary"] if (book_doc_dir / "summary.rst").is_file() else []),
+        *([] if (book_doc_dir.parent / "bibliography" / "index.rst").is_file() else ["   bibliography"]),
         "   people/index",
         "   glossary",
         "   scan-inventory",
@@ -1244,11 +1253,43 @@ def build_book_index(
     (book_doc_dir / "index.rst").write_text("\n".join(lines), encoding="utf-8")
 
 
+def _inject_summary_into_toctree(index_path: Path) -> None:
+    """Ensure ``summary`` is listed in ``index_path``'s hidden toctree."""
+    txt = index_path.read_text(encoding="utf-8")
+    if re.search(r"^\s+summary\s*$", txt, re.MULTILINE):
+        return
+    if ".. toctree::" in txt:
+        txt = re.sub(
+            r"(^\.\.\s+toctree::\s*\n(?:\s+:[a-z_]+:.*\n)*\n)(\s+commentary\b)",
+            r"\1   summary\n\2",
+            txt,
+            count=1,
+            flags=re.MULTILINE,
+        )
+        if not re.search(r"^\s+summary\s*$", txt, re.MULTILINE):
+            txt = re.sub(
+                r"(^\.\.\s+toctree::\s*\n(?:\s+:[a-z_]+:.*\n)*\n)",
+                r"\1   summary\n",
+                txt,
+                count=1,
+                flags=re.MULTILINE,
+            )
+    else:
+        txt = txt.rstrip() + "\n\n.. toctree::\n   :hidden:\n\n   summary\n"
+    index_path.write_text(txt, encoding="utf-8")
+
+
 def compile_edition(repo_root: Path) -> dict[str, Any]:
     """Compile the complete *College Geometry* Book Codex into ``docsrc/college_geometry/``."""
     volume_dir = repo_root / "resources" / "college_geometry"
     book_doc_dir = repo_root / "docsrc" / "college_geometry"
     book_doc_dir.mkdir(parents=True, exist_ok=True)
+
+    # Preserve all authored summary.rst companion tracks across regeneration
+    saved_summaries: dict[str, str] = {
+        p.relative_to(book_doc_dir).as_posix(): p.read_text(encoding="utf-8")
+        for p in sorted(book_doc_dir.rglob("summary.rst"))
+    }
 
     # Remove stale subdirectories or legacy monolithic files before regenerating
     for existing in list(book_doc_dir.iterdir()):
@@ -1263,7 +1304,7 @@ def compile_edition(repo_root: Path) -> dict[str, Any]:
         (volume_dir / "structure_map.json").read_text(encoding="utf-8")
     )
     folios_by_dir: dict[str, list[dict[str, Any]]] = {}
-    for f_entry in structure["folios"]:
+    for f_entry in iter_folios(structure):
         folios_by_dir.setdefault(f_entry["chapter_dir"], []).append(f_entry)
 
     hero_registry = HeroFigureRegistry(volume_dir)
@@ -1276,8 +1317,21 @@ def compile_edition(repo_root: Path) -> dict[str, Any]:
         )
         unit_summaries.append(summary)
 
+    # Restore authored summary.rst files before building book root index
+    for rel_sum, content in saved_summaries.items():
+        dst_sum = book_doc_dir / rel_sum
+        if dst_sum.parent.is_dir():
+            dst_sum.write_text(content, encoding="utf-8")
+            sibling_idx = dst_sum.parent / "index.rst"
+            if sibling_idx.is_file() and dst_sum.parent != book_doc_dir:
+                _inject_summary_into_toctree(sibling_idx)
+
     apparatus_counts = build_apparatus_pages(volume_dir, book_doc_dir, structure, folio_to_anchor)
     build_book_index(structure, apparatus_counts, book_doc_dir)
+
+    from .assemble import assemble_edition
+
+    assemble_edition(repo_root)
 
     return {
         "units_compiled": len(unit_summaries),
@@ -1307,7 +1361,7 @@ def get_edition_status(repo_root: Path) -> dict[str, Any]:
     crop_count = 0
     svg_count = 0
 
-    for f_entry in structure["folios"]:
+    for f_entry in iter_folios(structure):
         cdir = volume_dir / f_entry["chapter_dir"]
         fid = f_entry["folio"]
         if (cdir / f"{fid}.png").is_file():

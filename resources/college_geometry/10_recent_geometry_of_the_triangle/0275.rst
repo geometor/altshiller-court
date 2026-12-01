@@ -1,0 +1,46 @@
+:folio: 0275
+:page: 256
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 256
+:language: en
+:status: ok
+
+Let the lines through :math:`A` parallel to :math:`BG` and :math:`CG` intersect :math:`BC` at :math:`D` and :math:`E`, respectively, and let :math:`A'` be the midpoint of :math:`BC`. Then
+
+.. math::
+
+   A'B : BD = A'G : GA = A'C : CE = 1 : 2,
+
+so that
+
+.. math::
+
+   BD = CE = BC = a,
+
+which determines the points :math:`D` and :math:`E` directly.
+
+Moreover, by § 558,
+
+.. math::
+
+   \angle DAB = \angle GBA = \angle KBA', \qquad \angle CAE = \angle GCA = \angle KCA'.
+
+Thus the known segments :math:`BD` and :math:`CE` subtend known angles at :math:`A`, so :math:`A` lies on two known circular arcs (locus 7, § 11). Accordingly, the problem may admit two, one, or no solutions.
+
+**586. Theorem.** *The Lemoine point of a triangle is the common point of the lines joining the midpoints of the sides to the midpoints of the corresponding altitudes.*
+
+Vertex :math:`A` and the foot :math:`P` of the symmedian :math:`AP` harmonically separate the symmedian point :math:`K` from the pole :math:`D` of :math:`BC` with respect to the circumcircle :math:`(O)` of :math:`\triangle ABC` (§ 582). Hence :math:`A'(APKD) = -1`, where :math:`A'` is the midpoint of :math:`BC`. Since the altitude :math:`AA_h` is parallel to :math:`A'D`, the line :math:`A'K` bisects :math:`AA_h` (§ 351). The same holds for the other two altitudes.
+
+**587. Theorem.** *The isotomic conjugate of the orthocenter of a triangle is the Lemoine point of its anticomplementary triangle.*
+
+The altitude :math:`A'D'` of the anticomplementary triangle :math:`A'B'C'` of :math:`\triangle ABC` intersects :math:`BC` at the isotomic point :math:`P` of the foot :math:`D` of altitude :math:`AD` of :math:`\triangle ABC`, and :math:`P` is the midpoint of :math:`A'D'`. At the same time, :math:`A` is the midpoint of :math:`B'C'`. Therefore, in :math:`\triangle ABC`, :math:`AP` is the isotomic cevian of :math:`AD`, while in :math:`\triangle A'B'C'`, :math:`AP` joins the midpoint :math:`A` of side :math:`B'C'` to the midpoint :math:`P` of altitude :math:`A'D'`. The same reasoning applies to :math:`BQ` and :math:`CR`, proving the theorem (§ 586).
+
+EXERCISES
+~~~~~~~~~
+
+1. Let :math:`DEF` be the orthic triangle of :math:`\triangle ABC`. Prove that the symmedian points of triangles :math:`AEF, BFD, CDE` lie on the medians of :math:`\triangle ABC`.
+
+2. Given :math:`\triangle ABC`, prove that there exist three other triangles :math:`A'BC, B'CA, C'AB`, each sharing one side and the Lemoine point :math:`K` with :math:`\triangle ABC`, and prove that the lines :math:`AA', BB', CC'` are concurrent.
+
+3. Prove that the perpendicular distances from the vertices of a triangle to its Lemoine axis are proportional to the squares of the corresponding altitudes.

@@ -1,0 +1,11 @@
+Folio 0101 (Page 82) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``82    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 143, 144``
+- **Folio continuity**: Begins with *Note.* concluding § 143 from p. 81, then begins § 144 (*Data.*), part (a), ending after the datum :math:`R, a, r_a - r`; § 144 continues on p. 83.
+- **Articles**: §§ 143 (continued), 144 (part a).
+- **Figures**:
+  - **Fig. 55**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`. Horizontal line :math:`BC` extended to :math:`X_c` (left) and :math:`X_b` (right). Vertical diameter :math:`KK'` of :math:`(O)` perpendicular to :math:`BC` at midpoint :math:`A'`, with :math:`K'` above and :math:`K` below. Internal angle bisector :math:`A I K I_a` and external angle bisector :math:`I_c A K' I_b`. Perpendiculars :math:`I_c X_c`, :math:`I X`, :math:`I_a X_a` (extended upward to :math:`J`), and :math:`I_b X_b` to line :math:`BC`. Dashed horizontal segment :math:`I K'' J` parallel to :math:`BC` intersecting :math:`KK'` at :math:`K''` and :math:`I_a X_a` produced at :math:`J`.
+- **Hyphenations resolved**: None (note that Fig. 55 interrupts the opening sentence of § 144 between "tritangent" and "centers"; joined smoothly in the RST transcription).
+- **Mathematical notes**: Establishes :math:`A'K = \tfrac{1}{2}(r_a - r)` using the midline of triangle :math:`I J I_a`, yielding the constructive datum :math:`R, a, r_a - r`.

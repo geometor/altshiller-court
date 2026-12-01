@@ -1,0 +1,10 @@
+Folio 0102 (Page 83) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 144–148]    TRITANGENT CIRCLES    83``
+- **Folio continuity**: Continues § 144 from p. 82 with part (b), presents §§ 145–147 completely, and begins § 148, breaking after the displayed equation ending with a semicolon (:math:`\angle DCI = \dots = 90^\circ - \tfrac{1}{2} B;`) which continues on p. 84.
+- **Articles**: §§ 144 (part b), 145, 146, 147, 148 (begins).
+- **Figures**: None printed on this page (refers to Fig. 55 on p. 82 and Fig. 56 on p. 84).
+- **Hyphenations resolved**: ``circum- / radius`` → ``circumradius`` (in § 146).
+- **Mathematical notes**: § 145 establishes :math:`r_a + r_b + r_c = r + 4R`; § 146 proves Carnot's Theorem (:math:`OA' + OB' + OC' = R + r`, signed for obtuse triangles); §§ 147–148 give triangle constructions from :math:`(a, R, r)` and :math:`(B, b + c, r)`.

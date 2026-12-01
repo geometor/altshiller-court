@@ -1,0 +1,13 @@
+Folio 0111 (Page 92) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``92    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 173, 174``
+- **Folio continuity**: Begins with Figs. 62 (illustrating § 172 from p. 91) and 63, presents § 173 completely, and introduces Fig. 64 and § 174; § 174 continues on p. 93.
+- **Articles**: §§ 173, 174 (begins).
+- **Figures**:
+  - **Fig. 62**: Triangle :math:`ABC` with incircle :math:`(I)` touching :math:`BC` at :math:`X`, midpoint :math:`A'` of :math:`BC`, excircle contact point :math:`X_a`, altitude from :math:`B` to :math:`AC`, perpendicular from :math:`A'` to :math:`AC` with circular arc :math:`(A', \tfrac{1}{2} h_b)`, and dashed segments :math:`IX` and :math:`I X_a`.
+  - **Fig. 63**: Triangle :math:`ABC` on horizontal line :math:`U' X_c D B U C X_b` with dashed altitude :math:`AD`, internal bisector :math:`AU`, external bisector :math:`U' I_c A I_b`, and dashed perpendiculars :math:`I_c X_c` and :math:`I_b X_b`.
+  - **Fig. 64**: Triangle :math:`ABC` (obtuse at :math:`B`) on horizontal line :math:`D B X U X_a C` with altitude :math:`AD`, internal bisector :math:`A I U I_a`, and perpendiculars :math:`IX` and :math:`I_a X_a`.
+- **Hyphenations resolved**: ``sepa- / rated`` → ``separated`` (in § 173); ``harmoni- / cally`` → ``harmonically``, ``there- / fore`` → ``therefore`` (in § 174).
+- **Mathematical notes**: Both §§ 173 and 174 exploit the harmonic separation of tritangent centers by a vertex and angle-bisector trace, projected orthogonally onto line :math:`BC`.

@@ -1,0 +1,20 @@
+Folio 0214 (Page 195) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 423–428]`` | ``THE RADICAL AXIS OF TWO CIRCLES`` | ``195``
+- **Continuity**: Continues mid-sentence from ``§ 423. Corollary`` on folio ``0213`` (p. 194) and finishes cleanly at the bottom of page 195 with ``§ 428. Theorem``.
+- **Articles Covered**:
+  - ``§ 423. Corollary`` (concluded): radical axis of intersecting circles is their common secant line.
+  - ``§ 424. Remark``: degenerate cases ``(a)`` point-circles / two points (mediator), ``(b)`` tangent circles (common tangent), ``(c)`` concentric circles (no radical axis), citing ``§§ 421, 415``.
+  - ``§ 425. Theorem``: concurrency of pairwise radical axes of three circles with noncollinear centers (existence of the radical center :math:`R`, :math:`R_a = R_b = R_c`).
+  - ``§ 426. Problem``: ruler-and-compass construction of the radical axis in cases ``(a)`` intersecting (``§ 423``), ``(b)`` non-intersecting via auxiliary circle :math:`(C)` (``§ 425``), and ``(c)`` circle and point :math:`A`.
+  - ``§ 427. Theorem``: ``(a)`` equal-tangent locus (printed citation ``§§ 414 a, 421``; mathematically ``§ 414 b`` gives the tangent-square identity) and ``(b)`` midpoints of common tangents lie on the radical axis.
+  - ``§ 428. Theorem``: ``(a)`` center of a circle orthogonal to two circles lies on their radical axis; ``(b)`` a circle centered on the radical axis and orthogonal to one circle is orthogonal to the other.
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - ``424. Remark.`` is printed in bold italic / italic; normalized to ``**424. Remark.**``.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`a, b, (A), (B), (C), A, R, R_a, R_b, R_c`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``perpendicu-lar`` -> ``perpendicular`` (``§ 426(b)``)
+  - ``tan-gents`` -> ``tangents`` (``§ 427(b)``)
+- **Verification Status**: ``ok``

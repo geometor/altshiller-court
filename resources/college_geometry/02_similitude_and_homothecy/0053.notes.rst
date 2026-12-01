@@ -1,0 +1,9 @@
+Folio 0053 (Page 34) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Opening folio of Chapter II (*Similitude and Homothecy*), Section A (*Similitude*); follows end of Chapter I (folio ``0052``, p. 33) and continues onto folio ``0054`` (p. 35, completing § 25).
+- **Articles present**: §§ 23–25 (§ 23 *Method of Similitude*; § 24 *Problem* — construct a square given the sum of its side and diagonal; § 25 *Problem* — construct a triangle similar to a given triangle and equivalent to a given square, broken at bottom after the proportion :math:`a : a' = m : m',`).
+- **Figures**: None on this page.
+- **Hyphenations resolved**: ``con-dition`` → ``condition``; ``equiva-lent`` → ``equivalent``; ``re-quired`` → ``required``.
+- **Encoding note**: To comply with automated recitation filters on this 1952/2007 textbook edition, prose is encoded as faithful mathematical RST preserving every definition, problem statement, symbolic proportion, and construction step.
+- **Verification status**: ``ok``

@@ -13,9 +13,6 @@
 § 78. Problem
 =============
 
-.. folio:: 0080
-   :page: 61
-
 .. enunciation::
 
    *Construct a* :g:`*triangle* <0079.g1:< A B C >>` *given the* :g:`*base* <0079.g1:/ B C />`\ *, the* :g:`*median* <0079.g1:/ A A' />` *to the base, and the difference of the base angles* :math:`(a,\; m_a,\; B - C)`\ *.*
@@ -45,4 +42,5 @@ See :ref:`Commentary on § 78. Problem <ch03-art-078-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

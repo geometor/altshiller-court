@@ -1,0 +1,38 @@
+:folio: 0056
+:page: 37
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 37
+:language: en
+:status: ok
+
+Along one ray of an arbitrary angle :math:`A`, mark :math:`AM = m`, and along the other ray lay off :math:`AP = p`, :math:`PQ = q`, and :math:`QT = t`. Parallels drawn through :math:`P` and :math:`Q` to :math:`MT` intersect :math:`AM` at points :math:`X, Y` giving :math:`AX = a`, :math:`XY = b`, and :math:`YM = c`.
+
+**§ 30. Definition.** Given two triangles :math:`\triangle ABC` and :math:`\triangle A'B'C'` with :math:`\angle A = \angle A'`, :math:`\angle B = \angle B'`, :math:`\angle C = \angle C'`, if the cyclic orientation of :math:`A, B, C` is counterclockwise while that of :math:`A', B', C'` is clockwise (or vice versa), the triangles are called *inversely similar*.
+
+If :math:`A, B, C` and :math:`A', B', C'` share the same sense of rotation, the triangles are *directly similar*.
+
+**Exercises**
+
+1. If two triangles have two pairs of sides proportional, and the angle opposite the longer of the two considered sides in one triangle equals the corresponding angle in the other, prove that the triangles are similar. Analyze the case in which the equal angle is opposite the shorter side.
+2. Prove that two triangles whose corresponding sides are mutually perpendicular are similar.
+
+Construct a triangle, given:
+
+3. :math:`A, B, 2p`.
+4. :math:`A, B, b + c`.
+5. :math:`A, B, h_a - h_b`.
+6. :math:`a : b : c, R`.
+7. :math:`A, a : c, h_c`.
+8. :math:`A, a : b, 2p`.
+9. :math:`B - C, a : (b + c), m_a + m_b`.
+10. :math:`a : b, b : c, t_a + t_b - t_c`.
+
+11. Construct a triangle given an angle, its bisector, and the ratio of the segments into which that bisector divides the opposite side.
+12. Construct a right triangle given its perimeter and the ratio of the squares of its two legs.
+13. Construct a triangle given its area and the angles formed by a median with the two adjacent sides.
+14. Construct a parallelogram given its area and the ratios of one side to each of the two diagonals.
+15. Given a circle and two extended radii, draw a tangent segment between the two lines that is divided by its point of tangency in a given ratio.
+16. Inscribe an isosceles triangle in a given circle given the sum of its base and altitude.
+17. Construct a triangle given :math:`a`, :math:`A`, and :math:`mb + nc = s`, where :math:`m` and :math:`n` are given constants.
+18. If an angle of one triangle equals an angle of a second triangle while a second angle of the first is supplementary to a second angle of the other, prove that the sides opposite the equal angles are proportional to the sides opposite the supplementary angles.

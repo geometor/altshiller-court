@@ -1,0 +1,28 @@
+:folio: 0298
+:page: 279
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 279
+:language: en
+:status: ok
+
+4. Let :math:`A', A''`; :math:`B', B''`; and :math:`C', C''` denote the points where the lines connecting the vertices of :math:`\triangle ABC` to the two Brocard points intersect the circumcircle of :math:`\triangle ABC`, and let :math:`K, K', K''` be the Lemoine points of triangles :math:`ABC, A'B'C', A''B''C''`. Prove that each of the lines :math:`KK'` and :math:`KK''` passes through a Brocard point of :math:`\triangle ABC`.
+
+b. THE BROCARD CIRCLE
+---------------------
+
+**666. Definition.** The circle :math:`(OK)` drawn on the segment joining the circumcenter :math:`O` and the symmedian point :math:`K` of :math:`\triangle ABC` as diameter is called the *Brocard circle* of :math:`\triangle ABC` (Fig. 150).
+
+The mediators of the sides :math:`BC, CA, AB` intersect the Brocard circle :math:`(OK)` a second time in the vertices :math:`A_1, B_1, C_1` of *Brocard's first triangle* :math:`A_1B_1C_1` of :math:`\triangle ABC`.
+
+The symmedians :math:`AK, BK, CK` of :math:`\triangle ABC` intersect :math:`(OK)` a second time in the vertices :math:`A_2, B_2, C_2` of *Brocard's second triangle* :math:`A_2B_2C_2` of :math:`\triangle ABC`.
+
+**667. Theorem.** *The two Brocard points of a triangle lie on its Brocard circle.*
+
+Since :math:`\angle KA_1O` is a right angle (Fig. 150), :math:`KA_1` is parallel to :math:`BC`, and therefore :math:`A_1A'` equals the perpendicular distance from :math:`K` to :math:`BC`. Consequently, by § 574,
+
+.. math::
+
+   \text{(1)} \qquad A_1A' : BC = B_1B' : CA = C_1C' : AB.
+
+We now prove that the point of intersection :math:`P` of :math:`AC_1` and :math:`BA_1` lies on the circle :math:`(OK)`.

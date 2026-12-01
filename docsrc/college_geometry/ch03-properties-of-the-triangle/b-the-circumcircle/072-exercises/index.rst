@@ -13,9 +13,6 @@
 § 72. Exercises (1–15)
 ======================
 
-.. folio:: 0078
-   :page: 59
-
 Construct a triangle, given:
 
 1. :math:`R,\; A,\; b^2 + c^2`.
@@ -41,4 +38,5 @@ See :ref:`Commentary on § 72. Exercises (1–15) <ch03-art-072-exercises-commen
 .. toctree::
    :hidden:
 
+   summary
    commentary

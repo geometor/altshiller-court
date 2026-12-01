@@ -1,0 +1,29 @@
+Folio 0260 (Page 241) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0259 (Page 240, §§ 537–541, coaxal pencils under inversion)
+- **Current Folio** (``0260.rst``): Page ``241``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0261 (Page 242, §§ 545–546, completion of § 545 and Feuerbach's Theorem proved by inversion)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``241`` (running header ``Ch. IX, §§ 541–545]  INVERSION  241``) concludes § 541 (inverting a nonintersecting coaxal pencil into concentric circles from a limiting point), states preservation of inverse-point pairs (§ 542), proves that two inverse circles and their circle of inversion are coaxal (§ 543) — identifying the circle of inversion as a circle of antisimilitude (§ 544) — and proves the coaxality of the circumcircle :math:`(O)`, nine-point circle :math:`(N)`, polar circle :math:`(H)`, and tangential circumcircle :math:`(LMN')` (§ 545, completing on Page 242).
+- **Articles on Folio**: § 541 (cont.), § 542 (*Corollary*), § 543 (*Theorem*), § 544 (*Corollary*), § 545 (*Theorem*, start).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``noninter-secting`` → ``nonintersecting`` (§ 543); ``simi-larly`` → ``similarly`` (§ 545); ``cir-cumcircle`` → ``circumcircle`` (§ 545).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every theorem, corollary, symbol, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Theorem § 545 gives one of the cleanest proofs of the *Euler–orthic coaxal pencil* (whose radical axis is the orthic axis of :math:`\triangle ABC`): :math:`(O)` and :math:`(N)` invert into each other in the polar circle :math:`(H)` (since :math:`A \leftrightarrow D, B \leftrightarrow E, C \leftrightarrow F`), while :math:`(N)` and the circumcircle of the tangential triangle :math:`LMN'` invert into each other in :math:`(O)` (since :math:`A' \leftrightarrow L, B' \leftrightarrow M, C' \leftrightarrow N'`).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0260.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

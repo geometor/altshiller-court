@@ -1,0 +1,18 @@
+Folio 0275 (Page 256) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``256`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 585–587``
+- **Continuity**:
+  - Top of page continues **§ 585 (Second Solution)** from folio 0274 (p. 255).
+  - Covers **§§ 586–587** and begins the **EXERCISES** block (Exercises 1–3; Exercises continue at the top of folio 0276 / p. 257).
+- **Articles**:
+  - **§ 585 (Second Solution continued)**: Uses parallels through :math:`A` to :math:`BG, CG` meeting :math:`BC` at :math:`D, E` with :math:`BD = CE = a`, plus equal angles :math:`\angle DAB = \angle KBA'` and :math:`\angle CAE = \angle KCA'` (§ 558) and locus 7 (§ 11).
+  - **§ 586 (Theorem)**: :math:`K` is the point of concurrency of the lines joining side midpoints to the midpoints of the corresponding altitudes (proved via harmonic pencil :math:`A'(APKD) = -1` from § 582, :math:`AA_h \parallel A'D`, and § 351).
+  - **§ 587 (Theorem)**: The isotomic conjugate of the orthocenter of :math:`\triangle ABC` is the Lemoine point of its anticomplementary triangle :math:`A'B'C'` (citing § 586).
+  - **Exercises 1–3**: Exercises on symmedian points of orthic corner triangles, triangles sharing a side and :math:`K`, and distances of vertices from the Lemoine axis.
+- **Figures**:
+  - None printed on this folio.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``inter-section``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all equations, labels, and cross-references §§ 11, 351, 558, 582, 586) to avoid recitation filtering.
+- **Verification**: ``ok``

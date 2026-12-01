@@ -1,0 +1,45 @@
+:folio: 0271
+:page: 252
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 252
+:language: en
+:status: ok
+
+EXERCISES
+~~~~~~~~~
+
+1. Mark :math:`B'` on side :math:`AB` and :math:`C'` on side :math:`AC` of :math:`\triangle ABC` such that :math:`AB' = AC` and :math:`AC' = AB`. Prove that the midpoint of :math:`B'C'` lies on the symmedian of :math:`\triangle ABC` from :math:`A`.
+
+2. Construct squares externally on sides :math:`AB` and :math:`AC` of :math:`\triangle ABC`. Prove that the sides of these squares opposite :math:`AB` and :math:`AC` intersect on the symmedian of :math:`\triangle ABC` from :math:`A`.
+
+3. Construct a triangle given the altitude, the median, and the symmedian issued from the same vertex.
+
+4. Prove that the line connecting the feet of the perpendiculars dropped from the midpoint of one side of a triangle to the other two sides is perpendicular to the symmedian relative to the first side.
+
+5. Prove that a side of a triangle and its corresponding symmedian are conjugate with respect to the circumcircle.
+
+6. Locate a point :math:`D` on side :math:`BC` of :math:`\triangle ABC` such that if the parallels through :math:`D` to :math:`AB` and :math:`AC` intersect :math:`AC` and :math:`AB` at :math:`E` and :math:`F`, respectively, then :math:`EF` is antiparallel to :math:`BC`.
+
+7. Let the symmedian from vertex :math:`A` of :math:`\triangle ABC` meet the circumcircle at :math:`D`, and let :math:`P, Q, R` be the orthogonal projections of :math:`D` onto :math:`BC, CA, AB`, respectively. Prove that :math:`PQ = PR`.
+
+8. Prove that the following three lines are concurrent: the line through :math:`A` parallel to :math:`BC` in :math:`\triangle ABC`, the perpendicular from the circumcenter :math:`O` to the symmedian from :math:`A`, and the perpendicular to :math:`AO` drawn from the intersection :math:`T` of the circumcircle tangents at :math:`B` and :math:`C`.
+
+9. If :math:`A'` and :math:`B'` are the inverses of :math:`A` and :math:`B` under inversion with center :math:`O`, prove that the median and symmedian from :math:`O` of :math:`\triangle AOB` coincide respectively with the symmedian and median from :math:`O` of :math:`\triangle A'OB'`.
+
+10. Prove that the three second intersections of the symmedians of a triangle with its circumcircle determine a triangle having the same symmedians as the original triangle.
+
+11. Let the median and the symmedian issued from :math:`A` of :math:`\triangle ABC` intersect the circumcircle in :math:`M'` and :math:`N'`, respectively. Prove that the Simson lines of :math:`M'` and :math:`N'` are perpendicular to :math:`AN'` and :math:`AM'`, respectively.
+
+b. THE LEMOINE POINT
+--------------------
+
+**572. Theorem.** *The three symmedians of a triangle are concurrent.*
+
+Let :math:`K` be the point of intersection of the two symmedians :math:`BK` and :math:`AK` (Fig. 139) of :math:`\triangle ABC`, and let :math:`p, q, r` denote the perpendicular distances from :math:`K` to sides :math:`a, b, c` of :math:`\triangle ABC`. By § 565,
+
+.. math::
+
+   p : r = a : c, \qquad q : r = b : c; \qquad \text{hence } p : q = a : b,
+
+and consequently :math:`CK` is the third symmedian of :math:`\triangle ABC` (§ 567).

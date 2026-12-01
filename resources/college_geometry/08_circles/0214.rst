@@ -1,0 +1,41 @@
+:folio: 0214
+:page: 195
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 195
+:language: en
+:status: ok
+
+hence: *The radical axis of two intersecting circles is the straight line joining their points of intersection.*
+
+**424. Remark.** (a) Theorem § 421 still holds when :math:`a` or :math:`b` (or both) equals zero (§ 415); accordingly, one may speak of the radical axis of a circle and a point, or of two points, in which latter case the radical axis is the perpendicular bisector (mediator) of the segment connecting them.
+
+(b) The radical axis of two tangent circles is their common tangent at the point of contact.
+
+(c) Two concentric circles possess no (finite) radical axis.
+
+**425. Theorem.** *The pairwise radical axes of three circles whose centers are not collinear are concurrent.*
+
+Let the radical axis of :math:`(A), (B)` intersect the radical axis of :math:`(A), (C)` at :math:`R`, and denote by :math:`R_a, R_b, R_c` the powers of :math:`R` with respect to :math:`(A), (B), (C)`, respectively. Then:
+
+.. math::
+
+   R_a = R_b \quad \text{and} \quad R_a = R_c; \quad \text{hence} \quad R_b = R_c,
+
+meaning :math:`R` also lies on the radical axis of :math:`(B), (C)`, which establishes the theorem.
+
+**426. Problem.** *Construct the radical axis of two given circles.*
+
+(a) When the two circles intersect, the line passing through their points of intersection is their radical axis (§ 423).
+
+(b) When the two given circles :math:`(A)` and :math:`(B)` do not intersect, draw any convenient auxiliary circle :math:`(C)` intersecting both :math:`(A)` and :math:`(B)`. Let :math:`R` be the intersection of the common chord of :math:`(A), (C)` with the common chord of :math:`(B), (C)`. Then the radical axis of :math:`(A)` and :math:`(B)` is the perpendicular from :math:`R` (§ 425) to the line of centers :math:`AB`.
+
+(c) If :math:`(A)` degenerates to a point :math:`A`, draw any auxiliary circle :math:`(C)` passing through :math:`A` and intersecting :math:`(B)`. Let the tangent to :math:`(C)` at :math:`A` intersect the common chord of :math:`(C)` and :math:`(B)` at :math:`R`. The perpendicular from :math:`R` to :math:`AB` is the desired radical axis.
+
+**427. Theorem.** *(a) The locus of a point from which tangents of equal length can be drawn to two circles is the radical axis of those circles (§§ 414 a, 421).*
+
+*(b) When two circles have common tangents, the midpoints of those common tangent segments lie on the radical axis of the two circles.*
+
+**428. Theorem.** *(a) Every circle orthogonal to two given circles has its center on their radical axis.*
+
+*(b) Any circle whose center lies on the radical axis of two given circles and which is orthogonal to one of them is necessarily orthogonal to the other.*

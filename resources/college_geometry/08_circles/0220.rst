@@ -1,0 +1,37 @@
+:folio: 0220
+:page: 201
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 201
+:language: en
+:status: ok
+
+8. If a circle :math:`(L)` is orthogonal to two given circles :math:`(A)` and :math:`(B)`, prove that the radical axes of the pairs :math:`(L), (A)` and :math:`(L), (B)` intersect at the pole of the line of centers :math:`AB` with respect to :math:`(L)` and meet :math:`AB` at the poles of the radical axis of :math:`(A), (B)` with respect to :math:`(A)` and :math:`(B)`, respectively.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. Prove that the radical axis of two circles is equidistant from the two radical axes formed by each of those circles with the circle described on their line of centers as diameter.
+
+2. Prove that if a straight line intersects two orthogonal circles in two harmonically separated pairs of points, it must pass through the center of at least one of the two circles (or both).
+
+3. Two variable circles remain mutually tangent while touching a given straight line at two fixed points. Prove that the midpoint of their second external common tangent traces a circle.
+
+4. Two variable circles whose radii maintain a constant ratio are tangent to a given straight line at two fixed points on the same side of the line. Find the locus of the intersection of their other external common tangent with their radical axis.
+
+5. A line antiparallel to the base :math:`BC` of triangle :math:`ABC` meets :math:`AB, AC` at :math:`P, Q`, while a line parallel to :math:`BC` meets :math:`AB, AC` at :math:`E, F`. Prove that as :math:`EF` varies, the radical axis of the circles :math:`BFQ` and :math:`CEP` remains fixed.
+
+6. Given points :math:`A` on circle :math:`(P)` and :math:`B` on circle :math:`(Q)`, construct a point :math:`C` on their radical axis :math:`r` such that if :math:`CA, CB` meet :math:`(P), (Q)` again at :math:`E, F`, respectively, then :math:`EF` is perpendicular to :math:`r`.
+
+7. Let :math:`R, R'` be the midpoints of the tangents :math:`OP, OP'` drawn from :math:`O` to a given circle. If the chord of contact of the tangents from a point :math:`T` on :math:`RR'` to the circle intersects :math:`RR'` at :math:`U`, prove that :math:`\angle TOU` is a right angle.
+
+G. COAXAL CIRCLES
+=================
+
+**440. Definition.** A family of circles is said to form a *coaxal pencil* when every pair of circles in the family shares the same fixed line as its radical axis.
+
+That common fixed line is called the *radical axis*, or briefly the *axis*, of the coaxal pencil.
+
+**441. Determination of a Coaxal Pencil.** To specify a coaxal pencil, one circle :math:`(A)` and the radical axis :math:`r` may be chosen arbitrarily. Another circle :math:`(B)` belongs to this pencil if and only if the radical axis of :math:`(A)` and :math:`(B)` coincides with :math:`r`; indeed, if a third circle :math:`(C)` likewise shares the radical axis :math:`r` with :math:`(A)`, then :math:`r` is automatically the radical axis of :math:`(B)` and :math:`(C)`.
+
+Equivalently, a coaxal pencil is uniquely determined by choosing two arbitrary circles :math:`(A)` and :math:`(B)`, whose radical axis serves as the radical axis of the entire pencil.

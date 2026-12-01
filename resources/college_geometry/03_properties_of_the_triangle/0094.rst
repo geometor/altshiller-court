@@ -1,0 +1,41 @@
+:folio: 0094
+:page: 75
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 75
+:language: en
+:status: ok
+
+Let :math:`U` be the intersection of the internal bisector :math:`AII_a` with side :math:`BC` (Fig. 51). In :math:`\triangle BAU`, the internal and external bisectors :math:`BI` and :math:`BI_a` of :math:`\angle B` intersect base :math:`AU` at :math:`I` and :math:`I_a`, which therefore divide :math:`AU` harmonically.
+
+The same reasoning applies to every other pair of tritangent centers.
+
+*(Fig. 51)*
+
+**§ 121. Theorem.** *A tritangent center situated on an internal (respectively, external) angle bisector of a triangle divides that bisector segment in the ratio of the sum (respectively, difference) of the two sides enclosing the angle to the side opposite that angle.*
+
+Let :math:`U` and :math:`U'` be the traces of :math:`AI` and :math:`AI_c` on line :math:`BC` (Fig. 51). In :math:`\triangle ABC`:
+
+.. math::
+
+   \begin{aligned}
+   BU : CU &= c : b, & BU' : CU' &= c : b, \\
+   BU : (BU + CU) &= c : (b + c), & BU' : (CU' - BU') &= c : (b - c), \\
+   BU : a &= c : (b + c), & BU' : a &= c : (b - c).
+   \end{aligned}
+
+Applying the angle-bisector theorem in :math:`\triangle ABU` and :math:`\triangle ABU'` yields:
+
+.. math::
+
+   AI : IU = c : BU, \qquad AI_c : U'I_c = c : BU'.
+
+Substituting the expressions for :math:`BU` and :math:`BU'` gives:
+
+.. math::
+
+   AI : IU = (b + c) : a, \qquad AI_c : I_cU' = (b - c) : a.
+
+The proof for the remaining bisectors is identical.
+
+**§ 122. Theorem.** *Any two tritangent centers of a triangle form the endpoints of a diameter of a circle passing through the two vertices of the triangle not collinear with those two centers.*

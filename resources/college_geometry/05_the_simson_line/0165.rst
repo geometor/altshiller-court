@@ -1,0 +1,25 @@
+:folio: 0165
+:page: 146
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 146 (§§ 293–297)
+:language: en
+:status: ok
+
+Now the inscribed angle :math:`KBK'` is measured by half the arc :math:`KK'`, and :math:`\text{arc } KK' = \text{arc } PP'`; hence the proposition.
+
+.. rubric:: Fig. 85
+
+**294. Corollary.** *The perpendiculars (or parallels) through the points* :math:`P, P'` *to the Simson lines* :math:`P'(ABC), P(ABC)`, *respectively, intersect on the circumcircle of the triangle* :math:`ABC`.
+
+**295. Theorem.** *The Simson lines of two diametrically opposite points are perpendicular to each other and intersect on the nine-point circle of the triangle.*
+
+If the points :math:`P, P'` (Fig. 85) are diametrically opposite, the angle between their simsons :math:`p, p'` is measured by one fourth of the circumference (§ 293).
+
+The midpoints :math:`Q, Q'` of the segments :math:`HP, HP'` correspond to the points :math:`P, P'` in the homothecy :math:`(H, \frac{1}{2})`; hence the line :math:`QQ'` corresponds to :math:`PP'` in this homothecy, and therefore :math:`QQ'` is a diameter of the nine-point circle :math:`(N)` of :math:`ABC` (§ 210). Now the two rectangular simsons :math:`p, p'` pass through the points :math:`Q, Q'`, respectively (§ 290), hence they intersect on the circle :math:`(N)`.
+
+**296. Remark.** *Two rectangular Simson lines meet a side of the triangle in two isotomic points.*
+
+For these two points are the projections upon the side considered of the ends of a diameter of the circumcircle of the triangle.
+
+**297. Corollary.** *For a triangle* :math:`ABC`, *the nine-point circle is the locus of intersections of pairs of Simson lines* :math:`P(ABC), P'(ABC)` *belonging to diametrically opposite points* :math:`P, P'` *on its circumcircle.*

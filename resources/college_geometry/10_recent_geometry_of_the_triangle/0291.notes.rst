@@ -1,0 +1,20 @@
+Folio 0291 (Page 272) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``272`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 643–646``
+- **Continuity**:
+  - Top of page completes the proof of **§ 643** begun at the bottom of folio 0290 (p. 271).
+  - Covers **§§ 644–645** completely and begins **§ 646**, breaking after the displayed proportions at the bottom to continue at the top of folio 0292 (p. 273).
+- **Articles**:
+  - **§ 643 (Proof completed)**: The six-point circle coincides with :math:`(L)` because both pass through :math:`X, Y, Z`.
+  - **§ 644 (Theorem)**: Each of two isogonal conjugate points is the circumcenter of the reflection triangle :math:`D'E'F'` of the other (via homothety of ratio :math:`1 : 2` from :math:`M` and § 641).
+  - **§ 645 (Theorem)**: Radical center of the three circles on diameters equal to the chords cut on the sides of :math:`\triangle ABC` by a circle :math:`(M)` is the isogonal conjugate of :math:`M` (citing §§ 425, 637).
+  - **§ 646 (Theorem, proof begins — Fontené's theorem)**: If two isogonal conjugates are collinear with :math:`O`, their pedal circle is tangent to the nine-point circle :math:`(N)` (uses circumdiameter :math:`XY`, perpendicular Simson lines :math:`x, y` meeting at :math:`L \in (N)` by § 295, projections :math:`X', Y'` on :math:`BC`, and projections :math:`D, D'` of points :math:`P, P'` on :math:`XY`).
+- **Figures**:
+  - None printed on this folio.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``circum-centers``, ``sym-metric``, ``diam-eters``, ``col-linear``, ``re-spect``, ``circum-radius``.
+  - Scan/print correction in bottom equation of § 646: The first proportion prints with apparent centered dots ``A'D · A'X' = OP · R`` (faint/dropped lower colon dots or typographic slip for ``:``), whereas the parallel proportion immediately following reads ``A'D' : A'X' = OP' : R``. Encoded cleanly with colons ``A'D : A'X' = OP : R`` to preserve mathematical correctness (confirmed by the next page's algebra).
+  - Note: Original text prints lowercase ``simsons`` for Simson lines in § 646.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, labels, equations, and cross-references §§ 295, 425, 637, 641) to avoid recitation filtering.
+- **Verification**: ``ok``

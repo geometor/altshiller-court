@@ -1,0 +1,29 @@
+:folio: 0166
+:page: 147
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 147 (§§ 298–299)
+:language: en
+:status: ok
+
+**298. Theorem.** *The angle formed by the two Simson lines of the same point with respect to two triangles inscribed in the same circle is the same for all positions of the point on the circle.*
+
+Let :math:`ABC, DEF` be the two triangles inscribed in the same circle :math:`(O)` (Fig. 86) and let the perpendiculars to :math:`AC` and :math:`DF` from any point :math:`P` of :math:`(O)` meet :math:`(O)` again in the points :math:`K` and :math:`K'`.
+
+.. rubric:: Fig. 86
+
+The simsons :math:`p, p'` of :math:`P` for :math:`ABC, DEF` are parallel to the lines :math:`BK, EK'`, respectively (§ 288). Now the angle between :math:`BK` and :math:`EK'` is measured by:
+
+.. math::
+
+   (1) \qquad \frac{1}{2}(\text{arc } KK' - \text{arc } BE) = \frac{1}{2}(\text{arc } AD + \text{arc } CF - \text{arc } BE).
+
+Since this expression does not depend upon :math:`P`, the proposition is proved.
+
+*Note.* In the figure considered the lines :math:`BK, EK'` meet outside the circle :math:`(O)`, and the lines :math:`AC, DF` meet inside of :math:`(O)`. It may, however, be shown that the proposition remains valid if either of these intersections, or both, change to the opposite.
+
+**299. Theorem.** *The four circumcircles of the four triangles determined by four given straight lines, taken three at a time, have a point in common.*
+
+Let :math:`p, q, r, s` be the four given lines. The circumcircles :math:`(pqr), (pqs)` of the two triangles :math:`pqr, pqs` have the point :math:`pq` in common; hence they meet in a second point, :math:`M`. Now if :math:`P, Q, R, S` are the projections of :math:`M` upon the lines :math:`p, q, r, s`, the points in each of the two triads :math:`P, Q, R` and :math:`P, Q, S` are collinear (§ 282 a); hence the four points :math:`P, Q, R, S` lie on the same line.
+
+The projections of the point :math:`M` upon the sides of the triangle :math:`qrs` are

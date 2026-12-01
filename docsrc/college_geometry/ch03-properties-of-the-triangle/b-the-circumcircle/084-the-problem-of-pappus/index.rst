@@ -13,9 +13,6 @@
 § 84. The Problem of Pappus
 ===========================
 
-.. folio:: 0082
-   :page: 63
-
 .. enunciation::
 
    *Through a given point on the bisector of a given angle to draw a secant on which the given angle shall intercept a segment of given length.*
@@ -23,9 +20,6 @@
 .. picture:: 0082.g1.svg
    :alt: Fig. 46 — Secant EUA through arc midpoint E meeting chord BC in U with intercepted segment AU = t
    :caption: FIG. 46
-
-.. folio:: 0083
-   :page: 64
 
 Let :g:`B <0082.g1:B>`, :g:`C <0082.g1:C>` (Fig. 46) be the traces of the required secant :math:`UBC = a` on the sides of the given angle :g:`BAC <0082.g1:< B A C )>`; the circumradius of the triangle :g:`ABC <0082.g1:< A B C >>` is determined (§ 69), and in the :g:`circumcircle <0082.g1:( A B C )>` the bisector :g:`AU <0082.g1:/ A U />` of the angle :g:`A <0082.g1:A>` passes through the midpoint :g:`E <0082.g1:E>` of the arc :math:`BEC` subtended by :math:`BC = a`. We are thus led to the following construction.
 
@@ -42,4 +36,5 @@ See :ref:`Commentary on § 84. The Problem of Pappus <ch03-art-084-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

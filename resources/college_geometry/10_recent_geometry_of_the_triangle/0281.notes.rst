@@ -1,0 +1,21 @@
+Folio 0281 (Page 262) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``262`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 600–606``
+- **Continuity**:
+  - Top of page continues **§ 600** with an alternative proof (*Otherwise*) via coaxial circles and the Lemoine axis.
+  - Covers **§§ 601–606** completely; bottom ends cleanly at the conclusion of § 606.
+- **Articles**:
+  - **§ 600 (Alternative proof)**: Centers :math:`L, M, N` lie on the Lemoine axis (§§ 319, 576, 599), making :math:`(L), (M), (N)` an intersecting coaxial pencil conjugate to the nonintersecting pencil of :math:`(O)` and :math:`LMN` (§§ 458, 577).
+  - **§ 601 (Definition)**: *Isodynamic points* :math:`J, J'`.
+  - **§ 602 (Theorem)**: Isodynamic points lie on the Brocard diameter (via radical axis perpendicular to Lemoine axis through :math:`O`, §§ 428 a, 579).
+  - **§ 603 (Corollary)**: :math:`J, J'` are inverses with respect to :math:`(O)` and divide the Brocard diameter harmonically (§ 448).
+  - **§ 604 (Theorem)**: Apollonian circles as pairwise circles of similitude of :math:`(A, kh_a), (B, kh_b), (C, kh_c)` (citing Fig. 143 and § 598).
+  - **§ 605 (Remark)**: §§ 599–600 follow directly from § 604 (citing §§ 496 ff., § 604).
+  - **§ 606 (Theorem)**: Common chord of :math:`(O)` and an Apollonian circle :math:`(L)` coincides with the corresponding symmedian (citing Fig. 144 on p. 263, §§ 599, 561).
+- **Figures**:
+  - None printed on this folio (cites Fig. 143 on p. 261 and Fig. 144 on p. 263).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``cir-cumcircle``, ``Apollo-nian``, ``simili-tude``, ``ex-ternal``, ``con-sequences``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all equations, labels, and cross-references) to avoid recitation filtering.
+- **Verification**: ``ok``

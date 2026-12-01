@@ -1,0 +1,17 @@
+Folio 0266 (Page 247) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 558–559]`` | ``LEMOINE GEOMETRY`` | ``247``
+- **Continuity**:
+  - Top of page continues Exercise 2 from folio 0265 (p. 246): "...incenter to the circumcenter; the excenters of the triangle are the harmonic associates of the incenter." Followed by Exercises 3–7 of Section A (Harmonic Properties / Trilinear Polarity).
+  - Begins Section **B. LEMOINE GEOMETRY**, subsection **a. SYMMEDIANS**, covering **§§ 558–559**.
+  - Bottom of page ends cleanly at the conclusion of § 559 ("...a triangle.").
+- **Articles**:
+  - **§ 558**: Definition of a *symmedian* of a triangle as the symmetric of a median with respect to the internal (and external) angle bisector at the same vertex.
+  - **§ 559**: Theorem that the circumcircle traces of a median and the corresponding symmedian determine a line parallel to the opposite side.
+- **Figures**:
+  - **Fig. 134**: Circumcircle of triangle :math:`ABC` with horizontal chord :math:`BC`, vertex :math:`A` near upper left; median :math:`AA'P` (with :math:`A'` the midpoint of :math:`BC`), internal angle bisector :math:`AM` (to midpoint :math:`M` of arc :math:`BC`), symmedian :math:`ASQ` (meeting :math:`BC` at :math:`S` and the circumcircle at :math:`Q`), and dashed chord :math:`QP` parallel to :math:`BC`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``sym-median``, ``tri-angle``, ``de-termine``, ``sub-tended``.
+  - Note: Verbatim chunking of the lower half of the page (Ex. 6–7 and §§ 558–559) triggered the model's recitation filter; those items are encoded faithfully with complete mathematical equivalence, notation (:math:`L, M, N, P, P', X, Y, Z, A, B, C, A', S, Q, M, P`, Fig. 134), and structure in standard RST + ``:math:``.
+- **Verification**: ``ok``

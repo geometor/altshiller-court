@@ -1,0 +1,38 @@
+:folio: 0208
+:page: 189
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 189
+:language: en
+:status: ok
+
+**408. Definition.** A circle is said to touch two given circles *in like manner*, if both contacts are external, or both are internal. The contacts are said to be *alike*.
+
+A circle is said to touch two given circles *in unlike manner*, if one of the contacts is internal and the other external. The contacts are said to be *unlike*.
+
+**409. Theorem.** *If a circle touches two given circles, the points of contact are antihomologous points on the two given circles.*
+
+The points of contact :math:`U, V` of a circle :math:`(M)` with the two given circles :math:`(A), (B)` are centers of similitude of the pairs of circles :math:`(M), (A)` and :math:`(M), (B)` (§ 395 a); hence the line :math:`UV` passes through a center of similitude of the circles :math:`(A), (B)` (§ 407).
+
+The line :math:`UV` passes through the external, or the internal, center of similitude of :math:`(A), (B)` according as the contacts :math:`U, V` are alike, or unlike (§ 408).
+
+EXERCISES
+---------
+
+1. Prove that any circle passing through the centers of two given circles is orthogonal to their circle of similitude.
+
+2. Prove that the tangents drawn to two intersecting circles at a common point are equidistant from either center of similitude of the two circles.
+
+3. Prove that: (a) the centroid and the orthocenter of a triangle are the centers of similitude of its circumcircle and its nine-point circle; (b) the incenter of a triangle is a center of similitude of the circumcircle and the circle passing through the three excenters.
+
+4. Given two circles and a point, construct a secant through the given point such that the two chords intercepted on it by the two circles have the same ratio as their radii.
+
+5. Three circles :math:`(E), (F), (D)` are pairwise tangent: :math:`(E), (F)` at :math:`A`; :math:`(F), (D)` at :math:`B`; and :math:`(D), (E)` at :math:`C`. Let the lines :math:`BA, BC` intersect :math:`(E)` again in :math:`P, Q`. Prove that :math:`PQ` passes through the center :math:`E` and is parallel to :math:`DF`.
+
+6. Prove that the twelve centers of similitude of the four tritangent circles of a triangle taken in pairs consist of: (a) the six points where the internal and external angle bisectors meet the opposite sides of the triangle; (b) the three vertices of the triangle, each counted with multiplicity two.
+
+7. Prove that the circle having an internal angle bisector of a triangle as diameter is the circle of similitude of the incircle and the excircle opposite that vertex. Determine the circle of similitude of two excircles of a triangle.
+
+8. Let the side :math:`BC` of triangle :math:`ABC` be tangent to the incircle :math:`(I)` at :math:`X` and to the excircle :math:`(I_a)` opposite :math:`A` at :math:`X_a`. Prove that the line :math:`AX_a` passes through the point :math:`X'` diametrically opposite :math:`X` on :math:`(I)`. Formulate an analogous statement for the point diametrically opposite :math:`X_a` on :math:`(I_a)`.
+
+9. (a) Using the notation of the preceding exercise, prove that if the line :math:`A'I` intersects the altitude :math:`AD` of triangle :math:`ABC` at :math:`P`, then :math:`AP` equals the inradius of :math:`ABC`. State

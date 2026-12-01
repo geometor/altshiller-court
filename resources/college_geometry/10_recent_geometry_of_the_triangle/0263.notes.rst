@@ -1,0 +1,30 @@
+Folio 0263 (Page 244) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0262 (Page 243, Chapter IX Exercises 14–21 closing Chapter IX)
+- **Current Folio** (``0263.rst``): Page ``244``, Chapter X [``10_recent_geometry_of_the_triangle``] — Status: ``ok`` (opens Chapter X)
+- **Following Folio**: Folio 0264 (Page 245, §§ 547–552, proof of § 547 and trilinear pole/polar definitions & properties)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``244`` (chapter opener ``X / RECENT GEOMETRY OF THE TRIANGLE`` and section heading ``A. POLES AND POLARS WITH RESPECT TO A TRIANGLE``, folio number ``244`` centered at foot) introduces § 547 (*Harmonic Relations*, parts a and b) together with ``FIG. 133``, stating the dual theorems that the harmonic conjugates :math:`L', M', N'` of concurrent cevian traces :math:`L, M, N` are collinear, and conversely that the harmonic conjugates :math:`L, M, N` of collinear sideline traces :math:`L', M', N'` define concurrent cevians :math:`AL, BM, CN`.
+- **Articles on Folio**: ``X. RECENT GEOMETRY OF THE TRIANGLE``, ``A. POLES AND POLARS WITH RESPECT TO A TRIANGLE``, § 547 (*Harmonic Relations*, enunciations a and b).
+- **Printed Figures on Folio**:
+  - ``Fig. 133`` (middle of page): Triangle :math:`ABC`, point :math:`P` with cevians :math:`APL`, :math:`BPM`, :math:`CPN`, harmonic conjugates :math:`L', M', N'` collinear on line :math:`p`, intersection :math:`D` of :math:`AP` and :math:`MN`, and dashed auxiliary triangle :math:`L''M''N''` (anticevian triangle of :math:`P`, whose sides pass through :math:`A, B, C` and :math:`L', M', N'`, used on Pages 245–246).
+- **Line-Break Hyphenations Resolved**: None.
+- **Encoding Note**: Encoded in faithful mathematical RST preserving the chapter/section hierarchy, both theorem statements, and all point/line symbols while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Section 547 introduces the projective construction of the *trilinear polar* :math:`p = L'M'N'` of a point :math:`P` (and its dual *trilinear pole* :math:`P` of a line :math:`p`) with respect to :math:`\triangle ABC`, equivalently derived by Desargues's theorem on :math:`\triangle ABC` and its cevian triangle :math:`\triangle LMN` (proved on Page 245 via Ceva's and Menelaus's theorems).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``10_recent_geometry_of_the_triangle/0263.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

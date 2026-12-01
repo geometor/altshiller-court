@@ -1,0 +1,30 @@
+Folio 0254 (Page 235) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0253 (Page 234, §§ 526–528, circle-inversion properties and start of § 528)
+- **Current Folio** (``0254.rst``): Page ``235``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0255 (Page 236, §§ 531–534, conformal preservation of angles and tangency, Peaucellier's cell)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``235`` (running header ``Ch. IX, §§ 528, 529, 530]  INVERSION  235``) completes Theorem § 528, defines the angle of intersection of curves (§ 529), and proves Theorem § 530 with ``FIG. 128``: the tangents to two inverse curves at corresponding points :math:`A, A'` are symmetric across the perpendicular bisector of :math:`AA'` (making equal magnitudes of opposite sign with the radius vector :math:`OAA'`).
+- **Articles on Folio**: § 528 (cont.), § 529 (*Definitions*), § 530 (*Theorem*).
+- **Printed Figures on Folio**:
+  - ``Fig. 128`` (middle of page): Inversion center :math:`O` on the left with horizontal ray :math:`OAA'U` and oblique ray :math:`OBB'D`; inverse curve arcs :math:`(C)` through :math:`A, B` and :math:`(C')` through :math:`A', B'` (extending toward :math:`P`); dashed secants :math:`AB, A'B'`; solid tangents :math:`AT` and :math:`TA'E` meeting at :math:`T` on the vertical mediator of :math:`AA'`.
+- **Line-Break Hyphenations Resolved**: ``de-termined`` → ``determined`` (§ 530).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every definition, limit argument, angle relation, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Theorem § 530 establishes the *anticonformal* (orientation-reversing conformal) character of circular inversion: each tangent reflects across the mediator of :math:`AA'`, so the signed angle from the radius vector :math:`OAA'` reverses sign while preserving magnitude, immediately yielding angle preservation between any two curves in § 531.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0254.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

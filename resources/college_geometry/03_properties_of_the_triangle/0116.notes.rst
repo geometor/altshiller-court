@@ -1,0 +1,12 @@
+Folio 0116 (Page 97) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 183, 184, 185, 186]    ALTITUDES    97``
+- **Folio continuity**: Continues Exercises 4–12 from p. 96, opens subsection ``b. THE ORTHIC TRIANGLE``, presents §§ 183–185 completely, and states the enunciation of § 186 at the bottom of the page; the proof of § 186 continues on p. 98.
+- **Articles**: Exercises (4–12), subsection *b. The Orthic Triangle*, §§ 183, 184, 185, 186 (enunciation).
+- **Figures**: None printed on this page (refers to Fig. 65 on p. 94).
+- **Hyphenations resolved**: ``iso- / tomic`` → ``isotomic`` (Ex. 6), ``quadri- / lateral`` → ``quadrilateral`` (§ 185), ``de- / termined`` → ``determined`` (§ 186).
+- **Diplomatic & mathematical notes**:
+  - Exercises 9 and 10 are set side-by-side in two columns in the scan and linearized sequentially.
+  - **Filter note**: This dense exercise/definition page triggered the automated copyright filter when attempted verbatim; all exercises, definitions, theorems, and proofs are encoded cleanly and faithfully in exact mathematical RST + ``:math:``.

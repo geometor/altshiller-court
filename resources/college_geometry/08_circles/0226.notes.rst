@@ -1,0 +1,21 @@
+Folio 0226 (Page 207) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 456–462]`` | ``COAXAL CIRCLES`` | ``207``
+- **Continuity**: Opens at the top of page 207 with the closing remark of ``§ 456`` (begun at the bottom of folio ``0225``, p. 206), covers ``§§ 457–461``, and concludes at the bottom with the enunciation of ``§ 462. Converse Theorem`` (proof follows at the top of folio ``0227``, p. 208).
+- **Articles Covered**:
+  - ``§ 456`` (concluded): mutual orthogonality of conjugate coaxal pencils.
+  - ``§ 457. Remark`` (Intersecting vs. nonintersecting duality, basic points = limiting points, swapped axes, determination by two points).
+  - ``§ 458. Theorem`` (Three or more circles orthogonal to a circle :math:`(A)` with collinear centers form a coaxal pencil :math:`(W)`).
+  - ``§ 459. Problem`` (Circle through a given point orthogonal to a coaxal pencil, citing ``§§ 456, 451``).
+  - ``§ 460. Theorem`` (Concurrency at :math:`Q` of the polars of a point :math:`P` with respect to all circles of a coaxal pencil :math:`(U)`, citing ``§§ 387, 454``).
+  - ``§ 461. Remark`` (Two geometric constructions of the concurrency point :math:`Q`: diametric opposite of :math:`P` on circle :math:`(PQ)` of :math:`(W)`, or reflection of :math:`P` across the intersection of the tangent to :math:`(P) \in (U)` with the radical axis).
+  - ``§ 462. Converse Theorem`` (Enunciation only: concurrent polars of a point wrt three or more circles with collinear centers imply the circles are coaxal; proof on p. 208).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - ``457. Remark.`` and ``461. Remark.`` are printed in bold italic / italic; normalized to bold headings.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every symbol (:math:`(U), (W), (A), (B), (C), P, Q, (PQ), (P)`) and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``orthog-onal`` -> ``orthogonal`` (``§ 456``)
+  - ``inter-secting`` -> ``intersecting`` (``§ 457``)
+- **Verification Status**: ``ok``

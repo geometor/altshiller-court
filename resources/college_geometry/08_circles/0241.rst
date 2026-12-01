@@ -1,0 +1,34 @@
+:folio: 0241
+:page: 222
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 222 (Supplementary Exercises 3–7; Section I, §§ 506–508)
+:language: en
+:status: ok
+
+3. Prove that the anticenter of a cyclic quadrilateral has equal powers with respect to the circles constructed on a pair of opposite sides as diameters.
+4. Given three circles with noncollinear centers, prove that the three circles passing through a given point and coaxal with the three pairs of given circles intersect in a second common point.
+5. Let :math:`A, B, C, D` be four points on a circle, and let :math:`E = AC \cap BD`, :math:`F = AB \cap CD`, and :math:`G = AD \cap BC`. Prove that the circumcircles of triangles :math:`EAB` and :math:`ECD` meet lines :math:`AD` and :math:`BC` in four points lying on a fourth circle, and that the radical centers of the four triples formed from these four circles are the vertices of a parallelogram.
+6. Given three circles, construct a circle that is tangent to the first, orthogonal to the second, and bisects the third.
+7. A transversal :math:`DEF` meets the sides :math:`BC, CA, AB` of triangle :math:`ABC` externally in :math:`D, E, F`. The three circles centered at :math:`D, E, F` and orthogonal to the circumcircle of :math:`ABC` intersect the corresponding sides externally in :math:`P, Q, R` and internally in :math:`P', Q', R'`. Prove that the four triples of points :math:`(P, Q, R)`, :math:`(P, Q', R')`, :math:`(P', Q, R')`, :math:`(P', Q', R)` are collinear, and that the four triples of lines :math:`(AP', BQ', CR')`, :math:`(AP', BQ, CR)`, :math:`(AP, BQ', CR)`, :math:`(AP, BQ, CR')` are concurrent.
+
+I. THE PROBLEM OF APOLLONIUS
+============================
+
+**506. Ten Problems.** Determining a circle subject to three conditions selected from passing through a point (:math:`P`), being tangent to a line (:math:`L`), and being tangent to a circle (:math:`C`) leads to ten problems, denoted symbolically by: (1) :math:`PPP`, (2) :math:`PPL`, (3) :math:`PLL`, (4) :math:`LLL`, (5) :math:`PPC`, (6) :math:`PLC`, (7) :math:`PCC`, (8) :math:`LLC`, (9) :math:`LCC`, and (10) :math:`CCC`.
+
+**507. Problem I.** *Construct a circle passing through three given points* (:math:`PPP`).
+
+**508. Problem II.** *Construct a circle passing through two given points and tangent to a given line* (:math:`PPL`) (§ 452).
+
+*Otherwise.* Let line :math:`AB` joining the given points :math:`A, B` intersect the given line :math:`t` in :math:`I`, and let :math:`t` be tangent to the required circle :math:`ABT` at :math:`T` (Fig. 119). If :math:`B'` is the reflection (symmetric) of :math:`B` across :math:`t`, then the angles satisfy:
+
+.. math::
+
+   \begin{aligned}
+   \angle ATB' &= \angle ATB + \angle BTB' = \angle ATB + \angle BTI + \angle BTI \\
+               &= \angle ATB + \angle BAT + \angle BTI = \angle IBT + \angle BTI \\
+               &= 180^\circ - \angle BIT.
+   \end{aligned}
+
+Because the known segment :math:`AB'` subtends a known angle at :math:`T`, the point of contact :math:`T` is determined by the corresponding circular-arc locus (locus 7, § 11).

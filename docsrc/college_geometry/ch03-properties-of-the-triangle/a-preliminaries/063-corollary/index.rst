@@ -13,9 +13,6 @@
 § 63. Corollary
 ===============
 
-.. folio:: 0074
-   :page: 55
-
 .. enunciation::
 
    *We have (§ 58):*
@@ -31,4 +28,5 @@ See :ref:`Commentary on § 63. Corollary <ch03-art-063-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

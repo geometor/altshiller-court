@@ -1,0 +1,16 @@
+Folio 0198 (Page 179) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 379, 380, 381]`` | ``POLES AND POLARS`` | ``179``
+- **Continuity**: Opens cleanly at the top of page 179 with ``§ 379. Theorem`` (reciprocity of poles and polars, often called La Hire's theorem) and concludes cleanly at the bottom of the page with the complete proof of ``§ 381. Theorem``.
+- **Articles Covered**:
+  - ``§ 379. Theorem`` (Reciprocity of conjugate points / polars; includes both the secant harmonic-conjugate argument citing ``§ 373`` and the general proof via cyclic quadrilateral :math:`PQQ'P'` and inversion citing ``§ 375``).
+  - ``§ 380. Definition`` (*conjugate points* with respect to a circle, plus two remarks).
+  - ``§ 381. Theorem`` (Dual reciprocity for poles of lines :math:`p, q`, citing ``§ 379``).
+- **Figures**:
+  - **Fig. 102**: Circle :math:`(O, R)` with horizontal diameter extended rightward to an external point :math:`P`; tangents :math:`PT` and :math:`PT'` touching the circle at :math:`T` and :math:`T'`; chord of contact :math:`TT'` perpendicular to :math:`OP` at the inverse point :math:`P'` and extended downward to :math:`Q`; ray :math:`OQ` with internal inverse point :math:`Q'` and segment :math:`PQ'` perpendicular to :math:`OQ`, illustrating the cyclic quadrilateral :math:`PQQ'P'`.
+- **Diplomatic & Orthographic Notes**:
+  - Original text contains a typographical dittography in the general proof of ``§ 379``: *"and the their inverses"*, preserved diplomatically in the transcription.
+  - Missing space before ``(§ 375)`` in ``polar of Q(§ 375)`` normalized to ``:math:`Q` (§ 375)``.
+- **Hyphenations Resolved**: None across line breaks requiring editorial intervention.
+- **Verification Status**: ``ok``

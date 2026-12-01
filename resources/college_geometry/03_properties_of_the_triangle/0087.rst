@@ -1,0 +1,39 @@
+:folio: 0087
+:page: 68
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 68
+:language: en
+:status: ok
+
+6. Prove that the segments joining the centroid of a triangle to its three vertices partition the triangle into three triangles of equal area, and that no other point has this property.
+7. Prove that: (a) of two unequal sides of a triangle, the greater side receives the shorter median; (b) a triangle with two equal medians is isosceles; (c) a triangle in which two medians are proportional to the sides to which they are drawn is isosceles.
+8. Show that the distances from any point on a median to the two sides enclosing that median are inversely proportional to those sides.
+9. For any line drawn through the centroid of a triangle, show that the sum of the distances to the line from the two vertices on one side equals the distance from the third vertex.
+10. Show that the algebraic sum of the distances from the three vertices of a triangle to any line in its plane equals the sum of the distances from the three side midpoints to that line.
+11. Prove that the sum of the three medians of a triangle is less than its perimeter and greater than three-fourths of its perimeter.
+
+Construct a triangle, given:
+
+12. :math:`b, c, m_a`.
+13. :math:`m_b, m_c, b`.
+14. :math:`a, m_b, m_c`.
+15. :math:`m_b, m_c, h_a`. *Hint.* The distance from :math:`G` to :math:`BC` equals :math:`\tfrac{1}{3} h_a`.
+
+**§ 96. Definition.** The triangle whose vertices are the midpoints of the three sides of a given triangle is called its *medial*, or *complementary*, triangle.
+
+**§ 97. Theorem.** *A triangle and its medial triangle share the same centroid.*
+
+Because median :math:`AA'` of :math:`\triangle ABC` bisects :math:`B'C'` (Fig. 48), :math:`AA'` is likewise a median of :math:`\triangle A'B'C'`; the same holds for the other two medians.
+
+**§ 98. Consequence.** The complementary triangle :math:`\triangle A'B'C'` corresponds to :math:`\triangle ABC` under the homothecy :math:`(G, 2 : -1)`.
+
+The point :math:`P'` corresponding under this homothecy to a given point :math:`P` is called the *complementary point* of :math:`P`.
+
+**§ 99. Definition.** The triangle bounded by the lines drawn through each vertex of a given triangle parallel to the opposite side is called the *anticomplementary triangle* of the given triangle.
+
+**§ 100. Theorem.** *A triangle and its anticomplementary triangle share the same centroid.*
+
+Indeed, regarding :math:`\triangle A'B'C'` (Fig. 48) as the given triangle, :math:`\triangle ABC` is its anticomplementary triangle, so the claim follows from § 97.
+
+**§ 101. Consequence.** The anticomplementary triangle :math:`\triangle A''B''C''` corresponds to :math:`\triangle ABC` under the homothecy :math:`(G, 1 : -2)`.

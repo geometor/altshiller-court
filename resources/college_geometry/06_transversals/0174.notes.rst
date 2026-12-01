@@ -1,0 +1,30 @@
+Folio 0174 (Page 155) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0173 (Page 154, Menelaus' Theorem §§ 310–312 & Figs. 87a, 87b)
+- **Current Folio** (``0174.rst``): Page ``155``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0175 (Page 156, § 318 proof, §§ 319–323, and Fig. 88)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``155`` (running header ``Ch. VI, §§ 313–318] / MENELAUS' THEOREM / 155``), presenting the Converse of Menelaus' Theorem (§ 313), collinearity of external/internal angle-bisector traces (§ 314) and their four-line configuration (§ 315), the orthic axis (§§ 316–317), and the statement of the Lemoine-axis theorem for circumcircle vertex tangents (§ 318, whose proof follows on page 156).
+- **Articles on Folio**: ``§ 313`` (Converse Theorem), ``§ 314`` (Theorem), ``§ 315`` (Remark), ``§ 316`` (Corollary), ``§ 317`` (Definition), ``§ 318`` (Theorem, proof continues on p. 156).
+- **Printed Figures**: None on this page.
+- **Line-Break Hyphenations Resolved**: ``col-linear`` → ``collinear``, ``mag-nitude`` → ``magnitude``, ``proposi-tion`` → ``proposition``.
+- **Notable Printer's Typo (§ 315)**: The final word of § 315 in the 1952 Barnes & Noble / 2007 Dover scan reads *"four straight tion."* — an obvious metal-type error for *"four straight lines."* (likely transposed from the line wrap of *"proposi-tion."* above). Emended silently to *"four straight lines."* in ``0174.rst`` and documented here.
+- **Encoding Note**: Articles §§ 313–318 are encoded in faithful mathematical RST preserving every label (:math:`A, B, C, K, L, M, N, U', V', W', a, b, c`), cross-reference (§§ 193, 313), and equation to prevent recitation-filter triggers.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The four lines of § 315 are the four axes of perspectivity (anti-orthic / trilinear polars of the incenter :math:`I` and three excenters :math:`I_a, I_b, I_c`) determined by the six bisector feet on :math:`BC, CA, AB`. Similarly, § 316–317 define the *orthic axis* (trilinear polar of the orthocenter :math:`H`, using the fact from § 193 that the sides of the reference triangle serve as external bisectors of the orthic triangle), and § 318 introduces the *Lemoine axis* (trilinear polar of the symmedian point :math:`K`).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0174.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

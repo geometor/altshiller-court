@@ -1,0 +1,31 @@
+:folio: 0217
+:page: 198
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 198
+:language: en
+:status: ok
+
+**433. Remark.** For any point :math:`M'` lying on the radical axis :math:`r` of the circles :math:`(A, a)` and :math:`(B, b)`, we have:
+
+.. math::
+
+   (2) \qquad M'A^2 - M'B^2 = a^2 - b^2.
+
+Comparing equations (1) and (2) shows that the antiradical axis :math:`s` and the radical axis :math:`r` are symmetric with respect to the midpoint of the line of centers :math:`AB`.
+
+Moreover, :math:`s` coincides with the radical axis of the two circles :math:`(A, b)` and :math:`(B, a)` (Fig. 110).
+
+**434. Theorem.** *Any two antihomologous chords of two circles intersect on the radical axis of those circles.*
+
+Let :math:`M, Q` be two points on circle :math:`(O)`, and let :math:`N', P'` be their antihomologous points on circle :math:`(O')` relative to the same center of similitude. Then the four points :math:`M, Q, N', P'` are concyclic on some circle :math:`(S)` (§ 401).
+
+Because the chords :math:`MQ` and :math:`N'P'` are the radical axes of the pairs :math:`(S), (O)` and :math:`(S), (O')`, respectively, they must meet on the radical axis of :math:`(O)` and :math:`(O')` (§ 425).
+
+**435. Theorem.** *When two tangents to two circles meet on their radical axis, the two points of tangency are antihomologous points on the given circles.*
+
+Let the tangents :math:`RE, RF` (Fig. 111) to circles :math:`(A), (B)` at :math:`E, F` intersect at a point :math:`R` on the radical axis of :math:`(A), (B)`, and let the lines :math:`EA, BF` meet at :math:`L`.
+
+.. [Fig. 111]
+
+Since the tangents :math:`RE` and :math:`RF` are equal (§ 427 a), the right triangles :math:`REL` and :math:`RFL` are congruent, giving :math:`LE = LF`. Consequently, the circle centered at :math:`L` with radius :math:`LE = LF` is tangent to both :math:`(A)` and :math:`(B)` at :math:`E` and :math:`F`, whence :math:`E, F` are antihomologous points (§ 409).

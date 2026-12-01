@@ -1,0 +1,31 @@
+:folio: 0167
+:page: 148
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 148 (§§ 299–305)
+:language: en
+:status: ok
+
+thus collinear; hence :math:`M` lies on the circumcircle of this triangle (§ 282 b), and also on the circumcircle of :math:`prs`, for similar reasons.
+
+**300. Definition.** The point :math:`M` (§ 299) is called the *Miquel point* of the four lines :math:`p, q, r, s`.
+
+**301. Remark.** Given four lines (no two parallel, no three concurrent), there is a point, and only one, whose projections upon these lines are collinear.
+
+**302. Corollary.** *The centers of the four circles* :math:`(pqr), (qrs), (rsp), (spq)` *and the point* :math:`M` *lie on the same circle* (§§ 287, 299).
+
+Indeed, the four points :math:`P, Q, R, S` being collinear, the point :math:`M` is concyclic with any three of these four centers (§ 287); hence the five points are concyclic.
+
+**303. Theorem.** *For a cyclic quadrilateral* :math:`ABCD` *and a point* :math:`P` *on its circumcircle, the four Simson lines of* :math:`P` *with respect to the four triangles* :math:`DAB, DBC, DCA, ABC` *have* :math:`P` *as their Miquel point.*
+
+Let :math:`A', B', C'` denote the orthogonal projections of :math:`P` onto the lines :math:`DA, DB, DC`, respectively. Then the lines :math:`A'B', B'C', C'A'` are the Simson lines of :math:`P` for the three triangles :math:`DAB, DBC, DCA`. Because :math:`\angle PA'D = \angle PB'D = \angle PC'D = 90^\circ`, the four points :math:`P, A', B', C'` lie on the circle having diameter :math:`PD`; thus :math:`P` lies on the circumcircle of triangle :math:`A'B'C'`.
+
+By symmetry, :math:`P` is concyclic with the vertices of the triangle formed by any other three of the four Simson lines, establishing that :math:`P` is their common Miquel point (§§ 299, 300).
+
+**304. Theorem.** *The four Simson lines of four concyclic points* :math:`A, B, C, D`, *each taken with respect to the triangle formed by the remaining three points, are concurrent.*
+
+Let :math:`ABCD` be the cyclic quadrilateral formed by the four points. By § 290, the Simson line :math:`D(ABC)` passes through the midpoint of the segment connecting :math:`D` to the orthocenter of :math:`ABC`—which is the anticenter of the cyclic quadrilateral :math:`ABCD` (§ 262). The same argument shows that :math:`A(BCD)`, :math:`B(CDA)`, and :math:`C(DAB)` all pass through this anticenter.
+
+**305. Theorem.** *The orthocenters of the four triangles determined by four straight lines* :math:`p, q, r, s` *taken three at a time are collinear.*
+
+Let :math:`M` be the Miquel point of the four lines :math:`p, q, r, s` (§ 300). The segments connecting :math:`M` to the orthocenters of the four triangles :math:`pqr, qrs, rsp, spq` are all bisected (§ 290) by the common Simson line :math:`PQRS` of :math:`M` with respect to those four triangles (§ 299). Consequently, all four orthocenters lie on the image of the line :math:`PQRS` under the homothecy :math:`(M, 2)`.

@@ -1,0 +1,14 @@
+Folio 0205 (Page 186) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``186`` | ``CIRCLES`` | ``[Ch. VIII, §§ 397, 398``
+- **Continuity**: Continues mid-sentence from folio ``0204`` (p. 185) inside ``§ 397(a)`` (``"two circles, to the point P of (O) ..."``) and breaks after the first displayed proportion of ``§ 398. Theorem`` (continues on folio ``0206``, p. 187).
+- **Articles Covered**:
+  - ``§ 397. Definitions`` (continued): part ``(a)`` (*homologous points*, *homologous chords*, parallelism property) and part ``(b)`` (*antihomologous points*, *antihomologous chords*, intersecting-circle coincidence remark).
+  - ``§ 398. Theorem`` (Statement and opening proportion :math:`\frac{SP}{SA} = \frac{SP'}{SA'} = \frac{SP - SP'}{SA - SA'} = \frac{PP'}{AA'}`; proof continues on p. 187).
+- **Figures**:
+  - **Fig. 106**: Two circles :math:`(O)` (larger, left, horizontal diameter :math:`AB`) and :math:`(O')` (smaller, right, horizontal diameter :math:`A'B'`) with line of centers extended rightward to the external center of similitude :math:`S`. Shown above the line of centers: upper external common tangent touching at :math:`T, T'` with parallel radii :math:`OT \parallel O'T'`; secant :math:`SPQ` cutting :math:`(O)` at :math:`P, Q` and :math:`(O')` at :math:`P', Q'` with parallel radii :math:`OP \parallel O'P'`; homologous chords :math:`UV \parallel U'V'` on rays from :math:`S`. Shown below the line of centers: rays from :math:`S` through antihomologous pairs :math:`(X, X_a)` and :math:`(Y, Y_a)` forming antihomologous chords :math:`XY` and :math:`X_a Y_a`.
+- **Diplomatic & Orthographic Notes**:
+  - Cleanly formatted in faithful mathematical RST + ``:math:`` preserving every geometric definition, symbol (:math:`(O), (O'), A, B, A', B', S, T, T', P, Q, P', Q', U, V, U', V', X, Y, X_a, Y_a`), and displayed formula.
+- **Hyphenations Resolved**: None.
+- **Verification Status**: ``ok``

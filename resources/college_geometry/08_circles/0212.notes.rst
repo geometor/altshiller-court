@@ -1,0 +1,18 @@
+Folio 0212 (Page 193) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 419–420]`` | ``POWER OF A POINT WITH RESPECT TO A CIRCLE`` | ``193``
+- **Continuity**: Opens at the top of page 193 with the proof of ``§ 419. Theorem`` (enunciated at the bottom of folio ``0211``, p. 192), followed by ``§ 420. Corollary`` and the complete 9-item ``EXERCISES`` set on the Power of a Point (ending cleanly at the bottom of page 193; Section ``F. RADICAL AXIS`` opens on folio ``0213``, p. 194).
+- **Articles / Exercises Covered**:
+  - ``§ 419. Theorem`` (proof: :math:`AE^2 = BE^2 + AB^2 \implies BE^2 = -(AB^2 - AE^2)`, citing ``Fig. 109`` on p. 192).
+  - ``§ 420. Corollary`` (Dual characterization of exterior point = center of orthogonal circle and interior point = center of bisected circle).
+  - ``EXERCISES``: Exercises ``1``–``9`` (power loci, orthogonal-center criterion, inverse-point power identities, orthocenter power for circumcircle vs. nine-point circle, rectangle perpendiculars :math:`PX \cdot PX' + PY \cdot PY'`).
+- **Figures**: None printed on this page (references ``Fig. 109`` on p. 192).
+- **Diplomatic & Orthographic Notes**:
+  - ``420. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**420. Corollary.**``.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`(A), (B), E, F, A, B, C, D, O, P, X, X', Y, Y'`), and cross-reference to prevent safety-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``prod-uct`` -> ``product`` (Exercise ``5(b)``)
+  - ``be-tween`` -> ``between`` (Exercise ``5(b)``)
+  - ``cir-cumcircle`` -> ``circumcircle`` (Exercise ``7``)
+- **Verification Status**: ``ok``

@@ -1,0 +1,36 @@
+:folio: 0315
+:page: 296
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 296
+:language: en
+:status: ok
+
+*(Continuation of Section B: Periodicals from p. 295.)*
+
+- **Monthly.** — *American Mathematical Monthly* (1894– ); founded by B. F. Finkel (1865–1947); official journal of the Mathematical Association of America from 1916.
+- **NA.** — *Nouvelles annales de mathématiques* (1842–1927); founded by O. Terquem (1782–1862) and C. Gerono (1799–1892).
+- **NC.** — *Nouvelle correspondance mathématique* (1874–1880); founded and edited by E. Catalan (1814–1894).
+
+Article Notes (§§ 4–42)
+-----------------------
+
+*(Numbers correspond to the numbered articles in the main text.)*
+
+- **§ 4**: Analytic method for solving construction problems arose in Plato's school and is customarily credited to Plato.
+- **§ 6**: *JME.* (1880), p. 19, Q. 153.
+- **§ 7**: E. N. Barisien, *Mathesis*, 1922, p. 43, Q. 2047.
+- **§ 8**: *Cn.*, p. 57, prob. 3.
+- **§ 11**: Concept of a geometrical locus developed in Plato's school in connection with construction problems (cf. Note 4). Apollonius of Perga treated all loci listed in § 11 in his lost work *Plane Loci*, reconstructed by Robert Simson (1687–1768) as *The loci plani of Apollonius restored* (Edinburgh, 1749) from the account in Pappus's *Mathematical Collection* (300 A.D.).
+- **§ 11, locus 4**: Term "mediator" coined by Belgian mathematician J. Neuberg.
+- **§ 11, locus 11**: Pappus's *Collection* notes Apollonius's use of this circle in *Plane Loci*, whence the terms *circle of Apollonius* and *Apollonian circle*.
+- **§ 12**: Ignacio Beyens, *JME.* (1888), p. 238, Q. 255.
+- **§ 13**: *Cn.*, p. 57, prob. 4.
+- **§ 14**: Ignacio Beyens, *JME.* (1888), p. 236, Q. 252.
+- **§ 15**: *LHr.*, p. 221, ex. 8; *Cn.*, p. 59, prob. 9.
+- **§ 17**: *LHr.*, p. 212, art. 132; *Cn.*, p. 59, prob. 9.
+- **§ 18**: *LHr.*, p. 218; *Cn.*, p. 60, prob. 10.
+- **§§ 24–30 (Chapter II, A)**: Practical use of similar figures attested in pyramid building; legend attributes indirect height measurement via similarity to Thales (600 B.C.); earliest theoretical studies trace to Hippocrates of Chios (440 B.C.).
+- **§ 28**: *JME.* (1882), p. 39, Q. 368.
+- **§§ 31–53 (Chapter II, B)**: Similarly placed similar figures treated by J. V. Poncelet; term *homothetic* credited to Michel Chasles, *GAM.*, XVIII (1827–1828), p. 220.
+- **§ 42**: W. J. Greenstreet, *ET.*, LV (1891), p. 52, Q. 10,672.

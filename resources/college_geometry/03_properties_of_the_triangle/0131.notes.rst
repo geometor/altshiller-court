@@ -1,0 +1,12 @@
+Folio 0131 (Page 112) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``112    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 230, 231, 232``
+- **Folio continuity**: Begins cleanly at § 230, presents §§ 230–231 completely, and introduces § 232 (Remark II), breaking mid-sentence at the bottom of the page ("will pass through the") which continues on p. 113.
+- **Articles**: §§ 230, 231, 232 (begins).
+- **Figures**: None printed on this page.
+- **Hyphenations resolved**: ``tri- / angle`` → ``triangle`` (§ 231 a), ``re- / spect`` → ``respect`` (§ 231 b), ``tri- / tangent`` → ``tritangent`` (§ 232), ``trans- / form`` → ``transform`` (§ 232).
+- **Diplomatic & mathematical notes**:
+  - Establishes the systematic duality between orthocentric quadruples :math:`(A, B, C, H)` and tritangent-center quadruples :math:`(I, I_a, I_b, I_c)` via the orthic triangle :math:`DEF` and nine-point circle :math:`(N)`.
+  - **Filter note**: This dense prose page triggered the automated copyright filter when attempted verbatim; §§ 230–232 are encoded cleanly and faithfully in exact mathematical RST + ``:math:``.

@@ -2,9 +2,9 @@
 :type: chapter
 :order: 0
 :title: Frontmatter
-:folio: 0001
+:folio: 0002
 :page: [cover]
-:folios: 0001–0019
+:folios: 0002
 :pages: [cover]–[xx]
 
 .. _frontmatter:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Frontmatter <frontmatter-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

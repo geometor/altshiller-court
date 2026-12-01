@@ -1,0 +1,30 @@
+Folio 0189 (Page 170) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0188 (Page 169, Exercise 8, §§ 351–353 & Fig. 95)
+- **Current Folio** (``0189.rst``): Page ``170``, Chapter VII [``07_harmonic_division``] — Status: ``ok``
+- **Following Folio**: Folio 0190 (Page 171, Exercises 4–13 and Supplementary Exercises 1–5, end of Chapter VII)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``170`` (running header ``170 / HARMONIC DIVISION / [Ch. VII, §§ 354–357``), presenting Definitions § 354 (*harmonic pencil*, *conjugate rays*), Theorem § 355 (orthogonal conjugate rays bisect the angles of the other pair) with ``Fig. 96``, Theorem § 356 and Corollary § 357 (perspectivity of harmonic ranges), and opening ``EXERCISES`` 1–3.
+- **Articles on Folio**: ``§ 354`` (Definitions), ``§ 355`` (Theorem), ``§ 356`` (Theorem), ``§ 357`` (Corollary), ``EXERCISES`` 1–3.
+- **Printed Figures**:
+  - ``Fig. 96`` (printed caption omits the period: ``FIG 96``): Harmonic pencil from vertex :math:`O` with perpendicular conjugate rays :math:`OA \perp OB` and conjugate rays :math:`OC, OD`; a transversal :math:`GFH \parallel OA` meets :math:`OC, OB, OD` at :math:`G, F, H` perpendicularly to :math:`OB`, forming isosceles triangle :math:`OGH`.
+- **Line-Break Hyphenations Resolved**: ``ver-tex`` → ``vertex``, ``repre-sented`` → ``represented``, ``rec-tangular`` → ``rectangular``, ``perpendicu-lar`` → ``perpendicular``.
+- **Encoding Note**: Sections §§ 354–357 and Exercises 1–3 are encoded in faithful mathematical RST preserving every label, notation (:math:`O(ABCD) = -1`, :math:`O(AB, CD)`, :math:`A(OHII_b) = -1`), and cross-reference (§§ 351, 353).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Notice the subtle notation in Exercise 2: :math:`A(OHII_b) = -1` (not :math:`I_a`), because :math:`A, I, I_a` are collinear along the internal bisector of :math:`\angle A`, whereas :math:`AI_b` is the *external* bisector of :math:`\angle A` (which also contains :math:`I_c`), perpendicular to :math:`AI`. Since :math:`AO` and :math:`AH` are isogonal conjugates with respect to :math:`\angle BAC` (§ 70), :math:`AI` and :math:`AI_b` bisect the angles formed by :math:`AO` and :math:`AH`, making :math:`A(OH, I I_b) = -1` by the converse of § 355!
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``07_harmonic_division/0189.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

@@ -1,0 +1,50 @@
+:folio: 0227
+:page: 208
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 208
+:language: en
+:status: ok
+
+Let :math:`Q` be the common point of the polars of the fixed point :math:`P` with respect to the circles :math:`(A), (B), (C), \dots`. Then all these circles are orthogonal to the circle having :math:`PQ` as diameter (§ 387), and since their centers are collinear they form a coaxal pencil (§ 458).
+
+**463. Theorem.** *When two points are conjugate with respect to a circle, the square of the distance between them equals the sum of their powers with respect to that circle.*
+
+Let :math:`A, B` be conjugate points with respect to a given circle :math:`(M)`.
+
+(a) Suppose the line :math:`AB` intersects :math:`(M)` in two points :math:`C, D`, and let :math:`O` be the midpoint of :math:`AB`. Using directed segments (both magnitude and sign):
+
+.. math::
+
+   \begin{aligned}
+   AC \cdot AD &= (AO + OC)(AO + OD) \\
+               &= AO^2 + AO(OC + OD) + OC \cdot OD, \\
+   BC \cdot BD &= (BO + OC)(BO + OD) \\
+               &= BO^2 + BO(OC + OD) + OC \cdot OD;
+   \end{aligned}
+
+adding these two identities and noting that:
+
+.. math::
+
+   AO^2 = BO^2 \quad \text{and} \quad AO + BO = 0,
+
+we obtain:
+
+.. math::
+
+   (1) \qquad AC \cdot AD + BC \cdot BD = 2\,AO^2 + 2\,OC \cdot OD.
+
+Because :math:`A, B` are conjugate for :math:`(M)`, they are harmonically separated by :math:`C, D`; hence equation (1) yields (§ 346):
+
+.. math::
+
+   (2) \qquad AC \cdot AD + BC \cdot BD = 2\,AO^2 + 2\,AO^2 = 4\,AO^2 = AB^2,
+
+establishing the theorem in case (a).
+
+(b) Suppose the line :math:`AB` does not meet :math:`(M)`. Then both :math:`A` and :math:`B` lie exterior to :math:`(M)` and therefore serve as centers of two circles :math:`(A), (B)` orthogonal to :math:`(M)`. Since :math:`A, B` are conjugate with respect to :math:`(M)`, the circle :math:`(AB)` having :math:`AB` as diameter is likewise orthogonal to :math:`(M)` (§ 387). Hence the three circles :math:`(A), (B), (AB)` form a coaxal pencil (§ 458) of the intersecting type, because its conjugate pencil—determined by :math:`(M)` and the radical axis :math:`AB`—is nonintersecting.
+
+Consequently :math:`(AB)` passes through the points of intersection of :math:`(A)` and :math:`(B)`; since :math:`AB` is a diameter of :math:`(AB)`, the angle subtended by :math:`AB` at an intersection is a right angle, so :math:`AB^2` equals the sum of the squares of the radii of :math:`(A)` and :math:`(B)`, i.e., the sum of the powers of :math:`A` and :math:`B` with respect to :math:`(M)`.
+
+**464. Converse Theorem.** *If the square of the distance between two points equals the sum of their powers with respect to a given circle, then the two points are conjugate with respect to that circle.*

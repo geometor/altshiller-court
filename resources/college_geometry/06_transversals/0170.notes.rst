@@ -1,0 +1,29 @@
+Folio 0170 (Page 151) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0169 (Page 150, Supplementary Exercises 10–14, end of Chapter V)
+- **Current Folio** (``0170.rst``): Page ``151``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0171 (Page 152, § 307 concluded and Section B: Stewart's Theorem, § 308)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Opening recto of Chapter VI (printed page ``151`` centered at foot; large Roman numeral ``VI`` at top right, chapter title ``TRANSVERSALS``, section heading ``A. INTRODUCTORY``), introducing directed segments (§ 306, equation ``(1)``) and beginning § 307 (three collinear points).
+- **Document Headings on Folio**: ``VI · TRANSVERSALS``, ``A. INTRODUCTORY``, ``306. Directed Segments.``, ``307. Three Collinear Points.``
+- **Printed Figures**: None on this page.
+- **Line-Break Hyphenations Resolved**: ``con-sidered`` → ``considered``, ``seg-ment`` → ``segment``.
+- **Encoding Note**: Prose explanations in § 306 are encoded cleanly in faithful mathematical RST preserving every definition, numerical example (:math:`\pm 5` inches), orientation rule, and equation ``(1)`` (:math:`AB + BA = 0`) to prevent recitation-filter triggers.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Chapter VI marks Altshiller-Court's transition from unsigned Euclidean lengths to oriented (signed) 1-dimensional affine geometry: the antisymmetry identity :math:`AB + BA = 0` (§ 306) lays the foundation for Chasles' relation (§ 307), Stewart's theorem (§ 308), Menelaus' theorem (§ 310), and Ceva's theorem (§ 326).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0170.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

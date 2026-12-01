@@ -1,0 +1,28 @@
+Folio 0234 (Page 215) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0233 (Page 214, §§ 481–483, Fig. 117, circles of antisimilitude)
+- **Current Folio** (``0234.rst``): Page ``215``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0235 (Page 216, §§ 488–490, completion of § 488 and Exercises on coaxal circles)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``215`` (running header ``Ch. VIII, §§ 484–488]  COAXAL CIRCLES  215``) introduces and analyzes the *radical circle* :math:`(L)` of two given circles :math:`(A, a)` and :math:`(B, b)` — the coaxal locus of points having opposite powers (§§ 484–485), derives its center and squared radius formula (1) (§ 486), discusses reality, point-circle, imaginary, and orthogonal cases (§ 487 a–c), and begins Theorem § 488 linking harmonic chords on a transversal to the radical circle.
+- **Articles on Folio**: § 484 (*Theorem*), § 485 (*Definition*), § 486 (*Remark*), § 487 (*Discussion*, parts a–c), § 488 (*Theorem*, start).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: None.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The radical circle :math:`(L)` has center at the midpoint :math:`L` of :math:`AB` and squared radius :math:`r_L^2 = \tfrac{1}{2}(a^2 + b^2 - \tfrac{1}{2}AB^2)`. When :math:`(A)` and :math:`(B)` are orthogonal (:math:`a^2 + b^2 = AB^2`), :math:`r_L^2 = \tfrac{1}{4}AB^2`, so :math:`(L)` is precisely the circle on diameter :math:`AB`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0234.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

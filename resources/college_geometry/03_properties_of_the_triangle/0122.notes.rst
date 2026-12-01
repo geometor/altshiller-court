@@ -1,0 +1,11 @@
+Folio 0122 (Page 103) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 205, 206, 207]    ALTITUDES    103``
+- **Folio continuity**: Completes Exercises 4–5 (following Exs. 1–3 on p. 102), opens section ``F. THE NINE-POINT CIRCLE``, and presents §§ 206–207 and Fig. 68 completely, ending cleanly at the bottom of the page.
+- **Articles**: Exercises (4–5), Section *F. The Nine-Point Circle*, §§ 206, 207.
+- **Figures**:
+  - **Fig. 68**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`, with horizontal base :math:`BC`, altitudes :math:`AHDD'`, :math:`BHEE'`, :math:`CHFF'` meeting at orthocenter :math:`H` and extending to the circumcircle at :math:`D', E', F'`. Side midpoints :math:`A', B', C'`, Euler points :math:`P, Q, R`, nine-point circle :math:`(N)` passing through :math:`A', B', C', D, E, F, P, Q, R`, circumcenter perpendiculars :math:`OA', OB', OC'`, Euler segment :math:`HO` bisected at :math:`N`, and rectangle :math:`B'C'QR` with solid vertical sides :math:`C'Q, B'R`, dashed horizontal sides :math:`B'C', QR`, and dashed diagonals :math:`QB', RC'` intersecting at :math:`N`.
+- **Hyphenations resolved**: ``ortho- / center`` → ``orthocenter`` (§ 206), ``tri- / angle`` → ``triangle`` (§ 206), ``rec- / tangle`` → ``rectangle`` (§ 207). (Fig. 68 interrupts the second sentence of § 207 between "midpoints" and "of"; joined smoothly in the RST transcription.)
+- **Mathematical notes**: Defines the Euler points :math:`P, Q, R` and Euler triangle (§ 206), and proves the Nine-Point Circle theorem via rectangles :math:`B'C'QR` and diameters :math:`PA', QB', RC'` subtending right angles at :math:`D, E, F` (§ 207).

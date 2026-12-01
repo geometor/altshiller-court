@@ -1,0 +1,21 @@
+:folio: 0254
+:page: 235
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 235 (§§ 528–530, Fig. 128)
+:language: en
+:status: ok
+
+Conversely, for any two given circles, choosing the pole and constant of inversion in this manner transforms one circle into the other (§ 525), completing the proof.
+
+**529. Definitions.** When two curves meet at a point :math:`P`, the angle formed by their tangents at :math:`P` is called their *angle of intersection*. The angle of intersection of a curve and a straight line is the angle between the line and the tangent to the curve at their common point. In particular, a straight line cuts a circle orthogonally if and only if it passes through the center of the circle.
+
+**530. Theorem.** *The tangents to two inverse curves at two corresponding points are symmetrical with respect to the mediator of the segment determined by the points of contact.*
+
+Let :math:`A, A'` and :math:`B, B'` be two pairs of corresponding points on inverse curves :math:`(C)` and :math:`(C')` (Fig. 128). In the cyclic quadrilateral :math:`ABB'A'` (§ 519), :math:`\angle A'AB = \angle A'B'D`.
+
+.. FIG. 128: Pole O with rays OAA'U and OBB'D cutting inverse curves (C) at A, B and (C') at A', B' (toward P), dashed secants AB and A'B', and solid tangents AT and TA'E meeting at T on the vertical mediator of AA'.
+
+Let :math:`B` approach :math:`A` along :math:`(C)`. In the limit, the secants :math:`AB` and :math:`A'B'` become the tangents :math:`AT` and :math:`A'T` to :math:`(C)` and :math:`(C')` at :math:`A` and :math:`A'`, while the ray :math:`OBB'` tends to :math:`OAA'`. Consequently, the angles :math:`\angle A'AB` and :math:`\angle A'B'D` approach :math:`\angle A'AT` and :math:`\angle EA'U = \angle AA'T`, proving that :math:`AT` and :math:`A'T` are symmetric with respect to the perpendicular bisector of :math:`AA'`.
+
+Notice that although :math:`\angle TAA'` and :math:`\angle TA'A` have equal magnitudes, they carry opposite signs when measured from the radius vector :math:`OAA'` as initial line.

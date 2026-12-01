@@ -1,0 +1,45 @@
+:folio: 0136
+:page: 117
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Review Exercises (Tritangent Circles) — p. 117 (Review Exercises 23–41)
+:language: en
+:status: ok
+
+23. Let the circle through the foot :math:`D` of altitude :math:`AD` and points :math:`I, I_a` of :math:`\triangle ABC` intersect :math:`AD` a second time at :math:`L`. Prove that :math:`AL` equals the circumdiameter of :math:`\triangle ABC`. Formulate and prove an analogous theorem for two excenters.
+24. For a variable triangle :math:`ABC` with fixed side length :math:`BC` and fixed positions of excenters :math:`I_b, I_c`, show that: (a) vertex :math:`A` traces a straight line; (b) the directions of sides :math:`AB` and :math:`AC` remain constant; (c) the circumradius of :math:`\triangle ABC` is constant; (d) the circumcenter of :math:`\triangle ABC` moves on a fixed circle.
+
+Construct a triangle, given:
+
+25. :math:`a, r, b \pm c`.
+26. :math:`a, h_a, b - c`.
+27. :math:`r, r_a, S`.
+28. Construct :math:`\triangle ABC` given :math:`\angle A` and the inradii of triangles :math:`ABI` and :math:`ACI`, where :math:`I` is the incenter of :math:`\triangle ABC`.
+29. From the foot of the internal bisector of the vertical angle on the base of a triangle, draw the second tangent to the incircle. Show that the angle between this tangent and the base equals the difference of the base angles.
+30. Construct a triangle given its circumradius, the sum of an exradius and the inradius, and the distance between the centers of those two circles (:math:`R, r_a + r, II_a = 2d`). *Hint.* For any point :math:`K` on the circumcircle :math:`(O)`, the distance from :math:`K` to the common chord of :math:`(O)` and the circle :math:`(K, d)` equals :math:`\tfrac{1}{2}(r_a - r)` (§ 144 a), determining :math:`r` and :math:`r_a`.
+31. Parallels to the sides of a triangle through its incenter have segments :math:`n_a, n_b, n_c` intercepted by the sides. Prove that:
+
+    .. math::
+
+       (n_a : a) + (n_b : b) + (n_c : c) = 2, \qquad 4S = (n_a h_a + n_b h_b + n_c h_c).
+
+    Formulate and prove analogous identities for the excenters. *Hint.* :math:`n_a : a = (h_a - r) : h_a`.
+32. Prove that the distances from the incenter of a triangle to its three medians are:
+
+    .. math::
+
+       (b - c)r : 2m_a, \qquad (c - a)r : 2m_b, \qquad (a - b)r : 2m_c.
+
+    Formulate and prove the corresponding expressions for the excenters.
+
+Construct a triangle, given:
+
+33. :math:`r, A, S`. *Hint.* :math:`S` and :math:`r` determine the semiperimeter :math:`p`, giving triangle :math:`AI_a Z_a`.
+34. :math:`a - b, A, r`. *Hint.* In :math:`\triangle AIZ`, :math:`AZ = \tfrac{1}{2}(b + c - a)`, which together with :math:`a - b` determines side :math:`c`.
+35. :math:`a - c, A, r`.
+36. :math:`a, h_b, r`. *Hint.* :math:`h_b` and :math:`a` determine :math:`\angle C`, giving triangle :math:`IXC`.
+37. :math:`b + c, A, r_b - r_c`.
+38. :math:`b + c, B - C, r_b + r_c`.
+39. :math:`2p, A, r_a - r_b`.
+40. Let the line connecting the foot :math:`U` of the internal bisector :math:`AU` of :math:`\angle A` in :math:`\triangle ABC` to the tangency point :math:`Y` of the incircle on side :math:`CA` intersect the perpendicular to :math:`CA` at :math:`A` in point :math:`F`. Show that :math:`AF = h_a`.
+41. The cevian joining a vertex of a triangle to the tangency point of the opposite side with the incircle (or with the excircle opposite that vertex) partitions the triangle into two sub-triangles whose incircles (respectively, excircles) are tangent to that cevian at the same point.

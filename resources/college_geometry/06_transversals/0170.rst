@@ -1,0 +1,29 @@
+:folio: 0170
+:page: 151
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 151 (Section A, §§ 306–307)
+:language: en
+:status: ok
+
+VI · TRANSVERSALS
+=================
+
+A. INTRODUCTORY
+---------------
+
+**306. Directed Segments.** When studying two or more segments lying on the same straight line, their mutual relations are accounted for more cleanly by specifying not only each segment's length, but also its sense (orientation).
+
+A point may move along a straight line in either of two opposite senses. Choosing one of these arbitrarily (for instance, from left to right) as the positive sense designates the opposite as the negative sense. If a segment :math:`AB` of length :math:`5` inches lies on this line, we assign :math:`AB = +5` inches when the direction from :math:`A` to :math:`B` agrees with the positive sense, and :math:`AB = -5` inches when it agrees with the negative sense.
+
+Accordingly, in the first case the reversed segment satisfies :math:`BA = -5` inches, while in the second case :math:`BA = +5` inches. We thus distinguish between the ordered extremities :math:`A, B` of a segment: read as :math:`AB`, :math:`A` is its origin (beginning) and :math:`B` its terminus (end); read as :math:`BA`, :math:`B` is its beginning and :math:`A` its end.
+
+A segment considered together with both its magnitude and its sense is called a *directed segment*.
+
+For directed segments we immediately obtain the fundamental relation:
+
+.. math::
+
+   (1) \qquad AB + BA = 0.
+
+**307. Three Collinear Points.** Given two points :math:`A, B` on a line, a third point :math:`C` may be placed on the line either between the points

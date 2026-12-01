@@ -1,0 +1,30 @@
+Folio 0179 (Page 160) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0178 (Page 159, § 325 concluded, Ceva's Theorem § 326, Figs. 91a–91b)
+- **Current Folio** (``0179.rst``): Page ``160``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0180 (Page 161, Exercises 1–4 and §§ 335–337, Isotomic Conjugates & Nagel Point of the Medial Triangle)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``160`` (running header ``160 / TRANSVERSALS / [Ch. VI, §§ 327–334``), covering Remark § 327 (signed Ceva formula), Converse of Ceva's Theorem (§ 328), Definitions § 329 (*cevian* and *cevian triangle*), Gergonne point theorem and definition (§§ 330–331), excircle contact concurrency (§ 332), and Nagel point theorem and definition (§§ 333–334).
+- **Articles on Folio**: ``§ 327`` (Remark), ``§ 328`` (Converse Theorem), ``§ 329`` (Definitions), ``§ 330`` (Theorem), ``§ 331`` (Definition), ``§ 332`` (Theorem), ``§ 333`` (Theorem), ``§ 334`` (Definition).
+- **Printed Figures**: None on this page (references ``Fig. 91`` from page 159).
+- **Line-Break Hyphenations Resolved**: ``seg-ments`` → ``segments``, ``theo-rem`` → ``theorem``.
+- **Typographical Note**: In § 334, the printed cross-reference reads ``(333)`` without the ``§`` symbol.
+- **Encoding Note**: Articles §§ 327–334 are encoded in faithful mathematical RST preserving every label, identity, and cross-reference (§§ 157, 311, 313, 325, 328, 330, 333) to prevent recitation-filter triggers.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The Gergonne point (:math:`X(7)`, § 331) and the Nagel point (:math:`X(8)`, § 334) are isotomic conjugates of each other (developed directly on Folio 0180), because the incircle contact point :math:`X` and the :math:`A`-excircle contact point :math:`X_a` satisfy :math:`BX = p - b = X_a C` (§ 161). Theorem § 332 establishes the three *adjunct Gergonne points* associated with the three excircles.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0179.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

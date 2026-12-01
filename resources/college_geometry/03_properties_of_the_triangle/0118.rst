@@ -1,0 +1,27 @@
+:folio: 0118
+:page: 99
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 99
+:language: en
+:status: ok
+
+the required triangle :math:`ABC` whose vertices are the midpoints of the arcs :math:`D'E', E'F', F'E'` (§ 186).
+
+How many solutions may the problem have?
+
+EXERCISES
+---------
+
+1. Let :math:`O` be the circumcenter and :math:`H` the orthocenter of :math:`\triangle ABC`, and let :math:`AH, BH, CH` meet the circumcircle again at :math:`D', E', F'`. Prove that the lines through :math:`D', E', F'` parallel to :math:`OA, OB, OC` respectively are concurrent.
+2. Prove that: (a) the product of the two segments into which an altitude foot divides its side of :math:`\triangle ABC` equals the product of the two orthic-triangle sides meeting at that foot; (b) the product of all six side-segments cut by the altitude feet equals the square of the product of the three sides of the orthic triangle.
+3. Let :math:`P, Q` be the feet of the perpendiculars from :math:`B, C` onto sides :math:`DF, DE` respectively of the orthic triangle :math:`DEF`. Prove that :math:`EQ = FP`. *Hint.* Use § 193.
+4. Let :math:`DP, DQ` be the perpendiculars from altitude foot :math:`D` of :math:`AD` onto sides :math:`AC, AB` respectively. Prove that :math:`B, C, P, Q` are concyclic and :math:`\angle DPB = \angle CQD`.
+5. Prove that the four projections of an altitude foot onto the other two sides and the other two altitudes are collinear. *Hint.* Use §§ 193, 135.
+6. Prove that the perimeter of the orthic triangle of an acute-angled :math:`\triangle ABC` is less than twice any altitude of :math:`\triangle ABC`. *Hint.* Use § 192.
+
+.. FIG. 67 — Triangle ABC in circumcircle (O) with altitudes AD, BE, CF concurrent at H, midpoint A' of BC, perpendicular OA', dashed diameter COL, dashed chords LA and LB, and dashed segment FE
+
+**195. Theorem.** *The distance of a side of a triangle from the circumcenter is equal to half the distance of the opposite vertex from the orthocenter.*
+
+Let :math:`L` be the diametric opposite of the vertex :math:`C` on the circumcircle (Fig. 67); the segment :math:`OA'` joins the midpoints of two sides of the right triangle :math:`BCL`; hence :math:`OA' = \tfrac{1}{2} BL`.

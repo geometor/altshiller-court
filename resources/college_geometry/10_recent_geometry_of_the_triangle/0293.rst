@@ -1,0 +1,23 @@
+:folio: 0293
+:page: 274
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 274
+:language: en
+:status: ok
+
+3. Prove that the vertices of the tangential triangle of :math:`\triangle ABC` are the isogonal conjugates of the vertices of the anticomplementary triangle of :math:`\triangle ABC`.
+
+4. Prove that the lines connecting the vertices of a triangle to the orthogonal projections of its incenter onto the mediators of the respective opposite sides concur in a point, namely the isotomic conjugate of the Gergonne point of the triangle.
+
+5. Prove that the radical center of the three reflections of a given circle across the sides of a triangle is the isogonal conjugate of the center of that circle with respect to the triangle.
+
+E. BROCARD GEOMETRY
+===================
+
+a. THE BROCARD POINTS
+---------------------
+
+**649. Definition.** Consider the circle :math:`(AB)` passing through vertices :math:`A` and :math:`B` of :math:`\triangle ABC` (Fig. 147) and tangent at :math:`B` to side :math:`BC`. In the same way, construct the circle :math:`(BC)` on chord :math:`BC` tangent at :math:`C` to :math:`CA`, and the circle :math:`(CA)` on chord :math:`CA` tangent at :math:`A` to :math:`AB`. These three circles are referred to as the *direct group of adjoint circles*.
+
+Taking the vertices :math:`A, B, C` in pairs in the cyclic order :math:`BAC` yields the *indirect group of adjoint circles* :math:`(BA), (AC), (CB)`, where :math:`(BA)` passes through :math:`B` and :math:`A` and is tangent at :math:`A` to :math:`AC`, and similarly for the other two circles.

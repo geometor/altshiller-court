@@ -1,0 +1,29 @@
+:folio: 0199
+:page: 180
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 180
+:language: en
+:status: ok
+
+**382. Definition.** Two lines such that the pole of one lies on the other are said to be *conjugate lines* for the circle.
+
+A given line has an infinite number of conjugate lines, namely, all the lines through the pole of the given line.
+
+**383. Theorem.** *(a) The polars of all the points of a given line pass through a fixed point, namely, the pole of the given line.*
+
+*(b) The poles of all the lines passing through a given point lie on a straight line, namely, the polar of the given point.*
+
+**384. Corollary.** *(a) The pole of any line is the point of intersection of the polars of two of its points.*
+
+*(b) The polar of any point joins the poles of two lines passing through the point.*
+
+**385. Theorem.** *If two conjugate lines meet outside the circle, they are harmonic conjugates with respect to the two tangents from their point of intersection to the circle.*
+
+Let the conjugate lines :math:`PQ, PR` meet the chord of contact :math:`TT'` of the tangents from :math:`P` to the circle in the points :math:`Q, R` (Fig. 103). The pole of :math:`PR` lies on :math:`PQ` (§ 382) and on the polar :math:`TT'` of :math:`P` (§ 379), since :math:`PR` passes through :math:`P`; hence :math:`Q` is the pole of :math:`PR`. Thus (§ 373) :math:`(TT'QR) = -1`, and therefore the pencil :math:`P(TT'QR)` is harmonic.
+
+.. [Fig. 103]
+
+**386. Theorem.** *If two circles are orthogonal, any two diametrically opposite points of one circle are conjugate with respect to the other circle.*
+
+The line :math:`PC` (Fig. 104) joining :math:`P` to the center :math:`C` of :math:`(C)` meets :math:`(C')` again in the inverse :math:`S` of :math:`P` with respect to :math:`(C)` (§ 368); hence the polar of :math:`P` with respect to :math:`(C)` is perpendicular to :math:`PC` at :math:`S`, and therefore meets :math:`(C')` again in the diametric opposite :math:`R` of :math:`P` on :math:`(C')`.

@@ -1,0 +1,30 @@
+Folio 0181 (Page 162) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0180 (Page 161, Exercises 1–4 and §§ 335–337)
+- **Current Folio** (``0181.rst``): Page ``162``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0182 (Page 163, §§ 341–343, Van Aubel's & Desargues' Theorems)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``162`` (running header ``162 / TRANSVERSALS / [Ch. VI, §§ 338, 339, 340``), presenting ``Fig. 92`` (illustrating the proof of § 337 from page 161), Corollaries I and II (§§ 338–339) on the Nagel line :math:`IGM` and the anticomplementary triangle, and Theorem § 340 (Gergonne's cevian ratio sum equal to :math:`1`).
+- **Articles on Folio**: ``§ 338`` (Corollary I), ``§ 339`` (Corollary II), ``§ 340`` (Theorem).
+- **Printed Figures**:
+  - ``Fig. 92``: Triangle :math:`ABC` inscribed in its circumcircle with midpoints :math:`A', B', C'` of :math:`BC, CA, AB`; vertical dashed perpendicular bisector through :math:`A'`; Mansion circle passing through :math:`B, I, C, I_a` with angle bisector :math:`AIUI_a` meeting :math:`BC` at :math:`U`; dashed perpendiculars :math:`IX` (produced upward to meet :math:`AX_a` at :math:`L`) and :math:`I_a X_a` onto :math:`BC`; segment :math:`A'I \parallel AX_a`.
+- **Line-Break Hyphenations Resolved**: None on this page.
+- **Encoding Note**: Sections §§ 338–340 are encoded in faithful mathematical RST preserving every label (:math:`M, I, G, S, L, M, N`), ratio, and area identity.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Corollary I (§ 338) establishes the *Nagel line* :math:`I\text{–}G\text{–}M` (exact analogue of the Euler line :math:`O\text{–}G\text{–}H`, also with ratio :math:`2:1` under the medial homothecy :math:`(G, -\frac{1}{2})`). Theorem § 340 is Gergonne's famous identity :math:`\frac{SL}{AL} + \frac{SM}{BM} + \frac{SN}{CN} = 1`, expressing the normalization of signed barycentric coordinates :math:`(\text{area } SBC : \text{area } SCA : \text{area } SAB)` of :math:`S` relative to :math:`ABC`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0181.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

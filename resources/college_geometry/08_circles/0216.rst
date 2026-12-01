@@ -1,0 +1,41 @@
+:folio: 0216
+:page: 197
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 197
+:language: en
+:status: ok
+
+7. (a) Let the common chord of a fixed circle and a variable circle passing through a fixed point intersect the tangent to the variable circle at that fixed point in :math:`P`. Prove that the locus of :math:`P` is a straight line. (b) Construct a line through a given point passing through the inaccessible center of a given circle.
+
+8. Through a given point, construct the tangents to a given circle whose center is inaccessible.
+
+9. Prove that each altitude of a triangle is the radical axis of the two circles described on the medians from the other two vertices as diameters.
+
+10. Prove that the radical axis of a point and a circle is the perpendicular bisector (mediator) of the segment joining the point and its inverse with respect to the circle.
+
+11. Prove that any circle orthogonal to two mutually tangent circles is tangent to their line of centers at their point of contact.
+
+12. Prove that the pairwise radical axes of the four tritangent circles of a triangle are the angle bisectors of the medial triangle of the given triangle.
+
+13. Prove that the radical axis of the two circles having the diagonals :math:`AC` and :math:`BD` of a trapezoid :math:`ABCD` as diameters passes through the point of intersection :math:`E` of the nonparallel sides :math:`BC` and :math:`AD`.
+
+.. [Fig. 110]
+
+**431. Theorem.** *The locus of the center of a circle that bisects two given circles is a straight line perpendicular to their line of centers.*
+
+When a circle :math:`(M, m)` bisects two given circles :math:`(A, a)` and :math:`(B, b)` (Fig. 110), we obtain (§ 419):
+
+.. math::
+
+   MA^2 + a^2 = m^2 = MB^2 + b^2;
+
+hence:
+
+.. math::
+
+   (1) \qquad MA^2 - MB^2 = b^2 - a^2,
+
+which establishes the locus as a line perpendicular to :math:`AB` (locus 12, § 11).
+
+**432. Definition.** The line :math:`s` defined by equation (1) (§ 431) is sometimes called the *antiradical axis* of the two given circles.

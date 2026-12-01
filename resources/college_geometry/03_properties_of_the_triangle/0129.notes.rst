@@ -1,0 +1,14 @@
+Folio 0129 (Page 110) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``110    PROPERTIES OF THE TRIANGLE    [Ch. III, §§ 226, 227, 228``
+- **Folio continuity**: Completes § 226 from p. 109, displays Fig. 72, and presents §§ 227–228 completely, ending cleanly at the bottom of the page.
+- **Articles**: §§ 226 (continued), 227, 228.
+- **Figures**:
+  - **Fig. 72**: Triangle :math:`ABC` inscribed in circumcircle :math:`(O)`, with horizontal base :math:`BC`, altitudes :math:`AD, BE, CF` concurrent at :math:`H`, side midpoints :math:`A', B', C'`, Euler points :math:`P, Q, R`, and common nine-point circle :math:`(N)`. Reflected orthocentric quadrilateral :math:`O O_a O_b O_c` of the four circumcenters symmetric to :math:`HABC` across :math:`N`, with its altitude feet :math:`D', E', F'` lying on :math:`(N)`. Centroids are also plotted inside the figure (note that the printed diagram labels two distinct points :math:`G_a` — one near :math:`D'N` and one below :math:`N` near :math:`O` — along with :math:`G_b`).
+- **Hyphenations resolved**: ``symmetri- / cal`` → ``symmetrical`` (§ 226), ``ortho- / centers`` → ``orthocenters`` (§ 227), ``tri- / angles`` → ``triangles`` (§ 228).
+- **Diplomatic & mathematical notes**:
+  - In § 227, the printed text has a typographical error ``CHA_c`` at line end where ``CHA,`` was intended (a subscript ``c`` substituted for a comma).
+  - In § 228, the printed text reads ``GG_aG_bG,`` omitting the subscript ``c`` on the final ``G`` (intended: :math:`G G_a G_b G_c`).
+  - Both typographical errors are preserved faithfully in the RST transcription and documented here.

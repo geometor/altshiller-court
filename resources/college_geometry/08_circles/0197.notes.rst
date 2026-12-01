@@ -1,0 +1,31 @@
+Folio 0197 (Page 178) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0196 (Page 177, Exercises 1–12 and Section C: Poles and Polars § 373)
+- **Current Folio** (``0197.rst``): Page ``178``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0198 (Page 179, Fig. 102 and §§ 379–383, La Hire's Reciprocity Theorem & Conjugate Points/Lines)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``178`` (running header ``178 / CIRCLES / [Ch. VIII, §§ 373–378``), displaying ``Fig. 101a`` and ``Fig. 101b``, completing the proof of Theorem § 373, defining *polar line* and *pole* (§ 374), stating Consequences (a)–(b) (§ 375), and presenting Remarks I–III (§§ 376–378, referencing ``Fig. 102`` on page 179).
+- **Articles on Folio**: ``§ 373`` (concluded), ``§ 374`` (Definition), ``§ 375`` (Consequences), ``§ 376`` (Remark I), ``§ 377`` (Remark II), ``§ 378`` (Remark III).
+- **Printed Figures**:
+  - ``Fig. 101a``: Circle :math:`(O)` with horizontal diameter :math:`AB` extended right to exterior pole :math:`P`; secant :math:`PEF` cuts :math:`(O)` at :math:`E, F` with harmonic conjugate :math:`M` between them; vertical polar :math:`MQ \perp AB` meets :math:`AB` at interior inverse point :math:`Q`; orthogonal circle on diameter :math:`PM` passes through :math:`Q`.
+  - ``Fig. 101b``: Circle :math:`(O)` with interior pole :math:`P` on horizontal diameter :math:`AB`; secant :math:`FPE` extended meets exterior vertical polar :math:`QM \perp AB` (through exterior inverse point :math:`Q`) at :math:`M`; orthogonal circle on diameter :math:`PM` passes through :math:`Q`.
+- **Line-Break Hyphenations Resolved**: ``con-sidered`` → ``considered``, ``re-spect`` → ``respect``.
+- **Encoding Note**: Sections §§ 373–378 are encoded cleanly in faithful mathematical RST preserving every label, identity (:math:`OT^2 = OP \cdot OP'`), and cross-reference (§ 373).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Pages 177–178 complete the foundational bridge from harmonic division (Chapter VII) through inverse points (§ 358) and orthogonal circles (§ 368) to polar duality (§§ 373–378): the bijection between points :math:`P \neq O` and non-diametral lines :math:`p` is realized constructively via inversion across :math:`(O)` composed with perpendicularity at the inverse point :math:`Q` (§ 375). In projective geometry, Remark II's exceptions (center :math:`O` and diameters) pair with the line at infinity and points at infinity, making polarity an involutive correlation of the entire projective plane.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0197.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

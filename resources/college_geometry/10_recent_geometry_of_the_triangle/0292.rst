@@ -1,0 +1,40 @@
+:folio: 0292
+:page: 273
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 273
+:language: en
+:status: ok
+
+hence, multiplying,
+
+.. math::
+
+   A'D \cdot A'D' : A'X'^2 = OP \cdot OP' : R^2,
+
+or, because :math:`L` lies on the circle :math:`(X'Y')`,
+
+.. math::
+
+   A'D \cdot A'D' : A'L^2 = OP \cdot OP' : R^2.
+
+Neither the right-hand ratio nor the point :math:`L = xy` depends on which side :math:`BC` is chosen. Letting :math:`B', C'` be the midpoints of :math:`AC, AB` and :math:`E, E'; F, F'` the projections of :math:`P, P'` onto those sides, we therefore obtain
+
+.. math::
+
+   \text{(a)} \qquad A'D \cdot A'D' : A'L^2 = B'E \cdot B'E' : B'L^2 = C'F \cdot C'F' : C'L^2.
+
+Now assume that :math:`P` and :math:`P'` are isogonal conjugates with respect to :math:`\triangle ABC`. Their six projections :math:`D, D', \ldots` lie on a pedal circle :math:`(S)` (§ 641), and the products :math:`A'D \cdot A'D', \ldots` equal the powers of :math:`A', B', C'` with respect to :math:`(S)`. Treating :math:`A'L^2, \ldots` as the powers of :math:`A', B', C'` with respect to the point-circle :math:`(L)`, relation (a) implies that the nine-point circle :math:`(N)` is coaxial with :math:`(S)` and :math:`(L)` (§ 475); hence the center :math:`N` of :math:`(N)` is collinear with :math:`L` and the center :math:`S` of :math:`(S)`. Furthermore, because :math:`L` lies on :math:`(N)`, the radical axis of this coaxial system is the tangent to :math:`(N)` at :math:`L`; therefore :math:`(S)` passes through :math:`L` and touches :math:`(N)` at :math:`L`, proving the theorem.
+
+**647. Corollary.** When the isogonal points :math:`P, P'` coincide at a tritangent center of :math:`\triangle ABC` (§ 634), the circle :math:`(S)` becomes the corresponding tritangent circle; thus: *Every tritangent circle of a triangle is tangent to the nine-point circle of that triangle.*
+
+This is Feuerbach's theorem (§ 215).
+
+**648. Remark.** It follows from the proof of the preceding theorem (§ 644) that the Feuerbach point (§§ 214, 215) belonging to a given tritangent circle is the intersection of the Simson lines of the endpoints of the circumdiameter through that tritangent center. The Feuerbach points can thus be located without using either the nine-point circle or the tritangent circles.
+
+EXERCISES
+~~~~~~~~~
+
+1. Given two isogonal conjugate points with respect to a triangle, prove that the product of their perpendicular distances from one side of the triangle equals the analogous product for each of the other two sides.
+
+2. Prove that the sum of the angles subtended by a side of a triangle at two isogonal conjugate points equals a straight angle increased by the angle of the triangle opposite that side.

@@ -1,0 +1,37 @@
+:folio: 0223
+:page: 204
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 204
+:language: en
+:status: ok
+
+Conversely, suppose two fixed points :math:`L, L'` are inverse with respect to every circle of a family. Then the centers of all circles in the family lie on the line :math:`LL'`. If :math:`X, Y` denote the intersections of :math:`LL'` with any circle of the family, then for the midpoint :math:`O` of :math:`LL'` we have:
+
+.. math::
+
+   OX \cdot OY = OL^2;
+
+hence :math:`O` has equal powers with respect to all circles of the family. Consequently, the circles form a coaxal pencil whose radical axis is the perpendicular to :math:`LL'` at :math:`O`.
+
+**449. Corollary.** *(a) Every circle passing through the limiting points of a nonintersecting coaxal pencil is orthogonal to every circle of the pencil.*
+
+*(b) The polars of one limiting point with respect to all circles of the pencil coincide with the perpendicular to the line of centers erected at the other limiting point.*
+
+**450. Theorem.** *A coaxal pencil of circles admits at most one pair of limiting points.*
+
+Let two circles :math:`(A), (B)` determine a coaxal pencil, and let the line of centers :math:`AB` cut :math:`(A), (B)` in :math:`X, Y` and :math:`U, V`, respectively (Fig. 114). Any pair of limiting points :math:`L, L'` must satisfy:
+
+.. math::
+
+   (XYLL') = -1, \quad (UVLL') = -1;
+
+therefore the pair :math:`L, L'` is uniquely determined (§ 350).
+
+**451. Problem.** *Construct a circle of a given coaxal pencil passing through a given point.*
+
+Choose an arbitrary point :math:`M` on the radical axis of the pencil, draw a secant through :math:`M` meeting one circle :math:`(A)` of the pencil at :math:`E` and :math:`F`, and on the line :math:`MP` joining :math:`M` to the given point :math:`P` locate the point :math:`Q` on the same side of :math:`M` as :math:`P` such that :math:`MP \cdot MQ = ME \cdot MF`. Let the perpendicular bisector (mediator) of :math:`PQ` intersect the line of centers of the pencil at :math:`U`; then the circle :math:`(U, UP)` satisfies the requirements. Indeed, :math:`M` has equal powers with respect to :math:`(A)` and :math:`(U, UP)`, so their radical axis coincides with the radical axis of the pencil, placing :math:`(U, UP)` in the pencil.
+
+This construction yields a unique solution.
+
+The same method works for coaxal pencils of either type; in the intersecting case, however, the required circle is determined directly by :math:`P` together with the two basic points of the pencil.

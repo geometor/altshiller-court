@@ -1,0 +1,28 @@
+:folio: 0168
+:page: 149
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: Exercises and Supplementary Exercises — p. 149 (Exercises 1–4; Supplementary 1–9)
+:language: en
+:status: ok
+
+EXERCISES
+---------
+
+1. Let two triangles inscribed in the same circle :math:`(O)` be symmetric to each other with respect to the center :math:`O`. Prove that for any point :math:`P` on :math:`(O)`, its two Simson lines with respect to these triangles are perpendicular.
+2. Suppose vertices :math:`B, C` and the circumcircle :math:`(O)` of a variable triangle :math:`ABC` remain fixed, and :math:`P, P'` are two fixed points on :math:`(O)`. Prove that the intersection of the Simson lines :math:`P(ABC)` and :math:`P'(ABC)` moves along a circle.
+3. Let the altitudes of a triangle meet its circumcircle again in three points. Prove that the Simson lines of these three points form a triangle homothetic to the orthic triangle, and that the circumcenter of this new triangle coincides with the orthocenter of the orthic triangle.
+4. On a given circle, chords :math:`PA, PB, PC` serve as diameters of three circles :math:`(PA), (PB), (PC)`. Circle :math:`(PA)` intersects lines :math:`PB, PC` in :math:`A', A''`; circle :math:`(PB)` intersects :math:`PA, PC` in :math:`B', B''`; circle :math:`(PC)` intersects :math:`PA, PB` in :math:`C', C''`. Prove that the three lines :math:`A'A'', B'B'', C'C''` are concurrent.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. Suppose a variable triangle maintains a fixed circumcircle and a fixed centroid. Prove that the Simson line of a fixed point on this circumcircle passes through a fixed point.
+2. Consider a variable triangle :math:`ABC` inscribed in a fixed circle, where the vertex :math:`A` and the direction of the internal bisector of :math:`\angle A` are fixed. Prove that the Simson line of a fixed point :math:`P` on the circle with respect to :math:`ABC` retains a fixed direction.
+3. A variable circle passing through two fixed points :math:`A, D` intersects two fixed lines through :math:`A` at :math:`B` and :math:`C`. Determine the locus of the orthocenter of triangle :math:`ABC`.
+4. A variable triangle has a fixed circumcircle and a fixed vertex, while its variable opposite side passes through a fixed point. Prove that the Simson line of a given point on the circumcircle with respect to this triangle passes through a fixed point.
+5. A variable circle centered on the base :math:`BC` of an isosceles triangle :math:`ABC` and passing through :math:`A` meets sides :math:`AB, AC` at :math:`Q, R`. Determine the locus of the midpoint of segment :math:`QR`.
+6. Given a circle, a fixed point on it, and a fixed line, infinitely many triangles can be inscribed in the circle so that the Simson line of the given point coincides with the given line. Determine the locus of the centroids of these triangles.
+7. From a point :math:`P` on the circumcircle of triangle :math:`ABC`, perpendiculars dropped to the sides :math:`BC, CA, AB` meet these sides at :math:`L, M, N` and meet the circle again at :math:`A', B', C'`. The Simson line :math:`LMN` intersects :math:`B'C', C'A', A'B'` at :math:`L', M', N'`. Prove that the lines :math:`AL', BM', CN'` are concurrent.
+8. Determine the locus of the orthogonal projection of the foot of the altitude to the base of a triangle onto the line connecting the projections of a variable point on the base onto the other two sides.
+9. Prove that if the Simson line of a point on the circumcircle of a triangle passes through the diametrically opposite point, then it also passes through the centroid of the triangle; and establish the converse.

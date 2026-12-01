@@ -1,0 +1,30 @@
+Folio 0186 (Page 167) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0185 (Page 166, Chapter VII opening, §§ 345–346)
+- **Current Folio** (``0186.rst``): Page ``167``, Chapter VII [``07_harmonic_division``] — Status: ``ok``
+- **Following Folio**: Folio 0187 (Page 168, Fig. 94, § 350 Discussion, and Exercises 1–7)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``167`` (running header ``Ch. VII, §§ 346–350] / HARMONIC DIVISION / 167``), completing Theorem § 346 with system ``(e)``, presenting Converse Theorem § 347, Descartes' harmonic-mean relation ``(f)`` (§ 348) and its Converse (§ 349), and solving Problem § 350 (the common harmonic conjugate pair of two collinear point pairs, referencing ``Fig. 94`` on page 168).
+- **Articles on Folio**: ``§ 346`` (concluded, system ``(e)``), ``§ 347`` (Converse Theorem), ``§ 348`` (Theorem, formula ``(f)``), ``§ 349`` (Converse Theorem), ``§ 350`` (Problem, Discussion continues on p. 168).
+- **Printed Figures**: None on this page (``Fig. 94`` appears on Folio 0187 / page 168).
+- **Typographical Note**: Unlike § 347, the statement of ``349. Converse Theorem.`` is printed in roman type rather than italics.
+- **Line-Break Hyphenations Resolved**: ``re-verse`` → ``reverse``.
+- **Encoding Note**: Sections §§ 346–350 are encoded in faithful mathematical RST preserving every equation tag ``(b)``–``(f)``, label, and cross-reference (§§ 345, 346).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Equation ``(f)`` (:math:`\frac{2}{BA} = \frac{1}{BC} + \frac{1}{BD}`) is Descartes' harmonic-mean formula (explaining the very term *harmonic* division). Problem § 350 constructs the common harmonic pair :math:`(P, Q)` (the *double points* of the hyperbolic involution swapping :math:`A \leftrightarrow B` and :math:`C \leftrightarrow D`) using the radical center :math:`R = (XY, AB)` and orthogonal circle :math:`(R, RZ)`—real if and only if :math:`(A, B)` and :math:`(C, D)` do not separate each other (discussed on Folio 0187).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``07_harmonic_division/0186.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

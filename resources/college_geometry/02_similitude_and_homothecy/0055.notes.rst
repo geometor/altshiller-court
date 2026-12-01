@@ -1,0 +1,10 @@
+Folio 0055 (Page 36) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Continues § 27 from folio ``0054`` (p. 35) and breaks mid-§ 29 onto folio ``0056`` (p. 37). Running header: ``36   SIMILITUDE AND HOMOTHECY   [Ch. II, §§ 27, 28, 29``.
+- **Articles present**: §§ 27 (end), 28 (complete), 29 (start).
+- **Figures**:
+  - **Fig. 24** (in § 27): Triangle :math:`EAB` with apex :math:`E` at top and horizontal base :math:`AB`, cut by a horizontal parallel segment :math:`DC` between :math:`EA` (at :math:`D`) and :math:`EB` (at :math:`C`), illustrating trapezoid :math:`ABCD` and similar triangles :math:`\triangle ABE \sim \triangle DCE`.
+- **Hyphenations resolved**: ``pro-duced`` → ``produced``; ``tri-angle`` → ``triangle``.
+- **Encoding note**: Faithful mathematical RST + ``:math:`` encoding preserving every step, ratio, and lettering.
+- **Verification status**: ``ok``

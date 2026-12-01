@@ -1,0 +1,28 @@
+:folio: 0305
+:page: 286
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 286
+:language: en
+:status: ok
+
+*(Continuation of § 686 from p. 285.)*
+
+- :math:`E'F` (§§ 185, 188); therefore :math:`UT` is the perpendicular bisector (mediator) of chord :math:`E'F` of the Tucker circle. By symmetry, the mediators of chords :math:`DF'` and :math:`D'E` also pass through :math:`T`. Consequently :math:`T`, which lies on :math:`OK`, is the center of the Tucker circle.
+
+**§ 687. Theorem.** *The center* :math:`T` *of a Tucker circle (§ 686) is the incenter of the triangle* :math:`A''B''C''` *bounded by the extended lines* :math:`E'F, F'D, D'E`.
+
+- *Proof*: Because the segments :math:`E'F, F'D, D'E` are equal (cited as § 682 in the source), these three chords of the Tucker circle are equidistant from its center :math:`T`, establishing the claim.
+
+**§ 688. Theorem.** *The triangle* :math:`A''B''C''` *(§ 687) is homothetic to the tangential triangle* :math:`(Q)` *of* :math:`\triangle ABC`, *with the Lemoine point* :math:`K` *of* :math:`\triangle ABC` *as homothetic center.*
+
+- *Proof*: Since the antiparallels :math:`D'E` (to :math:`AB`) and :math:`DF'` (to :math:`AC`) have equal length, their intersection—vertex :math:`A''` of :math:`\triangle A''B''C''`—lies on the symmedian :math:`AK` (§ 569), and likewise :math:`B'', C''` lie on :math:`BK, CK`. Furthermore, lines :math:`D'E, E'F, F'D` are parallel to the sides of the tangential triangle :math:`(Q)`, whose vertices also lie on the symmedians of :math:`\triangle ABC` (§ 560). Hence :math:`\triangle A''B''C''` and :math:`(Q)` are homothetic from :math:`K`.
+
+**§ 689. Theorem.** *The six orthogonal projections of the vertices of the orthic triangle onto the sides of the given triangle are concyclic.*
+
+- *Diagram*: **Fig. 153** illustrates :math:`\triangle ABC` with orthocenter :math:`H`, orthic triangle :math:`DEF`, the six projections :math:`X, X'` on :math:`BC`, :math:`Y', Y` on :math:`CA`, :math:`Z, Z'` on :math:`AB`, and the enclosing triangle :math:`A'B'C'` formed by the extended lines :math:`XY', YZ', ZX'`.
+- *Proof (start)*: Let :math:`H` be the orthocenter and :math:`DEF` the orthic triangle of :math:`\triangle ABC` (Fig. 153). Let:
+  - :math:`X, X'` be the feet of the perpendiculars from :math:`E, F` to :math:`BC`;
+  - :math:`Y', Y` be the feet of the perpendiculars from :math:`D, F` to :math:`CA`;
+  - :math:`Z, Z'` be the feet of the perpendiculars from :math:`D, E` to :math:`AB`.
+- In :math:`\triangle AEF`, line :math:`YZ'` joins the feet of the altitudes :math:`EZ'`, *(continues on p. 287)*.

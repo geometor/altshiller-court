@@ -1,0 +1,28 @@
+Folio 0135 (Page 116) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0134 (Page 115, Exercises 1–3; Review Exercises 1–10)
+- **Current Folio** (``0135.rst``): Page ``116``, Chapter III [``03_properties_of_the_triangle``] — Status: ``ok``
+- **Following Folio**: Folio 0136 (Page 117)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``116 / PROPERTIES OF THE TRIANGLE / [Ch. III``
+- **Sections & Exercises**: Review Exercise 11 (concluding *The Circumcircle*); subsection ``MEDIANS`` (Review Exercises 12–19); subsection ``TRITANGENT CIRCLES`` (Review Exercises 20–22, continuing onto p. 117).
+- **Hyphenations Resolved**: ``ex-ternal`` → ``external``; ``tri-angle`` → ``triangle``; ``circum-radii`` → ``circumradii``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every formula (:math:`a m_a : a' = b m_b : b' = c m_c : c'`, :math:`4Rr^2 = 3r'r''r'''`, :math:`\tfrac{1}{4}(1+3k+3k^2)`), symbol, and geometric condition.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``03_properties_of_the_triangle/0135.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

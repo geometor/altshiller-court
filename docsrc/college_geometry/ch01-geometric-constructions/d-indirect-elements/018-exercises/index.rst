@@ -13,9 +13,6 @@
 § 18. Exercises (1–6)
 =====================
 
-.. folio:: 0043
-   :page: 24
-
 Construct a triangle, given:
 
 1. :math:`b - c, a, C`.
@@ -32,4 +29,5 @@ See :ref:`Commentary on § 18. Exercises (1–6) <ch01-art-018-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

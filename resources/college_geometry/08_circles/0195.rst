@@ -1,0 +1,44 @@
+:folio: 0195
+:page: 176
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 176 (Orthogonal Circles, §§ 369–372)
+:language: en
+:status: ok
+
+By hypothesis, the two points :math:`E, F` on circle :math:`(B)` (§ 368) are collinear with center :math:`A` (Fig. 99) and are inverse with respect to :math:`(A)`; therefore
+
+.. math::
+
+   AC^2 = AE \cdot AF; \qquad \text{hence} \qquad AM^2 = AE \cdot AF.
+
+Consequently, :math:`AM` is tangent to circle :math:`(B)`, proving that circles :math:`(A)` and :math:`(B)` are orthogonal (§ 367).
+
+**370. Corollary.** *If* :math:`(ABCD) = -1`, *the circle constructed on* :math:`AB` *as diameter is orthogonal to every circle passing through* :math:`C` *and* :math:`D`.
+
+**371. Problem.** *Construct a circle passing through two given points and orthogonal to a given circle.*
+
+The two given points :math:`A, B` together with the inverse :math:`A'` of one of them (say :math:`A`) with respect to the given circle :math:`(O)` uniquely determine the required circle :math:`(S)`.
+
+In general the problem admits a unique solution, because the inverse :math:`B'` of :math:`B` automatically lies on :math:`(S)` *(printed: :math:`(O)`)* as well (§ 368).
+
+If :math:`A` and :math:`B` are collinear with the center :math:`O` of :math:`(O)`, the problem has either infinitely many solutions or no solution, according as :math:`A, B` are or are not inverse points for :math:`(O)`.
+
+**372. Theorem.** *The two lines connecting the points of intersection of two orthogonal circles to any point on one circle meet the other circle again in two diametrically opposite points.*
+
+.. rubric:: Fig. 100
+
+Let the lines :math:`EA` and :math:`FA` connecting the common points :math:`E, F` of two orthogonal circles :math:`(P)` and :math:`(Q)` to a point :math:`A` on :math:`(P)` intersect :math:`(Q)` again at :math:`C` and :math:`D`, respectively (Fig. 100). By inscribed-angle and symmetry relations:
+
+.. math::
+
+   \angle EAF = \frac{1}{2}\,\angle EPF = \angle EPQ, \qquad
+   \angle ECF = \frac{1}{2}\,\angle EQF = \angle EQP;
+
+adding these gives
+
+.. math::
+
+   \angle EAF + \angle ECF = \angle EPQ + \angle EQP = 90^\circ,
+
+so triangle :math:`CAF` is right-angled at :math:`F`. Hence chord :math:`CD` subtends a right angle at :math:`F` and is therefore a diameter of :math:`(Q)`.

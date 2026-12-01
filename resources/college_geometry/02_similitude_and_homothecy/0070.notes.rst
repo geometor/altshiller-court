@@ -1,0 +1,10 @@
+Folio 0070 (Page 51) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes § 53 (with Fig. 38 and *Note* on spiral similarity = rotation + homothecy) from folio ``0069`` (p. 50), and starts Exercises 1–4; continues with remaining Exercises and Review Exercises on folio ``0071`` (p. 52). Running header: ``Ch. II, § 53]   HOMOTHECY   51``.
+- **Articles present**: § 53 (conclusion, embedded exercise on :math:`\triangle AOO''`, *Note* linking to §§ 51–52) and *Exercises* 1–4.
+- **Figures**:
+  - **Fig. 38** (in § 53): Fixed vertex :math:`A` at bottom; given circle centered at :math:`O` on right with point :math:`B` on circumference; triangle :math:`\triangle ABC` extending upper-left to :math:`C`; point :math:`B'` on :math:`AC` with :math:`AB' = AB`; rotated congruent triangle :math:`\triangle AO'B' \cong \triangle AOB`; single arcs at :math:`A` mark :math:`\angle O'AB' = \angle OAB`.
+- **Hyphenations resolved**: ``preced-ing`` → ``preceding``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

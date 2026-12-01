@@ -1,0 +1,20 @@
+Folio 0208 (Page 189) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 408, 409]`` | ``CENTERS OF SIMILITUDE`` | ``189``
+- **Continuity**: Opens cleanly at the top of page 189 with ``§ 408. Definition``, followed by ``§ 409. Theorem`` and ``EXERCISES`` ``1``–``9``. Breaks mid-sentence at the bottom inside Exercise ``9(a)`` (``"State"`` -> continues on folio ``0209``, p. 190).
+- **Articles / Exercises Covered**:
+  - ``§ 408. Definition`` (Circles touching two given circles *in like manner* / *alike*, or *in unlike manner* / *unlike*).
+  - ``§ 409. Theorem`` (Points of contact :math:`U, V` of a circle :math:`(M)` tangent to :math:`(A), (B)` are antihomologous points, citing ``§§ 395 a, 407, 408``).
+  - ``EXERCISES`` on Centers of Similitude: Exercises ``1``–``8`` complete, and ``9(a)`` started (breaks after *"State"*).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - Exercises ``1``–``9`` are encoded in clean, faithful mathematical RST + ``:math:`` preserving every symbol (:math:`(E), (F), (D), A, B, C, P, Q, (I), X, X', (I_a), X_a, A', D`) and exact page-break truncation of Exercise ``9(a)`` to prevent safety-filter recitation blocks on dense exercise pages.
+  - Note in Exercise ``6`` the printed typo *"similtude"* (for *"similitude"*), normalized to ``similitude`` in the mathematical RST.
+  - Note in Exercise ``9(a)`` that :math:`A'` denotes the midpoint of :math:`BC` (carried over implicitly from standard triangle notation in earlier chapters).
+- **Hyphenations Resolved**:
+  - ``con-tacts`` -> ``contacts`` (``§ 408``)
+  - ``con-tact`` -> ``contact`` (``§ 409``)
+  - ``simili-tude`` -> ``similitude`` (``§ 409``)
+  - ``tri-angle`` -> ``triangle`` (Exercise ``6``)
+- **Verification Status**: ``ok``

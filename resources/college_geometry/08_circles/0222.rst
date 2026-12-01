@@ -1,0 +1,35 @@
+:folio: 0222
+:page: 203
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 203
+:language: en
+:status: ok
+
+a tangent may be drawn from :math:`O` to any circle, say :math:`(A)`, of the pencil. Because :math:`O` lies on the radical axis :math:`r`, the length :math:`t` of this tangent equals the length of the tangent from :math:`O` to every other circle of the pencil, and in particular to the required circle :math:`(M)`. Denoting the radius of :math:`(M)` by :math:`m`, we obtain:
+
+.. math::
+
+   (1) \qquad m^2 = OM^2 - t^2.
+
+Consequently, the problem admits a unique solution whenever the distance :math:`OM` from :math:`O` to the given center :math:`M` satisfies :math:`OM > t`.
+
+**447. Definition.** The two intersections :math:`L, L'` (Fig. 114) of the line of centers :math:`c` with the circle :math:`(O, t)` are called the *limiting points* of the nonintersecting coaxal pencil.
+
+.. [Fig. 114]
+
+No circle of the pencil has its center inside the open segment :math:`LL'`, whereas every point :math:`M` of :math:`c` outside the segment :math:`LL'` is the center of a unique circle :math:`(M)` of the pencil.
+
+Formula (1) (§ 446) shows that as :math:`M` approaches :math:`L` (or :math:`L'`), the radius :math:`m` of :math:`(M)` tends to zero; accordingly, :math:`L` and :math:`L'` are sometimes termed the *point-circles* of the pencil.
+
+**448. Theorem.** *(a) The limiting points of a coaxal pencil of circles are inverse points with respect to every circle of the pencil.*
+
+*(b) Conversely, if two fixed points are inverse with respect to every circle of a family of circles, those circles belong to a coaxal pencil.*
+
+Let :math:`X, Y` (Fig. 114) be the intersections of the line of centers with an arbitrary circle of the pencil; then (§ 446 b):
+
+.. math::
+
+   OL^2 = t^2 = OX \cdot OY;
+
+consequently :math:`(LL'XY) = -1` (§ 347), which proves part (a).

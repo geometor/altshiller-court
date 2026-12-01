@@ -1,0 +1,9 @@
+Folio 0326 (Page 307) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Name index entries (letters A–G) encoded in structured scholarly RST lists from visual inspection of ``0326.png``.
+- **Running header**: None (section opening page for ``LIST OF NAMES``; centered page number ``307`` at bottom).
+- **Folio continuity**: Opens ``LIST OF NAMES`` (two-column layout covering A–G; continues with H–Z on p. 308, folio ``0327``).
+- **Entries**: 48 name entries across letters A–G.
+- **Typographic notes**: Preserves printed forms including ``Arduesser`` (vs. ``Ardueser`` on p. 298), ``Desargues, Gérard`` (vs. ``Girard`` on p. 302), ``Dostor, Georges (1868–?)``, ``Grebe, 556`` (listed between ``Griffiths`` and ``Greenstreet`` in the printed column), and open lifespans (``1875– ``, ``1907– ``, ``1893– ``).

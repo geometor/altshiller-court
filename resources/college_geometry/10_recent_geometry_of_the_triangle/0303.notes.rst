@@ -1,0 +1,10 @@
+Folio 0303 (Page 284) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical proofs and numbered exercises encoded in concise structured scholarly notation from visual inspection of ``0303.png``.
+- **Running header**: ``284    RECENT GEOMETRY OF THE TRIANGLE    [Ch. X, §§ 683, 684]``
+- **Folio continuity**: Completes § 683 from p. 283, presents 8 Exercises for Section E (Brocard Geometry), opens Section ``F. TUCKER CIRCLES``, and starts § 684 (continuing onto p. 285, folio ``0304``).
+- **Articles**: §§ 683 (end), Exercises 1–8, 684 (start).
+- **Figures**: None printed on this page (references Fig. 152, printed on p. 285).
+- **Mathematical notes**: Concludes adjoint-circle characterization of :math:`A_2`, provides eight exercises on Brocard/Lemoine geometry (note Exercise 6 uses :math:`A_1 B_1 C_1` for the medial triangle and :math:`Z'` for the circumcenter of the anticomplementary triangle), and introduces Tucker six-point concyclicity via homothety centered at :math:`K`.

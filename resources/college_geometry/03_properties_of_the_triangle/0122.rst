@@ -1,0 +1,25 @@
+:folio: 0122
+:page: 103
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 103
+:language: en
+:status: ok
+
+4. The Euler line of a triangle passes through a vertex of the triangle only if the triangle is either isosceles, or right-angled.
+5. The line joining the centroid of a triangle to a point :math:`P` on the circumcircle bisects the line joining the diametric opposite of :math:`P` to the orthocenter.
+
+F. THE NINE-POINT CIRCLE
+========================
+
+**206. Definition.** The midpoints of the segments joining the orthocenter of a triangle to its vertices are called the *Euler points* of the triangle.
+
+The three Euler points determine the *Euler triangle* of the given triangle.
+
+**207. Theorem.** *In a triangle the midpoints of the sides, the feet of the altitudes, and the Euler points lie on the same circle.*
+
+.. FIG. 68 — Triangle ABC in circumcircle (O) with altitudes AHD D', BHE E', CHF F', side midpoints A', B', C', Euler points P, Q, R, nine-point circle (N) through all nine points, Euler segment HO with midpoint N, and rectangle B'C'QR with dashed diagonals QB', RC'
+
+Let :math:`P, Q, R` be the Euler points of the triangle :math:`ABC` (Fig. 68). The segments :math:`QC', RB'` are equal and parallel, for they join the midpoints of the lateral sides of the two triangles :math:`AHB, AHC` having :math:`AH` for common base; moreover, these segments make right angles with the line :math:`B'C'`, for :math:`AH` is perpendicular to :math:`B'C'`. Thus :math:`B'C'QR` is a rectangle; therefore :math:`QB', RC'` are equal and bisect each other, say, in the point :math:`N`. In the same manner it may be shown that :math:`PA'` is equal to :math:`QB'` and has :math:`N` for its midpoint.
+
+Thus :math:`N` is the center of a circle :math:`(N)` passing through :math:`A', B', C', P, Q, R`, and also through the points :math:`D, E, F`, for the diameters :math:`PA', QB', RC'` of :math:`(N)` subtend right angles at these three points, respectively.

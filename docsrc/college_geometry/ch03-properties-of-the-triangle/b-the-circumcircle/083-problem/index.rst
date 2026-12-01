@@ -13,9 +13,6 @@
 § 83. Problem
 =============
 
-.. folio:: 0082
-   :page: 63
-
 .. enunciation::
 
    *Through the midpoint* :g:`E <0082.g1:E>` *of the arc* :math:`BEC` *of a* :g:`*circle* <0082.g1:( B E C )>` *to draw a* :g:`*secant* <0082.g1:[ E U A ]>` *meeting the chord* :g:`BC <0082.g1:/ B C />` *in* :g:`U <0082.g1:U>` *and the circle again in* :g:`A <0082.g1:A>`\ *, so that* :g:`AU <0082.g1:/ A U />` *shall have a given length,* :math:`t`\ *.*
@@ -53,4 +50,5 @@ See :ref:`Commentary on § 83. Problem <ch03-art-083-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -1,0 +1,39 @@
+:folio: 0187
+:page: 168
+:book: Chapter VII
+:section: 07_harmonic_division
+:title: Chapter VII: Harmonic Division — p. 168 (§ 350 Discussion, Exercises 1–7)
+:language: en
+:status: ok
+
+.. rubric:: Fig. 94
+
+*Discussion.* For the problem to admit a real solution, the point :math:`R` must lie outside the circles :math:`XAB` and :math:`XCD`. This condition holds whenever the segments :math:`AB` and :math:`CD` are completely disjoint, or one lies wholly inside the other, and fails when the two segments overlap (separate each other). The line :math:`XY` is parallel to :math:`AB` if and only if :math:`AB` and :math:`CD` share the same midpoint.
+
+Whenever a solution exists, it is unique.
+
+EXERCISES
+~~~~~~~~~
+
+1. Let four collinear points :math:`O, A, C, D` satisfy :math:`OA^2 = OC \cdot OD` both in magnitude and in sign. Prove that the symmetric image of :math:`A` across :math:`O` is the harmonic conjugate of :math:`A` with respect to :math:`C, D`.
+2. In parallelogram :math:`MDOM'`, vertex :math:`O` is connected to the midpoint :math:`C` of :math:`MM'`, and the internal and external bisectors of :math:`\angle COD` meet line :math:`MD` at :math:`A` and :math:`B`. Prove that :math:`MD^2 = MA \cdot MB`.
+3. If :math:`C, D` divide segment :math:`AB` harmonically and :math:`O` is the midpoint of :math:`AB`, prove that:
+
+   .. math::
+
+      OC^2 + OD^2 = CD^2 + 2\,OA^2.
+
+4. Given :math:`(ABCD) = -1`, let :math:`A'` and :math:`B'` be the harmonic conjugates of :math:`D` with respect to the pairs :math:`A, C` and :math:`B, C`, respectively. Prove that :math:`(A'B'CD) = -1`. *Hint.* Apply formula (f) (§ 348).
+5. If :math:`(ABCD) = -1` and :math:`M` is the midpoint of :math:`AB`, prove that:
+
+   .. math::
+
+      \frac{1}{CA \cdot CB} + \frac{1}{DA \cdot DB} = \frac{1}{MA \cdot MB}.
+
+6. If :math:`(ACBD) = -1`, prove that:
+
+   .. math::
+
+      \frac{1}{BC} = \frac{1}{AB} + \frac{1}{AD} + \frac{1}{CD}.
+
+7. If :math:`(ABCD) = -1` and :math:`O` is the midpoint of segment :math:`AB`, prove that :math:`DA \cdot DB = DC \cdot DO`.

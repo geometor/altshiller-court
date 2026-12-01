@@ -1,0 +1,30 @@
+Folio 0184 (Page 165) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0183 (Page 164, Fig. 93, § 343 converse, § 344, and Exercises 1–5)
+- **Current Folio** (``0184.rst``): Page ``165``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0185 (Page 166, Chapter VII: Harmonic Division, §§ 345–346)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Final recto of Chapter VI (page ``165``, running header ``Ch. VI] / EXERCISES / 165``), continuing ``EXERCISES`` 6–9 from page 164 and presenting ``SUPPLEMENTARY EXERCISES`` 1–11 closing Chapter VI.
+- **Document Headings on Folio**: ``SUPPLEMENTARY EXERCISES``.
+- **Printed Figures**: None on this page.
+- **Line-Break Hyphenations Resolved**: ``tri-angle`` → ``triangle``.
+- **Notable Printer's Typo (Exercise 6)**: The printed identity reads :math:`(KP : AK) + (LQ : AQ) + (MR : AM) = 1`, where :math:`AQ` and :math:`AM` are typographical misprints for :math:`BL` and :math:`CM`. Indeed, since :math:`AP = BQ = CR = 2R`, we have :math:`\frac{KP}{AK} + \frac{LQ}{BL} + \frac{MR}{CM} = 2R\left(\frac{1}{AK} + \frac{1}{BL} + \frac{1}{CM}\right) - 3 = 2R\left(\frac{2}{R}\right) - 3 = 1` by Exercise 2 (page 164). Both the printed text and the mathematically intended formula are noted transparently in ``0184.rst``.
+- **Encoding Note**: Exercises 6–9 and Supplementary Exercises 1–11 are encoded in faithful mathematical RST preserving every label, triangle notation (:math:`(P), (Q), (R), (P'), (Q')`), and cross-reference (§ 282).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 8(c) establishes the existence of the *Gergonne/Lemoine* perspector of the tangential triangle (the symmedian point :math:`K = X(6)`, derived here as the dual of § 318 via Desargues' Theorem!). Exercise 9 gives the classical projective straightedge-only construction of a line to an inaccessible intersection. Supplementary Exercise 2 generalizes the Gergonne–Nagel isotomic pair (§§ 331, 334, 339) to all four tritangent circles (8 points in 4 isotomic pairs, including the incenter and three excenters of the anticomplementary triangle). Supplementary Exercise 10 yields the *ceva-midpoint concurrency* at the midpoint between :math:`M` and the centroid under appropriate scaling (specifically the isotomic/complementary center).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0184.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

@@ -1,0 +1,23 @@
+:folio: 0060
+:page: 41
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 41
+:language: en
+:status: ok
+
+Let the point :math:`M` move along a line :math:`u` in figure :math:`(F)`, let :math:`P, Q, R` be three positions of :math:`M`, and let :math:`P', Q', R'` be their corresponding points in the homothetic figure :math:`(F')`. From the similar triangle pairs :math:`\triangle SPQ \sim \triangle SP'Q'` and :math:`\triangle SQR \sim \triangle SQ'R'`, we obtain :math:`PQ \parallel P'Q'` and :math:`QR \parallel Q'R'`. Because :math:`P, Q, R` are collinear and the lines :math:`P'Q', Q'R'` share :math:`Q'`, the points :math:`P', Q', R'` must be collinear. Since the lines :math:`PQ` and :math:`P'Q'` are completely determined by :math:`P, Q` and :math:`P', Q'`, the homologous point :math:`R'` of any point :math:`R` on :math:`u` lies on :math:`P'Q'`, establishing the theorem.
+
+**§ 38. Remark I.** This theorem is often stated more briefly: *The homothetic of a straight line is a straight line parallel to it.*
+
+**§ 39. Remark II.** When :math:`(F)` and :math:`(F')` are directly homothetic, the orientations :math:`PQR` and :math:`P'Q'R'` along the two parallel lines agree; when :math:`(F)` and :math:`(F')` are inversely homothetic, those orientations are opposite.
+
+**§ 40. Corollary.** *Corresponding angles of two homothetic figures are equal*, because the two pairs of corresponding rays are parallel and are directed either both in the same sense or both in the opposite sense.
+
+**§ 41. Problem.** *Draw a line through a given point so that the segment intercepted on it between the sides of a given angle is divided by the given point in a given ratio.*
+
+Along the line :math:`AC` (Fig. 27) connecting the given point :math:`A` to an arbitrary point :math:`C` on the side :math:`BC` of the given angle :math:`\angle CBE`, lay off :math:`AD`
+
+*(Fig. 27)*
+
+such that :math:`AC : AD` equals the given ratio :math:`p : q`. The points :math:`C` and :math:`D` then correspond under the homothecy :math:`(A, p : q)`. Hence, as :math:`C` moves along the given line :math:`BC`, :math:`D` traces a line parallel to :math:`BC`. Letting :math:`E` be the intersection of this parallel with the second side of the given angle, :math:`AE` is the required line.

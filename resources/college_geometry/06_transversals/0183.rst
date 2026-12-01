@@ -1,0 +1,29 @@
+:folio: 0183
+:page: 164
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 164 (Desargues' Theorem Converse, Perspectivity § 344, Exercises 1–5)
+:language: en
+:status: ok
+
+.. rubric:: Fig. 93
+
+By hypothesis, the lines :math:`QR, CB, C'B'` connecting corresponding vertices of the two triangles :math:`QCC'` and :math:`RBB'` concur (at :math:`P`); applying the direct theorem therefore shows that the three intersections :math:`S \equiv (CC', BB')`, :math:`A \equiv (QC, RB)`, and :math:`A' \equiv (C'Q, B'R)` are collinear.
+
+**344. Definitions.** Two triangles :math:`ABC` and :math:`A'B'C'` in this relation are called *homological*, or *perspective*.
+
+The point :math:`S` is the *center*, and the line :math:`PQR` is the *axis, of homology, or of perspectivity* of the two triangles.
+
+EXERCISES
+~~~~~~~~~
+
+1. Let the inscribed circle of triangle :math:`ABC` be tangent to sides :math:`BC, CA, AB` at :math:`X, Y, Z`, and let :math:`M` denote the Gergonne point of :math:`ABC`. Prove that :math:`AM : MX = a(p - a) : (p - b)(p - c)`, and deduce that :math:`(AM : MX) \cdot (BM : MY) \cdot (CM : MZ) = 4R : r`. Formulate and prove analogous relations for the excircles.
+2. Prove that the sum of the reciprocals of the three cevians passing through the circumcenter of a triangle equals twice the reciprocal of the circumradius.
+3. Through vertices :math:`A, B, C` of triangle :math:`ABC`, lines :math:`AP, BQ, CR` are drawn parallel respectively to segments :math:`OA', OB', OC'` joining an arbitrary point :math:`O` to three arbitrarily chosen points :math:`A', B', C'` on sidelines :math:`BC, CA, AB`, meeting those sidelines at :math:`P, Q, R`. Prove that:
+
+   .. math::
+
+      \frac{OA'}{AP} + \frac{OB'}{BQ} + \frac{OC'}{CR} = 1.
+
+4. Let the altitudes :math:`AD, BE, CF` of triangle :math:`ABC` intersect the circumcircle of :math:`ABC` again at :math:`P, Q, R`. Prove that :math:`(AP : AD) + (BQ : BE) + (CR : CF) = 4`.
+5. Lines through a point :math:`M` parallel to the three sides of triangle :math:`ABC` intersect the respective medians at :math:`P, Q, R`. Prove that, both in magnitude and in sign, :math:`(GP : GA) + (GQ : GB) + (GR : GC) = 0`.

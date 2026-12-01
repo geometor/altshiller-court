@@ -1,0 +1,11 @@
+Folio 0100 (Page 81) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. III, §§ 140, 141, 142, 143]    TRITANGENT CIRCLES    81``
+- **Folio continuity**: Continues § 140 from p. 80 with an alternative proof ("OTHERWISE.") and *Note.*, then presents §§ 141–143 completely, ending cleanly at the bottom of the page.
+- **Articles**: §§ 140 (continued), 141, 142, 143.
+- **Figures**: None printed on this page (refers to Fig. 54 on p. 80).
+- **Hyphenations resolved**: ``ex- / ternally`` → ``externally``.
+- **Diplomatic & mathematical notes**:
+  - In § 143, the printed text reads ``in the ratio RD : RS = r_b : r_c``, which is transcribed verbatim; mathematically the harmonic division ratio of :math:`RS` by :math:`D` is :math:`RD : DS = r_b : r_c` (since :math:`DR = r_b` and :math:`DS = r_c`), which yields the stated formula :math:`h_a = 2 r_b r_c / (r_b + r_c)`.

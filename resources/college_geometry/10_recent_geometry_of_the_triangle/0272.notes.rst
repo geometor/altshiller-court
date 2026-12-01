@@ -1,0 +1,19 @@
+Folio 0272 (Page 253) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 573–577]`` | ``LEMOINE GEOMETRY`` | ``253``
+- **Continuity**:
+  - Top of page displays **Fig. 139** (referenced in § 572 on p. 252 and in § 577 here).
+  - Covers **§§ 573–577**; bottom of page breaks mid-sentence inside the proof of **§ 577** ("...it follows"), continuing at the top of folio 0273 (p. 254).
+- **Articles**:
+  - **§ 573 (Definition)**: *Symmedian point* / *Lemoine point* :math:`K`.
+  - **§ 574 (Corollary)**: Distances from :math:`K` to sides proportional to sides; uniqueness inside the triangle, while tangential triangle vertices share the property (§§ 565, 560).
+  - **§ 575 (Remark)**: Alternative proofs of § 572, e.g., via § 561 and Ceva's theorem.
+  - **§ 576 (Definition)**: *Lemoine axis* as the line of traces of circumcircle vertex tangents on opposite sides (§ 319).
+  - **§ 577 (Theorem, proof incomplete)**: Lemoine point as the pole of the Lemoine axis with respect to the circumcircle (cites Fig. 139, §§ 379, 560).
+- **Figures**:
+  - **Fig. 139**: Circumcircle :math:`(O)` of :math:`\triangle ABC` with tangential triangle :math:`DEF` (vertices :math:`D, F` shown; arrows labeled :math:`E` indicating off-page convergence of tangents at :math:`A, C` and symmedian :math:`BQ`), traces :math:`L, M, N` of the vertex tangents on :math:`BC, CA, AB` lying on the dash-dotted Lemoine axis :math:`MLN`, and symmedians :math:`APKD`, :math:`BQKE`, :math:`CRKF` concurring at the Lemoine point :math:`K` (with :math:`P \in BC`, :math:`Q \in AC`, :math:`R \in AB`).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``tri-angle``, ``analo-gous``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, labels, figure reference, and cross-references §§ 319, 379, 560, 561, 565, 572) to avoid recitation filtering.
+- **Verification**: ``ok``

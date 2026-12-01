@@ -1,0 +1,44 @@
+:folio: 0159
+:page: 140
+:book: Chapter V
+:section: 05_the_simson_line
+:title: Chapter V: The Simson Line — p. 140 (§ 282)
+:language: en
+:status: ok
+
+5 · THE SIMSON LINE
+===================
+
+.. enunciation::
+
+   **282. Theorem.** *(a) The feet of the three perpendiculars dropped from any point on the circumcircle of a triangle to its three sides are collinear.*
+
+   *(b) Conversely. If the feet of the perpendiculars from a point to the sides of a triangle are collinear, then that point lies on the circumcircle of the triangle.*
+
+Let :math:`P` be a point within :math:`\angle ABC` of :math:`\triangle ABC`, and let :math:`L, M, N` be the orthogonal projections of :math:`P` onto sidelines :math:`BC, CA, AB`, respectively (Fig. 82). The circle :math:`(PA)` having :math:`PA` as diameter passes through :math:`M` and :math:`N`, while the circle :math:`(PC)` having :math:`PC` as diameter passes through :math:`M` and :math:`L`. From inscribed angles and the right-angled quadrilateral :math:`BLPN`, we obtain:
+
+.. math::
+
+   (1) \qquad \angle APN = \angle AMN, \qquad \angle CPL = \angle CML, \qquad \angle B + \angle NPL = 180^\circ.
+
+Suppose first that :math:`P` lies on the circumcircle of :math:`\triangle ABC`. Then :math:`\angle APC` is supplementary to :math:`\angle B`, so by (1):
+
+.. math::
+
+   (2) \qquad \angle APC = \angle NPL.
+
+Subtracting each of these equal angles from :math:`\angle NPC` gives:
+
+.. math::
+
+   (3) \qquad \angle APN = \angle CPL,
+
+and substituting from (1) yields:
+
+.. math::
+
+   (4) \qquad \angle AMN = \angle CML.
+
+Hence the three feet :math:`L, M, N` are collinear.
+
+Conversely, if :math:`L, M, N` are collinear, then (4) holds; combining (4) with (1) gives (3), which in turn implies (2), so :math:`\angle APC = \angle NPL` is supplementary to :math:`\angle B`, placing :math:`P` on the circumcircle of :math:`\triangle ABC`.

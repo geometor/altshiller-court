@@ -1,0 +1,29 @@
+Folio 0153 (Page 134) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0152 (Page 133, §§ 264–265, Fig. 79)
+- **Current Folio** (``0153.rst``): Page ``134``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0154 (Page 135)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``134 / THE QUADRILATERAL / [Ch. IV, §§ 266, 267``
+- **Article Numbers & Exercises**: §§ 266–267 (16 tritangent centers forming a :math:`4 \times 4` orthogonal grid) and ``EXERCISES`` 1–6 (continuing onto p. 135).
+- **Cross-References on Page**: Fig. 79; §§ 122, 265, 266.
+- **Hyphenations Resolved**: ``there-fore`` → ``therefore``; ``de-termined`` → ``determined``; ``inter-section`` → ``intersection``; ``sym-metrics`` → ``symmetrics``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving all 16 tritangent center notations and collinear quadruples (:math:`A'B'C_b D_a`, :math:`C'D'A_d B_c`).
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text references Fig. 79 from p. 133).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0153.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

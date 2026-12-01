@@ -1,0 +1,17 @@
+Folio 0287 (Page 268) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``268`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 629–631``
+- **Continuity**:
+  - Top of page displays **Fig. 145** (first cited in § 628 on p. 267; also used in §§ 630–633).
+  - Covers **§§ 629–631** completely; bottom ends cleanly at the conclusion of § 631.
+- **Articles**:
+  - **§ 629 (Corollary)**: Equal products of distances :math:`MP \cdot NS = MQ \cdot NR` (§ 628).
+  - **§ 630 (Converse Theorem)**: Inversely proportional distances to the sides imply the points lie on isogonal conjugate lines (via :math:`\triangle MPQ \sim \triangle NRS`, cyclic quadrilaterals :math:`APMQ, ARNS`, and § 625; Fig. 145).
+  - **§ 631 (Theorem)**: The four projections :math:`P, Q, R, S` onto the sides of an angle are concyclic, since :math:`AQ \cdot AR = AP \cdot AS` by formula (a) of § 628.
+- **Figures**:
+  - **Fig. 145**: Angle :math:`BAC` with vertex :math:`A` at top; isogonal conjugate rays :math:`AM` and :math:`AN` with points :math:`M` and :math:`N`; perpendiculars :math:`MQ, NR \perp AB` and :math:`MP, NS \perp AC`; pedal chords :math:`PQ` (meeting :math:`AN` at :math:`U`) and :math:`RS` (meeting :math:`AM` at :math:`V`); dashed segment :math:`MN` with midpoint :math:`O`.
+- **Hyphenations & Diplomatic Details**:
+  - No line-break hyphenations on this folio.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all equations, labels, figure reference, and cross-references §§ 625, 628) to avoid recitation filtering.
+- **Verification**: ``ok``

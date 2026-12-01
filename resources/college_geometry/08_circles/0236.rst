@@ -1,0 +1,29 @@
+:folio: 0236
+:page: 217
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Three Circles — p. 217 (Exercises 6–11; Section H, §§ 491–494)
+:language: en
+:status: ok
+
+6. If a line drawn through a point of intersection of two circles intersects those circles again in :math:`P` and :math:`Q`, prove that the midpoint of :math:`PQ` lies on the radical circle of the two given circles.
+7. Through a given point in the plane, construct a transversal on which two given circles determine harmonic chords.
+8. Construct a line parallel to a given line that intersects two given circles in two harmonic pairs of points.
+9. Through the common point :math:`O` of three circles :math:`(P)`, :math:`(Q)`, :math:`(R)`, construct a secant meeting the circles again in :math:`A, B, C` such that the ratio :math:`AB : AC` equals a given value.
+10. Given four points in the plane, prove that the sum of the inverses (reciprocals) of the powers of each point with respect to the circle through the other three points is zero.
+11. Prove that: (a) the power of any point with respect to the radical circle of two given circles equals half the sum of its powers with respect to the two given circles; (b) the sum of the powers of a point with respect to three given circles equals the sum of its powers with respect to the three pairwise radical circles of the given circles.
+
+H. THREE CIRCLES
+================
+
+**491. Problem.** *Construct a circle orthogonal to three given circles with noncollinear centers.*
+
+The center :math:`R` of the required circle must lie on each of the three pairwise radical axes of the given circles :math:`(A), (B), (C)` (§ 428); hence :math:`R` is the common point of those three radical axes (§ 425). The circle :math:`(R)` centered at :math:`R` and orthogonal to one of :math:`(A), (B), (C)` is then orthogonal to all three and solves the problem.
+
+**492. Definition.** The point :math:`R` (§ 491) is called the *radical center* or the *orthogonal center* of the three circles. The circle :math:`(R)` is called the *orthogonal circle* of the three given circles.
+
+**493. Remark.** The radical center :math:`R` has equal powers with respect to the three given circles and is always a real point. The orthogonal circle :math:`(R)` exists as a real circle if and only if the common power of :math:`R` is positive — that is, if :math:`R` lies outside each of the given circles.
+
+**494. Theorem.** *The orthogonal circle of three given circles is the locus of a point whose polars with respect to the three given circles are concurrent.*
+
+If the polars of a point :math:`P` with respect to the three given circles meet in a point :math:`Q`, then the circle :math:`(PQ)` on diameter :math:`PQ` is orthogonal to each of the three given circles (§ 387); consequently :math:`(PQ)` coincides with the orthogonal circle :math:`(R)` of the given circles.

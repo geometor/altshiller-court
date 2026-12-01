@@ -1,0 +1,27 @@
+:folio: 0198
+:page: 179
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 179
+:language: en
+:status: ok
+
+**379. Theorem.** *If the polar of the point* :math:`P` *passes through the point* :math:`Q`, *the polar of* :math:`Q` *passes through the point* :math:`P`.
+
+If the line :math:`PQ` meets the circle in two points :math:`C, D`, the proposition is almost obvious. Indeed, if the polar of :math:`P` passes through :math:`Q`, we have :math:`(PQCD) = -1` (§ 373); hence :math:`P` is the harmonic conjugate of :math:`Q` for :math:`C, D`, and the polar of :math:`Q` will pass through :math:`P`.
+
+.. [Fig. 102]
+
+The following proof is valid, whether or not the line :math:`PQ` meets the circle.
+
+The two points :math:`P, Q` and the their inverses :math:`P', Q'` for the given circle :math:`(O, R)` are cyclic, for :math:`OP \cdot OP' = R^2 = OQ \cdot OQ'`; hence the angles :math:`PP'Q, PQ'Q` of the cyclic quadrilateral :math:`PQQ'P'` (Fig. 102) are equal. But :math:`QP'` is the polar of :math:`P`, since it passes through :math:`Q` and through the inverse :math:`P'` of :math:`P`; hence angle :math:`PP'Q = 90^\circ`, and therefore angle :math:`PQ'Q = 90^\circ`. Thus the line :math:`PQ'` passes through the inverse :math:`Q'` of :math:`Q` and is perpendicular to :math:`OQ`, i.e., :math:`PQ'` is the polar of :math:`Q` (§ 375), and since :math:`PQ'` passes through :math:`P`, the proposition is proved.
+
+**380. Definition.** Two points such that the polar of one passes through the other are called *conjugate points* with respect to the circle.
+
+A given point has an infinite number of conjugate points, namely, all the points of its polar.
+
+If two conjugate points are collinear with the center of the circle, they are inverse points for the circle.
+
+**381. Theorem.** *If the pole of the line* :math:`p` *lies on the line* :math:`q`, *the pole of the line* :math:`q` *lies on the line* :math:`p`.
+
+Let :math:`P, Q` be the poles of :math:`p, q`. By hypothesis :math:`P` lies on :math:`q`, i.e., the polar :math:`q` of :math:`Q` passes through :math:`P`; hence (§ 379) the polar :math:`p` of :math:`P` passes through :math:`Q`.

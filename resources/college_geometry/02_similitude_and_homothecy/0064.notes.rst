@@ -1,0 +1,10 @@
+Folio 0064 (Page 45) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes § 46 from folio ``0063`` (p. 44) and presents Exercises 1–9; continues onto folio ``0065`` (p. 46). Running header: ``Ch. II, § 46]   HOMOTHECY   45``.
+- **Articles present**: § 46 (conclusion) and *Exercises* 1–9.
+- **Figures**:
+  - **Fig. 32** (in § 46): Triangle :math:`ABC` with horizontal base :math:`BC`, inscribed parallelogram :math:`DEFG` (:math:`D` on :math:`AB`, :math:`E` on :math:`AC`, :math:`G, F` on :math:`BC`, with :math:`DE \parallel BC`), homothetic auxiliary parallelogram :math:`D'E'F'G'` (:math:`D'` on :math:`AB`, :math:`E'` on :math:`AC`, :math:`G', F'` below :math:`BC`), and dashed rays :math:`AGG'` and :math:`AFF'` from homothetic center :math:`A`.
+- **Hyphenations resolved**: ``parallelo-gram`` (broken across Fig. 32) → ``parallelogram``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

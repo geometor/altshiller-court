@@ -1,0 +1,41 @@
+:folio: 0058
+:page: 39
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 39
+:language: en
+:status: ok
+
+**§ 33. Definitions.** The point :math:`S` (§ 32) is called the *center of similitude*, or the *homothetic center*, of the two polygons.
+
+The constant ratio
+
+.. math::
+
+   SA' : SA = \cdots = A'B' : AB = \cdots = k
+
+is called the *ratio of similitude*, or the *homothetic ratio*, of the two figures. It may be specified either as a number or as the ratio of two given segments, say :math:`p` and :math:`q`.
+
+The relationship between the two figures is termed a *homothecy*.
+
+**§ 34. Problem.** *Given a polygon :math:`ABCD\ldots`, construct a second polygon :math:`A'B'C'D'\ldots` homothetic to the first with a prescribed homothetic ratio :math:`k` and a given homothetic center :math:`S`.*
+
+Along the lines :math:`SA, SB, SC, \ldots` joining the vertices :math:`A, B, C, \ldots` of the given polygon to :math:`S` (Fig. 26), locate points :math:`A', B', C', \ldots` satisfying:
+
+.. math::
+
+   SA' : SA = SB' : SB = SC' : SC = \cdots = k.
+
+The resulting polygon :math:`A'B'C'\ldots` meets all requirements of the problem.
+
+Indeed, since :math:`\triangle SAB \sim \triangle SA'B'`, the side :math:`A'B'` is parallel to :math:`AB` and
+
+.. math::
+
+   A'B' : AB = SA' : SA = k.
+
+The same holds for every remaining pair of corresponding sides. Because corresponding sides are parallel,
+
+*(Fig. 26)*
+
+the corresponding angles are equal. Therefore the two polygons are similar and similarly placed, their ratio of similitude equals :math:`k`, and the lines connecting corresponding vertices evidently concur at :math:`S`.

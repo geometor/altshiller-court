@@ -1,0 +1,25 @@
+:folio: 0133
+:page: 114
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 114 (§§ 236–239)
+:language: en
+:status: ok
+
+.. enunciation::
+
+   **236. Theorem.** *For an acute-angled triangle, the reflections of the sides of the orthic triangle across the corresponding sides of the given triangle determine a new triangle whose incenter coincides with the circumcenter of the given triangle.*
+
+Let :math:`O_a` denote the reflection of the circumcenter :math:`O` of :math:`\triangle ABC` across side :math:`BC`. Since the segments :math:`OO_a` and :math:`AH` (Fig. 72) are equal and parallel, the segments :math:`OA` and :math:`HO_a` are likewise equal and parallel.
+
+Because the circumradius :math:`OA = R` is perpendicular to the side :math:`d = EF` of the orthic triangle :math:`DEF` (§ 188), the segment :math:`HO_a` is also perpendicular to :math:`d`. If :math:`HO_a` meets :math:`d` at :math:`L`, then :math:`HL = m` equals the inradius of :math:`\triangle DEF` (§ 192).
+
+Let :math:`d'` be the reflection of :math:`d` across :math:`BC`. Since :math:`O` and :math:`O_a` are symmetric with respect to :math:`BC`, the distance from :math:`O` to :math:`d'` equals the distance :math:`O_a L` from :math:`O_a` to :math:`d`. Because :math:`O_a L = R + m` is independent of the choice of side :math:`d` of :math:`\triangle DEF`, the point :math:`O` is equidistant from all three sides :math:`d', e', f'` of the triangle :math:`d'e'f'` formed by :math:`d'` and its analogues :math:`e'` and :math:`f'`.
+
+**237. Remark I.** The proof simultaneously shows that the inradius of :math:`\triangle d'e'f'` equals :math:`R + m`, the sum of the circumradius of the original triangle and the inradius of its orthic triangle.
+
+**238. Remark II.** Triangle :math:`ABC` is the acute-angled member of the orthocentric group :math:`ABCH` sharing the common orthic triangle :math:`DEF`. Adapting the preceding results (§§ 236, 237) to the remaining triangles of the orthocentric group is left to the reader.
+
+**239. Remark III.** Taking :math:`\triangle DEF` as the reference triangle in §§ 236 and 237, points :math:`B` and :math:`C` become two of its excenters, and side :math:`d` is tangent to the corresponding excircles :math:`(B)` and :math:`(C)`. Consequently, the reflection :math:`d'` of :math:`d` across the line of centers :math:`BC` is likewise tangent to :math:`(B)` and :math:`(C)`—that is, :math:`d'` is the fourth common tangent (distinct from the sidelines of :math:`\triangle DEF`) of those two excircles. Moreover, :math:`O` is the circumcenter of the triangle determined by the excenters of :math:`\triangle DEF`. Applying the translation principle (§ 232) to §§ 236 and 237 gives:
+
+*The fourth common tangents to the pairs of excircles of an acute-angled triangle enclose a second triangle whose incenter coincides with the circumcenter of the excentral triangle of the given triangle, and whose inradius equals the inradius of the given triangle increased by its circumdiameter.*

@@ -27,3 +27,13 @@ project = site_title
 html_title = f"{site_title} • {org_name}"
 author = "Nathan Altshiller-Court • Digital Edition GEOMETOR"
 copyright = "1952 Nathan Altshiller-Court; 2007 Dover Publications • Digital Apparatus GEOMETOR"
+
+# Restrict intersphinx_mapping strictly to offline local inventories present on disk
+for _key in list(intersphinx_mapping.keys()):  # noqa: F405
+    _entry = intersphinx_mapping[_key]  # noqa: F405
+    _target = _entry[1] if isinstance(_entry, tuple) and len(_entry) >= 2 else None
+    _local_file = _target[0] if isinstance(_target, tuple) and _target else _target
+    if not (isinstance(_local_file, str) and os.path.isfile(_local_file)):
+        intersphinx_mapping.pop(_key, None)  # noqa: F405
+
+suppress_warnings = ["autoapi.python_import_resolution", "toc.not_included"]

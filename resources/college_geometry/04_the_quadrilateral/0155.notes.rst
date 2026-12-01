@@ -1,0 +1,29 @@
+Folio 0155 (Page 136) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0154 (Page 135, Exercises 7–12; §§ 268–270)
+- **Current Folio** (``0155.rst``): Page ``136``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0156 (Page 137)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``136 / THE QUADRILATERAL / [Ch. IV, §§ 270–273``
+- **Article Numbers**: Completes § 270 (converse of Pitot's theorem, Fig. 80); introduces orthodiagonal quadrilaterals in §§ 271, 272 (equation (1)), and enunciation of § 273 (whose proof appears on p. 137).
+- **Cross-References on Page**: Fig. 80; § 11, locus 12.
+- **Hyphenations Resolved**: ``proposi-tion`` → ``proposition``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving equation (1) (:math:`AB^2 + CD^2 = AD^2 + BC^2`), converse proof, and references.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 80** (upper center of page): Convex quadrilateral :math:`ABCD` (:math:`A` top-left, :math:`B` bottom-left, :math:`C` bottom-right, :math:`D` right) enclosing its inscribed circle centered at :math:`O` (marked with a center dot). Auxiliary points :math:`P \in AB` and :math:`Q \in AD` (such that :math:`BP = BC`, :math:`DQ = DC`, :math:`AP = AQ`) form dashed triangle :math:`PQC` whose circumcenter is :math:`O`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0155.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

@@ -4,7 +4,7 @@
 :title: Chapter I: Geometric Constructions
 :folio: 0020
 :page: 1
-:folios: 0020–0052
+:folios: 0020
 :pages: 1–33
 
 .. _ch01-geometric-constructions:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter I: Geometric Constructions <ch01-geometric-const
 .. toctree::
    :hidden:
 
+   summary
    commentary

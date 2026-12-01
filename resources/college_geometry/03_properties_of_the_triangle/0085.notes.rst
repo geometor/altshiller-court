@@ -1,0 +1,13 @@
+Folio 0085 (Page 66) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 88 on folio ``0084`` (p. 65, concurrency of medians at :math:`G`) and breaks mid-§ 92 (after ``In``) onto folio ``0086`` (p. 67). Running header: ``66   PROPERTIES OF THE TRIANGLE   [Ch. III, §§ 89, 90, 91, 92``.
+- **Articles present**: §§ 89 (*Definition* of centroid :math:`G`), 90 (*Problem*: construct a triangle from :math:`m_a, m_b, m_c`), 91 (*Theorem*: medians of the median triangle equal :math:`\tfrac{3}{4}` of the sides of the original triangle), and 92 (*Consequence*: iterated median triangles, begun).
+- **Figures**:
+  - **Fig. 48** (illustrating §§ 90–91): Triangle :math:`ABC` with horizontal base :math:`BC`, side midpoints :math:`A'` (on :math:`BC`), :math:`B'` (on :math:`AC`), :math:`C'` (on :math:`AB`), medians :math:`AA', BB', CC'` concurring at centroid :math:`G`, midline :math:`C'B'` crossing :math:`AA'` at its midpoint :math:`L` and extended rightward to :math:`K` with :math:`B'K = B'C'`, plus segments :math:`AK` and :math:`A'K` forming the median triangle :math:`\triangle AA'K`.
+- **Printed typos noted**:
+  - At the end of § 91, the scan prints ``the pro-portion is proved.`` (typo for *proposition*).
+  - In § 92, the scan prints a period instead of a comma in ``even rank. 2, 4, 6, ...``.
+- **Hyphenations resolved**: ``con-structed`` → ``constructed``; ``pro-portion`` → ``proposition`` (see printed typo note above).
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

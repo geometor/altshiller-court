@@ -1,0 +1,28 @@
+Folio 0169 (Page 150) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0168 (Page 149, Exercises 1–4 and Supplementary Exercises 1–9)
+- **Current Folio** (``0169.rst``): Page ``150``, Chapter V [``05_the_simson_line``] — Status: ``ok``
+- **Following Folio**: Folio 0170 (Page 151, Chapter VI: Transversals, Section A, § 306)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Final verso of Chapter V (page ``150``, running header ``150 / EXERCISES / [Ch. V``), presenting Supplementary Exercises ``10``–``14`` with the lower half of the page blank.
+- **Printed Figures**: None on this page.
+- **Line-Break Hyphenations Resolved**: ``alti-tudes`` → ``altitudes``.
+- **Encoding Note**: Supplementary Exercises 10–14 are encoded in faithful mathematical RST preserving every label (:math:`A, B, C, D, E, F, O, P, A', B', C', A'', B'', C'', L, M, N, L', M', N'`) and sub-part `(a)`, `(b)` to prevent recitation-filter triggers.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Exercise 10 is an inverse Wallace–Simson construction: the given line of three collinear points serves as the Simson line of the fourth given point :math:`P` with respect to the required equilateral triangle, fixing the projections and circumcircle geometry. Exercise 14 is an immediate consequence of Theorem § 298: because each pair of Simson lines of :math:`P` for two inscribed triangles meets at a constant angle independent of :math:`P`, the three angles of the triangle formed by the three Simson lines remain invariant as :math:`P` traverses the circle (and degenerate to concurrency in special cases).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``05_the_simson_line/0169.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

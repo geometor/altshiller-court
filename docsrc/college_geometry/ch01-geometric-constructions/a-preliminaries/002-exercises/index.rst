@@ -13,9 +13,6 @@
 § 2. Exercises (1–24)
 =====================
 
-.. folio:: 0021
-   :page: 2
-
 Construct a triangle, given:
 
 1. :math:`a, b, c`.
@@ -60,4 +57,5 @@ See :ref:`Commentary on § 2. Exercises (1–24) <ch01-art-002-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

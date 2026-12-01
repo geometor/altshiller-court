@@ -1,0 +1,31 @@
+:folio: 0193
+:page: 174
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 174 (§ 362 concluded, Exercises 1–6, Section B: Orthogonal Circles §§ 363–364)
+:language: en
+:status: ok
+
+If :math:`P, P'` are inverse points with respect to circumcircle :math:`(ABC)`, then the right-hand ratios of these three proportions are equal (§ 360); hence the left-hand ratios are equal as well, establishing the similarity of :math:`DEF` and :math:`D'E'F'` (the direct theorem).
+
+Conversely, if :math:`DEF` and :math:`D'E'F'` are similar, then the left-hand sides of these proportions are equal, so the right-hand ratios :math:`AP : AP' = BP : BP' = CP : CP'` are equal. By locus 11 (§ 11), the points :math:`P, P'` divide a diameter of circle :math:`(ABC)` harmonically and are therefore inverse points for :math:`(ABC)`, establishing the converse.
+
+EXERCISES
+~~~~~~~~~
+
+1. Prove that any two pairs of points inverse with respect to the same circle are either concyclic or collinear.
+2. From an exterior point :math:`P` tangents are drawn to a circle centered at :math:`O`. Prove that :math:`P` is the inverse of the intersection of line :math:`OP` with the chord of contact.
+3. Let circle :math:`(B)` pass through the center :math:`A` of circle :math:`(A)`. If a diameter of :math:`(A)` intersects the common chord of the two circles at :math:`F` and intersects circle :math:`(B)` again at :math:`G`, prove that :math:`F` and :math:`G` are inverse points with respect to circle :math:`(A)`.
+4. Prove that: (a) if :math:`P, Q` are inverse points with respect to a circle with center :math:`O` and :math:`M` is any point on the circle, then triangles :math:`OMP` and :math:`OMQ` are similar; (b) if :math:`R, S` is a second pair of inverse points collinear with :math:`P, Q`, then angles :math:`\angle PMR` and :math:`\angle QMS` are either equal or supplementary.
+
+5. Prove that: (a) the two lines connecting any point of a circle to the endpoints of a given chord intersect the diameter perpendicular to that chord in two inverse points; (b) the two lines connecting any point of a circle to two given inverse points meet the circle again in the endpoints of a chord perpendicular to the diameter containing those inverse points; (c) the four lines joining the endpoints of a chord of a circle to two inverse points on the diameter perpendicular to that chord intersect in pairs on the given circle.
+6. Let :math:`P, Q` be two inverse points with respect to a circle and let :math:`CD` be a chord perpendicular to the diameter through :math:`P, Q`. Prove that the angles subtended by segments :math:`CP` and :math:`DQ` at any point :math:`M` of the circle are either equal or supplementary.
+
+B. ORTHOGONAL CIRCLES
+---------------------
+
+**363. Definition.** Two circles are said to be *orthogonal* if the square of the distance between their centers (their line of centers) equals the sum of the squares of their radii.
+
+**364. Theorem.** *(a) In two orthogonal circles, the two radii drawn to a common point of intersection are perpendicular (rectangular).*
+
+*(b) Conversely. If the two radii drawn to a common point of two circles are perpendicular, then the two circles are orthogonal.*

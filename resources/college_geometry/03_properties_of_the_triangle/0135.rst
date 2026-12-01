@@ -1,0 +1,33 @@
+:folio: 0135
+:page: 116
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Review Exercises (Medians; Tritangent Circles) — p. 116 (Review Exercises 11–22)
+:language: en
+:status: ok
+
+11. Prove that the foot of the altitude to the base of a triangle together with the orthogonal projections of the base's endpoints onto the circumdiameter passing through the opposite vertex lie on a circle centered at the midpoint of the base.
+
+MEDIANS
+~~~~~~~
+
+12. Let the internal bisector of :math:`\angle B` in :math:`\triangle ABC` intersect sides :math:`B'C'` and :math:`B'A'` of the medial triangle at :math:`A''` and :math:`C''`. Show that :math:`AA''` and :math:`CC''` are perpendicular to that bisector and that :math:`B'A'' = B'C''`. Establish the analogous result for the external bisector.
+13. Let :math:`A', B', C'` denote the second intersections (traces) of the medians of :math:`\triangle ABC` with its circumcircle, and set :math:`B'C' = a'`, :math:`C'A' = b'`, :math:`A'B' = c'`. Using standard triangle notation for :math:`\triangle ABC`, prove that:
+
+    .. math::
+
+       a m_a : a' = b m_b : b' = c m_c : c'.
+
+14. Prove that the lines through vertices :math:`A, B, C` of :math:`\triangle ABC` drawn parallel to the medians issued from :math:`B, C, A`, respectively, bound a triangle whose area is three times the area of :math:`\triangle ABC`.
+15. Construct an isosceles triangle given the median and the altitude drawn to one of its lateral sides.
+16. Let :math:`R` be the circumradius and :math:`G` the centroid of :math:`\triangle ABC`; let :math:`r', r'', r'''` be the circumradii of triangles :math:`BCG, CAG, ABG`, and let :math:`r` be the circumradius of the triangle whose sides equal the medians of :math:`\triangle ABC`. Prove that :math:`4 R r^2 = 3 r' r'' r'''`.
+17. A variable circle passes through two fixed points :math:`A` and :math:`B`, and meets a fixed line through :math:`A` a second time at :math:`M`. Find the locus of the centroid of the triangle formed by :math:`A`, :math:`M`, and the circle's center, as well as the locus of the midpoint of the radius drawn to :math:`M`.
+18. Through the centroid :math:`G` of :math:`\triangle ABC`, draw parallels to :math:`BC` meeting :math:`AB, AC` at :math:`A_b, A_c`; to :math:`CA` meeting :math:`BC, BA` at :math:`B_c, B_a`; and to :math:`AB` meeting :math:`CA, CB` at :math:`C_a, C_b`. Prove that triangles :math:`A_b B_c C_a` and :math:`A_c B_a C_b` are congruent (equal).
+19. Extend side :math:`BC` of :math:`\triangle ABC` beyond :math:`C` to :math:`A_1` such that :math:`CA_1 = k \cdot BC`, and similarly construct :math:`AB_1 = k \cdot CA` and :math:`BC_1 = k \cdot AB`. Letting :math:`A_2, B_2, C_2` be the midpoints of segments :math:`AA_1, BB_1, CC_1`, show that: (a) triangles :math:`ABC`, :math:`A_1 B_1 C_1`, and :math:`A_2 B_2 C_2` have the same centroid; (b) the ratio of the area of :math:`\triangle A_2 B_2 C_2` to that of :math:`\triangle ABC` equals :math:`\tfrac{1}{4}(1 + 3k + 3k^2)`. Investigate the special cases :math:`k = 1` and :math:`k = \tfrac{1}{3}`, and find additional properties of these figures.
+
+TRITANGENT CIRCLES
+~~~~~~~~~~~~~~~~~~
+
+20. Construct the bisector of an angle whose vertex is inaccessible.
+21. Prove that if an internal angle bisector of a triangle bisects the angle formed by the other two internal bisectors, then the triangle is isosceles.
+22. Construct a triangle given its area, one angle, and the distance between the incenter and the excenter opposite to that angle.

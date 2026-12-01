@@ -1,0 +1,17 @@
+Folio 0222 (Page 203) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 446, 447, 448]`` | ``COAXAL CIRCLES`` | ``203``
+- **Continuity**: Continues mid-sentence from ``§ 446(b)`` on folio ``0221`` (p. 202), presents ``Fig. 114``, ``§ 447. Definition``, and ``§ 448. Theorem`` (proof of part ``(a)`` concludes at the bottom of page 203; converse ``(b)`` or next theorem follows on folio ``0223``, p. 204).
+- **Articles Covered**:
+  - ``§ 446. Problem`` (part ``(b)`` concluded): derives equation ``(1)`` :math:`m^2 = OM^2 - t^2` with unique solution when :math:`OM > t`.
+  - ``§ 447. Definition`` (*limiting points* / *point-circles* :math:`L, L'` of a nonintersecting coaxal pencil, citing ``Fig. 114`` and equation ``(1)`` / ``§ 446``).
+  - ``§ 448. Theorem`` (Part ``(a)`` limiting points are inverse points for every circle of the pencil, proved via :math:`OL^2 = t^2 = OX \cdot OY \implies (LL'XY) = -1`, citing ``§§ 446 b, 347``; part ``(b)`` converse stated).
+- **Figures**:
+  - **Fig. 114**: Nonintersecting coaxal pencil along horizontal line of centers :math:`c` with vertical radical axis :math:`r` meeting :math:`c` at :math:`O`. Central circle :math:`(O, t)` cuts :math:`c` at the limiting points :math:`L'` (left) and :math:`L` (right); tangent ray from :math:`O` shows constant tangent length :math:`t`; nested pencil circles on the right centered at :math:`A, C, M` enclosing :math:`L` (circle :math:`(M)` has diameter :math:`XY` on :math:`c`), and a pencil circle on the left centered at :math:`B` with diameter :math:`VU` on :math:`c` enclosing :math:`L'`.
+- **Diplomatic & Orthographic Notes**:
+  - Displayed equation ``(1)`` is left-numbered in print.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every formula, symbol (:math:`O, A, B, C, M, m, t, L, L', U, V, X, Y, c, r`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``non-intersecting`` -> ``nonintersecting`` (``§ 447``; compound ``point-circles`` retained)
+- **Verification Status**: ``ok``

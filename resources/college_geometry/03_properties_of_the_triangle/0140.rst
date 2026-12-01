@@ -1,0 +1,27 @@
+:folio: 0140
+:page: 121
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Miscellaneous Exercises — p. 121 (Review Exercises 80–91)
+:language: en
+:status: ok
+
+be the midpoint of :math:`BC`; prove that line :math:`A'X'` and its two analogues :math:`B'Y', C'Z'` are concurrent. Does this proposition hold for an excircle?
+
+81. Let a line :math:`AD` through vertex :math:`A` intersect the circumcircle of :math:`\triangle ABC` at :math:`D`, and let :math:`U, V` be the orthocenters of triangles :math:`ABD` and :math:`ACD`, respectively. Prove that segment :math:`UV` is equal and parallel to :math:`BC`.
+82. Let the internal bisectors of :math:`\angle B` and :math:`\angle C` of :math:`\triangle ABC` intersect the line :math:`AX_a` (joining :math:`A` to the point of contact :math:`X_a` of :math:`BC` with the excircle opposite :math:`A`) at points :math:`L` and :math:`M`. Prove that :math:`AL : AM = AB : AC`.
+83. Construct a triangle given the length of one internal angle bisector and the directions of all three angle bisectors. Examine analogous problems for the external bisectors, or for a combination of internal and external bisectors.
+84. Prove that the product of the distances from the incenter of a triangle to its three vertices equals :math:`4Rr^2`. Formulate and prove analogous identities for the excenters.
+85. Let :math:`AA', BB', CC'` be the medians of :math:`\triangle ABC`, with centroid :math:`G` and orthocenter :math:`H`. Take point :math:`U` on :math:`A'A` such that :math:`A'A \cdot A'U = A'B^2 = A'C^2`, and define :math:`V` and :math:`W` analogously with respect to :math:`BB'` and :math:`CC'`. Show that the sides of :math:`\triangle UVW` are proportional to the medians of :math:`\triangle ABC`, and that :math:`GH` is a diameter of the circumcircle of :math:`\triangle UVW`.
+86. Let a line parallel to median :math:`AA'` of :math:`\triangle ABC` meet sidelines :math:`BC, CA, AB` at :math:`H, N, D`. Prove that the reflections of :math:`H` across the midpoints of :math:`NC` and :math:`BD` are symmetric with respect to vertex :math:`A`.
+87. A variable transversal meets sides :math:`AB, AC` of :math:`\triangle ABC` at :math:`P_1, Q_1`. Let :math:`O_1` be the circumcenter of :math:`\triangle AP_1 Q_1`, and let :math:`O_2` be the circumcenter of the triangle formed by :math:`A` and the isotomic conjugates of :math:`P_1, Q_1` on :math:`AB, AC`. Prove that line :math:`O_1 O_2` passes through a fixed point and that the second intersection of these two circumcircles lies on a fixed circle.
+88. Let lines :math:`AX, BY, CZ`, joining the vertices of :math:`\triangle ABC` to the tangency points :math:`X, Y, Z` of the incircle with sides :math:`BC, CA, AB`, meet the incircle again at :math:`X', Y', Z'`. Prove that:
+
+    .. math::
+
+       AX \cdot XX' \cdot BC = BY \cdot YY' \cdot CA = CZ \cdot ZZ' \cdot AB = 4rS,
+
+    where :math:`r` and :math:`S` denote the inradius and area of :math:`\triangle ABC`. State and prove analogous identities for the excircles.
+89. Perpendiculars :math:`DP, DQ` dropped from the foot :math:`D` of altitude :math:`AD` of :math:`\triangle ABC` onto sides :math:`AB, AC` intersect the perpendiculars :math:`BP, CQ` erected to :math:`BC` at :math:`B, C` in points :math:`P, Q`, respectively. Prove that line :math:`PQ` passes through the orthocenter :math:`H` of :math:`\triangle ABC`.
+90. Through the vertices of a given triangle, draw the reflections of the corresponding sides of its anticomplementary triangle with respect to a given direction. Prove that these three lines concur at a point on the circumcircle of the triangle. State the corresponding theorem for the medial triangle and the nine-point circle.
+91. Produce altitudes :math:`AHD, BHE, CHF` of :math:`\triangle ABC` beyond :math:`D, E, F` to points :math:`P, Q, R` by lengths :math:`AH, BH, CH`, respectively. Let the lines through :math:`P, Q, R` parallel to :math:`BC, CA, AB` bound :math:`\triangle A_1 B_1 C_1`. Prove that: (a) :math:`H` is the centroid of :math:`\triangle A_1 B_1 C_1`; (b) the center of homothecy of triangles :math:`ABC` and :math:`A_1 B_1 C_1` is the circumcenter of each triangle.

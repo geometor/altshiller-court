@@ -1,0 +1,31 @@
+:folio: 0278
+:page: 259
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 259
+:language: en
+:status: ok
+
+The three antiparallels are equal in length (§ 570) and are bisected by the symmedian point :math:`K` (§ 564). Hence :math:`K` is equidistant from all six endpoints of these antiparallels and is therefore the center of a circle passing through the six points (Fig. 142).
+
+**594. Definitions.** The three antiparallels introduced in § 593 are often called the *Lemoine antiparallels*.
+
+The circle passing through their six endpoints is called the *second Lemoine circle*, or the *cosine circle*, of the triangle; the latter name is suggested by the next theorem.
+
+**595. Theorem.** *The chords intercepted on the sides of a triangle by its second Lemoine circle are proportional to the cosines of the respective opposite angles of the triangle.*
+
+Let the three antiparallels :math:`EKF'`, :math:`D'KF`, :math:`DKE'` (Fig. 142) through the symmedian point :math:`K` to sides :math:`BC, CA, AB` of :math:`\triangle ABC` intersect those sides at :math:`D, D'`; :math:`E, E'`; and :math:`F, F'`, respectively. Since the antiparallel :math:`DE'` is a diameter of the circle :math:`(K)` (§ 593), the right triangle :math:`D'DE'` yields
+
+.. math::
+
+   DD' = DE' \cos D'DE' = DE' \cos A.
+
+In the same way,
+
+.. math::
+
+   EE' = EF' \cos B, \qquad FF' = FD' \cos C.
+
+Because :math:`DE' = EF' = FD'` (§ 593), the theorem follows.
+
+**596. Theorem.** *The first Lemoine circle bisects the second Lemoine circle.*

@@ -1,0 +1,35 @@
+:folio: 0295
+:page: 276
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 276
+:language: en
+:status: ok
+
+**655. Definition.** The equal angle :math:`\angle MAB = \angle NAC` (§ 654) is called the *Brocard angle* of the triangle and is commonly denoted by :math:`\omega`.
+
+**656. Construction.** Given :math:`\triangle ABC` (Fig. 148) together with one circle of the direct group of adjoint circles, say :math:`(CA)`, the Brocard point :math:`M` and Brocard angle :math:`\omega` can be constructed as follows.
+
+Through the tangency point :math:`A` of :math:`(CA)`, draw a line parallel to the opposite side :math:`BC` meeting :math:`(CA)` a second time at :math:`I`. The line :math:`BI` joining :math:`I` to the third vertex :math:`B` cuts :math:`(CA)` again at the desired Brocard point :math:`M`, and :math:`\angle IBC` equals the Brocard angle of :math:`\triangle ABC`.
+
+Indeed,
+
+.. math::
+
+   \angle MAB = \angle MCA = \angle MIA = \angle MBC.
+
+The second Brocard point is constructed in the same manner.
+
+**657. Remark I.** In triangles :math:`ACI` and :math:`ACB` (Fig. 148), we have :math:`\angle AIC = \angle BAC` and :math:`\angle IAC = \angle ACB`, so :math:`\angle ACI = \angle ABC`. Hence :math:`CI` is tangent at :math:`C` to the circumcircle :math:`(O)` of :math:`\triangle ABC`. Point :math:`I` can therefore be constructed as the intersection of the parallel :math:`AI` to :math:`BC` with the tangent :math:`CI` to :math:`(O)` at :math:`C`. Thus the Brocard angle can be constructed without drawing an adjoint circle, and repeating this construction twice determines the Brocard point.
+
+**658. Remark II.** Let :math:`D` and :math:`J` be the feet of the perpendiculars from :math:`A` and :math:`I` onto :math:`BC` (Fig. 148). Since :math:`IJ = AD`, we obtain
+
+.. math::
+
+   \frac{BJ}{IJ} = \frac{BD}{IJ} + \frac{DC}{IJ} + \frac{CJ}{IJ} = \frac{CJ}{IJ} + \frac{BD}{AD} + \frac{DC}{AD},
+
+or equivalently,
+
+.. math::
+
+   \cot \omega = \cot A + \cot B + \cot C.

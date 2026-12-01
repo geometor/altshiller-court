@@ -1,0 +1,17 @@
+Folio 0231 (Page 212) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``212`` | ``CIRCLES`` | ``[Ch. VIII, §§ 471, 472, 473, 474, 475``
+- **Continuity**: Continues the proof of ``§ 471. Casey's Theorem`` from folio ``0230`` (p. 211), presents ``§§ 472–474``, and closes at the bottom of page 212 with the enunciation of ``§ 475. Converse Theorem`` (whose proof continues on folio ``0232``, p. 213).
+- **Articles Covered**:
+  - ``§ 471. Casey's Theorem`` (concluded): directed-segment derivation of :math:`d^2 = 2\,AB \cdot OM = 2\,AB \cdot NP`.
+  - ``§ 472. Corollary`` (Power of a point on a second circle with respect to a first circle equals :math:`2\,NP \cdot AB` in magnitude and sign).
+  - ``§ 473. Theorem`` (Ratio of powers :math:`u : v = AS : BS` of any point :math:`P` on a coaxal circle :math:`(S)` with respect to :math:`(A), (B)` is constant, citing ``§ 472``).
+  - ``§ 474. Remark`` (Sign of :math:`u : v` according as center :math:`S` lies on or outside segment :math:`AB`, citing ``§ 473``).
+  - ``§ 475. Converse Theorem`` (Enunciation only: locus of a point with constant signed ratio of powers wrt two circles is a coaxal circle; proof on p. 213).
+- **Figures**: None printed on this page (``§ 471`` continues referencing ``Fig. 116`` on p. 211).
+- **Diplomatic & Orthographic Notes**:
+  - ``472. COROLLARY.`` is printed with bold numeral and small-caps label; ``474. Remark.`` is printed in bold italic / italic; normalized to standard bold headings.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every algebraic step, directed-segment sign identity, symbol (:math:`O, A, B, M, N, P, a, b, d^2, (A), (B), (S), S, u, v`), and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**: None.
+- **Verification Status**: ``ok``

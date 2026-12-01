@@ -1,0 +1,10 @@
+Folio 0305 (Page 286) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical theorems, proofs, and figure description encoded in concise structured scholarly notation from visual inspection of ``0305.png``.
+- **Running header**: ``286    RECENT GEOMETRY OF THE TRIANGLE    [Ch. X, §§ 686–689]``
+- **Folio continuity**: Completes § 686 from p. 285, gives §§ 687–688, and begins § 689 (breaking mid-sentence after ``joins the feet of the altitudes EZ',`` onto p. 287, folio ``0306``).
+- **Articles**: §§ 686 (end), 687, 688, 689 (start).
+- **Figures**: **Fig. 153** (Taylor circle setup: :math:`\triangle ABC`, orthocenter :math:`H`, orthic triangle :math:`DEF`, six projections :math:`X, X', Y, Y', Z, Z'`, and homothetic triangle :math:`A'B'C'`).
+- **Mathematical notes**: Concludes that Tucker circle centers lie on :math:`OK`, identifies :math:`T` as the incenter of :math:`\triangle A''B''C''` (note: the printed proof of § 687 cites ``(§ 682)`` for :math:`E'F = F'D = D'E`, an editorial cross-reference slip for the equal antiparallel chords of § 684), shows :math:`A''B''C''` is homothetic to the tangential triangle :math:`(Q)` from :math:`K`, and begins the proof of Taylor's circle (§ 689).

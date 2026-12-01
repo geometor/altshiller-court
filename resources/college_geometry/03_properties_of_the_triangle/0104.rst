@@ -1,0 +1,52 @@
+:folio: 0104
+:page: 85
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 85
+:language: en
+:status: ok
+
+**151. Problem.** *Construct a triangle given the base, the altitude to the base, and the sum of the other two sides* :math:`(a, h_a, b + c)`.
+
+The relation (§ 132):
+
+.. math::
+
+   a h_a = (a + b + c) r
+
+determines :math:`r` as a fourth proportional, and :math:`h_a, r` determine :math:`r_a` (§ 139). Again, :math:`a` and :math:`r_a - r` determine the circumdiameter (§ 146). The triangle is now readily constructed, since we have :math:`a, h_a`, and :math:`R`.
+
+EXERCISES
+---------
+
+Construct a triangle, given:
+
+1. :math:`a, 2p, S`.
+2. :math:`R, r, r_a`.
+3. :math:`a, R, r_a`.
+4. :math:`h_a, B - C, r`.
+5. :math:`h_a, B - C, r_a`.
+6. :math:`h_a, t_a, r` (or :math:`r_a`).
+7. :math:`h_a, r, b + c`.
+8. :math:`h_a, r_a, b + c`.
+9. :math:`h_a, B - C, r_a`.
+10. :math:`r_a, r, 2p`.
+11. :math:`A, r_b, r_c`. *Hint.* The centers :math:`I_b, I_c` are readily determined on the external bisector of :math:`A` by parallels to the sides of this angle.
+12. :math:`a, r_b, r_c`.
+13. Show that in a variable triangle having a fixed incircle the sum of the reciprocals of the exradii is constant.
+
+.. FIG. 58 — Triangle ABC with circumcircle (O), incircle (I) touching AB at Z, bisector AIK, circumdiameters KK' and VOIU, and chords CK, CK'
+
+**152. Euler's Theorem.** *The distance,* :math:`d`, *between the circumcenter and the incenter of a triangle is given by the relation:*
+
+.. math::
+
+   d^2 = R(R - 2r),
+
+*where* :math:`R` *and* :math:`r` *are the circumradius and the inradius, respectively.*
+
+We have (Fig. 58):
+
+.. math::
+
+   AI \cdot IK = IU \cdot IV = (R + d)(R - d),

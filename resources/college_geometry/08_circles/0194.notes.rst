@@ -1,0 +1,30 @@
+Folio 0194 (Page 175) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0193 (Page 174, § 362 concluded, Exercises 1–6, Section B §§ 363–364)
+- **Current Folio** (``0194.rst``): Page ``175``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0195 (Page 176, § 369 proof, §§ 370–372, and Fig. 100)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``175`` (running header ``Ch. VIII, §§ 365–369] / ORTHOGONAL CIRCLES / 175``), developing the geometric characterizations of orthogonal circles: diameter on line of centers (§ 365), radius-tangent coincidence (§§ 366–367), and the harmonic/inverse-point criterion (§ 368 with ``Fig. 99`` and Converse Theorem § 369, whose proof appears on page 176).
+- **Articles on Folio**: ``§ 365`` (Theorem), ``§ 366`` (Theorem), ``§ 367`` (Converse Theorem), ``§ 368`` (Theorem), ``§ 369`` (Converse Theorem, proof on p. 176).
+- **Printed Figures**:
+  - ``Fig. 99``: Two intersecting orthogonal circles :math:`(A)` (left) and :math:`(B)` (right, slightly elevated) meeting at upper point :math:`M`; a horizontal line through center :math:`A` determines diameter :math:`CD` of :math:`(A)` and intersects circle :math:`(B)` at interior point :math:`E` and exterior point :math:`F`, illustrating :math:`(CDEF) = -1`.
+- **Line-Break Hyphenations Resolved**: None on this page.
+- **Encoding Note**: Sections §§ 365–369 are encoded cleanly in faithful mathematical RST preserving every label, identity (:math:`AM^2 = AE \cdot AF`, :math:`(CDEF) = -1`), and cross-reference (§§ 347, 359, 364 a/b).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Theorems §§ 368–369 establish the fundamental circle-inversion invariant: a circle :math:`(B)` is orthogonal to a circle :math:`(A)` if and only if :math:`(B)` passes through a pair of inverse points :math:`(E, F)` with respect to :math:`(A)`—and consequently :math:`(B)` is mapped onto itself by inversion in :math:`(A)`. This criterion powers the construction of orthogonal circles (Folio 0195), poles and polars (Section C), and coaxal systems (Section G).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0194.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

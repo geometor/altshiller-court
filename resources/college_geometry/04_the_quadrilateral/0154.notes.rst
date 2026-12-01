@@ -1,0 +1,29 @@
+Folio 0154 (Page 135) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0153 (Page 134, §§ 266–267, Exercises 1–6)
+- **Current Folio** (``0154.rst``): Page ``135``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0155 (Page 136)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. IV, §§ 267–270] / OTHER QUADRILATERALS / 135``
+- **Sections, Exercises & Articles**: Completes Section B (*The Cyclic Quadrilateral*) with Exercises 7–12 (including Brahmagupta's formula in Ex. 12); opens ``C. OTHER QUADRILATERALS`` with §§ 268 (definition of *circumscriptible*), 269 (Pitot's theorem), and start of § 270 (converse theorem, equations (1)–(2), proof continuing onto p. 136).
+- **Cross-References on Page**: Fig. 80 (printed on p. 136).
+- **Hyphenations Resolved**: ``quadri-lateral`` → ``quadrilateral`` (twice).
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving Brahmagupta's formula, equations (1)–(2), and all notations.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- None on this page (text cites Fig. 80, which appears on p. 136).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0154.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

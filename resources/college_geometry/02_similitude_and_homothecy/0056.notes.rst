@@ -1,0 +1,10 @@
+Folio 0056 (Page 37) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Continues § 29 from folio ``0055`` (p. 36) and completes Section A (*Similitude*) with § 30 and Exercises 1–18; folio ``0057`` (p. 38) opens the next section (Section B, *Homothecy*). Running header: ``Ch. II, §§ 29, 30]   SIMILITUDE   37``.
+- **Articles present**: §§ 29 (end), 30 (*Definition* of directly and inversely similar triangles), and Section A *Exercises* 1–18.
+- **Figures**: None on this page.
+- **Hyphenations resolved**: None.
+- **Notation verified**: Exercises 3–10 use Altshiller-Court's triangle notation (:math:`2p` perimeter, :math:`h_a, h_b, h_c` altitudes, :math:`R` circumradius, :math:`m_a, m_b` medians, :math:`t_a, t_b, t_c` internal angle bisectors).
+- **Encoding note**: Split across short chunks in faithful mathematical RST + ``:math:`` to preserve every problem statement and notation cleanly.
+- **Verification status**: ``ok``

@@ -1,0 +1,44 @@
+:folio: 0097
+:page: 78
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Properties of the Triangle — p. 78
+:language: en
+:status: ok
+
+**§ 130. Problem.** *Construct a triangle given the positions of the three points where its produced internal angle bisectors meet its circumcircle.*
+
+The three given points :math:`K, L, M` (Fig. 52) uniquely fix the circumcircle :math:`(O)` of the required :math:`\triangle ABC` and are the midpoints of the three arcs subtended by the sides of :math:`\triangle ABC` on :math:`(O)`.
+
+Because :math:`L` and :math:`M` are the centers of two circles passing through both :math:`A` and the incenter :math:`I` of :math:`\triangle ABC` (§ 122), their common chord :math:`AIK` is perpendicular to their line of centers :math:`LM`. Hence :math:`A` is the second intersection of :math:`(O)` with the perpendicular dropped from :math:`K` onto :math:`LM`. Similarly, the perpendiculars from :math:`L` to :math:`MK` and from :math:`M` to :math:`KL` intersect :math:`(O)` at the remaining two vertices :math:`B` and :math:`C`.
+
+**Exercises**
+
+1. Prove that an external angle bisector of a triangle is parallel to the chord joining the two points where the circumcircle is met by the external (or by the internal) bisectors of the remaining two angles.
+2. Construct a triangle given the three points where its external angle bisectors intersect its circumcircle.
+
+Construct a triangle given, in position:
+
+3. :math:`I_a, I_b, I_c`.
+4. :math:`I, I_b, I_c`.
+5. :math:`O, I, I_a`.
+6. Construct a triangle given its base, the external angle bisector of the opposite angle, and the difference of the other two sides (:math:`a, t_a', b - c`).
+7. Construct a triangle given two sides and the distance from their common vertex to the incenter (:math:`b, c, AI`).
+
+c. Tritangent Radii
+~~~~~~~~~~~~~~~~~~~
+
+**§ 131. Notation.** Unless otherwise specified, the radius of the inscribed circle—or *inradius*—of :math:`\triangle ABC` is denoted by :math:`r`, while the radii of the escribed circles—or *exradii*—relative to vertices :math:`A, B, C` are denoted by :math:`r_a, r_b, r_c`, respectively.
+
+Collectively, these four radii are called the *tritangent radii* of :math:`\triangle ABC`.
+
+**§ 132. Theorem.** *The inradius of a triangle equals its area divided by its semiperimeter.*
+
+Denoting the area of :math:`\triangle ABC` by :math:`S` (Fig. 53):
+
+.. math::
+
+   \begin{aligned}
+   S &= \text{area } \triangle ABI + \text{area } \triangle BCI + \text{area } \triangle CAI \\
+     &= \tfrac{1}{2} rc + \tfrac{1}{2} ra + \tfrac{1}{2} rb = \tfrac{1}{2} r(a + b + c) = pr.
+   \end{aligned}

@@ -1,0 +1,31 @@
+:folio: 0252
+:page: 233
+:book: Chapter IX
+:section: 09_inversion
+:title: Chapter IX: Inversion — p. 233 (§§ 523–526, Fig. 127)
+:language: en
+:status: ok
+
+More briefly: *The inverse of a circle passing through the center of inversion is a straight line.*
+
+**524. Theorem.** *A straight line and a circle may be considered inverse figures in two different ways.*
+
+By §§ 521 and 523, any center of inversion exchanging a circle and a straight line :math:`x` must be an endpoint of the diameter :math:`d` of the circle perpendicular to :math:`x`. Conversely, choosing either endpoint :math:`O` of :math:`d` as pole and taking the inversion constant :math:`k` to be the product of the distances from :math:`O` to :math:`x` and from :math:`O` to its diametric opposite on the circle maps :math:`x` onto the given circle (§ 521).
+
+In the special case where :math:`x` is tangent to the circle, only the point diametrically opposite the point of contact can serve as the center of inversion.
+
+**525. Theorem.** *If a point describes a circle not passing through the center of inversion, the inverse point describes a circle not passing through the center of inversion.*
+
+Let the ray :math:`OP` from the center of inversion :math:`O` to a variable point :math:`P` on the given circle :math:`(C)` intersect :math:`(C)` again at :math:`Q` (Fig. 127), and let :math:`P'` be the inverse of :math:`P` under :math:`(O, k)`.
+
+.. FIG. 127: Pole O on the horizontal line of centers with circle (C) (diameter AB) and homothetic inverse circle (D) (diameter A'B', center D, point I on DB'), secant OPQP', and parallel radii CQ and DP'.
+
+Denoting by :math:`p` the power of :math:`O` with respect to :math:`(C)`, we have:
+
+.. math::
+
+   OP \cdot OP' = k, \qquad OP \cdot OQ = p; \qquad \text{hence} \qquad OP' : OQ = k : p.
+
+Thus, as :math:`Q` varies on :math:`(C)` along with :math:`P`, the point :math:`P'` traces a circle :math:`(D)` homothetic to :math:`(C)` with center of homothecy :math:`O` and ratio of homothecy :math:`k : p`.
+
+**526. Remark.** (a) More concisely: *The inverse of a circle is a circle.*

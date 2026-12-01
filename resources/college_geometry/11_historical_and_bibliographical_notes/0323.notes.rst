@@ -1,0 +1,9 @@
+Folio 0323 (Page 304) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Historical attributions and bibliographical citations encoded in structured scholarly RST lists from visual inspection of ``0323.png``.
+- **Running header**: ``304    HISTORICAL AND BIBLIOGRAPHICAL NOTES``
+- **Folio continuity**: Completes § 518 from p. 303 and covers §§ 533–558 (continues on p. 305, folio ``0324``).
+- **Entries**: §§ 518 (end), 533, 535, 536, 537, 547–548, 558–586 (Lemoine Geometry), 558.
+- **Typographic notes**: Source prints ``William Thompson`` (for Thomson, Lord Kelvin) in § 518, ``XVI (1781)`` (clear misprint for ``1871``) for Lipkin's paper in § 533, and ``Pluecker`` / ``Schloemilch`` with ASCII umlaut expansions.

@@ -1,0 +1,42 @@
+:folio: 0306
+:page: 287
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 287
+:language: en
+:status: ok
+
+*(Continuation of § 689 from p. 286.)*
+
+- :math:`FY`; consequently :math:`YZ'` is antiparallel to :math:`EF`, and because :math:`EF` is antiparallel to :math:`BC`, it follows that :math:`YZ' \parallel BC`. By symmetry, :math:`ZX' \parallel CA` and :math:`XY' \parallel AB`; hence the extensions of :math:`YZ', ZX', XY'` form a triangle :math:`A'B'C'` homothetic to :math:`\triangle ABC`.
+- Line :math:`AA'` bisects :math:`Y'Z` since both are diagonals of parallelogram :math:`AZA'Y'`. From the similarity :math:`\triangle DY'Z \sim \triangle HEF`, :math:`Y'Z \parallel EF`, making :math:`Y'Z` antiparallel to :math:`BC`; therefore :math:`AA'` is a symmedian of :math:`\triangle ABC`, and similarly so are :math:`BB'` and :math:`CC'`.
+- Hence the homothetic center of :math:`\triangle ABC` and :math:`\triangle A'B'C'` is the symmedian point :math:`K`, and by § 684 the six points :math:`X, X', Y, Y', Z, Z'` are concyclic.
+
+**§ 690. Definition.** The circle of § 689 is called the *Taylor circle* of :math:`\triangle ABC`.
+
+- The proof above shows that the Taylor circle is a member of the Tucker family of circles.
+
+G. THE ORTHOPOLE
+----------------
+
+**§ 691. Theorem.** *The perpendiculars dropped onto the sides of* :math:`\triangle ABC` *from the orthogonal projections of the opposite vertices onto a given line* :math:`m` *are concurrent.*
+
+- *Proof*: Let :math:`A', B', C'` (Fig. 154) be the orthogonal projections of :math:`A, B, C` onto line :math:`m`, and let :math:`A'A'', B'B'', C'C''` be the perpendiculars from :math:`A', B', C'` to :math:`BC, CA, AB`, respectively.
+- Let :math:`B'B''` and :math:`C'C''` meet :math:`A'A''` at :math:`M` and :math:`N`, and let :math:`AA'` intersect :math:`BC` at :math:`K`.
+- Since the pairs :math:`(\triangle KAC, \triangle A'B'M)` and :math:`(\triangle KAB, \triangle A'C'N)` have mutually perpendicular sides, they are similar and satisfy
+
+  .. math::
+
+     A'M : A'B' = CK : AK, \qquad A'C' : A'N = AK : BK.
+
+- Because :math:`AA' \parallel BB' \parallel CC'`,
+
+  .. math::
+
+     A'B' : A'C' = BK : CK.
+
+- Multiplying these three ratios yields :math:`A'M = A'N`, so :math:`N` coincides with :math:`M`, establishing concurrency.
+
+**§ 692. Definition.** The concurrency point :math:`M` (§ 691) is the *orthopole* of line :math:`m` with respect to (or for) :math:`\triangle ABC`.
+
+**§ 693. Remark.** The orthopoles of two parallel lines lie on a common perpendicular to those two lines, and the distance between the two orthopoles equals the perpendicular distance between the two parallel lines.

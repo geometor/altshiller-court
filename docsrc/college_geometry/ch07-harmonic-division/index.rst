@@ -4,7 +4,7 @@
 :title: Chapter VII: Harmonic Division
 :folio: 0185
 :page: 166
-:folios: 0185–0190
+:folios: 0185
 :pages: 166–171
 
 .. _ch07-harmonic-division:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter VII: Harmonic Division <ch07-harmonic-division-c
 .. toctree::
    :hidden:
 
+   summary
    commentary

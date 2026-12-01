@@ -1,0 +1,23 @@
+:folio: 0103
+:page: 84
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 84
+:language: en
+:status: ok
+
+hence :math:`C` lies on a circle described on :math:`DI` as a chord (§ 11, locus 7). This circle is met by the second tangent, besides :math:`BD`, from :math:`B` to the circle :math:`(I, r)` in the vertex :math:`C` of the required triangle :math:`ABC`. The third vertex :math:`A` of :math:`ABC` is the intersection of :math:`BD` with the second tangent from :math:`C` to the incircle :math:`(I, r)`.
+
+.. FIG. 56 — Triangle ABC with side BA produced to D (AD = AC) and lines joining incenter I to A, B, C, D
+
+.. FIG. 57 — Construction of triangle ABC from (r, r_a, m_a) using harmonic points A, P, D, Q on altitude AD, arc (A, m_a) at midpoint A', circumcircle (O), and circle (K) on diameter I I_a
+
+**149. Problem.** *Construct a triangle given the inradius, and exradius, and a median relative to the same side of the triangle* :math:`(r, r_a, m_a)`.
+
+On an arbitrary line lay off :math:`DP = r` (Fig. 57), and in the opposite sense lay off :math:`DQ = r_a`. If :math:`A` is the harmonic conjugate of :math:`D` with respect to :math:`P, Q`, the segment :math:`AD` is the altitude relative to the side :math:`BC` of the required triangle :math:`ABC` (§ 138).
+
+Let the circle :math:`(A, m_a)` meet the perpendicular to :math:`AD` at :math:`D` in :math:`A'`; draw the perpendicular to :math:`DA'` at :math:`A'` and lay off, on the same side of :math:`DA'` as :math:`DQ`, the segment :math:`A'K = \tfrac{1}{2}(r_a - r)` (§ 142 a). The mediator of :math:`AK` meets :math:`A'K`, produced, in the circumcenter :math:`O` of :math:`ABC`. The circle :math:`(O, OA)` meets :math:`DA'` in the vertices :math:`B, C` of :math:`ABC`.
+
+**150. Problem.** *Construct a triangle given, in position,* :math:`I, I_a`, *and the length of the altitude* :math:`h_a`, *as well as the ratio* :math:`r_a : r`.
+
+The points which divide the segment :math:`I I_a` externally and internally in the given ratio are, obviously, the vertex :math:`A` and the trace :math:`U` on the side :math:`BC` of the bisector :math:`AI`. A tangent from :math:`U` to the circle :math:`(A, h_a)` meets the circle on :math:`I I_a` as diameter in the remaining two vertices of the required triangle :math:`ABC`. The problem may have two solutions, one solution, or none.

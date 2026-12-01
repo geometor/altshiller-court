@@ -1,0 +1,21 @@
+:folio: 0069
+:page: 50
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 50
+:language: en
+:status: ok
+
+**§ 52. Remarks.** Note that the point :math:`C` on line :math:`p` is fixed as the intersection with the line through :math:`A` meeting :math:`p` at the given angle :math:`C`, while line :math:`CC'` meets :math:`p` at the given angle :math:`A`.
+
+*(Fig. 37)*
+
+In deriving this locus for the third vertex :math:`C`, the angles of the given triangle were assigned in a particular order—one at the fixed vertex :math:`A`, and a second at the vertex :math:`B` moving along :math:`p`. When the problem does not prescribe which angles belong to which vertices, the angles can be distributed in six distinct ways.
+
+Moreover, once the angles at :math:`A` and :math:`B` are chosen, :math:`C` on :math:`p` may lie on either side of line :math:`AB`. Accordingly, the complete locus of :math:`C` comprises twelve straight lines, occurring in parallel pairs.
+
+**§ 53. Theorem.** *If a variable triangle remains similar to a given triangle while one vertex stays fixed and a second vertex moves along a given circle, then the third vertex also moves along a circle.*
+
+Let :math:`\triangle ABC` (Fig. 38) be one position of the variable triangle, with :math:`A` fixed and :math:`B` on the given circle centered at :math:`O`. Along :math:`AC`, lay off :math:`AB' = AB`, and construct :math:`\triangle AO'B' \cong \triangle AOB` on :math:`AB'` with the same orientation—so that a rotation around :math:`A` carries :math:`\triangle AOB` onto :math:`\triangle AO'B'`.
+
+Since :math:`\angle O'AB' = \angle OAB` by construction, we have :math:`\angle O'AO = \angle B'AB`. Because this angle is constant, :math:`AO'` forms a fixed angle with the fixed segment :math:`AO`, so the direction of :math:`AO'` is fixed. Moreover, :math:`AO' = AO` is fixed; therefore :math:`O'` is a fixed point,

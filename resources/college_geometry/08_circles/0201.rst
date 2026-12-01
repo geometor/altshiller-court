@@ -1,0 +1,34 @@
+:folio: 0201
+:page: 182
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 182
+:language: en
+:status: ok
+
+**390. Theorem.** *If a triangle is polar with respect to a circle, the center of the circle coincides with the orthocenter of the triangle.*
+
+If the triangle :math:`PQR` is polar for the circle :math:`(O)`, the perpendiculars from :math:`P, Q, R` upon their polars :math:`QR, RP, PQ` pass through the center of :math:`(O)` (§ 375); hence the proposition.
+
+**391. Problem.** *Given a triangle, find a circle with respect to which the triangle is self-polar.*
+
+The center of the required circle must coincide with the orthocenter :math:`H` of the given triangle :math:`ABC` (§ 390). The points :math:`A, B, C` and the feet :math:`D, E, F` will be pairs of inverse points for the required circle; hence the square of the radius of the required circle must be equal to each of the products:
+
+.. math::
+
+   (1) \qquad HA \cdot HD, \quad HB \cdot HE, \quad HC \cdot HF,
+
+and these three products are equal in any triangle (§ 177). But the pairs of inverse points :math:`A, D; B, E; C, F` must lie on the same side of the center :math:`H` of the required circle (§ 358), which condition is satisfied only if :math:`ABC` is obtuse-angled.
+
+Thus the problem has no solution if :math:`ABC` is acute-angled. If :math:`ABC` is obtuse-angled, the problem has a unique solution, the center of the required circle :math:`(H)` being the orthocenter :math:`H` of :math:`ABC`, the square of the radius of :math:`(H)` being equal to one of the products of (1).
+
+**392. Definition.** The circle :math:`(H)` (§ 391) is called the *polar circle*, or the *conjugate circle*, of the triangle :math:`ABC`.
+
+EXERCISES
+---------
+
+1. Show that the angle between two lines is equal to the angle which the segment determined by their poles with respect to a given circle subtends at the center of the circle.
+
+2. Show that the locus of the point whose polars with respect to two given circles are orthogonal is the circle described on the line of centers of the given circles as diameter.
+
+3. (a) :math:`TP, TQ` are the tangents at the extremities of a chord :math:`PQ` of a circle. The tangent at any point :math:`R` of the circle meets :math:`PQ` in :math:`S`; prove that :math:`TR` is the polar of :math:`S`. (b) Given two fixed points :math:`R, S`, an arbitrary circle :math:`(O)` is drawn tangent to :math:`RS` at :math:`R`, and through :math:`S` an arbitrary secant is drawn meeting :math:`(O)` in :math:`P, Q`. If the tangents to :math:`(O)` at :math:`P, Q` meet :math:`RS` in :math:`U, V`, show that the sum of the reciprocals of :math:`RU` and :math:`RV` is constant, independently of the choice of :math:`(O)` and of the secant :math:`RPQ`.

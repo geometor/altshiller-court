@@ -1,0 +1,23 @@
+:folio: 0111
+:page: 92
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 92
+:language: en
+:status: ok
+
+.. FIG. 62 — Triangle ABC with incircle (I), contact points X, X_a, midpoint A' of BC, dashed right triangle I X X_a, and arc of circle (A', h_b / 2) tangent to AC
+
+.. FIG. 63 — Triangle ABC with altitude AD, internal bisector AU, external bisector U' I_c A I_b, and vertical perpendiculars I_c X_c and I_b X_b to line U' X_b
+
+**173. Problem.** *Construct a triangle given the internal and external bisectors of an angle, and the sum of the sides including that angle* :math:`(t_a, t_a', b + c)`.
+
+Let :math:`ABC` be the required triangle (Fig. 63). The right triangle :math:`A U U'` may be constructed, and the altitude :math:`AD` of :math:`ABC` is also the altitude of :math:`A U U'`. Now the tritangent centers :math:`I_b, I_c` are separated harmonically by the points :math:`A, U'`, hence the points :math:`X_b, X_c` are separated harmonically by the points :math:`D` and :math:`U'` (§ 61). But :math:`X_b X_c = b + c` (§ 163); hence the points :math:`X_b, X_c` are determined by placing on the line :math:`U D U'` the segment of given length :math:`b + c` so that it shall be harmonic to the segment :math:`D U'` (§ 66).
+
+Let :math:`I_b, I_c` be the points of intersection of the line :math:`A U'` with the perpendiculars to :math:`U U'` at :math:`X_b, X_c`; draw the circles :math:`(I_b, I_b X_b)`, :math:`(I_c, I_c X_c)`. The common internal tangents of these two circles will pass through :math:`A` and form with :math:`U U'` the required triangle :math:`ABC`.
+
+.. FIG. 64 — Triangle ABC on base line DBXUX_a C with altitude AD, internal bisector AIUI_a, and perpendiculars IX and I_a X_a
+
+**174. Problem.** *Construct a triangle given, in position, a vertex and the points of contact of the opposite side with the incircle and the excircle relative to that side* :math:`(A, X, X_a)`.
+
+Let :math:`ABC` be the required triangle (Fig. 64). The tritangent centers :math:`I, I_a` are separated harmonically by :math:`A` and :math:`U` (§ 120); hence the foot :math:`D` of the perpendicular :math:`AD` from :math:`A` to the base :math:`X X_a` is separated harmonically from :math:`U` by the points :math:`X, X_a`, and therefore the point :math:`U` may be constructed (§ 60).

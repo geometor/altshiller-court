@@ -1,0 +1,27 @@
+:folio: 0309
+:page: 290
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 290
+:language: en
+:status: ok
+
+*(Continuation of § 697 from p. 289.)*
+
+- From the cyclic quadrilaterals :math:`A_1 XQI` and :math:`AA_1 KQ`, we obtain successively:
+
+  .. math::
+
+     \angle IXA_1 = \angle IQA_1 = \angle KQA_1 = \angle KAA_1,
+
+  so :math:`XI \parallel AK`.
+- Because segments :math:`XM` and :math:`LI` are both equal and parallel to :math:`A_1 U`, line :math:`LM` is parallel to :math:`XI` (hence parallel to :math:`AK`). Therefore :math:`LM` is the Simson line of :math:`Q` (§ 289). By the same reasoning, the Simson line of :math:`Q'` passes through :math:`M`, proving the theorem.
+
+**§ 698. Corollary.** *The Feuerbach points of a triangle are the orthopoles, with respect to the triangle, of the circumdiameters passing through its tritangent centers (§ 648).*
+
+**§ 699. Theorem.** *If a line passes through the orthocenter of a triangle, the reflection of its orthopole across that line lies on the nine-point circle of the triangle.*
+
+- *Diagram*: **Fig. 156** displays :math:`\triangle ABC`, altitudes :math:`AD, BE, CF` concurring at orthocenter :math:`H`, line :math:`m = B'HC'` through :math:`H`, projections :math:`B', C'` of :math:`B, C` onto :math:`m`, circles :math:`(Q)` and :math:`(R)` with diameters :math:`BH` and :math:`CH` (centers :math:`Q, R`, intersecting at :math:`H` and :math:`D`), antipodes :math:`B'', C''` of :math:`B', C'` on :math:`(Q), (R)` along the perpendicular to :math:`m` at :math:`H`, and point :math:`U = B'Q \cap C'R`.
+- *Proof (start)*: The projections :math:`B', C'` of vertices :math:`B, C` onto line :math:`m = B'HC'` through :math:`H` (Fig. 156) lie respectively on circles :math:`(Q)` and :math:`(R)` drawn on diameters :math:`BH` and :math:`CH`.
+- If :math:`M` is the orthopole of :math:`m`, then :math:`B'M \perp AC` and :math:`C'M \perp AB` (cited as § 689 in the source), so :math:`B'M \parallel BH` and :math:`C'M \parallel CH`. Consequently, :math:`B'M` and :math:`C'M` are the reflections across :math:`m` of lines :math:`B'Q` and :math:`C'R`, which join :math:`B', C'` to the centers :math:`Q, R` of :math:`(Q), (R)`.
+- Hence the reflection of :math:`M` across :math:`m` is :math:`U = B'Q \cap C'R`. To prove that :math:`U` lies on the nine-point circle :math:`(N)` of :math:`\triangle ABC`, observe that the diametrical opposites :math:`B'', C''` of :math:`B', C'` on :math:`(Q), (R)` lie on the perpendicular to :math:`m` through :math:`H`, giving *(continues on p. 291)*.

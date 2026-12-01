@@ -4,7 +4,7 @@
 :title: Chapter IX: Inversion
 :folio: 0249
 :page: 230
-:folios: 0249–0262
+:folios: 0249
 :pages: 230–243
 
 .. _ch09-inversion:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter IX: Inversion <ch09-inversion-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

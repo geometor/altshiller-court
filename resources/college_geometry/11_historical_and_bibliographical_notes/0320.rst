@@ -1,0 +1,34 @@
+:folio: 0320
+:page: 301
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 301
+:language: en
+:status: ok
+
+*(Continuation of Article Notes from p. 300.)*
+
+- **§ 290**: J. Steiner, *GAM.*, XVIII (1827–1828) (no proof); W. F. Walker, *Quarterly Journal of Mathematics*, VIII (1867), p. 47.
+- **§ 292**: Philippe de la Hire, *Nouveaux éléments des sections coniques*, p. 196 (via conics); *LHr.*, pp. 220–221 (trigonometric computation); N. A.-C., *Monthly* (1927), p. 161, rem. IV (bibliography).
+- **§ 293**: J. Steiner, *Crelle's Journal*, LIII (1857), p. 237; W. H. Besant, *Quarterly Journal of Mathematics*, X (1870), p. 110.
+- **§ 294**: C. E. Youngman, *ET.*, LXXV (1901), p. 107.
+- **§§ 296, 297**: J. Alison, *Edinb.*, III (1885), p. 86.
+- **§ 298**: Ad. Mineur, *Mathesis* (1929), p. 330, note 34.
+- **§ 299**: J. Steiner, *GAM.*, XVIII (1827–1828), p. 302 (no proof).
+- **§§ 302, 303**: J. G., *NA.* (1871), p. 206.
+- **§ 304**: E. Lemoine, *NA.* (1869), pp. 47, 174, 317; Weill, *JMS.* (1884), p. 13, th. III; W. F. Beard, *ET.*, VI (1904), p. 57, note.
+- **§§ 306, 307**: Directed (negative) segments introduced in the 17th century by Albert Girard (1595–1632), René Descartes (1596–1650), and others; systematic geometric treatment established by L. N. M. Carnot and A. F. Moebius, *Barycentrische Calcul* (1827); term "transversal" coined by Carnot.
+- **§ 308**: Matthew Stewart (1717–1785), *Some General Theorems of Considerable Use in the Higher Parts of Mathematics* (Edinburgh, 1746; without proof); independently rediscovered and proved by Thomas Simpson (1710–1761) in 1751, L. Euler in 1780, and L. N. M. Carnot in 1803 (*Crt.*, p. 265, th. 2).
+- **§ 310**: Menelaus (1st century A.D. Greek astronomer), *Spherics* (Greek text lost; extant via Hebrew and Arabic translations; proposition circulated through Ptolemy's *Almagest*, see Note 255); *Crt.*, p. 276, art. 219.
+- **§§ 321, 322**: G. de Longchamps, *NA.* (1866), pp. 118–119.
+- **§ 323**: E. Lemoine, *JME.* (1890), p. 47, Q. 300.
+- **§ 324**: Ernesto Cesàro, *NC.*, VI (1880), p. 472, Q. 573; Sanjana, *ET.*, XXVIII (1915), p. 33, Q. 17036; p. 35, Q. 17539.
+- **§ 326**: Giovanni Ceva, *De lineis rectis se invicem secantibus* (Milan, 1678); *Crt.*, p. 281, th. 7.
+- **§§ 330, 331**: J. D. Gergonne, *GAM.*, IX (1818–1819), p. 116.
+- **§§ 332, 333**: Ch. Nagel (Note 100), p. 32, art. 99.
+- **§ 334**: E. Vigarié, *JME.* (1886), p. 158.
+- **§ 335**: G. de Longchamps, *NA.* (1866), p. 124, prop. 4.
+- **§ 336**: Term introduced by John Casey, *Mathesis* (1889), p. 5, Sec. I, prob. 3.
+- **§§ 337, 338**: G. de Longchamps, *JME.*, p. 92, Q. 94.
+- **§§ 340, 341**: J. D. Gergonne, *GAM.*, IX (1818–1819), p. 277.
+- **§ 342**: H. Van Aubel, *Mathesis* (1882), Q. 128; also N. Plakhowo, *Bull.*, V (1899–1900), p. 289.

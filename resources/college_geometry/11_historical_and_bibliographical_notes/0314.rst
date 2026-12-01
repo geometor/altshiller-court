@@ -1,0 +1,35 @@
+:folio: 0314
+:page: 295
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 295
+:language: en
+:status: ok
+
+HISTORICAL AND BIBLIOGRAPHICAL NOTES
+====================================
+
+Key to bold-italic bibliographic abbreviations used across the historical notes.
+
+A. BOOKS
+--------
+
+- **Chl.** — Michel Chasles (1793–1880), *Traité de géométrie supérieure* (Paris, 1852; 2nd ed., 1889).
+- **Cn.** — E. Catalan (1814–1894), *Théorèmes et problèmes de géométrie élémentaire* (6th ed., Paris, 1879; 1st ed., 1852).
+- **Crt.** — L. N. M. Carnot (1753–1823), *Géométrie de position* (Paris, 1803).
+- **Ech.** — A. Emmerich (1856–1915), *Die Brocardschen Gebilde* (Berlin, 1891).
+- **Gy.** — William Gallatly, *The Modern Geometry of the Triangle* (2nd ed., London, 1922).
+- **LHr.** — Simon A. J. LHuilier (1750–1840), *Elémens d'analyse géométrique et d'analyse algebrique appliquées à la recherche des lieux géométriques* (Paris and Geneva, 1809).
+- **Pt.** — Jean Victor Poncelet (1788–1867), *Traité des propriétés projectives des figures* (Paris, 1822; 2nd ed., 1865).
+- **Rouché.** — Rouché et Comberousse, *Traité de géométrie*, I (7th ed., 1900; 1st ed., Paris, 1864); note on triangle geometry (pp. 445–515) contributed by J. Neuberg.
+
+B. PERIODICALS
+--------------
+
+- **Bull.** — *Bulletin des sciences mathématiques et physiques élémentaire* (Paris, 1895–1906); founded by B. Niewenglowski, edited by L. Gerard and Ch. Michel.
+- **Edinb.** — *Proceedings of the Edinburgh Mathematical Society* (1894– ).
+- **ET.** — *Mathematical questions and solutions from the Educational Times* (Reprints, London, 1863–1918).
+- **GAM.** — *Annales de mathématiques* (1810–1832); founded and edited by J. D. Gergonne (1771–1859).
+- **JME.** — *Journal de mathématiques élémentaires* (1877–1897).
+- **JMS.** — *Journal de mathématiques spéciales* (1882–1897); both *JME* and *JMS* were founded by J. Bourget (1822–1887) and continued by G. de Longchamps (1842–1906).
+- **Mathesis.** — *Mathesis* (1881– ); founded and edited by Paul Mansion (1844–1919) and J. Neuberg (1840–1926); continued by Ad. Mineur (1867–1950) and Ronald Deaux (1893– ); published in Ghent, Brussels, Mons.

@@ -1,0 +1,29 @@
+Folio 0253 (Page 234) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0252 (Page 233, §§ 523–526a, Fig. 127)
+- **Current Folio** (``0253.rst``): Page ``234``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0254 (Page 235, §§ 528–531, Fig. 128, circles of antisimilitude as circles of inversion and angle preservation)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``234`` (running header ``234  INVERSION  [Ch. IX, §§ 526, 527, 528``) continues Remark § 526 (parts b–e: center of similitude, antihomologous orientation reversal, radius ratio :math:`R' = R(k : p)`, self-inverse orthogonal circles), proves Observation § 527 (locating the inverse :math:`I` of center :math:`C` via the harmonic relation :math:`\frac{1}{OA'} + \frac{1}{OB'} = \frac{2}{OI}`), and begins Theorem § 528 (any two circles are mutually inverse in two ways).
+- **Articles on Folio**: § 526 (*Remark*, parts b–e), § 527 (*Observation*), § 528 (*Theorem*, start).
+- **Printed Figures on Folio**: None (text refers back to ``Fig. 127`` on Page 233 / Folio 0252).
+- **Line-Break Hyphenations Resolved**: ``it-self`` → ``itself`` (§ 526e); ``magni-tude`` → ``magnitude`` (§ 527).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every formula, derivation, italicized principle, and cross-reference while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Observation § 527 warns against the classic inversion pitfall (:math:`\operatorname{inv}(C) \neq D`) and proves instead the exact symmetric law: the inverse :math:`I` of :math:`C` under :math:`(O, k)` equals the inverse of :math:`O` with respect to the image circle :math:`(D)`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0253.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

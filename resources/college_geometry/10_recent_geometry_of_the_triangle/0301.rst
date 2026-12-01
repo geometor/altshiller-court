@@ -1,0 +1,37 @@
+:folio: 0301
+:page: 282
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 282
+:language: en
+:status: ok
+
+**§ 676. Problem.** *Construct a triangle* :math:`ABC` *from its first Brocard triangle* :math:`A_1 B_1 C_1` *given in position.*
+
+- *Similarity and homothety*: :math:`\triangle ABC` is inversely similar to :math:`\triangle A_1 B_1 C_1` (§ 674), which is itself inversely similar to its own first Brocard triangle :math:`\triangle A'B'C'`. Hence :math:`\triangle ABC` and :math:`\triangle A'B'C'` are directly similar. Since the angles :math:`(B_1 C_1, B'C')` and :math:`(B_1 C_1, BC)` are equal, :math:`BC \parallel B'C'`; thus :math:`\triangle ABC` and :math:`\triangle A'B'C'` are homothetic.
+- *Center and ratio*: By § 675, :math:`\triangle ABC`, :math:`\triangle A_1 B_1 C_1`, and :math:`\triangle A'B'C'` share the same centroid :math:`G`, which therefore serves as the homothetic center of :math:`ABC` and :math:`A'B'C'`. Moreover,
+
+  .. math::
+
+     GA' : GA_1 = GA_1 : GA.
+
+- *Construction*: Determine the segment :math:`GA` from this proportion and locate :math:`A` along line :math:`GA'`. Construct :math:`B` and :math:`C` as the images of :math:`B'` and :math:`C'` under the homothety :math:`(G, GA : GA')`.
+
+**§ 677. Theorem.** *Perpendiculars dropped from the midpoints of the sides of the first Brocard triangle* :math:`A_1 B_1 C_1` *to the respective sides of* :math:`\triangle ABC` *concur at the nine-point center of* :math:`\triangle ABC`.
+
+- *Proof*: In Fig. 150, the perpendiculars from the midpoints of the sides of :math:`\triangle A_1 B_1 C_1` to the corresponding sides of :math:`\triangle ABC` are parallel to :math:`OA_1, OB_1, OC_1`.
+- Consequently, these three perpendiculars intersect in the complementary point :math:`O'` of :math:`O` relative to :math:`\triangle A_1 B_1 C_1`, defined by :math:`GO' : GO = -1 : 2`, where :math:`G` is the centroid of :math:`\triangle A_1 B_1 C_1`.
+- Because :math:`G` is equally the centroid of :math:`\triangle ABC` (§ 675), :math:`O'` coincides with the nine-point center of :math:`\triangle ABC`.
+
+**§ 678. Theorem.** *Lines drawn through the vertices of* :math:`\triangle ABC` *parallel to the corresponding sides of the first Brocard triangle* :math:`A_1 B_1 C_1` *are concurrent at a point* :math:`R` *on the circumcircle* :math:`(O)` *of* :math:`\triangle ABC`.
+
+- *Proof*: Let the parallel through :math:`B` to :math:`A_1 C_1` meet the parallel through :math:`C` to :math:`A_1 B_1` at :math:`R` (Fig. 150). Then
+
+  .. math::
+
+     \angle BRC = \angle B_1 A_1 C_1 = \angle BAC,
+
+  with :math:`R` and :math:`A` lying on the same side of :math:`BC`; hence :math:`R` lies on the circumcircle :math:`(O)`.
+- By the same reasoning, the parallels through :math:`C` and through :math:`A` intersect line :math:`BR` at the identical circumcircle point :math:`R` of :math:`(O)`.
+
+**§ 679. Definition.** The concurrency point :math:`R` established in § 678 is called the *Steiner point* of :math:`\triangle ABC`.

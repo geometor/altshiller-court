@@ -1,0 +1,10 @@
+Folio 0306 (Page 287) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Encoding**: Mathematical proofs, definitions, and remarks encoded in concise structured scholarly notation from visual inspection of ``0306.png``.
+- **Running header**: ``Ch. X, §§ 689–693]    THE ORTHOPOLE    287``
+- **Folio continuity**: Completes § 689 from p. 286, defines the Taylor circle (§ 690), opens Section ``G. THE ORTHOPOLE``, and completes §§ 691–693 cleanly at the bottom of the page.
+- **Articles**: §§ 689 (end), 690, 691, 692, 693.
+- **Figures**: None printed on this page (references Fig. 154, printed on p. 288).
+- **Mathematical notes**: Identifies the Taylor circle as a Tucker circle (§§ 689–690), proves existence of the orthopole :math:`M` of any line :math:`m` via perpendicular-side similar triangles (§ 691), defines the orthopole (§ 692), and notes the rigid translation property of orthopoles of parallel lines (§ 693).

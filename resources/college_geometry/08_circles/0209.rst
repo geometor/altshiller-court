@@ -1,0 +1,43 @@
+:folio: 0209
+:page: 190
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 190
+:language: en
+:status: ok
+
+and prove an analogous proposition for the excircle. (b) If the perpendicular from :math:`A'` to :math:`AI` intersects :math:`AD` at :math:`Q`, prove that :math:`QX` is perpendicular to :math:`A'I`.
+
+10. Keeping the notation of the preceding exercise, prove that :math:`X_a` is the external center of similitude of the incircle and the circle whose diameter is the altitude :math:`AD`.
+
+11. Keeping the same notation, prove that the second tangent from :math:`A'` to :math:`(I)`, the tangent to :math:`(I)` at :math:`X'`, and the chord of contact :math:`YZ` joining the points where :math:`(I)` touches :math:`BA, CA` are concurrent. Formulate and prove an analogous proposition for :math:`(I_a)`.
+
+12. Keeping the same notation, if the lines through :math:`B` and :math:`C` parallel to :math:`AX_a` meet the angle bisectors :math:`CI` and :math:`BI` at :math:`L` and :math:`M`, respectively, prove that :math:`LM` is parallel to :math:`BC`.
+
+SUPPLEMENTARY EXERCISES
+-----------------------
+
+1. Let :math:`PQ` be a variable diameter of a circle with center :math:`A`, and let :math:`B, C` be two fixed points collinear with :math:`A`. Prove that the locus of the intersection :math:`M = (CP, BQ)` is a circle.
+
+2. Construct a straight line whose signed or unsigned distances from the three vertices of a given triangle are proportional to three given segments :math:`p, q, r`.
+
+3. Let :math:`AD, CF` be the external common tangents to two circles :math:`ABC, DEF`, and let :math:`BE` be an internal common tangent. Let the diameters through :math:`B` and :math:`E` meet :math:`AC` and :math:`DF` at :math:`G` and :math:`H`, respectively. Prove that :math:`GH` bisects :math:`BE`, and that the result still holds when "internal" and "external" are swapped.
+
+4. A circle :math:`(O')` passes through the center :math:`O` of a circle :math:`(O)`. If the common tangents to the two circles touch :math:`(O')` at :math:`A` and :math:`B`, prove that :math:`AB` is tangent to :math:`(O)`.
+
+5. Prove that the segment connecting the endpoints of two parallel radii of two intersecting circles subtends a constant angle at either point of intersection of the circles.
+
+E. THE POWER OF A POINT WITH RESPECT TO A CIRCLE
+================================================
+
+**410. Theorem.** *For any fixed point—whether interior or exterior to a given circle—the product of its distances to any two points of the circle collinear with it is constant.*
+
+Let :math:`E, F` be any two points of the circle :math:`(O)` collinear with the given point :math:`L` (Fig. 108 *a* and *b*), and let :math:`A, B` be the endpoints of the diameter of :math:`(O)` passing through :math:`L`. Because triangles :math:`LAF` and :math:`LBE` are equiangular, they are similar; hence:
+
+.. math::
+
+   LA : LF = LE : LB \quad \text{or} \quad LE \cdot LF = LA \cdot LB.
+
+Since the right-hand product :math:`LA \cdot LB` is independent of the choice of :math:`E, F`, the theorem follows.
+
+**411. Remark.** If :math:`L` is exterior to :math:`(O)` and :math:`T` is the point of tangency of a tangent from :math:`L` to :math:`(O)` (Fig. 108 *b*), it follows directly that :math:`LE \cdot LF = LT^2`.

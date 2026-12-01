@@ -1,0 +1,45 @@
+:folio: 0174
+:page: 155
+:book: Chapter VI
+:section: 06_transversals
+:title: Chapter VI: Transversals — p. 155 (Menelaus' Theorem: Converse & Applications, §§ 313–318)
+:language: en
+:status: ok
+
+**313. Converse Theorem.** *If three points* :math:`L, M, N` *chosen respectively on the sidelines* :math:`BC, CA, AB` *of a triangle* :math:`ABC` *divide those sides into six directed segments such that the products of the two sets of three nonconsecutive segments are equal in magnitude and opposite in sign, then* :math:`L, M, N` *are collinear.*
+
+Assume :math:`L, M, N` on the sides :math:`BC, CA, AB` of triangle :math:`ABC` satisfy formula (m'). If :math:`L, M, N` were not collinear, let :math:`K` be the point where the line :math:`MN` meets side :math:`BC`. By the direct Menelaus theorem (§ 312),
+
+.. math::
+
+   \frac{AN}{NB} \cdot \frac{BK}{KC} \cdot \frac{CM}{MA} = -1.
+
+Comparing this identity with (m') gives, both in magnitude and in sign:
+
+.. math::
+
+   BL : LC = BK : KC.
+
+Thus :math:`K` and :math:`L` divide the directed segment :math:`BC` in the same signed ratio, so :math:`K` coincides with :math:`L`, proving collinearity.
+
+**314. Theorem.** *(a) The external angle bisectors of a triangle intersect the opposite sidelines in three collinear points.*
+
+*(b) Two internal angle bisectors and the external angle bisector of the third angle intersect the opposite sidelines in three collinear points.*
+
+(a) Let :math:`U', V', W'` denote the traces of the external bisectors of angles :math:`A, B, C` on the opposite sidelines :math:`BC, CA, AB`. By the angle-bisector theorem,
+
+.. math::
+
+   BU' : U'C = c : b, \qquad CV' : V'A = a : c, \qquad AW' : W'B = b : a.
+
+The product of these three unsigned ratios is :math:`1` (and since all three divisions are external, the signed product is :math:`-1`), establishing collinearity by § 313.
+
+The proof of (b) proceeds analogously.
+
+**315. Remark.** The six angle bisectors (internal and external) of a triangle cut the opposite sidelines in six points lying by threes on four straight lines.
+
+**316. Corollary.** *The sidelines of the orthic triangle intersect the corresponding sidelines of the reference triangle in three collinear points* (§ 193).
+
+**317. Definition.** The line containing these three intersection points (§ 316) is called the *orthic axis* of the triangle.
+
+**318. Theorem.** *The lines tangent to the circumcircle of a triangle at its three vertices intersect the opposite sidelines in three collinear points.*

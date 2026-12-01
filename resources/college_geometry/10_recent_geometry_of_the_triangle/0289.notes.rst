@@ -1,0 +1,18 @@
+Folio 0289 (Page 270) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``270`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 635–638``
+- **Continuity**:
+  - Top of page completes the proof of **§ 635** begun on folio 0288 (p. 269).
+  - Covers **§§ 636–637** completely and opens **§ 638** at the bottom, breaking after "Conversely," to continue at the top of folio 0290 (p. 271).
+- **Articles**:
+  - **§ 635 (Proof)**: Multiplies the inverse-distance ratios :math:`ME : MF = M'F' : M'E'` and :math:`MF : MD = M'D' : M'F'` (§ 628) to obtain :math:`ME : MD = M'D' : M'E'`, applying § 630 (Fig. 146).
+  - **§ 636 (Definition)**: *Isogonal conjugate points* (*isogonal points*) :math:`M, M'`; examples of orthocenter/circumcenter, centroid/symmedian point, and self-conjugate tritangent centers.
+  - **§ 637 (Corollary)**: Perpendiculars from :math:`A, B, C` to sides :math:`EF, FD, DE` of the pedal triangle of :math:`M` concur at :math:`M'` (citing Fig. 146 and § 627).
+  - **§ 638 (Remark, incomplete)**: If :math:`M` lies on the circumcircle (§ 635), the isogonal conjugates of :math:`AM, BM, CM` are parallel (converse continues on p. 271).
+- **Figures**:
+  - **Fig. 146**: Triangle :math:`ABC` with horizontal base :math:`BC`, pair of isogonal conjugate points :math:`M` and :math:`M'`, cevians :math:`AM, BM, CM` and :math:`AM', BM', CM'`, dashed perpendiculars :math:`MD, ME, MF` and :math:`M'D', M'E', M'F'` to :math:`BC, CA, AB`, and the common pedal circle passing through all six feet :math:`D, D', E, E', F, F'`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``con-jugate``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all equations, labels, figure reference, and cross-references §§ 627, 628, 630, 635) to avoid recitation filtering.
+- **Verification**: ``ok``

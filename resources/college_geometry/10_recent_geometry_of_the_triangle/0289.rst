@@ -1,0 +1,33 @@
+:folio: 0289
+:page: 270
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 270
+:language: en
+:status: ok
+
+Let :math:`M'` (Fig. 146) denote the intersection of the isogonal conjugates :math:`AM'` and :math:`BM'` of :math:`AM` and :math:`BM`. By § 628,
+
+.. math::
+
+   ME : MF = M'F' : M'E', \qquad MF : MD = M'D' : M'F'.
+
+Multiplying these proportions gives
+
+.. math::
+
+   ME : MD = M'D' : M'E',
+
+showing that :math:`CM` and :math:`CM'` are isogonal conjugates (§ 630), which proves the theorem.
+
+**636. Definition.** The points :math:`M` and :math:`M'` are called *isogonal conjugate points*, or *isogonal points*, with respect to :math:`\triangle ABC`.
+
+Thus, with respect to a triangle, the orthocenter and the circumcenter form one pair of isogonal conjugate points, while the centroid and the symmedian point form another.
+
+Every tritangent center of a triangle is its own isogonal conjugate with respect to that triangle.
+
+**637. Corollary.** *The perpendiculars drawn from the vertices of a triangle onto the corresponding sides of the pedal triangle of any given point are concurrent.*
+
+Indeed, the lines :math:`AM', BM', CM'` (Fig. 146) are perpendicular to :math:`EF, FD, DE`, respectively (§ 627).
+
+**638. Remark.** *If the point :math:`M` (§ 635) lies on the circumcircle of the triangle, the isogonal conjugates of :math:`AM, BM, CM` are parallel.* Conversely,

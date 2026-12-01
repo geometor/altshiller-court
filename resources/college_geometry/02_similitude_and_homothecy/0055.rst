@@ -1,0 +1,47 @@
+:folio: 0055
+:page: 36
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 36
+:language: en
+:status: ok
+
+Thus the segments :math:`EC` and :math:`ED` can be constructed, and therefore :math:`\triangle DCE` as well, since two sides and the included angle are known.
+
+*(Fig. 24)*
+
+With :math:`\triangle DCE` constructed, extend :math:`ED` and lay off the given length :math:`DA`. The line through :math:`A` parallel to :math:`CD` intersects :math:`EC` produced at the fourth vertex :math:`B` of the required trapezoid :math:`ABCD`.
+
+**§ 28. Problem.** *Circumscribe about a given circle an isosceles triangle in which the ratio of the lateral side to the base has a given value.*
+
+Any two isosceles triangles sharing the same ratio of lateral side to base are similar, because the altitude to the base splits each into similar right triangles.
+
+On an arbitrary base :math:`B'C'`, construct an isosceles triangle :math:`A'B'C'` satisfying
+
+.. math::
+
+   A'B' : B'C' = p : q \quad \text{(the given ratio)}.
+
+Let :math:`r'` and :math:`h'` be the inradius and the altitude to the base of :math:`\triangle A'B'C'`, and let :math:`r, h` denote the corresponding elements of the required :math:`\triangle ABC`. By similitude:
+
+.. math::
+
+   h : h' = r : r',
+
+in which the last three terms are known, so :math:`h` can be constructed.
+
+At any point :math:`D` of the given circle draw the tangent :math:`t`, and along the line joining :math:`D` to the center lay off :math:`DA = h`. The two tangents from :math:`A` to the circle together with :math:`t` form the required triangle :math:`ABC`.
+
+**§ 29. Problem.** *Divide a given segment :math:`m` into three parts :math:`a, b, c` such that :math:`a : b = p : q` and :math:`b : c = r : s`, where :math:`p, q, r, s` are given segments.*
+
+Determining :math:`t` from the proportion
+
+.. math::
+
+   q : t = r : s,
+
+we obtain:
+
+.. math::
+
+   a : b : c = p : q : t.

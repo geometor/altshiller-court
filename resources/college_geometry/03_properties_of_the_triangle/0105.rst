@@ -1,0 +1,73 @@
+:folio: 0105
+:page: 86
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 86
+:language: en
+:status: ok
+
+and (§ 122 a):
+
+.. math::
+
+   IK = KC = BK;
+
+hence:
+
+.. math::
+
+   \text{(a)} \qquad R^2 - d^2 = AI \cdot KC.
+
+On the other hand, the two right triangles :math:`AIZ, KK'C` are similar, for angle :math:`IAZ = K'`; hence:
+
+.. math::
+
+   \text{(b)} \qquad AI \cdot CK = IZ \cdot KK' = 2 R r,
+
+and the announced relation follows from (a) and (b).
+
+**153. Theorem.** *The distances between the circumcenter and the excenters* :math:`I_a, I_b, I_c` *of the triangle* :math:`ABC` *are given by the relations:*
+
+.. math::
+
+   O I_a^2 = R(R + 2 r_a), \quad O I_b^2 = R(R + 2 r_b), \quad O I_c^2 = R(R + 2 r_c).
+
+The proofs are analogous to the preceding one (§ 152).
+
+**154. Corollary.**
+
+.. math::
+
+   I I_a^2 = 4 R(r_a - r), \quad I_b I_c^2 = 4 R(r_b + r_c).
+
+Indeed, applying the formula for the median (§ 106) to the two triangles :math:`O I I_a, O I_b I_c`, we have:
+
+.. math::
+
+   OI^2 + O I_a^2 = 2 OK^2 + \tfrac{1}{2} I I_a^2, \quad O I_b^2 + O I_c^2 = 2 OK'^2 + \tfrac{1}{2} I_b I_c^2,
+
+and using the preceding formulas (§ 153) we obtain the announced relations.
+
+We have analogous formulas for the segments :math:`I I_b, I I_c, I_a I_b, I_a I_c`.
+
+**155. Theorem.** *If the line of centers* :math:`d` *of two given circles* :math:`(O, R), (I, r)` *satisfies the relation:*
+
+.. math::
+
+   OI^2 = d^2 = R(R - 2r),
+
+*an infinite number of triangles may be circumscribed about the circle* :math:`(I, r)` *which shall also be inscribed in the circle* :math:`(O, R)`.
+
+From any point :math:`A` (Fig. 58) of the circle :math:`(O, R)` draw two tangents :math:`AB, AC` to the circle :math:`(I, r)`. The line :math:`AI` bisects the angle :math:`BAC`, and it follows from the given relation that:
+
+.. math::
+
+   AI \cdot IK = 2 R r;
+
+from the similar triangles :math:`AIZ, KK'C` we have:
+
+.. math::
+
+   AI \cdot CK = 2 R r,
+
+and therefore :math:`IK = KC`. Thus :math:`I` is the incenter of the triangle :math:`ABC` (§ 122 a), which proves the proposition.

@@ -1,0 +1,27 @@
+:folio: 0125
+:page: 106
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 106
+:language: en
+:status: ok
+
+.. FIG. 70 — Proof of Feuerbach's Theorem: triangle ABC in circumcircle (O) with incircle (I), base points B, D, X, U, A', X_a, C, altitude AD with Euler point P, bisector AIU, circumradius AO, nine-point diameter PA' perpendicular to second tangent UTV, secant A'TK, line PMK, and diameter TM of (I)
+
+The midpoint of :math:`X X_a` coincides with the midpoint :math:`A'` of :math:`BC` (§ 160); therefore (§ 63):
+
+.. math::
+
+   \text{(1)} \qquad A'U \cdot A'D = A'X^2.
+
+Let :math:`T` be the point of contact of the second tangent :math:`UT` from :math:`U` to the incircle :math:`(I)`. The lines :math:`UT, UX = BC` are symmetric with respect to :math:`AU`, and so are the circumdiameter :math:`AO` of :math:`ABC` and the altitude :math:`AD` (§ 73 b); hence :math:`UT` is perpendicular to :math:`AO` and therefore also to the diameter :math:`A'P` of the nine-point circle :math:`(N)` of :math:`ABC`, where :math:`P` is the Euler point of the altitude :math:`AD` (§ 207).
+
+Let :math:`K` be the second point of intersection of :math:`(I)` with :math:`A'T` and :math:`V = (A'P, UT)`. From the two similar right triangles :math:`A'DP, A'VU` we have, using the relation (1):
+
+.. math::
+
+   A'V \cdot A'P = A'D \cdot A'U = A'X^2 = A'T \cdot A'K;
+
+hence the two pairs of points :math:`V, P`; :math:`T, K` are concyclic; thus angle :math:`PKT = TVA'`, i.e., :math:`PK` is perpendicular to :math:`KTA'`, and therefore :math:`K` lies on the nine-point circle :math:`(N)`, since :math:`PA'` is a diameter of :math:`(N)` (§ 207). Moreover, the second point of intersection :math:`M` of :math:`PK` with :math:`(I)` is the diametric opposite of :math:`T` on :math:`(I)`.
+
+The lines :math:`TM, A'VP` are parallel, for both are perpendicular to :math:`UTV`; hence the point :math:`K = (PM, A'T)` is collinear with the midpoints

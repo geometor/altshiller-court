@@ -1,0 +1,62 @@
+:folio: 0106
+:page: 87
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 87
+:language: en
+:status: ok
+
+EXERCISES
+---------
+
+1. If the inradius of a triangle is equal to half the circumradius, show that the triangle is equilateral.
+2. Construct a triangle given the inradius, the circumradius, and the difference of two angles :math:`(r, R, B - C)`. *Hint.* Consider the triangle :math:`AIO`.
+3. In a variable triangle having a fixed circumcircle and a fixed incircle the sum of the exradii is constant.
+4. Prove the formulas:
+
+   .. math::
+
+      \begin{aligned}
+      \text{(a)} &\quad OI^2 + O I_a^2 + O I_b^2 + O I_c^2 = 12 R^2. \\
+      \text{(b)} &\quad I I_a^2 + I I_b^2 + I I_c^2 = 8 R(2 R - r). \\
+      \text{(c)} &\quad I_a I_b^2 + I_b I_c^2 + I_c I_a^2 = 8 R(4 R + r).
+      \end{aligned}
+
+5. If :math:`JJ'` is the diameter of the incircle of a triangle perpendicular to the diameter of that circle passing through the circumcenter :math:`O` of the triangle, show that the perimeter of the triangle :math:`OJJ'` is equal to the circumdiameter of the given triangle.
+
+d. POINTS OF CONTACT
+--------------------
+
+**156. Notation.** Unless otherwise stated, the points of contact of the four tritangent circles :math:`(I), (I_a), (I_b), (I_c)` of the triangle :math:`ABC` with the side :math:`BC` will be denoted by :math:`X, X_a, X_b, X_c`. The letters :math:`Y` and :math:`Z` will be used for the sides :math:`CA` and :math:`AB`, respectively.
+
+**157. Theorem.** *From any vertex of* :math:`\triangle ABC`, *the tangent segment to the incircle along an adjacent side equals the semiperimeter minus the opposite side length.*
+
+By equal tangents from the vertices (Fig. 59):
+
+.. math::
+
+   AZ = AY, \quad BZ = BX, \quad CX = CY.
+
+Hence:
+
+.. math::
+
+   \begin{aligned}
+   AZ + AY &= AB + AC - BZ - CY \\
+           &= AB + AC - BX - CX \\
+           &= AB + AC - BC = 2p - 2a,
+   \end{aligned}
+
+giving:
+
+.. math::
+
+   AZ = AY = p - a,
+
+and analogously:
+
+.. math::
+
+   BZ = BX = p - b, \quad CX = CY = p - c.
+
+**158. Theorem.** *From any vertex of* :math:`\triangle ABC`, *the tangent segment along an adjacent side (produced) to the corresponding excircle equals the semiperimeter* :math:`p`.

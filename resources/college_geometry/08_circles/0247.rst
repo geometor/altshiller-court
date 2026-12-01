@@ -1,0 +1,20 @@
+:folio: 0247
+:page: 228
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 228 (Supplementary Exercises 7–18)
+:language: en
+:status: ok
+
+7. Suppose two circles :math:`(O, R)` and :math:`(O', R')` admit quadrilaterals inscribed in the first and circumscribed about the second, and let :math:`OO' = c`. Prove that: (a) :math:`(R^2 - c^2)^2 = 2R'^2(R^2 + c^2)`; (b) :math:`R^2 \ge 2R'^2`; and (c) when :math:`R^2 = 2R'^2`, the two circles are concentric and every such quadrilateral is a square.
+8. Two variable points lie on a fixed tangent to a given circle at equal distances from a fixed point on that tangent. Prove that the intersection of the second tangents drawn from these two points to the circle traces a straight line.
+9. In what direction should a billiard ball on a circular billiard table be struck so that it returns to its starting position after two successive reflections?
+10. Three circles are drawn each tangent to one side of a triangle and all externally tangent to the circumcircle at the same point. Prove that: (a) their three points of contact with the sides are collinear; (b) if instead all three touch the circumcircle internally at that point, their points of contact with the sides are the feet of three concurrent cevians.
+11. Construct a triangle given, in position, its incircle, the midpoint of one side, and a point on the external bisector of the angle opposite that side.
+12. Two given circles :math:`(O)` and :math:`(O')` have a common tangent touching them at :math:`A` and :math:`A'`. A variable secant through a fixed point on :math:`AA'` cuts :math:`(O)` in :math:`B, C` and :math:`(O')` in :math:`B', C'`. Prove that the locus of the intersections of lines :math:`AB, AC` with :math:`A'B', A'C'` is a circle coaxal with :math:`(O)` and :math:`(O')`.
+13. A variable circle :math:`(M)` is tangent to a fixed circle :math:`(O)` at :math:`I` and intersects a second fixed circle :math:`(O')` orthogonally at :math:`H, K`. Let lines :math:`HK` and :math:`IO'` meet at :math:`P`, and let :math:`IO'` meet :math:`(M)` again at :math:`N`. Prove that: (a) lines :math:`MN` and :math:`MP` cut the line of centers :math:`OO'` in two fixed points; (b) :math:`(M)` remains tangent to a second fixed circle.
+14. Prove that the perpendiculars dropped from the orthocenter of a triangle onto three concurrent cevians meet the three circles constructed on those cevians as diameters in six points lying on one circle.
+15. Given three concurrent cevians of a triangle, prove that the perpendiculars dropped onto them from the orthocenter meet the circles constructed on the corresponding sides as diameters in six points lying on one circle.
+16. Prove that the circles constructed on three concurrent cevians of a triangle as diameters intersect the circles constructed on the corresponding sides as diameters in six points lying on one circle.
+17. A line through the circumcenter :math:`O` of triangle :math:`ABC` meets lines :math:`BC, CA, AB` in :math:`P, Q, R`. Prove that the three circles on diameters :math:`AP, BQ, CR` share two common points — one on the circumcircle and one on the nine-point circle — and that their common chord passes through the orthocenter. Furthermore, if :math:`P', Q', R'` are the reflections of :math:`P, Q, R` in :math:`O`, prove that :math:`AP', BQ', CR'` concur at a point on the circumcircle.
+18. Consider the three circles each passing through two vertices of a triangle and orthogonal to its incircle. Prove that: (a) the triangle formed by their centers is homothetic to the contact triangle of the incircle; (b) these two triangles share the same circumcenter and their circumradii differ by half the inradius of the given triangle. Examine the analogous statement for the excircles.

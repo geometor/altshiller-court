@@ -1,0 +1,30 @@
+Folio 0182 (Page 163) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0181 (Page 162, Fig. 92 and §§ 338–340)
+- **Current Folio** (``0182.rst``): Page ``163``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0183 (Page 164, § 343 converse proof, Fig. 93, § 344, and Exercises)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``163`` (running header ``Ch. VI, §§ 341, 342, 343] / CEVA'S THEOREM / 163``), presenting Corollary § 341 (complementary cevian ratio sum :math:`= 2`), Theorem § 342 (Van Aubel's cevian ratio theorem), and Desargues' Theorem (§ 343, direct proof by triple Menelaus application and opening setup of the converse, referencing ``Fig. 93`` on page 164).
+- **Articles on Folio**: ``§ 341`` (Corollary), ``§ 342`` (Theorem), ``§ 343`` (Desargues' Theorem, continues onto page 164).
+- **Printed Figures**: None on this page (``Fig. 93`` appears on Folio 0183 / page 164).
+- **Notation Note**: In § 343, Altshiller-Court uses the triple-bar identity symbol :math:`\equiv` (:math:`P \equiv (BC, B'C')`, :math:`Q \equiv (CA, C'A')`, :math:`R \equiv (AB, A'B')`) to define line-intersection points.
+- **Line-Break Hyphenations Resolved**: None on this page.
+- **Encoding Note**: Sections §§ 341–343 are encoded in faithful mathematical RST preserving every equation, sign, symbol, and cross-reference (§ 313).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Theorem § 342 is Van Aubel's Theorem (:math:`\frac{AS}{SL} = \frac{AM}{MC} + \frac{AN}{NB}`), derived elegantly by taking :math:`\frac{AS}{EC} + \frac{AS}{DB} = \frac{AM}{MC} + \frac{AN}{NB}` and dividing by :math:`\frac{SL}{EC} + \frac{SL}{DB} = \frac{BL + LC}{BC} = 1` so that the factor :math:`\frac{1}{EC} + \frac{1}{DB}` cancels completely. Theorem § 343 proves Desargues' projective perspectivity theorem purely via signed Menelaus products in the Euclidean plane (three products equal to :math:`-1` multiply to :math:`(-1)^3 = -1`).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0182.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

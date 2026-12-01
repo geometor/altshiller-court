@@ -1,0 +1,11 @@
+Folio 0069 (Page 50) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Follows § 51 on folio ``0068`` (p. 49) with § 52 (and Fig. 37 illustrating § 51–§ 52) and begins § 53 (whose proof and Fig. 38 continue on folio ``0070``, p. 51). Running header: ``50   SIMILITUDE AND HOMOTHECY   [Ch. II, §§ 52, 53``.
+- **Articles present**: §§ 52 (*Remarks*: exact angle construction and 12-line complete locus of :math:`C`) and 53 (*Theorem*: locus of third vertex when second traces a circle, proof begun).
+- **Figures**:
+  - **Fig. 37** (illustrating §§ 51–52): Fixed vertex :math:`A` above horizontal line :math:`p` containing :math:`B, B', C`; similar triangles :math:`\triangle ABC` and :math:`\triangle AB'C'`; locus line :math:`CC'` drawn through :math:`C` and :math:`C'`; double angle arcs indicate :math:`\angle ABC = \angle AB'C' = \angle ACC'` and single angle arcs indicate :math:`\angle ACB = \angle AC'B'`.
+  - Text of § 53 cites **Fig. 38**, printed on folio ``0070`` (p. 51).
+- **Hyphenations resolved**: ``describ-ing`` → ``describing``; ``ver-tex`` → ``vertex``; ``More-over`` → ``Moreover``.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

@@ -1,0 +1,30 @@
+:folio: 0137
+:page: 118
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Review Exercises (Altitudes) — p. 118 (Review Exercises 42–53)
+:language: en
+:status: ok
+
+42. (a) In standard triangle notation, prove that:
+
+    .. math::
+
+       AX^2 + AX_a^2 + AX_b^2 + AX_c^2 = 3(b^2 + c^2) - a^2.
+
+    (b) Deduce that the sum of the squares of the twelve distances from the vertices of a triangle to the points of tangency of the respective opposite sides with the four tritangent circles equals :math:`5(a^2 + b^2 + c^2)`.
+43. Prove that the orthogonal projection of vertex :math:`B` of :math:`\triangle ABC` upon the internal bisector of :math:`\angle A` lies on the line joining the points of contact of the incircle with sides :math:`BC` and :math:`AC`. State and prove an analogous theorem for the external angle bisectors.
+44. Show that the midpoint of a side of a triangle, the foot of the altitude to that side, and the orthogonal projections of the side's endpoints upon the internal bisector of the opposite angle are concyclic. Does the same property hold for the external bisector?
+
+ALTITUDES
+~~~~~~~~~
+
+45. To draw a line parallel to a given line :math:`s` through the inaccessible point of intersection :math:`X` of two given lines :math:`p` and :math:`q`, draw any perpendicular to :math:`s` intersecting :math:`p, q` at :math:`A, B`. Let :math:`H` be the intersection of the perpendiculars from :math:`A` to :math:`q` and from :math:`B` to :math:`p`; then the perpendicular from :math:`H` to :math:`AB` is the desired line. Justify this construction.
+46. The midpoint :math:`A'` of the base and the feet :math:`E, F` of the altitudes to the lateral sides of a variable triangle are fixed, satisfying :math:`A'E = A'F`. Determine the locus of the triangle's vertices and of its orthocenter.
+47. Show that the reflection of the orthocenter of a triangle across a vertex, the reflection of that vertex across the midpoint of the opposite side, and the circumcenter of the triangle are collinear.
+48. A triangle varies so that it remains similar to itself while its orthocenter stays fixed and one vertex moves along a fixed line. Prove that the other two vertices likewise move along two fixed straight lines.
+49. Consider a triangle whose vertices lie on the three altitudes of a given triangle. Prove that the perpendiculars dropped from the midpoints of its sides to the corresponding sides of the given triangle are concurrent.
+50. Let :math:`D'` be the second intersection of the altitude :math:`ADD'` of :math:`\triangle ABC` with its circumcircle (center :math:`O`), and let :math:`P` be the point where the perpendicular from :math:`D'` to :math:`AC` meets :math:`BC`. Prove that lines :math:`AP` and :math:`AO` are isogonal with respect to :math:`\angle DAC` (make equal angles with its bisector).
+51. For a variable triangle whose orthocenter, base midpoint, and base direction are fixed, prove that its circumcircle passes through two fixed points, and determine the locus of its centroid.
+52. Construct a triangle given :math:`h_b, h_c, t_a`.
+53. Prove that the triangle determined by the foot of the altitude to the base and the midpoints of the altitudes to the lateral sides is similar to the given triangle, and that its circumcircle passes through both the orthocenter and the midpoint of the base of the given triangle.

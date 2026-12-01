@@ -1,0 +1,30 @@
+Folio 0180 (Page 161) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0179 (Page 160, §§ 327–334, Ceva's Converse, Gergonne & Nagel Points)
+- **Current Folio** (``0180.rst``): Page ``161``, Chapter VI [``06_transversals``] — Status: ``ok``
+- **Following Folio**: Folio 0181 (Page 162, Fig. 92 and §§ 338–340, Nagel Line & Gergonne–Cevian Area Sum)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``161`` (running header ``Ch. VI, §§ 334, 335, 336, 337] / CEVA'S THEOREM / 161``), opening with four ``EXERCISES`` (1–4) applying Ceva's theorem, followed by Theorem § 335 and Definition § 336 (*isotomic conjugates*), and Theorem § 337 proving that the incenter :math:`I` of :math:`ABC` is the Nagel point of the medial triangle :math:`A'B'C'` (referencing ``Fig. 92`` on page 162).
+- **Document Headings on Folio**: ``EXERCISES``, ``335. Theorem.``, ``336. Definition.``, ``337. Theorem.``
+- **Printed Figures**: None on this page (``Fig. 92`` appears on Folio 0181 / page 162).
+- **Typographical Notes**: Exercise 3 lacks a final period after ``CF`` in the print; in the proof of § 337, the cross-reference to § 120 is printed as ``(120)`` without the ``§`` symbol.
+- **Line-Break Hyphenations Resolved**: None on this page.
+- **Encoding Note**: Exercises 1–4 and §§ 335–337 are encoded in faithful mathematical RST preserving every label, ratio, hint, and cross-reference (§§ 98, 120, 160, 321).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Theorem § 337 is the centerpiece connecting the homothecy :math:`(G, -\frac{1}{2})` (mapping :math:`ABC` to its medial triangle :math:`A'B'C'`, § 98) with the Nagel–Gergonne–incenter triad: since :math:`I` is the Nagel point of :math:`A'B'C'`, the homothecy :math:`(G, -\frac{1}{2})` immediately sends the Nagel point :math:`N` of :math:`ABC` to :math:`I`, proving the collinearity of :math:`N, G, I` with :math:`GN = 2\,GI` (established on Folio 0181) and showing that the incenter of :math:`A'B'C'` (the Spieker center :math:`X(10)`) is the midpoint of :math:`NI`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``06_transversals/0180.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

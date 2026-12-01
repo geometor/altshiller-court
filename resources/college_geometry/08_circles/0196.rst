@@ -1,0 +1,33 @@
+:folio: 0196
+:page: 177
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 177 (Orthogonal Circles Exercises 1–12; Section C: Poles and Polars § 373)
+:language: en
+:status: ok
+
+EXERCISES
+~~~~~~~~~
+
+1. Construct a circle with a given center that is orthogonal to a given circle.
+2. Prove that if the quadrilateral whose vertices are the centers and the two points of intersection of two circles is cyclic, then the two circles are orthogonal.
+3. Prove that if the sum of the inscribed angles in the circular segments of two intersecting circles lying on opposite sides of their common chord equals :math:`90^\circ` or :math:`270^\circ`, then the two circles are orthogonal.
+4. Construct a circle passing through a given point and orthogonal to two given circles.
+5. Prove that the product of the radii of two orthogonal circles equals half the product of their common chord and the distance between their centers.
+6. Construct a circle orthogonal to a given circle that encloses one third of the circumference of the given circle.
+7. (a) Three circles centered at the vertices :math:`A, B, C` of a given triangle are pairwise orthogonal. Express their radii in terms of the side lengths of triangle :math:`ABC`. (b) Prove that the squares of these three radii equal :math:`AH \cdot AD`, :math:`BH \cdot BE`, and :math:`CH \cdot CF`, respectively.
+
+8. Prove that in triangle :math:`ABC`: (a) the circles constructed on :math:`AH` and :math:`BC` as diameters are orthogonal; (b) the circle :math:`IBC` is orthogonal to the circle constructed on :math:`I_b I_c` as diameter.
+9. Prove that the locus of the centers of all circles passing through a fixed point and orthogonal to a given circle is a straight line.
+10. Let :math:`AB` be a diameter and :math:`M` any point on a circle with center :math:`O`. Prove that the two circles :math:`AMO` and :math:`BMO` are orthogonal.
+11. Through a given point outside a given circle, draw a secant such that the product of the perpendicular distances from its two intersections with the circle to the diameter passing through the given point attains a given value.
+12. Prove that: (a) given two perpendicular diameters of two orthogonal circles, the lines joining an endpoint of one diameter to the endpoints of the other pass through the two common points of the circles; (b) the four endpoints of two perpendicular diameters of two orthogonal circles form an orthocentric group; and establish the converse.
+
+C. POLES AND POLARS
+-------------------
+
+**373. Theorem.** *The locus of the harmonic conjugate of a fixed point with respect to the variable pair of intersections of a secant through that fixed point with a given circle is a straight line.*
+
+Let a variable line through a fixed point :math:`P` intersect a given circle :math:`(O)` at :math:`E` and :math:`F` (Fig. 101 *a* and *b*). Let :math:`M` be the harmonic conjugate of :math:`P` with respect to :math:`E, F`, and let :math:`Q` be the orthogonal projection of :math:`M` onto the diameter :math:`AB` of :math:`(O)` passing through :math:`P`.
+
+Because :math:`\angle PQM = 90^\circ`, the circle :math:`PMQ` has :math:`PM` as diameter; since :math:`E, F` separate :math:`P, M` harmonically, circles :math:`(O)` and :math:`PQM` are orthogonal (§ 369). Consequently, the points :math:`P, Q` in which circle :math:`PMQ` is

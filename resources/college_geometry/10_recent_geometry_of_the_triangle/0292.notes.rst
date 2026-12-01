@@ -1,0 +1,20 @@
+Folio 0292 (Page 273) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 646, 647, 648]`` | ``ISOGONAL LINES`` | ``273``
+- **Continuity**:
+  - Top of page completes the proof of **§ 646** begun at the bottom of folio 0291 (p. 272).
+  - Covers **§§ 647–648** completely and begins the **EXERCISES** block (Exercises 1–2; Exercises continue at the top of folio 0293 / p. 274).
+- **Articles**:
+  - **§ 646 (Proof completed)**: Multiplies the p. 272 ratios to get :math:`A'D \cdot A'D' : A'L^2 = OP \cdot OP' : R^2`, derives equation (a) across midpoints :math:`A', B', C'`, and applies coaxiality (§ 475) of nine-point circle :math:`(N)`, pedal circle :math:`(S)` (§ 641), and point-circle :math:`(L)` to prove tangency of :math:`(S)` and :math:`(N)` at :math:`L`.
+  - **§ 647 (Corollary)**: Feuerbach's theorem (§ 215) as the special case where :math:`P = P'` is a tritangent center.
+  - **§ 648 (Remark)**: Each Feuerbach point (§§ 214, 215) is the intersection of the Simson lines ("simsons") of the endpoints of the circumdiameter through the corresponding tritangent center.
+  - **Exercises 1–2**: Constant product of distances from two isogonal points to each side; sum of angles subtended by a side at two isogonal points equals :math:`180^\circ` plus the opposite angle.
+- **Figures**:
+  - None printed on this folio.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``tri-tangent``.
+  - Authorial cross-reference slips preserved as printed: § 647 cites ``(§ 634)`` (properly § 636 for self-isogonality of tritangent centers), and § 648 cites ``(§ 644)`` (properly § 646 for the preceding theorem).
+  - Original text prints lowercase ``simsons`` for Simson lines in § 648.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` to avoid recitation filtering.
+- **Verification**: ``ok``

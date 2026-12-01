@@ -1,0 +1,23 @@
+:folio: 0131
+:page: 112
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 112
+:language: en
+:status: ok
+
+**230. Corollary.** *A triangle* :math:`ABC` *and its circumcircle* :math:`(O)` *are, respectively, the orthic triangle and the nine-point circle of the orthocentric group formed by its four tritangent centers* :math:`I, I_a, I_b, I_c`.
+
+**231. Remark I.** By §§ 229 and 230, every property of an orthocentric group of points applies directly to the four tritangent centers of :math:`\triangle ABC`, yielding consequences such as the following:
+
+*(a) The circumradius of the triangle formed by any three tritangent centers of* :math:`\triangle ABC` *equals the circumdiameter* :math:`2R` *of* :math:`\triangle ABC` *(§ 223).*
+
+*(b) The reflection of any tritangent center of* :math:`\triangle ABC` *across its circumcenter* :math:`O` *is the circumcenter of the triangle determined by the other three tritangent centers (§ 224).*
+
+*(c) The circumcenters of the four triangles formed by the tritangent centers of* :math:`\triangle ABC` *are the tritangent centers of the triangle symmetric to* :math:`\triangle ABC` *with respect to its circumcenter* :math:`O`.
+
+Indeed, the circumcenters of the orthocentric group :math:`I I_a I_b I_c` (§ 229) are the central reflections of these four points across their common nine-point center (§ 224), which coincides with the circumcenter :math:`O` of :math:`\triangle ABC` (§ 230).
+
+**232. Remark II.** The results of § 231 arise by viewing :math:`\triangle ABC` as the orthic triangle of its tritangent centers, whereas in §§ 175 ff. :math:`\triangle ABC` served as the basic triangle possessing its own orthic triangle and nine-point circle. This dual role allows properties proved for the orthocenter to be translated directly into properties of the tritangent centers, and conversely, without repeating their proofs.
+
+For example, taking :math:`\triangle ABC` as the basic triangle, the circle on diameter :math:`AH` passes through :math:`E, F` (§ 175) and has its center :math:`P` on the nine-point circle of :math:`\triangle ABC` (§ 207). Since :math:`A` and :math:`H` are tritangent centers of the orthic triangle :math:`DEF` (§§ 192, 193), regarding :math:`\triangle ABC` instead as the orthic triangle of its tritangent centers :math:`I, I_a, I_b, I_c` immediately shows that the circle on diameter :math:`I I_a` passes through the

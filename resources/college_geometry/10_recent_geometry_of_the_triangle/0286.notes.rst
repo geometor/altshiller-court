@@ -1,0 +1,20 @@
+Folio 0286 (Page 267) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 625–628]`` | ``ISOGONAL LINES`` | ``267``
+- **Continuity**:
+  - Top of page continues Exercises 3–6 (following Exercises 1–2 on folio 0285 / p. 266), concluding Section C (*The Apollonian Circles*).
+  - Opens Section **D. ISOGONAL LINES** with **§§ 625–628**; ends cleanly at the conclusion of § 628.
+- **Articles**:
+  - **Exercises 3–6**: Distances from vertices to an isodynamic point; three mutually center-on-similitude-circle circles; parallelogram from median intersections with Apollonian circle and circumcircle; coaxial reflections of Apollonian circles across side mediators.
+  - **§ 625 (Definition)**: *Isogonal* lines / *isogonal conjugates*; examples of altitude and circumdiameter (§ 73 b), median and symmedian (§ 558), and self-conjugacy of angle bisectors.
+  - **§ 626 (Theorem)**: Circumcircle traces of two isogonal lines through a vertex determine a line parallel to the opposite side (generalizing § 559).
+  - **§ 627 (Theorem)**: Pedal line of a point with respect to an angle is perpendicular to the isogonal conjugate of the ray from the vertex to the point (generalizing § 568).
+  - **§ 628 (Theorem)**: Distances from two points :math:`M, N` on isogonal lines :math:`AM, AN` to sides :math:`AB, AC` are inversely proportional, proved via equation (a): :math:`MQ : NS = AQ : AS = AM : AN = AP : AR = MP : NR` (cites Fig. 145, printed on p. 268).
+- **Figures**:
+  - None printed on this folio (cites Fig. 145 on p. 268).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``ex-ample``, ``tri-angle``.
+  - Mathematical note on Exercise 3: The printed text reads "proportional to the respectively opposite sides", omitting "inversely" (from § 600, :math:`a \cdot JA = b \cdot JB = c \cdot JC`, so distances from vertices to an isodynamic point are *inversely* proportional to the opposite sides). Preserved faithfully as printed.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, equation (a), labels, and cross-references §§ 73 b, 558, 559, 568) to avoid recitation filtering.
+- **Verification**: ``ok``

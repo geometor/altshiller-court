@@ -1,0 +1,29 @@
+Folio 0152 (Page 133) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0151 (Page 132, §§ 259–264)
+- **Current Folio** (``0152.rst``): Page ``133``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0153 (Page 134)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. IV, §§ 264, 265] / THE CYCLIC QUADRILATERAL / 133``
+- **Article Numbers**: Completes § 264 (sum of squares of distances from anticenter :math:`M` to vertices equals :math:`4R^2`) and proves § 265 (incenter rectangle :math:`A'B'C'D'`).
+- **Cross-References on Page**: Fig. 79; §§ 116, 122, 254.
+- **Hyphenations Resolved**: ``be-comes`` → ``becomes``; ``cir-cumradius`` → ``circumradius``; ``rela-tions`` → ``relations``; ``circum-circle`` → ``circumcircle``; ``per-pendicular`` → ``perpendicular``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving every formula (:math:`MA^2 + MD^2 = 2R^2 + \tfrac{1}{2}AD^2 - \tfrac{1}{2}BC^2`), point label, and reference.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 79** (center of page): Cyclic quadrilateral :math:`ABCD` inscribed in its circumcircle with diagonals :math:`AC, BD` and arc midpoints :math:`E, F, G, H` on arcs :math:`AB, BC, CD, DA`, respectively. Circle :math:`(F, FB)` passes through :math:`B, C`, incenters :math:`D'` (of :math:`\triangle ABC`) and :math:`A'` (of :math:`\triangle DBC`), and excenters :math:`A_d` (on :math:`DF` extended) and :math:`D_a` (on :math:`AF` extended). Circle :math:`(H, HA)` passes through :math:`A, D`, incenters :math:`C'` (of :math:`\triangle BAD`) and :math:`B'` (of :math:`\triangle CAD`), and excenters :math:`B_c` (on :math:`CH` extended) and :math:`C_b` (on :math:`BH` extended). Solid segments connect :math:`A'D'` and :math:`B'C'`; dashed lines pass through the quadruples :math:`B_c, C', D', A_d` and :math:`C_b, B', A', D_a` (forming rectangle :math:`A'B'C'D'` and preparing for the excenter properties on p. 134).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0152.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

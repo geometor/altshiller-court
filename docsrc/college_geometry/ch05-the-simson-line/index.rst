@@ -4,7 +4,7 @@
 :title: Chapter V: The Simson Line
 :folio: 0159
 :page: 140
-:folios: 0159–0169
+:folios: 0159
 :pages: 140–150
 
 .. _ch05-the-simson-line:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter V: The Simson Line <ch05-the-simson-line-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

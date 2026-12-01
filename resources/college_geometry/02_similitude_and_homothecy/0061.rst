@@ -1,0 +1,23 @@
+:folio: 0061
+:page: 42
+:book: Chapter II
+:section: 02_similitude_and_homothecy
+:title: Similitude and Homothecy — p. 42
+:language: en
+:status: ok
+
+**§ 42. Problem.** *From a variable point :math:`D` inside :math:`\triangle ABC`, drop perpendiculars :math:`DM` and :math:`DN` onto :math:`AB` and :math:`AC`. Given :math:`CN \cdot AC = BM \cdot AB`, determine the locus of :math:`D`.*
+
+The four points :math:`A, M, D, N` (Fig. 28) are concyclic on the circle :math:`(O)` whose center :math:`O` is the midpoint of :math:`AD`. By the given product equality, the squares of the tangents from :math:`B` and :math:`C` to :math:`(O)` are equal;
+
+*(Fig. 28)*
+
+consequently :math:`CO = BO` (§ 11, locus 2). The locus of :math:`O` is therefore the perpendicular bisector (mediator) :math:`m` of :math:`BC`. Hence the locus of :math:`D` is the straight line corresponding to :math:`m` under the homothecy :math:`(A, 2)`.
+
+**§ 43. Problem.** *Draw a secant intersecting the sides :math:`AB` and :math:`AC` of a given triangle :math:`\triangle ABC` at points :math:`D` and :math:`E` such that :math:`BD = DE = EC`.*
+
+Let :math:`ABCDE` (Fig. 29) represent the required configuration. Let the line through :math:`A` parallel to :math:`DE` meet :math:`BE` at :math:`F`, and let the line through :math:`F` parallel to :math:`AC` meet
+
+*(Fig. 29)*
+
+:math:`BC` at :math:`G`. Then the quadrilaterals :math:`BDEC` and :math:`BAFG` are evidently homothetic with homothetic center :math:`B`, so :math:`BA = AF = FG`. We can construct :math:`BAFG` as follows: mark :math:`CL = AB` along :math:`CA`; let the line through :math:`L` parallel to :math:`BC` intersect the circle :math:`(A, AB)` at :math:`F`; then the line through :math:`F` parallel to :math:`AC` intersects :math:`BC` at :math:`G`, determining the fourth required vertex.

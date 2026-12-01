@@ -1,0 +1,33 @@
+:folio: 0126
+:page: 107
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 107
+:language: en
+:status: ok
+
+of the segments :math:`TM, A'P`. Now :math:`TM, A'P` are diameters of the circles :math:`(I), (N)`, respectively, and :math:`K` is a point common to these two circles; hence :math:`(I), (N)` touch each other at the point :math:`K`.
+
+**216. Remark I.** The point :math:`K` is called the *Feuerbach point* of the circle :math:`(I)`.
+
+From the above proof it follows that if :math:`T` is the symmetric of :math:`X` with respect to the bisector :math:`AU`, the foot of the perpendicular from the Euler point :math:`P` upon the line :math:`A'T` is the Feuerbach point of :math:`(I)`.
+
+**217. Remark II.** It may be shown in a similar manner that if :math:`T_a` is the symmetric of :math:`X_a` with respect to :math:`AU`, the foot :math:`K_a` of the perpendicular :math:`PK_a` from :math:`P` upon the line :math:`A'T_a` is the Feuerbach point of the excircle :math:`(I_a)`.
+
+Similarly for the other two excircles.
+
+**218. Problem.** *Construct a triangle, given, in position, the nine-point center* :math:`N` *and one vertex,* :math:`A`, *and the directions of the internal bisector* :math:`t` *and of the altitude* :math:`h` *passing through the given vertex* :math:`A`.
+
+The circumcenter :math:`O` lies on the symmetric :math:`d` of the line :math:`h` with respect to :math:`t` (§ 73 b), and also on the symmetric :math:`h'` of :math:`h` with respect to :math:`N` (§ 209 b); hence :math:`O` is determined, and also :math:`H`, on the line :math:`h`.
+
+If :math:`D'` is the second point of intersection of :math:`AH` with the circle :math:`(O, OA)`, the mediator of :math:`HD'` meets this circle in the other two vertices :math:`B, C` of the required triangle :math:`ABC`.
+
+.. FIG. 71 — Triangle ABC with medial triangle A'B'C', nine-point circle (N), and dashed radii NB', NC'
+
+**219. Problem.** *Construct a triangle given the position of the nine-point center, and one angle, both in magnitude and position.*
+
+Let :math:`ABC` be the required triangle, with the given angle at :math:`A` (Fig. 71). We have:
+
+.. math::
+
+   \angle B'NC' = 2 B'A'C' = 2 A;

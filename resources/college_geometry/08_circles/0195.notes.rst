@@ -1,0 +1,31 @@
+Folio 0195 (Page 176) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0194 (Page 175, §§ 365–369 and Fig. 99)
+- **Current Folio** (``0195.rst``): Page ``176``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0196 (Page 177, Exercises 1–12 and Section C: Poles and Polars § 373)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``176`` (running header ``176 / CIRCLES / [Ch. VIII, §§ 369, 370, 371, 372``), completing the proof of Converse Theorem § 369, stating Corollary § 370, solving Problem § 371 (constructing an orthogonal circle through two points), and proving Theorem § 372 with ``Fig. 100``.
+- **Articles on Folio**: ``§ 369`` (proof), ``§ 370`` (Corollary), ``§ 371`` (Problem), ``§ 372`` (Theorem).
+- **Printed Figures**:
+  - ``Fig. 100``: Two orthogonal circles :math:`(P)` (left) and :math:`(Q)` (right) intersecting at :math:`E` (top) and :math:`F` (bottom); horizontal line of centers :math:`PQ`, vertical common chord :math:`EF`, perpendicular radii :math:`PE \perp QE`; point :math:`A` on upper arc of :math:`(P)` joined by secant :math:`AEC` and chord :math:`ADF` meeting :math:`(Q)` at :math:`C` and :math:`D`; diameter :math:`DQC` of :math:`(Q)` and chord :math:`FC` showing :math:`\angle AFC = 90^\circ`.
+- **Notable Printer's Typo (§ 371)**: Paragraph 2 of § 371 reads *"for the inverse :math:`B'` of :math:`B` will also lie on :math:`(O)` (§ 368)"* — a misprint for :math:`(S)` (the required orthogonal circle passing through :math:`A, B, A'`, which by § 368 also contains :math:`B'`; :math:`(O)` is the given circle). Clarified transparently in ``0195.rst``.
+- **Line-Break Hyphenations Resolved**: ``sub-tends`` → ``subtends``.
+- **Encoding Note**: Sections §§ 369–372 are encoded cleanly in faithful mathematical RST preserving every angle equation, label, and cross-reference (§§ 367, 368).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Corollary § 370 gives the direct circle-orthogonality form of harmonic division: whenever :math:`(ABCD) = -1`, the circle on diameter :math:`AB` is orthogonal to the entire pencil of circles through :math:`C` and :math:`D` (the foundation of orthogonal coaxal systems in Section G). Problem § 371 constructs the unique hyperbolic geodesic in the Poincaré disk model of :math:`(O)` through two points :math:`A, B` (unique unless :math:`O, A, B` are collinear, in which case the geodesic is the diameter :math:`OAB`—or any circle through :math:`A, B` if :math:`A, B` are inverse)!
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0195.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

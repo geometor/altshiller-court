@@ -1,0 +1,18 @@
+Folio 0200 (Page 181) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII, §§ 387, 388, 389]`` | ``POLES AND POLARS`` | ``181``
+- **Continuity**: Opens cleanly at the top of page 181 with ``§ 387. Converse Theorem`` (continuing the orthogonal-circle discussion from ``§ 386`` on p. 180 and supplying ``Fig. 104``) and concludes cleanly at the bottom with ``§ 389. Remark``.
+- **Articles Covered**:
+  - ``§ 387. Converse Theorem`` (Converse of ``§ 386``, citing ``§§ 375, 369`` and ``Fig. 104``).
+  - ``§ 388. Definition`` (*self-conjugate*, *conjugate*, *self-polar*, or *polar* triangle with respect to a circle, plus existence/construction proof citing ``§§ 379, 384 a``).
+  - ``§ 389. Remark`` (Exactly one vertex of a polar triangle lies inside the circle and two lie outside, citing ``§ 378``).
+- **Figures**:
+  - **Fig. 104**: Two orthogonal circles :math:`(C')` (left) and :math:`(C)` (right) with horizontal line of centers :math:`C'C`; diameter :math:`PR` of :math:`(C')` through :math:`C'`; line :math:`PC` crossing :math:`(C)` at :math:`Q` and :math:`Q'` and meeting :math:`(C')` again at the inverse point :math:`S`; segment :math:`RS` perpendicular to :math:`PC` at :math:`S`.
+- **Diplomatic & Orthographic Notes**:
+  - ``389. Remark.`` is printed in bold italic (``389.``) and italic (``Remark.``); normalized to ``**389. Remark.**`` in RST.
+  - Note the printed figure splits the sentence ``hence this polar coincides with`` / ``RS, i.e., ...``; reflowed cleanly in ``0200.rst`` with ``.. [Fig. 104]`` placed after the sentence.
+- **Hyphenations Resolved**:
+  - ``in-side`` -> ``inside`` (``§ 389``)
+  - ``there-fore`` -> ``therefore`` (``§ 389``)
+- **Verification Status**: ``ok``

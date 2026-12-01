@@ -1,0 +1,40 @@
+:folio: 0317
+:page: 298
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 298
+:language: en
+:status: ok
+
+*(Continuation of Article Notes from p. 297.)*
+
+- **§ 114**: L. M. Kelly, *Monthly*, LI (1944), p. 390, QE. 613.
+- **§ 115**: Proposed in 1840 by D. C. Lehmus (1780–1863) to J. Steiner (1796–1867); see N. A.-C., *Mathematical Gazette*, XVIII (1934), p. 120; V. Thébault (1882– ), *Scripta Mathematica*, XV (1949), pp. 87–88.
+- **§ 116**: Known in the Pythagorean school (600 B.C.).
+- **§§ 118–120, 121–124**: *Cn.*, p. 46, th. 21; N. A.-C., *Monthly*, XXV (1918), pp. 241–242.
+- **§ 127**: G. H. Hopkins, *ET.*, XVI (1872), p. 59, Q. 3500; C. Bourlet, *Bull.*, II (1896–1897), p. 187, Q. 196.
+- **§ 130**: *JME.* (1880), p. 542, Q. 229.
+- **§§ 131–174**: Inscribed circle treated in Euclid's *Elements*; interest in escribed circles began in the early 19th century (e.g., *LHr.*, p. 198, rem. I, mentions all three escribed circles); term "tritangent circles" adopted in the second quarter of the 20th century.
+- **§ 132**: Formula given by Heron of Alexandria (1st century), *Mechanica*.
+- **§ 134**: Mahieu (1807); *LHr.*, p. 224.
+- **§§ 135–137**: Anonymous, *GAM.*, XIX (1828–1829), p. 211; W(illiam) W(allace), *Cambridge Math. J.*, I (1839), pp. 21–22; O. Terquem (printed "Terguem"), *NA.*, II (1843), p. 554.
+- **§ 145**: Karl Wilhelm Feuerbach (1800–1834), *Eigenschaften einiger merkwuerdigen Punkte des geradelinigen Dreiecks und mehrerer durch Sie bestimmter Linien und Figuren* (Nuernberg, 1822, p. 4; 2nd ed., Berlin, 1908).
+- **§ 146**: *Crt.*, p. 168.
+- **§ 149**: Anonymous, *Bull.*, VI (1900–1901), p. 235, Q. 904.
+- **§ 150**: Anonymous, *Mathesis* (1898), p. 79, QE. 824.
+- **§ 151**: *LHr.*, p. 219; N. A.-C., *Mathesis* (1929), p. 251, note 19 (bibliography).
+- **§ 153**: Simon LHuilier, *GAM.*, I (1810–1811), p. 157.
+- **§§ 157–158**: *LHr.*, pp. 214–215.
+- **§§ 159–163**: *Cn.*, pp. 44–46, th. 20.
+- **§ 166**: Cf. *Cn.*, p. 47, prop. 22 (proof).
+- **§ 168**: Anonymous, *Bull.*, X (1904–1905), p. 220, Q. 1594.
+- **§ 169**: Cochez, *ET.*, I (1902), p. 36, Q. 14772.
+- **§ 175**: Omitted from Euclid's *Elements*; present indirectly in Archimedes (287–212 B.C.) and explicitly in Proclus (410–485), commentator on Euclid.
+- **§ 176**: Term "orthocenter" introduced by W. H. Besant, *Conic Sections Treated Geometrically* (1869).
+- **§ 177**: *Crt.*, p. 187, art. 153.
+- **§§ 178–180**: Carnot, *De la correlation des figures géométriques* (Paris, 1801), pp. 101 ff.
+- **§ 181**: J. Steiner, *Gesammelte Werke*, I, p. 345.
+- **§ 182**: J. Ardueser, *Geometriae theoricae et practicae* (1627), p. 149; *Cn.*, p. 195, prob. 15.
+- **§ 184**: *Crt.*, p. 187, art. 151.
+- **§ 185**: Term "antiparallel" in its current sense used by A. Arnauld (1612–1694), *Nouveaux Éléments de Géométrie* (1667); *Crt.*, p. 187, art. 151.
+- **§ 186**: L. N. M. Carnot, *De la correlation des figures géométriques* (Paris, 1801), p. 101.

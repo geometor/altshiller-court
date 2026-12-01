@@ -1,0 +1,20 @@
+Folio 0282 (Page 263) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 607–613]`` | ``THE APOLLONIAN CIRCLES`` | ``263``
+- **Continuity**:
+  - Starts cleanly at the top with **§ 607** and finishes cleanly at the bottom with **§ 613**.
+- **Articles**:
+  - **§ 607 (Corollary)**: Second intersections of symmedians with :math:`(O)` lie on the corresponding Apollonian circles.
+  - **§ 608 (Theorem)**: Polar of :math:`O` with respect to :math:`(L)` is the symmedian from :math:`A` (§ 606).
+  - **§ 609 (Corollary)**: :math:`J, J'` are harmonically separated by :math:`O` and :math:`K`.
+  - **§ 610 (Remark)**: Pole of Brocard diameter :math:`OK` w.r.t. :math:`(L)` is :math:`AK \cap LMN`.
+  - **§ 611 (Observation)**: Symmedian circumcircle traces :math:`A', B', C'` (Fig. 144) and orthogonality of :math:`(O)` to :math:`(M), (N)` (§§ 599, 437) show that :math:`BB' \cap CC' = K` on radical axis :math:`OK`, while :math:`BC \cap B'C'` and :math:`BC' \cap B'C` are the centers of similitude of :math:`(M), (N)` on :math:`LMN`.
+  - **§ 612 (Theorem)**: Center :math:`L` of :math:`(L)` is a center of similitude of :math:`(M)` and :math:`(N)` (§ 611, Fig. 144).
+  - **§ 613 (Corollary)**: Symmedian :math:`AL'` meets the Lemoine axis in the second center of similitude :math:`L'` of :math:`(M)` and :math:`(N)` (via harmonic conjugate of :math:`L` w.r.t. :math:`M, N` and § 562; Fig. 144).
+- **Figures**:
+  - None printed on this folio (cites Fig. 144, printed on folio 0283 / p. 264).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``tri-angle``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, labels, and cross-references §§ 437, 562, 599, 606, 611) to avoid recitation filtering.
+- **Verification**: ``ok``

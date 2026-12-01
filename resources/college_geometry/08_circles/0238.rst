@@ -1,0 +1,33 @@
+:folio: 0238
+:page: 219
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Three Circles — p. 219 (§§ 499–502, Fig. 118)
+:language: en
+:status: ok
+
+coaxal pencil determined by the orthogonal circle of the three given circles and the circle passing through the three centers of those circles (§ 457).
+
+**500. Theorem.** *The three inverses, with respect to three given circles, of an isodynamic point of these circles are equidistant from the radical center of the given circles.*
+
+Let :math:`W` (Fig. 118) be an isodynamic point of the three circles :math:`(A), (B), (C)`, let :math:`R` be their radical center, and let :math:`O` be the center of the circle :math:`(O) = ABC`.
+
+.. FIG. 118: Triangle WAB with midpoint M of AB, parallel chord PQ with midpoint L on WM, line WRO through the mediators RL of PQ and OM of AB, and parallel segments PR and AO.
+
+The inverses :math:`P, Q` of :math:`W` with respect to :math:`(A), (B)` lie on a line parallel to :math:`AB` (§ 438), so the midpoints :math:`L` of :math:`PQ` and :math:`M` of :math:`AB` are collinear with :math:`W`. Because the mediators of :math:`PQ` and :math:`AB` pass through :math:`R` (§ 438) and :math:`O` respectively, we obtain:
+
+.. math::
+
+   WP : WA = WL : WM = WR : WO;
+
+therefore :math:`PR` is parallel to :math:`AO`, and:
+
+.. math::
+
+   RP : OA = WR : WO.
+
+Since the last three terms of this proportion do not depend upon the circle :math:`(A)` chosen, the distance :math:`RP` is the same for all three inverses; hence the theorem.
+
+**501. Remark.** The point :math:`W` divides the line of centers :math:`RO` of circle :math:`(O)` and the circle :math:`(R')` through the three inverses of :math:`W` with respect to the given circles in the ratio of their radii :math:`OA` and :math:`RP`; thus :math:`W` is a center of similitude of :math:`(O)` and :math:`(R')`.
+
+**502. Theorem.** *If the radii of three variable circles with fixed centers vary so as to remain proportional, the orthogonal circle of the three variable circles describes a coaxal pencil.*

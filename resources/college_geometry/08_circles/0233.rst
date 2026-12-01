@@ -1,0 +1,25 @@
+:folio: 0233
+:page: 214
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: Circles — p. 214 (§§ 481–483, Fig. 117)
+:language: en
+:status: ok
+
+.. FIG. 117: Two circles (A) and (B) on line of centers ABC with a point M on their circle of similitude, tangents MP and MQ, radii AP and BQ, and equal angles AMP and BMQ marked at M.
+
+**481. Theorem.** *The circle of similitude of two circles is the only circle which is coaxal with these circles and divides their line of centers harmonically.*
+
+The circles having for diameters the segments harmonic to the segment :math:`AB` determined by the centers :math:`A, B` of two given circles :math:`(A), (B)` form a coaxal pencil :math:`(X)` having the points :math:`A, B` for limiting points (§ 448 b), and the circle of similitude :math:`(S)` of :math:`(A), (B)` belongs to :math:`(X)`.
+
+On the other hand :math:`(S)` belongs to the coaxal pencil :math:`(Z)` determined by :math:`(A)` and :math:`(B)` (§ 477). Now the two pencils :math:`(X)` and :math:`(Z)` cannot have more than one circle in common (§ 441); hence the proposition.
+
+**482. Definition.** The two circles :math:`(S)` and :math:`(S')` belonging to the coaxal system of two given circles :math:`(A)` and :math:`(B)` whose centers coincide with the centers of similitude of :math:`(A)` and :math:`(B)` are called the *circles of antisimilitude* of :math:`(A)` and :math:`(B)`.
+
+The circle centered at the external (direct) center of similitude is the external (direct) circle of antisimilitude, while that centered at the internal (indirect) center of similitude is the internal (indirect) circle of antisimilitude.
+
+When :math:`(A)` and :math:`(B)` intersect, both circles of antisimilitude are real; when :math:`(A)` and :math:`(B)` do not intersect, only one of them is real (§ 478).
+
+**483. Theorem.** *The two circles of antisimilitude of two intersecting circles are orthogonal.*
+
+Since the circles of antisimilitude :math:`(S)` and :math:`(S')` together with the circle of similitude :math:`(SS')` all lie in the coaxal pencil determined by the two intersecting circles :math:`(A)` and :math:`(B)` (§§ 482, 477), the three circles are coaxal, whence :math:`(S)` and :math:`(S')` are orthogonal (§ 365 b).

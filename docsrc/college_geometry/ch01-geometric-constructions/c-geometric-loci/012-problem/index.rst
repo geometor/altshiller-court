@@ -13,9 +13,6 @@
 § 12. Problem
 =============
 
-.. folio:: 0036
-   :page: 17
-
 .. enunciation::
 
    *Draw a* :g:`circle <0037.g1:( O )>` *passing through two given* :g:`points <0037.g1:A; 0037.g1:B>` *and subtending a given* :g:`angle <0037.g1:< T C T' )>` *at a third given* :g:`point <0037.g1:C>`\ *.*
@@ -29,9 +26,6 @@ ANALYSIS. Let :g:`(O) <0037.g1:( O )>` be the required circle passing through th
 .. assertion:: [§ 11, Locus 11]
 
    Consequently we have two loci for the point :g:`O <0037.g1:O>` (two :term:`Apollonian circles <apollonian-circle>`), and the point may be found.
-
-.. folio:: 0037
-   :page: 18
 
 .. picture:: 0037.g1.svg
    :alt: Fig. 13 — Circle (O) through A and B subtending given angle at C via intersection of two Apollonian circles
@@ -48,4 +42,5 @@ See :ref:`Commentary on § 12. Problem <ch01-art-012-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

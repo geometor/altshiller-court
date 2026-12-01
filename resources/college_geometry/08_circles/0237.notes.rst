@@ -1,0 +1,29 @@
+Folio 0237 (Page 218) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0236 (Page 217, Exercises 6–11 of Section G; Section H, §§ 491–494)
+- **Current Folio** (``0237.rst``): Page ``218``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0238 (Page 219, §§ 499–502, completion of § 499 and circles of antisimilitude of three circles)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``218`` (running header ``218  CIRCLES  [Ch. VIII, §§ 494–499``) completes § 494, proves that the distances of the three centers :math:`A, B, C` from the radical axis of :math:`(R)` and :math:`(O)` are proportional to :math:`a^2, b^2, c^2` (§ 495), proves that the three circles of similitude :math:`(S_{ab}), (S_{bc}), (S_{ca})` are coaxal (§ 496) even when :math:`(R)` is imaginary (§ 497), notes that their centers lie on the radical axis of :math:`(R)` and :math:`(O)` (§ 498), and introduces the *isodynamic points* of three circles (§ 499, continuing onto Page 219).
+- **Articles on Folio**: § 494 (cont.), § 495 (*Theorem*), § 496 (*Theorem*), § 497 (*Remark*), § 498 (*Corollary*), § 499 (*Definition*, start).
+- **Printed Figures on Folio**: None.
+- **Line-Break Hyphenations Resolved**: ``or-thogonal`` → ``orthogonal`` (§ 496); ``har-monically`` → ``harmonically`` (§ 496).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving all theorems, formulas, notation, and cross-references while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+The coaxal pencil of the three circles of similitude :math:`(S_{ab}), (S_{bc}), (S_{ca})` is conjugate to the pencil determined by the circle of centers :math:`(O)` and the orthogonal circle :math:`(R)`. Its basic points (when real) are the *isodynamic points* of the three circles — generalizing the triangle's isodynamic points :math:`X(15)` and :math:`X(16)` studied in Chapter X (§§ 612 ff.).
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0237.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

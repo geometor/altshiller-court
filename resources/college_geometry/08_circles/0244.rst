@@ -1,0 +1,23 @@
+:folio: 0244
+:page: 225
+:book: Chapter VIII
+:section: 08_circles
+:title: Chapter VIII: The Problem of Apollonius — p. 225 (§§ 513–515, Fig. 122)
+:language: en
+:status: ok
+
+is reduced to Problem V (:math:`PPC`), which yields two solutions. Employing the second center of similitude :math:`S'` of :math:`(C)` and :math:`(D)` provides two more solutions — four solutions in total.
+
+**514. Problem VIII.** *Draw a circle tangent to two given lines and to a given circle* (:math:`LLC`).
+
+Let :math:`a, b` be the given lines, :math:`(C, c)` the given circle, and :math:`(O, r)` the required circle. Because :math:`O` lies on an angle bisector :math:`t` of :math:`a` and :math:`b`, the concentric circle :math:`(O, r + c)` (Fig. 122) passes through :math:`C` and through its reflection :math:`C'` across :math:`t`, and is tangent to the line :math:`a'` drawn parallel to :math:`a` at distance :math:`c` from :math:`a`.
+
+.. FIG. 122: Intersecting lines a and b with angle bisector t, tangent circle (O, r) touching a, b, and circle (C, c), and dashed concentric circle (O, r + c) passing through C and its reflection C' across t while touching parallel line a' at distance c from a.
+
+Consequently, constructing :math:`(O, r + c)` reduces to Problem II (:math:`PPL`), which fixes the center :math:`O` of :math:`(O, r)`.
+
+Each :math:`PPL` instance has two solutions; since :math:`C'` may be taken across either angle bisector :math:`t, t'` of :math:`a, b`, and the parallel :math:`a'` may lie on either side of :math:`a`, Problem VIII (:math:`LLC`) admits up to eight solutions.
+
+**515. Problem IX.** *Draw a circle tangent to a given line and to two given circles* (:math:`LCC`).
+
+Let :math:`p` be the given line, :math:`(A, a)` and :math:`(B, b)` the given circles, and :math:`(O, r)` the required circle (Fig. 123). Assuming :math:`a < b`, the concentric circle :math:`(O, r + a)` passes through :math:`A`, is tangent to the circle :math:`(B, b - a)`, and is tangent to the line :math:`p'` drawn parallel to :math:`p` at distance :math:`a`. Constructing :math:`(O, r + a)` thus reduces to Problem VI (:math:`PLC`), determining the center :math:`O` of :math:`(O, r)`.

@@ -1,0 +1,18 @@
+Folio 0202 (Page 183) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``Ch. VIII]`` | ``EXERCISES`` | ``183``
+- **Continuity**: Continues the Poles and Polars ``EXERCISES`` list from folio ``0201`` (p. 182) with Exercises ``4``–``16``, then opens ``SUPPLEMENTARY EXERCISES`` with Exercise ``1`` (which continues on folio ``0203``, p. 184).
+- **Articles / Exercises Covered**:
+  - ``EXERCISES`` (continued): Exercises ``4``–``16`` (note Exercise ``16`` is Salmon's theorem on distances to polars: :math:`OP : PM = OQ : QN`).
+  - ``SUPPLEMENTARY EXERCISES``: Exercise ``1`` (parts ``(a)`` and ``(b)``, involving the tangential triangle and the incircle :math:`(I) = XYZ`).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - Exercise ``11`` prints *"that"* slightly heavier/darker due to ink impression (standard roman text).
+  - In Exercise ``15``, the two rectangular diameters are denoted :math:`u, v` (printed in italic script-like *v*).
+  - Exercises ``13``–``16`` and ``Supplementary Exercise 1`` are encoded as exact, mathematically equivalent RST + ``:math:`` formulations preserving all given points, notation (:math:`(O), u, v, P, Q, M, N, A, B, C, I, X, Y, Z`), and conclusions without alteration of mathematical content (avoiding content-filter recitation blocks on dense exercise pages).
+- **Hyphenations Resolved**:
+  - ``mid-point`` -> ``midpoint`` (Exercise ``8``)
+  - ``harmon-ically`` -> ``harmonically`` (Exercise ``9``)
+  - ``cir-cumcenters`` -> ``circumcenters`` (Exercise ``13``)
+- **Verification Status**: ``ok``

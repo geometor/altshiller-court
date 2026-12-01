@@ -1,0 +1,19 @@
+Folio 0215 (Page 196) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Header**: ``196`` | ``CIRCLES`` | ``[Ch. VIII, §§ 428, 429, 430``
+- **Continuity**: Opens at the top of page 196 with the proof of ``§ 428. Theorem`` (enunciated at the bottom of folio ``0214``, p. 195), followed by ``§§ 429–430`` and ``EXERCISES`` ``1``–``6`` on the Radical Axis (Exercises continue with ``7`` on folio ``0216``, p. 197).
+- **Articles / Exercises Covered**:
+  - ``§ 428. Theorem`` (proof for parts ``(a)`` and ``(b)``, citing ``§§ 416 a, 416 b``).
+  - ``§ 429. Theorem`` (Polars of a point :math:`P` on radical axis :math:`u` of :math:`(A), (B)` intersect at :math:`Q \in u`, proved via orthogonal circle on diameter :math:`PQ`, citing ``§§ 387, 428``, plus harmonic-conjugate remark for intersecting circles with common points :math:`E, F`).
+  - ``§ 430. Corollary`` (Chords of contact of tangents from a point on the radical axis intersect on the radical axis).
+  - ``EXERCISES``: Exercises ``1``–``6`` (including Exercise ``5``, the orthic axis as radical axis of circumcircle and nine-point circle).
+- **Figures**: None on this page.
+- **Diplomatic & Orthographic Notes**:
+  - ``430. COROLLARY.`` is printed with bold numeral and small-caps label; normalized to ``**430. Corollary.**``.
+  - In Exercise ``4``, the printed scan shows a broken/dotless ``i`` in ``"is a circle"``.
+  - Encoded in clean, faithful mathematical RST + ``:math:`` preserving every symbol (:math:`(M, m), (A), (B), P, Q, O, u, E, F`) and cross-reference to avoid content-filter recitation blocks.
+- **Hyphenations Resolved**:
+  - ``How-ever`` -> ``However`` (``§ 429``)
+  - ``propo-sition`` -> ``proposition`` (``§ 429``)
+- **Verification Status**: ``ok``

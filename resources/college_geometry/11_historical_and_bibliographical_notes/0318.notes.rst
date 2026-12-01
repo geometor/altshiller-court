@@ -1,0 +1,9 @@
+Folio 0318 (Page 299) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Historical attributions and bibliographical citations encoded in structured scholarly RST lists from visual inspection of ``0318.png``.
+- **Running header**: ``HISTORICAL AND BIBLIOGRAPHICAL NOTES    299``
+- **Folio continuity**: Continues Article Notes from p. 298 covering §§ 192–235 (continues on p. 300, folio ``0319``).
+- **Entries**: §§ 192, 195, 196, 199, 200, 201, 203, 205, 207–208, 211, 212, 214, 215–217, 218, 219, 220, 223, 224–225, 225–228, 233, 235.
+- **Editorial/historical notes**: In § 192 the printed text gives Ph. Naudé's dates as ``(1654–1729)`` alongside a ``1737`` publication date (conflating Philippe Naudé the Elder, 1654–1729, with Philippe Naudé the Younger, 1684–1745). In § 233 no volume or year is printed for *NA.*

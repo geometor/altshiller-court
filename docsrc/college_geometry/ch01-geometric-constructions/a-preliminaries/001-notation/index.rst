@@ -13,9 +13,6 @@
 § 1. Notation
 =============
 
-.. folio:: 0020
-   :page: 1
-
 We shall frequently denote by:
 
 :math:`A, B, C, \dots` the vertices or the corresponding angles of a polygon;
@@ -41,4 +38,5 @@ See :ref:`Commentary on § 1. Notation <ch01-art-001-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

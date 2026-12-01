@@ -1,0 +1,9 @@
+Folio 0071 (Page 52) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Concluding folio of Chapter II (*Similitude and Homothecy*); finishes Exercises 5–8 begun on folio ``0070`` (p. 51) and presents *Supplementary Exercises* 1–4. Followed by Chapter III (*Properties of the Triangle*) beginning on folio ``0072`` (p. 53). Running header: ``52   EXERCISES   [Ch. II``.
+- **Articles present**: Exercises 5–8 (end of § 53 set) and *Supplementary Exercises* 1–4.
+- **Figures**: None on this page.
+- **Hyphenations resolved**: None.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

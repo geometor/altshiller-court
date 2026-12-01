@@ -1,0 +1,41 @@
+:folio: 0121
+:page: 102
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 102
+:language: en
+:status: ok
+
+It should be noticed that we have here a new proof that the altitudes of a triangle meet in a point (§ 173), and also that :math:`AH = 2 OA'` (§ 195).
+
+**202. Definition.** The straight line containing the circumcenter, the orthocenter, and the centroid of a triangle is called the *Euler line* of the triangle.
+
+**203. Theorem.** *We have:*
+
+.. math::
+
+   \begin{aligned}
+   OH^2 &= 9 R^2 - (a^2 + b^2 + c^2), \\
+   GH^2 &= 4 R^2 - 4(a^2 + b^2 + c^2).
+   \end{aligned}
+
+Indeed, we have :math:`OH = 3 OG, GH = 2 OG` (§ 201); hence the formulas (§ 110).
+
+**204. Theorem.** *The sum of the squared distances from the orthocenter* :math:`H` *to the vertices of* :math:`\triangle ABC` *equals* :math:`12 R^2` *minus the sum of the squares of its sides:*
+
+.. math::
+
+   HA^2 + HB^2 + HC^2 = 12 R^2 - (a^2 + b^2 + c^2).
+
+This identity follows directly from §§ 108, 109, and 203.
+
+**205. Theorem.** *The center of homothety of the orthic triangle and the tangential triangle (§ 191) lies on the Euler line of* :math:`\triangle ABC`.
+
+For acute :math:`\triangle ABC`, the circumcenter :math:`O` and orthocenter :math:`H` (§ 193) are the respective incenters of the tangential triangle :math:`(T)` and the orthic triangle :math:`DEF`, hence corresponding points of the two homothetic figures; therefore :math:`O`, :math:`H`, and the homothetic center are collinear. If :math:`\triangle ABC` is obtuse, :math:`O` and :math:`H` are corresponding excenters of :math:`(T)` and :math:`DEF`.
+
+EXERCISES
+---------
+
+1. Construct :math:`\triangle ABC` given the positions of :math:`O` and :math:`A` together with the lengths :math:`HA` and :math:`GA`.
+2. Construct :math:`\triangle ABC` given the positions of its circumcircle and centroid :math:`G` together with the difference of two angles.
+3. Two perpendicular chords :math:`AB, CD` of a circle rotate about a fixed point :math:`P`. Prove that the orthocenters of the variable triangles :math:`ABC` and :math:`ABD` trace the same circle, and find the loci of their centroids.

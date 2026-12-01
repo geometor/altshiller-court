@@ -13,9 +13,6 @@
 § 7. Problem
 ============
 
-.. folio:: 0025
-   :page: 6
-
 .. enunciation::
 
    *On the sides* :g:`AB <0025.g1:/ A B />`, :g:`AC <0025.g1:/ A C />`, *produced if necessary, of the triangle* :g:`ABC <0025.g1:< A B C >>` *to find two points* :g:`D <0025.g1:D>`, :g:`E <0025.g1:E>` *such that the segments* :g:`AD <0025.g1:/ A D />`, :g:`DE <0025.g1:/ D E />`, *and* :g:`EC <0025.g1:/ E C />` *shall be* :eq:`*equal* <0025.g1:/ A D / = 0025.g1:/ D E / = 0025.g1:/ E C />` (Fig. 3).
@@ -45,4 +42,5 @@ See :ref:`Commentary on § 7. Problem <ch01-art-007-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

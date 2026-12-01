@@ -1,0 +1,9 @@
+Folio 0317 (Page 298) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Historical attributions and bibliographical citations encoded in structured scholarly RST lists from visual inspection of ``0317.png``.
+- **Running header**: ``298    HISTORICAL AND BIBLIOGRAPHICAL NOTES``
+- **Folio continuity**: Continues Article Notes from p. 297 covering §§ 114–186 (continues on p. 299, folio ``0318``).
+- **Entries**: §§ 114, 115, 116, 118–124, 127, 130, 131–174, 132, 134, 135–137, 145, 146, 149, 150, 151, 153, 157–158, 159–163, 166, 168, 169, 175, 176, 177, 178–180, 181, 182, 184, 185, 186.
+- **Typographic notes**: ``N. A.-C.`` refers to the author Nathan Altshiller-Court. Source prints ``O. Terguem`` (for Terquem) in §§ 135–137, and ``merkwuerdigen`` / ``Nuernberg`` (ASCII umlaut expansions) in Feuerbach's title (§ 145).

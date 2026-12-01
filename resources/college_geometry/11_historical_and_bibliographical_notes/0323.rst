@@ -1,0 +1,24 @@
+:folio: 0323
+:page: 304
+:book: Historical and Bibliographical Notes
+:section: 11_historical_and_bibliographical_notes
+:title: Historical and Bibliographical Notes — p. 304
+:language: en
+:status: ok
+
+*(Continuation of § 518 from p. 303.)*
+
+- **§ 518 (cont.)**: Theory of inversion as a general transformation method matured in the second quarter of the 19th century; major contributors include Poncelet, Steiner, Quetelet, Pluecker (1801–1868), Moebius, Liouville, and William Thompson (Lord Kelvin).
+- **§ 533**:
+  - *Peaucellier linkage*: Proposed in an 1864 letter by A. Peaucellier (1832–1913) to *Nouvelles annales de mathématiques* (p. 414) asking for a *compas composé* tracing a rigorous straight line continuously (indicating he already possessed one).
+  - *Announcement & publication*: Announced without details by A. Mannheim (1831–1906) at the Paris Philomathic Society in 1867; first published by Peaucellier in *NA.* (1873), pp. 71–73.
+  - *Lipkin rediscovery*: Independently found by Lipkin of St. Petersburg (Leningrad) and reported in *Bulletin of the St. Petersburg Academy of Sciences*, XVI (printed "1781" [1871]), pp. 57–60; see R. C. Archibald, *Outline of the History of Mathematics*, p. 99, note 280 (Mathematical Association of America, 1949).
+- **§ 535**: J. Tummers, *Mathesis* (1929), p. 130, Q. 2515.
+- **§ 536**: See Note 255.
+- **§ 537**: R. C. J. Nixon, *ET.*, LV (1891), p. 107, Q. 10693.
+- **§§ 547, 548**: J. J. A. Mathieu, *NA.* (1865), p. 399; E. Lemoine, *Association Française pour l'Avancement des Sciences* (1884); term *trilinear polar* introduced by Mathieu; term *harmonic polar* proposed by Longchamps, *JMS.* (1886), p. 103.
+- **§§ 558–586 (Lemoine Geometry)**:
+  - *Founding paper*: Émile Lemoine (1873), "Sur quelques propriétés d'un point remarquable du triangle," *Association Française pour l'Avancement des Sciences*, *Proceedings*, pp. 90–91, and *NA.* (1873), pp. 364–366; stated without proof the propositions of arts. 561, 572, 573, 588, 589, 592, 593, 594, inaugurating Lemoine geometry and modern triangle geometry.
+  - *Nomenclature (art. 570)*: Lemoine called the point the center of antiparallel medians; J. Neuberg named it the *Lemoine point* (*Mémoire sur le tétraèdre*, Belgian Academy, 1884, p. 3; *Supplement to Mathesis*, 1885).
+  - *Precursors*: LHuilier (1809; *LHr.*, p. 296); Grebe (1847, via ex. 10, p. 257); Catalan (1852, art. 583); O. Schloemilch (1862, art. 586). Lemoine's body of work established its central role alongside the centroid and orthocenter.
+- **§ 558**: Term *symmedian* proposed by Maurice d'Ocagne, *NA.* (1883), p. 451, to replace Lemoine's *antiparallel median* (*NA.*, 1873, p. 364).

@@ -1,0 +1,9 @@
+Folio 0320 (Page 301) — Diplomatic & Bibliographical Notes
+==========================================================
+
+- **Status**: ``ok``
+- **Encoding**: Historical attributions and bibliographical citations encoded in structured scholarly RST lists from visual inspection of ``0320.png``.
+- **Running header**: ``HISTORICAL AND BIBLIOGRAPHICAL NOTES    301``
+- **Folio continuity**: Continues Article Notes from p. 300 covering §§ 290–342 (continues on p. 302, folio ``0321``).
+- **Entries**: §§ 290, 292, 293, 294, 296–297, 298, 299, 302–303, 304, 306–307, 308, 310, 321–322, 323, 324, 326, 330–331, 332–333, 334, 335, 336, 337–338, 340–341, 342.
+- **Typographic notes**: In §§ 337–338 no year is printed for *JME.*. Preserves author's spelling ``Moebius`` and ``Barycentrische Calcul`` (§§ 306–307).

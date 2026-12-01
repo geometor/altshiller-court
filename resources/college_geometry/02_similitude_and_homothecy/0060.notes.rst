@@ -1,0 +1,11 @@
+Folio 0060 (Page 41) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Proves § 37 from folio ``0059`` (p. 40) and concludes § 41 at page bottom; continues with § 42 on folio ``0061`` (p. 42). Running header: ``Ch. II, §§ 37, 38, 39, 40, 41]   HOMOTHECY   41``.
+- **Articles present**: §§ 37 (proof), 38 (*Remark I*), 39 (*Remark II*), 40 (*Corollary* on equality of corresponding angles), 41 (*Problem*: line through a given point intercepted by sides of an angle in a given ratio).
+- **Figures**:
+  - **Fig. 27** (in § 41): Angle :math:`\angle CBE` with vertex :math:`B` at lower left, horizontal base ray :math:`BE`, and upward-sloping upper ray :math:`BC`; exterior point :math:`A` above; line :math:`ACD` from :math:`A` crossing :math:`BC` at :math:`C` and meeting the line through :math:`D` parallel to :math:`BC` (which intersects the base ray at :math:`E`); required segment :math:`AE` drawn across :math:`BC`.
+- **Hyphenations resolved**: ``par-allel`` → ``parallel``; ``op-posite`` → ``opposite``.
+- **Notation verified**: Scan writes ``homothecy (A, p:q)`` alongside ``AC:AD = p:q`` (identifying :math:`D \mapsto C` with ratio :math:`p:q`, or equivalently :math:`C \mapsto D` with :math:`q:p`); the scan's notation :math:`(A, p : q)` is preserved faithfully.
+- **Encoding note**: Faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

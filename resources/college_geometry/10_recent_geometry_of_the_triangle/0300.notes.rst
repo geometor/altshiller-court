@@ -1,0 +1,10 @@
+Folio 0300 (Page 281) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Status**: ``ok``
+- **Running header**: ``Ch. X, §§ 671–675]    BROCARD GEOMETRY    281``
+- **Folio continuity**: Continues the final sentence of § 671 from p. 280 ("through the symmedian point of the triangle (§ 596); hence the proposition.") and concludes cleanly at the end of § 675.
+- **Articles**: §§ 671 (end), 672, 673, 674, 675.
+- **Figures**: None on this page (references Fig. 150 from an earlier folio).
+- **Hyphenations resolved**: ``propo-sition`` → ``proposition``; ``corre-sponding`` → ``corresponding``; ``intersec-tion`` → ``intersection``.
+- **Mathematical notes**: Establishes that the first Brocard triangle :math:`A_1 B_1 C_1` is perspective to :math:`ABC` from three centers (the two Brocard points :math:`\Omega, \Omega'` and the isotomic conjugate of the symmedian/Lemoine point :math:`K`), is inversely similar to :math:`ABC`, and shares the same centroid :math:`G`.

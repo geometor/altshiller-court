@@ -1,0 +1,30 @@
+Folio 0191 (Page 172) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0190 (Page 171, Exercises 4–13 & Supplementary Exercises 1–5, end of Chapter VII)
+- **Current Folio** (``0191.rst``): Page ``172``, Chapter VIII [``08_circles``] — Status: ``ok``
+- **Following Folio**: Folio 0192 (Page 173, §§ 360–362, Apollonian Ratio & Pedal Triangles of Inverse Points, Fig. 98)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Opening verso of Chapter VIII (printed page ``172`` centered beneath ``Fig. 97``; large Roman numeral ``VIII`` at top left, chapter heading ``CIRCLES``, section heading ``A. INVERSE POINTS``), defining *inverse points* (§ 358), proving their equivalence with harmonic division of the diameter (§ 359), and presenting ``Fig. 97``.
+- **Document Headings on Folio**: ``VIII · CIRCLES``, ``A. INVERSE POINTS``, ``358. Definition.``, ``359. Theorem.``
+- **Printed Figures**:
+  - ``Fig. 97``: Circle centered at :math:`O` with horizontal diameter :math:`AB` extended rightward to :math:`Q`, interior inverse point :math:`P` on radius :math:`OB`, and a point :math:`M` on the upper semicircle connected by four rays :math:`MA, MP, MB, MQ`.
+- **Line-Break Hyphenations Resolved**: None on this page.
+- **Encoding Note**: Sections §§ 358–359 are encoded cleanly in faithful mathematical RST preserving every label, identity (:math:`OP \cdot OQ = OB^2`, :math:`(ABPQ) = -1`), and cross-reference (§§ 346, 347).
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Chapter VIII immediately converts Newton's harmonic identity (:math:`OC \cdot OD = OA^2`, §§ 346–347) into the circle-inversion pairing :math:`OP \cdot OQ = R^2` (§ 358). Note that ``Fig. 97`` already displays the four rays :math:`MA, MP, MB, MQ` from a general point :math:`M` on the circle, preparing Theorem § 360 (Folio 0192), where :math:`MA \perp MB` turns the circle into the Apollonian circle of constant ratio :math:`MP : MQ`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``08_circles/0191.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok`` (visually verified against raster scan)

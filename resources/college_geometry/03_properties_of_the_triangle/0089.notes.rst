@@ -1,0 +1,9 @@
+Folio 0089 (Page 70) — Diplomatic & Mathematical Notes
+======================================================
+
+- **Continuity**: Completes Exercises 9–13 begun on folio ``0088`` (p. 69), presents §§ 106–108, and begins the proof of § 109 (Leibniz's theorem on the centroid), which concludes on folio ``0090`` (p. 71). Running header: ``70   PROPERTIES OF THE TRIANGLE   [Ch. III, §§ 106–109``.
+- **Articles present**: Exercises 9–13 (end of set) and §§ 106 (*Theorem*: Apollonius median-length formula), 107 (*Theorem*: sum of squares of medians :math:`= \tfrac{3}{4}(a^2 + b^2 + c^2)`), 108 (*Corollary*: :math:`GA^2 + GB^2 + GC^2 = \tfrac{1}{3}(a^2 + b^2 + c^2)`), and 109 (*Theorem*: :math:`MA^2 + MB^2 + MC^2 = GA^2 + GB^2 + GC^2 + 3 MG^2`, proof begun).
+- **Figures**: None on this page.
+- **Hyphenations resolved**: ``quadri-lateral`` → ``quadrilateral``; ``cen-troid`` → ``centroid``.
+- **Encoding note**: Split across two chunks in faithful mathematical RST + ``:math:``.
+- **Verification status**: ``ok``

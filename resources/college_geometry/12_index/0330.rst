@@ -1,0 +1,97 @@
+:folio: 0330
+:page: 311
+:book: Index
+:section: 12_index
+:title: Index — p. 311
+:language: en
+:status: ok
+
+*(Continuation of Index from p. 310.)*
+
+C (cont.)
+---------
+
+- **Coaxal circles** — *201*–217, 218–220, 240, 241, 262, 266, 267
+- **Complementary point** — *68*, 281
+- **Complementary triangle** — see Medial triangle
+- **Concyclic points** — 99, 111, 118, 120, 140, 141, 179, 197, 221, 227, 257, 268, 284, 286, 293
+- **Conjugate circle** — see Polar circle
+- **Conjugate coaxal pencils of circles** — *206*, 207, 240, 268, 280
+- **Conjugate lines for a circle** — *180*, 252
+- **Conjugate points for a circle** — *179*–181, 205, 207, 208
+- **Conjugate triangle** — see Polar triangle
+- **Cosine circle** — *259*
+- **Cosymmedian triangles** — *265*, 266, 292
+- **Cyclic points** — see Concyclic points
+- **Cyclic quadrilateral** — 49, *127*–135, 137, 138, 148, 158, 177, 235, 239, 250, 268, 278, 284, 290
+
+D
+-
+
+- **Data, Datum** — *26*, 28, 57, 60, 63, 80, 81, 82, 90
+- **Desargues's theorem** — 163, 165
+- **Diameter, Brocard's** — see Brocard diameter
+- **Direct center of similitude** — see Similitude, external center of
+- **Direct circle of antisimilitude** — see Antisimilitude, circles of
+- **Directed segments** — *151*, 154, 160, 166, 167
+- **Directly homothetic figures** — *40*, 41
+- **Directly similar triangles** — *37*, 50
+
+E
+-
+
+- **Euler circle** — see Nine-point circle
+- **Euler line** — *101*, 102–105, 111, 120, 122, 123, 184, 210, 242
+- **Euler points** — *103*, 108, 120
+- **Euler triangle** — *103*, 108, 291
+- **Euler's theorem** — 85
+- **Escribed circle or excircle** — *73*
+- **Excenter** — *73*
+- **External symmedian** — *249*
+
+F
+-
+
+- **Feuuerbach points** — *107*, 273, 290
+- **Feerbach's theorem** — 105, 273
+
+G
+-
+
+- **Gergonne point** — *160*, 164, 254, 274
+- **Group, orthocentric** — see Orthocentric group
+
+H
+-
+
+- **Harmonic associate points (of a point for a triangle)** — *246*, 247, 254
+- **Harmonic conjugate lines** — 170, 180, 183
+- **Harmonic (conjugate) points** — *53*–55, 57, 69, 74, 80, 81, 104, 166–171, 172, 177, 183, 184, 204, 205, 217, 220, 234, 242, 244–246, 262, 266
+- **Harmonic division or range** — see Harmonic (conjugate) points
+- **Harmonic pencil of lines** — 170, 180, 183, 217
+- **Harmonic polar** — see Trilinear polar
+- **Harmonic pole** — see Trilinear pole
+- **Harmonic segments** — *54*, 56, 57, 183, 217, 265
+- **Homological triangles** — 164, 165, 246, 269, 281
+- **Homologous chords** — *184*
+- **Homologous points (of two circles)** — *184*
+- **Homology**
+  - Axis of — *164*, 245, 246, 265
+  - Center of — *164*, 245, 246, 265
+- **Homothecy (see also Similitude)** — *38*–43, 46, 48, 68, 69, 70, 97, 103, 113, 120, 142, 148, 149, 228, 232, 271, 272, 282, 284, 286, 292
+- **Homothetic center (see also Center of similitude)** — *39*–41, 46, 70, 121, 122, 125, 184, 272, 282, 284, 286
+- **Homothetic figures** — *70*
+- **Homothetic ratio** — *39*–41, 70, 111, 120, 184, 282, 285, 286
+
+I
+-
+
+- **Inaccessible center** — 183, 193
+- **Inaccessible point** — 28, 43, 97, 116, 118, 165
+- **Incenter** — *1*
+- **Incircle** — *1*
+- **Inradius** — *1*
+- **Inscriptible quadrilateral** — see Cyclic quadrilateral
+- **Intersecting type (of coaxal pencil of circles)** — 202, 204, 206, 207, 262
+- **Inverse curves** — 230, 236
+- **Inverse points** — *172*–178, 179, 182, 193, 199, 203, 206, 219, 252, 261, 262

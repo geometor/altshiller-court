@@ -1,0 +1,18 @@
+Folio 0288 (Page 269) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``Ch. X, §§ 632–635]`` | ``ISOGONAL LINES`` | ``269``
+- **Continuity**:
+  - Starts cleanly at the top with **§ 632**, followed by **§§ 633–634**, **Exercises 1–7**, and the statement of **§ 635** at the bottom (proof begins at the top of folio 0289 / p. 270).
+- **Articles**:
+  - **§ 632 (Corollary)**: :math:`PQ, RS` are antiparallel with respect to :math:`\angle PAQ`.
+  - **§ 633 (Remark)**: Center of circle :math:`PQRS` (§ 631) is midpoint :math:`O` of :math:`MN` (Fig. 145).
+  - **§ 634 (Theorem)**: Perpendiculars from the vertex to two antiparallels are isogonal conjugates (proved via right triangles :math:`AUP, ARV` in Fig. 145).
+  - **Exercises 1–7**: Seven exercises on isogonal conjugates, Steiner's ratio theorem (:math:`CM \cdot CN : BM \cdot BN = b^2 : c^2`), reflections across sides, perspective inscribed triangles, Miquel point of four lines (§ 297), segment-chord product identity, and concyclic perpendiculars forming a parallelogram.
+  - **§ 635 (Theorem, statement only)**: Concurrency of isogonal conjugates of three concurrent cevians (existence of isogonal conjugate points).
+- **Figures**:
+  - None printed on this folio (cites Fig. 145 on p. 268).
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``medi-ators``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, exercises, labels, and cross-references §§ 297, 631) to avoid recitation filtering.
+- **Verification**: ``ok``

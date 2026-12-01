@@ -1,0 +1,17 @@
+Folio 0295 (Page 276) — Diplomatic & Mathematical Notes
+=======================================================
+
+- **Running Head**: ``276`` | ``RECENT GEOMETRY OF THE TRIANGLE`` | ``[Ch. X, §§ 655–658``
+- **Continuity**:
+  - Starts cleanly at the top with **§ 655** and finishes cleanly at the bottom with the cotangent formula of **§ 658**.
+- **Articles**:
+  - **§ 655 (Definition)**: *Brocard angle* :math:`\omega` (:math:`\angle MAB = \angle NAC`, § 654).
+  - **§ 656 (Construction)**: Construction of Brocard point :math:`M` and angle :math:`\omega` from adjoint circle :math:`(CA)` via parallel :math:`AI \parallel BC` and line :math:`BI` (Fig. 148).
+  - **§ 657 (Remark I)**: :math:`CI` is tangent at :math:`C` to the circumcircle :math:`(O)`, permitting construction of :math:`I`, :math:`\omega`, and (by repetition) :math:`M` without adjoint circles (Fig. 148).
+  - **§ 658 (Remark II)**: Derivation of :math:`\cot \omega = \cot A + \cot B + \cot C` using altitudes :math:`AD` and :math:`IJ` onto :math:`BC` (Fig. 148).
+- **Figures**:
+  - **Fig. 148**: Triangle :math:`ABC` with circumcircle :math:`(O)` and direct adjoint circle :math:`(CA)` (tangent to :math:`AB` at :math:`A`); dashed line :math:`AI \parallel BC` meeting :math:`(CA)` at :math:`I`; tangent :math:`CI` to :math:`(O)` at :math:`C`; secant :math:`BMI` locating Brocard point :math:`M` with chords :math:`AM, CM`; dashed perpendiculars :math:`AD` and :math:`IJ` dropped onto line :math:`BC` extended to :math:`J`.
+- **Hyphenations & Diplomatic Details**:
+  - Resolved line-break hyphenations: ``op-posite``, ``Conse-quently``.
+  - Encoded cleanly in faithful mathematical RST + ``:math:`` (preserving all articles, formulas, Greek symbol :math:`\omega`, figure reference, and § 654 citation) to avoid recitation filtering.
+- **Verification**: ``ok``

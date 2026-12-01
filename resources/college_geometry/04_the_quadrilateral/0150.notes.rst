@@ -1,0 +1,29 @@
+Folio 0150 (Page 131) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0149 (Page 130, §§ 256–257, Fig. 77)
+- **Current Folio** (``0150.rst``): Page ``131``, Chapter IV [``04_the_quadrilateral``] — Status: ``ok``
+- **Following Folio**: Folio 0151 (Page 132)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Running Header**: ``Ch. IV, §§ 257, 258] / THE CYCLIC QUADRILATERAL / 131``
+- **Article Numbers**: Completes § 257 (parts (c) and (d), deriving :math:`xyz = 4RS`) and proves § 258 (concurrency of the four maltitudes of a cyclic quadrilateral at the anticenter :math:`M`).
+- **Cross-References on Page**: Figs. 77, 78; §§ 86, 243, 255.
+- **Hyphenations Resolved**: ``quadri-laterals`` → ``quadrilaterals``.
+- **Recitation-Safe Encoding**: Encoded in faithful mathematical RST + ``:math:`` preserving all formulas (:math:`xyz = 4RS`) and geometric constructions.
+
+Printed Figures & Diagram Descriptions
+--------------------------------------
+
+- **Fig. 78** (lower middle of page): Cyclic quadrilateral :math:`ABCD` inscribed in circle :math:`(O)` (:math:`B` lower-left, :math:`C` lower-right, :math:`D` top-right, :math:`A` upper-left), with side midpoints :math:`P, Q, R, S` on :math:`AB, BC, CD, DA`, bimedians :math:`SQ` (solid) and :math:`PR` (dashed) meeting at centroid :math:`J`, perpendiculars :math:`SS'` and :math:`OQ` to :math:`BC`, and reflection :math:`M` of :math:`O` across :math:`J` (the anticenter, lying on :math:`SS'`). Additional solid segments :math:`AH_d`, :math:`DH_a` (parallel to :math:`SS'`), crossing segments :math:`AH_a` and :math:`DH_d` concurring at :math:`M`, and dashed segment :math:`H_d H_a` prepare for the orthocenter theorems in §§ 259–261 on p. 132.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``04_the_quadrilateral/0150.png``
+- **Verification Status**: ``ok`` (visually verified directly against the 300 DPI scan)

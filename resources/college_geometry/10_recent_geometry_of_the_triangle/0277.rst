@@ -1,0 +1,39 @@
+:folio: 0277
+:page: 258
+:book: Chapter X
+:section: 10_recent_geometry_of_the_triangle
+:title: Chapter X: Recent Geometry of the Triangle — p. 258
+:language: en
+:status: ok
+
+By the same reasoning, each of the quadruples :math:`F, F', D, D'` and :math:`D, D', E, E'` is concyclic. If the resulting three circles were distinct, their radical axes :math:`DD' = BC`, :math:`EE' = CA`, and :math:`FF' = AB` would have to be concurrent (§ 425), which is manifestly false. On the other hand, if any two of these circles coincide, the third evidently coincides with them as well. Consequently, all six points :math:`D, D', E, E', F, F'` lie on a single circle.
+
+**589. Definitions.** The circle passing through these six points (§ 588) is called the *first Lemoine circle* of the triangle.
+
+The three parallels through :math:`K` considered above are often called the *Lemoine parallels*.
+
+**590. Theorem.** *The center of the first Lemoine circle of a triangle is the midpoint of the segment joining the circumcenter and the Lemoine point.*
+
+Let :math:`O` be the circumcenter of :math:`\triangle ABC` (Fig. 141), :math:`L` the midpoint of :math:`OK`, and :math:`M` the common midpoint of :math:`AK` and :math:`E'F`. Because :math:`ML` joins the midpoints of two sides of :math:`\triangle KOA`, it is parallel to the third side :math:`OA`. Now the circumradius :math:`OA` is perpendicular to :math:`E'F`, since :math:`E'F` is antiparallel to :math:`BC` (§§ 185, 188, 588); hence :math:`ML` is the perpendicular bisector (mediator) of :math:`E'F`. By the same argument, the perpendicular bisectors of :math:`DF'` and :math:`D'E` pass through :math:`L`, proving the theorem.
+
+**591. Remark.** *The triangles :math:`DEF` and :math:`D'E'F'` are congruent.*
+
+Indeed, in the first Lemoine circle (Fig. 141),
+
+.. math::
+
+   \angle FDE = \angle FF'E = B, \qquad \angle DEF = \angle DD'F = C,
+
+so :math:`\triangle DEF` is similar to :math:`\triangle ABC`, and similarly :math:`\triangle F'D'E'` is similar to :math:`\triangle ABC`. Being similar triangles inscribed in the same circle, :math:`\triangle DEF` and :math:`\triangle F'D'E'` are congruent.
+
+**592. Theorem.** *The segments intercepted on the sides of a triangle by its first Lemoine circle are proportional to the cubes of the respective side lengths.*
+
+Let :math:`AA_h` and :math:`KX` denote the perpendiculars from :math:`A` and :math:`K` onto :math:`BC` (Fig. 141). From the similar triangles :math:`\triangle ABC` and :math:`\triangle KDD'`,
+
+.. math::
+
+   DD' : KX = BC : AA_h = BC^2 : 2S,
+
+where :math:`S` is the area of :math:`\triangle ABC`. Since :math:`KX` and its two analogues are proportional to the corresponding sides of :math:`\triangle ABC` (§ 574), the theorem follows.
+
+**593. Theorem.** *The three antiparallels to the sides of a triangle drawn through its Lemoine point cut out, on the respective pairs of non-corresponding sides, six points lying on a circle whose center is the Lemoine point.*

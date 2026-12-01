@@ -1,0 +1,35 @@
+:folio: 0112
+:page: 93
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 93
+:language: en
+:status: ok
+
+Let the perpendiculars at :math:`X, X_a` to :math:`X X_a` meet the line :math:`AU` in :math:`I, I_a`. The common external tangents of the circles :math:`(I, IX), (I_a, I_a X_a)` will pass through :math:`A` and will form with :math:`X X_a` the required triangle.
+
+EXERCISES
+---------
+
+Construct a triangle, given:
+
+1. :math:`2p, A, r`.
+2. :math:`2p, R, r_a`.
+3. :math:`b - c, r, r_a`.
+4. :math:`b + c, r_b, r_c`.
+5. :math:`b - c, h_a, r_a`.
+6. :math:`b + c, A, r_a`.
+7. :math:`b + c, B - C, r_c`.
+8. :math:`b + c, h_b + h_c, r`. *Hint.* :math:`b + c` and :math:`h_b + h_c` determine the angle :math:`A` (§ 21).
+9. :math:`b - c, h_c - h_b, r`.
+10. :math:`b + c, r_c, h_c`.
+11. Construct :math:`\triangle ABC` given the positions of vertex :math:`A` and the contact points :math:`X_b, X_c` of side :math:`BC` with excircles :math:`(I_b), (I_c)`.
+12. Prove that the cevian joining a vertex (e.g., :math:`A`) to the excircle contact point (:math:`X_a`) on the opposite side divides the triangle's perimeter in half.
+13. Prove that the three circles centered at :math:`A, B, C` with radii :math:`AZ = AY = p - a`, :math:`BX = BZ = p - b`, and :math:`CY = CX = p - c` (passing through the incircle contact points :math:`X, Y, Z`) are pairwise externally tangent.
+14. Prove that a segment through any tritangent center parallel to one side of :math:`\triangle ABC` and bounded by the other two sides equals the sum or difference of the two segments intercepted on those sides between the two parallels.
+15. Prove that the tangents to the incircle parallel to the sides of :math:`\triangle ABC` cut off three corner triangles whose perimeters sum to :math:`2p`.
+16. Draw a line through a given point cutting the sides of a given angle to form a triangle of given perimeter :math:`2p`.
+17. Prove that :math:`AZ \cdot BX \cdot CY = r S`.
+18. Construct :math:`\triangle ABC` given the position of excenter :math:`I_a`, the line :math:`s` carrying side :math:`BC`, the inradius :math:`r`, and the circumradius :math:`R`. *Hint.* :math:`d(I_a, s) = r_a`, so :math:`I I_a` follows from § 154, and the midpoint of :math:`I I_a` lies at distance :math:`\tfrac{1}{2}(r_a - r)` from :math:`s` (§ 144 a).
+19. In a right triangle, prove that: (a) the sum of the legs minus the hypotenuse equals :math:`2r`; (b) the altitude to the hypotenuse equals :math:`r` plus the sum of the inradii of the two right sub-triangles cut by that altitude.
+20. Prove that the area of a right triangle equals the product of the two segments into which the incircle's contact point divides the hypotenuse.

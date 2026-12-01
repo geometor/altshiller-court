@@ -13,9 +13,6 @@
 § 84. Exercises (1–10)
 ======================
 
-.. folio:: 0083
-   :page: 64
-
 Construct a triangle, given:
 
 1. :math:`h_a, t_a, b : c`. *Hint.* Use § 57.
@@ -36,4 +33,5 @@ See :ref:`Commentary on § 84. Exercises (1–10) <ch03-art-084-exercises-commen
 .. toctree::
    :hidden:
 
+   summary
    commentary

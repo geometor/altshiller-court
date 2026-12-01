@@ -1,0 +1,30 @@
+Folio 0255 (Page 236) — Diplomatic & Mathematical Notes
+=======================================================
+
+Summary & Folio Continuity
+--------------------------
+
+- **Preceding Folio**: Folio 0254 (Page 235, §§ 528–530, Fig. 128, symmetry of inverse tangents)
+- **Current Folio** (``0255.rst``): Page ``236``, Chapter IX [``09_inversion``] — Status: ``ok``
+- **Following Folio**: Folio 0256 (Page 237, §§ 533–535, completion of Peaucellier's cell, Exercises 1–10, and start of Applications of Inversion)
+
+Structural & Diplomatic Observations
+------------------------------------
+
+- **Overview**: Page ``236`` (running header ``236  INVERSION  [Ch. IX, §§ 531, 532, 533``) proves the conformality of circular inversion (§ 531), deduces preservation of orthogonality and tangency (§ 532), and presents *Peaucellier's Cell* (§ 533) with ``FIG. 129``, proving :math:`OA \cdot OC = OD^2 - AD^2` and beginning the straight-line linkage specialization (completing on Page 237).
+- **Articles on Folio**: § 531 (*Theorem*), § 532 (*Corollary*, parts a–b), § 533 (*Peaucellier's Cell*, start).
+- **Printed Figures on Folio**:
+  - ``Fig. 129`` (middle of page): Mechanical Peaucellier inversor linkage with fixed pivot :math:`O` on horizontal line :math:`OM`, circle centered at :math:`M` passing through :math:`O` and :math:`A` (driving rod :math:`MA = MO`), rhombus of four equal bars :math:`ABCD`, two equal long bars :math:`OB = OD`, dashed perpendicular diagonals :math:`OAEC` and :math:`DEB` meeting at :math:`E`, and vertical straight-line locus through :math:`C` perpendicular to :math:`OM`.
+- **Line-Break Hyphenations Resolved**: ``inter-secting`` → ``intersecting`` (§ 531); ``medi-ator`` → ``mediator`` (§ 531); ``con-gruent`` → ``congruent`` (§ 531); ``Inver-sion`` → ``Inversion`` (§ 532).
+- **Encoding Note**: Encoded in faithful mathematical RST preserving every theorem, mechanical construction, equation, and figure label while avoiding automated recitation filtering.
+
+Mathematical & Constructive Commentary
+--------------------------------------
+
+Peaucellier's cell (1864, independently Lipkin 1871) was the first planar pin-jointed linkage capable of converting exact circular motion (:math:`A` on circle :math:`(M, MO)` through :math:`O`) into exact straight-line motion (:math:`C` along the line inverse to that circle, perpendicular to :math:`OM`), solving Watt's classical straight-line mechanism problem via :math:`OA \cdot OC = OD^2 - AD^2`.
+
+Scan Quality & Verification
+---------------------------
+
+- **Archival Scan**: ``09_inversion/0255.png`` (300 DPI, ``1421 × 2225`` px)
+- **Verification Status**: ``ok``

@@ -1,0 +1,37 @@
+:folio: 0120
+:page: 101
+:book: Chapter III
+:section: 03_properties_of_the_triangle
+:title: Chapter III: Properties of the Triangle — p. 101
+:language: en
+:status: ok
+
+*median issued from the opposite vertex, and the distance,* :math:`d`, *of that vertex from the orthocenter.*
+
+On the perpendicular to :math:`DUA'` at :math:`A'` lay off :math:`A'O = \tfrac{1}{2} d`, and :math:`O` is the circumcenter of the required triangle :math:`ABC` (§ 193). The point :math:`A` lies on the perpendicular to :math:`DUA'` at :math:`D`. Now the bisector of the angle :math:`A` is also the bisector of the angle :math:`DAO` (§ 73); hence the point :math:`A` lies on a tangent from :math:`O` to the circle :math:`(U, UD)`. Thus :math:`A` may be determined.
+
+The circle :math:`(O, OA)` meets the line :math:`DUA'` in the two vertices :math:`B, C` of :math:`ABC`.
+
+EXERCISES
+---------
+
+1. In the triangle :math:`ABC` show that: :math:`AH^2 + BC^2 = 4 OA^2`.
+2. Construct a triangle given, in position, a vertex, the midpoint of the opposite side, and the orthocenter.
+3. Construct a triangle given, in position, the circumcircle and the orthocenter, and the length of one side.
+4. Construct a triangle given the circumradius, the distance of a vertex from the orthocenter, and the median issued from that vertex.
+5. Construct a triangle given the base, the distance of the opposite vertex from the orthocenter, and the radius of the inscribed circle.
+6. A variable line of constant length has its extremities on two fixed intersecting lines. Prove that the locus of the orthocenter of the variable triangle formed by the three lines is a circle.
+7. The base :math:`BC` and the circumcircle :math:`(O)` of a variable triangle :math:`ABC` are fixed. Find the locus of the orthocenter of the triangle having for vertices the traces on :math:`(O)` of the internal bisectors of the angles of :math:`ABC`.
+
+c. THE EULER LINE
+-----------------
+
+**201. Theorem.** *In any triangle, the circumcenter* :math:`O`, *centroid* :math:`G`, *and orthocenter* :math:`H` *are collinear, with* :math:`GH = 2 GO`.
+
+Let :math:`Q` denote the intersection of altitude :math:`AD` with the line :math:`OG`. Because :math:`AD \parallel OA'`, triangles :math:`AGQ` and :math:`OGA'` are similar, so:
+
+.. math::
+
+   GQ : OG = AG : GA' = 2 : 1.
+
+Since any other altitude meets :math:`OG` at the unique point :math:`Q` on ray :math:`OG` satisfying :math:`GQ = 2 OG`, :math:`Q` coincides with the orthocenter :math:`H`, giving :math:`GH = 2 GO`.
