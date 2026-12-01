@@ -7,6 +7,8 @@
 :folios: 0329, 0330, 0331, 0332
 :pages: 310–313
 :excerpt: Altshiller-Court's four-page analytical Subject Index across Folios 0329–0332 (pp. 310–313), indexing definitions, loci, triangle centers, notable circles, named theorems, and transformations by article number (§§ 1–699).
+:card_image: hero.svg
+:media_style: vector
 
 .. _back-index-index-subject-index:
 

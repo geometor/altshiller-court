@@ -7,6 +7,8 @@
 :folios: 0276, 0277, 0278, 0279
 :pages: 257–260
 :excerpt: Constructs the two remarkable six-point circles discovered by Émile Lemoine  in 1873 (§§ 588–596, Lemoine 1873 ): the first and second (cosine) Lemoine circles .
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-b-c-lemoine-geometry-c-the-lemoine-circles:
 

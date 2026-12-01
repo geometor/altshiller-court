@@ -30,6 +30,8 @@ Attributes
    geometor.altshiller_court.codex_items.CH01_SECTION_META
    geometor.altshiller_court.codex_items.CH03_SECTION_META
    geometor.altshiller_court.codex_items.CHAPTER_SECTION_META_BY_INDEX
+   geometor.altshiller_court.codex_items.ITEM_EXCERPTS
+   geometor.altshiller_court.codex_items.ITEM_CARD_IMAGES
    geometor.altshiller_court.codex_items.FRONTMATTER_UNITS
 
 
@@ -154,6 +156,12 @@ Module Contents
 
 
 
+   .. py:attribute:: card_image
+      :type:  str | None
+      :value: None
+
+
+
    .. py:method:: all_folios() -> list[tuple[str, str]]
 
       Ordered unique ``(folio_id, page_str)`` pairs spanned by this item and its children.
@@ -243,6 +251,12 @@ Module Contents
 
 .. py:data:: CHAPTER_SECTION_META_BY_INDEX
    :type:  dict[int, tuple[str, str, dict[str, tuple[str, str, str, str]]]]
+
+.. py:data:: ITEM_EXCERPTS
+   :type:  dict[str, str]
+
+.. py:data:: ITEM_CARD_IMAGES
+   :type:  dict[str, str]
 
 .. py:function:: decompose_chapter_folios(folio_entries: list[tuple[str, str, dict[str, str], str]], chap_prefix: str, chap_roman: str, section_meta_map: dict[str, tuple[str, str, str, str]]) -> list[CodexSection]
 

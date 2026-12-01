@@ -7,6 +7,8 @@
 :folios: 0241, 0242, 0243, 0244, 0245, 0246, 0247, 0248
 :pages: 222–229
 :excerpt: Crowns Chapter VIII with the Problem of Apollonius  (§§ 506–517): to construct a circle tangent to three given circles (or any combination of points P, lines L, and circles C).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch08-circles-i-the-problem-of-apollonius:
 

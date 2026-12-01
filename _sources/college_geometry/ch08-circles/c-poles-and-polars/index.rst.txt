@@ -7,6 +7,8 @@
 :folios: 0196, 0197, 0198, 0199, 0200, 0201, 0202, 0203
 :pages: 177–184
 :excerpt: Presents the projective-metric duality of poles and polars  with respect to a circle (O, R) (§§ 373–393, Apollonius , Desargues , La Hire , Poncelet ).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch08-circles-c-poles-and-polars:
 

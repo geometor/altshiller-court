@@ -7,6 +7,8 @@
 :folios: 0333, 0334
 :pages: [314]–[back cover]
 :excerpt: Terminal archival leaves of the 334-page Dover witness (Folios 0333–0334): the blank recto leaf [314] and the unabridged 2007 Dover Publications back cover (ISBN 978-0-486-45805-2).
+:card_image: hero.svg
+:media_style: vector
 
 .. _back-index-endmatter-blank-leaf-and-dover-back-cover:
 

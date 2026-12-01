@@ -7,6 +7,8 @@
 :folios: 0236, 0237, 0238, 0239, 0240, 0241
 :pages: 217–222
 :excerpt: Analyzes systems of three circles (§§ 491–505): the concurrency of their three pairwise radical axes  at the radical center and their orthogonal circle.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch08-circles-h-three-circles:
 

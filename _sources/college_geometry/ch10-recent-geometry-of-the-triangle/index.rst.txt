@@ -6,6 +6,9 @@
 :page: 244
 :folios: 0263
 :pages: 244–[294]
+:excerpt: Late-nineteenth-century triangle geometry (§§ 547–699, Folios 0263–0313, pp. 244–294): trilinear poles and polars, symmedians and the Lemoine point, Lemoine circles, Apollonian circles and isodynamic points, isogonal conjugates, Brocard points and circle, Tucker circles, and Neuberg's orthopole.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle:
 .. _ch10-recent-geometry-of-the-triangle-en:

@@ -15,4 +15,4 @@ Simson, Robert
 * **Principal Works**: *Apollonii Pergaei Locorum Planorum Libri II (1749)*; *The Elements of Euclid (1756)*
 * **Edition Loci**: :ref:`f. 0328 (p. 309) <historical-and-bibliographical-notes-names-list-of-names>`
 
-Restorer of Euclid's Elements (1756), Euclid's Data, and Apollonius's Plane Loci (1749; cited by Altshiller-Court in § 11). Though the 'Simson line' (Ch. V, § 282) bears his name through Poncelet/Servois attribution, it was first published by William Wallace in 1799.
+Restorer of :ref:`Euclid's Elements <euclid:heath-edition>` (1756), :ref:`Euclid's Data <euclid:euclid-data-codex>`, and Apollonius's Plane Loci (1749; cited by Altshiller-Court in § 11). Though the 'Simson line' (Ch. V, § 282) bears his name through Poncelet/Servois attribution, it was first published by William Wallace in 1799.

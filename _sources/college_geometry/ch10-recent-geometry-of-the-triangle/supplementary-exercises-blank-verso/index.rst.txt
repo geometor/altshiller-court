@@ -7,6 +7,8 @@
 :folios: 0310, 0311, 0312
 :pages: 291–[294]
 :excerpt: Concludes Chapter X across Folios 0310–0313 (pp. 291–[294]) with advanced supplementary problems spanning trilinear polarity, Lemoine–Brocard geometry, Tucker circles, and orthopoles, followed by the blank verso leaf [294].
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-supplementary-exercises-blank-verso:
 

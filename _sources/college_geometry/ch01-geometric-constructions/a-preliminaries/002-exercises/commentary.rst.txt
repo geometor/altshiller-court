@@ -34,7 +34,7 @@ Structural & Diplomatic Observations
 Mathematical & Constructive Commentary
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Raw OCR omitted Exercise 7 (:math:`A, h_a, t_a`) and garbled Exercise 5 (:math:`m_a`), Exercise 14 (:math:`\angle ABD`), Exercise 21 (:math:`AB^2 : AC^2 = BD : DC`), and Exercise 23 (:math:`x^2 : a^2 = p : q`); all verified against ``0021.png``. The § 2 constructions correspond to :cite:`Euclid VI.13, II.14, I.47, and III.17 <euclid:elements>`.
+Raw OCR omitted Exercise 7 (:math:`A, h_a, t_a`) and garbled Exercise 5 (:math:`m_a`), Exercise 14 (:math:`\angle ABD`), Exercise 21 (:math:`AB^2 : AC^2 = BD : DC`), and Exercise 23 (:math:`x^2 : a^2 = p : q`); all verified against ``0021.png``. The § 2 constructions correspond to :ref:`Euclid VI.13 <euclid:vi.13>`, :ref:`II.14 <euclid:ii.14>`, :ref:`I.47 <euclid:i.47>`, and :ref:`III.17 <euclid:iii.17>`.
 
 Scan Quality & Verification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -7,6 +7,7 @@
 :page: 28
 :folios: 0047
 :pages: 28
+:excerpt: Four triangle constructions applying the altitude-difference datum (b − c, h_c − h_b, A) of § 22 paired with angles, sides, and perimeter.
 
 .. _ch01-art-022-exercises:
 

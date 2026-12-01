@@ -7,6 +7,8 @@
 :folios: 0113, 0114, 0115, 0116
 :pages: 94–97
 :excerpt: Proves the concurrency of the three altitudes of triangle ABC at the orthocenter  H = X(4) (§§ 175–182) by embedding triangle ABC as the complementary triangle of its anticomplementary triangle .
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-e-a-altitudes-a-the-orthocenter:
 

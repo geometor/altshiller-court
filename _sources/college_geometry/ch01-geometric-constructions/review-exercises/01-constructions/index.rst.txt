@@ -7,6 +7,7 @@
 :page: 29
 :folios: 0048, 0049
 :pages: 29, 30
+:excerpt: Twenty-seven comprehensive Chapter I review constructions spanning circles, inscribed polygons, triangles, and quadrilaterals.
 
 .. _ch01-review-constructions:
 

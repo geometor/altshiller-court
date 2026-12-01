@@ -7,6 +7,8 @@
 :folios: 0146, 0147, 0148, 0149, 0150, 0151, 0152, 0153, 0154
 :pages: 127–135
 :excerpt: Studies quadrilaterals inscribed in a circle (§§ 251–267), uniting Ptolemy's  diagonal theorems, Brahmagupta's  area and orthodiagonal theorems, and Mathot's anticenter .
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch04-the-quadrilateral-b-the-cyclic-quadrilateral:
 

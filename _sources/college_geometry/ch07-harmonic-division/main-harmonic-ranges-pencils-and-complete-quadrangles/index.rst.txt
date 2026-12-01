@@ -7,6 +7,8 @@
 :folios: 0185, 0186, 0187, 0188, 0189, 0190
 :pages: 166–171
 :excerpt: Elevates harmonic division  (§§ 345–357, Folios 0185–0190, pp. 166–171) from a metric segment ratio to the fundamental projective invariant of harmonic pencils, complete quadrangles, and complete quadrilaterals (Pappus VII , Chasles ).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch07-harmonic-division-main-harmonic-ranges-pencils-and-complete-quadrangles:
 

@@ -7,6 +7,8 @@
 :folios: 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113
 :pages: 87–94
 :excerpt: Analyzes the twelve contact points where the incircle  and three excircles touch the sidelines BC, CA, AB (§§ 156–174), expressing every tangent segment cleanly in terms of s, s - a, s - b, s - c.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-d-d-tritangent-circles-d-points-of-contact:
 

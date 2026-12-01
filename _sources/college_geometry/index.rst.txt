@@ -11,6 +11,10 @@
 :publisher: Barnes & Noble, Inc., New York (1952) • Dover Publications, Inc., Mineola, New York (2007)
 :location: New York / Mineola
 :year: 1952
+:kicker: Second Edition · 1952 (Dover 2007) · 10 Chapters · 699 Articles · 334 Folios
+:excerpt: Classic synthetic treatise on the modern geometry of the triangle and the circle—spanning ruler-and-compass constructions, homothecy, the Euler line, nine-point circle, Simson line, transversals, harmonic division, coaxal circles, inversion, and Brocard–Lemoine geometry.
+:card_image: college_geometry/ch03-properties-of-the-triangle/hero.svg
+:media_style: vector
 
 .. _altshiller-court-index:
 .. _college-geometry-index:

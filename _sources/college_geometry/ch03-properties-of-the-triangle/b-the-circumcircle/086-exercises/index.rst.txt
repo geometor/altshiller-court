@@ -7,6 +7,7 @@
 :page: 65
 :folios: 0084
 :pages: 65
+:excerpt: Four concluding circumcircle exercises exploiting the side-product formula bc = 2Rh_a (§ 85) and area relation abc = 4RS (§ 86).
 
 .. _ch03-art-086-exercises:
 

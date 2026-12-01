@@ -7,6 +7,8 @@
 :folios: 0171, 0172
 :pages: 152–153
 :excerpt: Establishes Matthew Stewart's  1746 cevian theorem (§§ 308–309, Stewart 1746 ), expressing the length of any segment from vertex A to line BC in terms of the side lengths and base segments.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch06-transversals-b-stewart-s-theorem:
 

@@ -7,6 +7,7 @@
 :page: 54
 :folios: 0073
 :pages: 54
+:excerpt: Positional analysis of segment midpoint M relative to internal and external division points C, D, showing how ratio p : q governs which endpoint lies nearer to C and D.
 
 .. _ch03-art-056:
 

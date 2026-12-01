@@ -7,6 +7,7 @@
 :page: 22
 :folios: 0041
 :pages: 22
+:excerpt: Structural observation on the perimeter-unfolded auxiliary triangle AEF of § 15, showing how its angles B/2, C/2, and 90° + A/2 unlock further perimeter-given triangle constructions.
 
 .. _ch01-art-016:
 

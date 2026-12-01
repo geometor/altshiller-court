@@ -8,6 +8,8 @@
 :folios: 0084
 :pages: 65
 :excerpt: Midline theorem (§ 87) and concurrency and 2 : 1 trisection of the three medians at the centroid G = X(2) (§ 88, Fig. 47), inaugurating the synthetic theory of the complementary (medial) and anticomplementary triangles (§§ 87–110).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-c-medians:
 

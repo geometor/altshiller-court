@@ -116,7 +116,10 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.altshiller_court.hero_figures.CHAPTER_HERO_KEYS" title="geometor.altshiller_court.hero_figures.CHAPTER_HERO_KEYS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CHAPTER_HERO_KEYS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.altshiller_court.hero_figures.CALIBRATED_SECTION_HEROES" title="geometor.altshiller_court.hero_figures.CALIBRATED_SECTION_HEROES"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CALIBRATED_SECTION_HEROES</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.altshiller_court.hero_figures.CALIBRATED_CHAPTER_HEROES" title="geometor.altshiller_court.hero_figures.CALIBRATED_CHAPTER_HEROES"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CALIBRATED_CHAPTER_HEROES</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.altshiller_court.hero_figures.CALIBRATED_SECTION_HEROES" title="geometor.altshiller_court.hero_figures.CALIBRATED_SECTION_HEROES"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CALIBRATED_SECTION_HEROES</span></code></a></p></td>
         <td><p></p></td>
         </tr>
         </tbody>
@@ -208,6 +211,11 @@
         <dd></dd></dl>
 
         <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.altshiller_court.hero_figures.CALIBRATED_CHAPTER_HEROES">
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.hero_figures.</span></span><span class="sig-name descname"><span class="pre">CALIBRATED_CHAPTER_HEROES</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#geometor.altshiller_court.hero_figures.CALIBRATED_CHAPTER_HEROES" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
         <dt class="sig sig-object py" id="geometor.altshiller_court.hero_figures.CALIBRATED_SECTION_HEROES">
         <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.hero_figures.</span></span><span class="sig-name descname"><span class="pre">CALIBRATED_SECTION_HEROES</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#geometor.altshiller_court.hero_figures.CALIBRATED_SECTION_HEROES" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
@@ -236,6 +244,12 @@
         <dt class="sig sig-object py" id="geometor.altshiller_court.hero_figures.HeroFigureRegistry.write_symbolic_hero">
         <span class="sig-name descname"><span class="pre">write_symbolic_hero</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dest_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filename</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'hero.svg'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.hero_figures.HeroFigureRegistry.write_symbolic_hero" title="Link to this definition">¶</a></dt>
         <dd><p>Write <code class="docutils literal notranslate"><span class="pre">&lt;dest_dir&gt;/&lt;filename&gt;</span></code> and return <code class="docutils literal notranslate"><span class="pre">(filename,</span> <span class="pre">caption,</span> <span class="pre">alt)</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py method">
+        <dt class="sig sig-object py" id="geometor.altshiller_court.hero_figures.HeroFigureRegistry.write_chapter_hero">
+        <span class="sig-name descname"><span class="pre">write_chapter_hero</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">chapter_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dest_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filename</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'hero.svg'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.hero_figures.HeroFigureRegistry.write_chapter_hero" title="Link to this definition">¶</a></dt>
+        <dd><p>Emit calibrated folio SVG if configured for <code class="docutils literal notranslate"><span class="pre">chapter_slug</span></code>, else exact symbolic hero.</p>
         </dd></dl>
 
         <dl class="py method">
@@ -326,7 +340,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=6c02275b"></script>
+  <script src="../../../../../_static/documentation_options.js?v=c87aa342"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

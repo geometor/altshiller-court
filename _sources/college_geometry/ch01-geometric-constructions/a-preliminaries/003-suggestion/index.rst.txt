@@ -7,6 +7,7 @@
 :page: 2
 :folios: 0021
 :pages: 2
+:excerpt: Pedagogical counsel urging students to translate symbolic problem statements into full verbal formulations so geometric relations remain concrete and memorable.
 
 .. _ch01-art-003:
 

@@ -7,6 +7,8 @@
 :folios: 0306, 0307, 0308, 0309, 0310
 :pages: 287–291
 :excerpt: Culminates the entire 699-article treatise with Joseph Neuberg's  theory of the orthopole  M of a line m with respect to triangle ABC (§§ 690–699, Gallatly 1913 ).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-g-the-orthopole:
 

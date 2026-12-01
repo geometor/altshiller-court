@@ -855,6 +855,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/back-index/endmatter-blank-leaf-and-dover-back-cover/hero.svg",
       "image_alt": "Acute triangle ABC with altitudes AD, BE, CF meeting at H, highlighted orthic triangle DEF, and circumscribed nine-point circle",
+      "media_style": "vector",
       "bib": {
         "pages": "[314]–[back cover]"
       },
@@ -886,10 +887,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/back-index/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Alphabetical analytical subject index keyed to §§ 1–699, terminal blank leaf, and the 2007 Dover back cover (Folios 0329–0334, pp. 310–[back cover]).",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/back-index/hero.svg",
       "image_alt": "Triangle ABC with circumcircle, angle bisectors concurring at incenter I, incircle, and contact radii IX, IY, IZ",
+      "media_style": "vector",
       "bib": {
         "pages": "310–[back cover]"
       },
@@ -910,6 +912,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/back-index/index-subject-index/hero.svg",
       "image_alt": "Triangle ABC with circumcircle, angle bisectors concurring at incenter I, incircle, and contact radii IX, IY, IZ",
+      "media_style": "vector",
       "bib": {
         "pages": "310–313"
       },
@@ -974,8 +977,8 @@
       "title": "§ 1. Notation",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/a-preliminaries/001-notation/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "We shall frequently denote by:",
-      "description_source": "fallback",
+      "description": "Standard symbolic notation for polygon vertices, side lengths, perimeter 2p, altitudes, medians, angle bisectors, circum-/inradii, circles (A, r), and line intersections M = (PQ, RS).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 1. Notation",
       "bib": {
@@ -1025,8 +1028,8 @@
       "title": "§ 2. Basic Constructions",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/a-preliminaries/002-basic-constructions/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Frequent use will be made of the following constructions:",
-      "description_source": "fallback",
+      "description": "Nine foundational Euclidean ruler-and-compass constructions presupposed throughout the treatise, from segment division and fourth/mean proportionals to quadrature and circle tangents.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 2. Basic Constructions",
       "bib": {
@@ -1076,8 +1079,8 @@
       "title": "§ 2. Exercises (1–24)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/a-preliminaries/002-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Twenty-four foundational construction exercises applying § 1 notation and § 2 Euclidean operations to triangles, right triangles, and proportional segment constructions.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 2. Exercises (1–24)",
       "bib": {
@@ -1127,8 +1130,8 @@
       "title": "§ 3. Suggestion",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/a-preliminaries/003-suggestion/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Most of the preceding problems are stated in conventional symbols. It is instructive to state them in words. For instance, Exercise 4 may be stated as follows: Construct a triangle given the base, the corresponding altitude, and one of…",
-      "description_source": "fallback",
+      "description": "Pedagogical counsel urging students to translate symbolic problem statements into full verbal formulations so geometric relations remain concrete and memorable.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 3. Suggestion",
       "bib": {
@@ -1164,7 +1167,8 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/a-preliminaries/hero.svg",
-      "image_alt": "Exact symbolic diagram of segment AB divided harmonically by C and D with Apollonian circle on diameter CD and orthogonal bisectors MC, MD",
+      "image_alt": "Calibrated Fig. 3 diagram illustrating foundational straightedge-and-compass proportional constructions",
+      "media_style": "vector",
       "bib": {
         "pages": "1, 2"
       },
@@ -1183,7 +1187,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/a-preliminaries/hero.svg",
-      "image_alt": "Exact symbolic diagram of segment AB divided harmonically by C and D with Apollonian circle on diameter CD and orthogonal bisectors MC, MD",
+      "image_alt": "Calibrated Fig. 3 diagram illustrating foundational straightedge-and-compass proportional constructions",
       "labels": [
         "ch01-a-preliminaries-summary"
       ]
@@ -1213,8 +1217,8 @@
       "title": "§ 4. Analytic Method",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/b-general-method/004-analytic-method/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Some construction problems are direct applications of known propositions and their solutions are almost immediately apparent. Example: Construct an equilateral triangle.",
-      "description_source": "fallback",
+      "description": "Pappus’s four-stage discovery procedure for ruler-and-compass problems—Analysis, Construction, Proof, and Discussion (diorismos)—tracing assumed configurations back to known data.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 4. Analytic Method",
       "bib": {
@@ -1534,8 +1538,8 @@
       "title": "§ 10. Exercises (1–14)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/b-general-method/010-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Through a given point to draw a line making equal angles with the sides of a given angle.",
-      "description_source": "fallback",
+      "description": "Fourteen construction exercises applying the four-part analytic method to lines, circles, parallelograms, and triangles with prescribed intercepts, angles, and chords.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 10. Exercises (1–14)",
       "bib": {
@@ -1585,8 +1589,8 @@
       "title": "§ 10. Suggestions",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/b-general-method/010-suggestions/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "The figure for the analysis may be drawn freehand and the given elements arranged as conveniently as possible to give a correct idea of the problem and to exhibit the existing interrelations between the elements involved.",
-      "description_source": "fallback",
+      "description": "Practical drafting and reasoning guidelines for executing the four-part analytic method cleanly, separating freehand analysis sketches from rigorous constructions and discussions.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 10. Suggestions",
       "bib": {
@@ -1622,7 +1626,8 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/b-general-method/hero.svg",
-      "image_alt": "Calibrated Fig. 6 diagram illustrating Pappus's four-part analytic construction method",
+      "image_alt": "Calibrated Fig. 7 diagram illustrating Pappus's four-part analytic construction method and full discussion",
+      "media_style": "vector",
       "bib": {
         "pages": "3, 4, 5, 6, 7, 8, 9, 10, 11"
       },
@@ -1641,7 +1646,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/b-general-method/hero.svg",
-      "image_alt": "Calibrated Fig. 6 diagram illustrating Pappus's four-part analytic construction method",
+      "image_alt": "Calibrated Fig. 7 diagram illustrating Pappus's four-part analytic construction method and full discussion",
       "labels": [
         "ch01-b-general-method-summary"
       ]
@@ -1671,8 +1676,8 @@
       "title": "§ 11. Exercises (1–4)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/c-geometric-loci/011-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "A variable parallel to the base BC of a triangle ABC meets AB, AC in D, E. Show that the locus of the point M = (BE, CD) is a straight line.",
-      "description_source": "fallback",
+      "description": "Four locus-determination exercises tracing cross-join intersections, variable secants, and midpoint paths derived from the twelve fundamental loci of § 11.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 11. Exercises (1–4)",
       "bib": {
@@ -1722,11 +1727,12 @@
       "title": "§ 11. Important Loci",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/c-geometric-loci/011-important-loci/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "In a great many cases the solution of a geometric problem depends upon the finding of a point which satisfies certain conditions. For instance, in order to draw a circle passing through three given points, it is necessary to find a point…",
-      "description_source": "fallback",
+      "description": "The method of intersecting geometric loci and catalog of twelve fundamental linear and circular loci—including mediators, angle bisectors, capable arcs, and the Apollonian circle.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/c-geometric-loci/011-important-loci/locus-07/0031.g1.svg",
-      "image_alt": "Fig. 8 — Capable arc AMB on chord AB with tangent AT making angle BAT = angle AMB",
+      "image_alt": "§ 11. Important Loci",
+      "media_style": "vector",
       "bib": {
         "pages": "11, 12, 13, 14, 15, 16, 17"
       },
@@ -2509,8 +2515,8 @@
       "title": "§ 14. Exercises (1–23)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/c-geometric-loci/014-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Twenty-three locus-intersection constructions spanning triangles, circles, proportional distances, tangency conditions, and chord-midpoint constraints.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 14. Exercises (1–23)",
       "bib": {
@@ -2601,6 +2607,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/c-geometric-loci/hero.svg",
       "image_alt": "Calibrated Fig. 11 diagram of the Apollonian circle on harmonic diameter CD",
+      "media_style": "vector",
       "bib": {
         "pages": "11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21"
       },
@@ -2635,7 +2642,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/hero.svg",
-      "image_alt": "Exact symbolic diagram of segment AB divided harmonically by C and D with Apollonian circle on diameter CD and orthogonal bisectors MC, MD",
+      "image_alt": "Calibrated Fig. 6 diagram illustrating the analytic construction of a square through four given points",
       "bib": {
         "pages": "1–33"
       },
@@ -2722,8 +2729,8 @@
       "title": "§ 16. Exercises (1–2)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/016-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Two triangle constructions applying the perimeter-unfolded auxiliary triangle AEF (§§ 15–16) to perimeter 2p paired with angles and altitudes.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 16. Exercises (1–2)",
       "bib": {
@@ -2773,8 +2780,8 @@
       "title": "§ 16. Remark",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/016-remark/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "The angles of the triangle AEF are simply expressed in terms of the angles of ABC, and one of the altitudes of AEF belongs to ABC. These relations afford a simple way of solving the following problems.",
-      "description_source": "fallback",
+      "description": "Structural observation on the perimeter-unfolded auxiliary triangle AEF of § 15, showing how its angles B/2, C/2, and 90° + A/2 unlock further perimeter-given triangle constructions.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 16. Remark",
       "bib": {
@@ -2824,8 +2831,8 @@
       "title": "§ 17. Exercises (1–9)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/017-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Nine triangle constructions deploying the side-sum auxiliary triangle BCD (§ 17) to combine b + c with sides, angles, altitudes, and medians.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 17. Exercises (1–9)",
       "bib": {
@@ -2929,8 +2936,8 @@
       "title": "§ 18. Exercises (1–6)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/018-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Six triangle constructions applying the side-difference auxiliary triangle BCD (§ 18) to combine b − c with base, angles, altitudes, and angle bisectors.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 18. Exercises (1–6)",
       "bib": {
@@ -3034,8 +3041,8 @@
       "title": "§ 19. Exercises (1–3)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/019-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Three triangle constructions exploiting the companion side-difference auxiliary triangle BCE (§ 19) with side difference b − c, altitude h_c, and angles.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 19. Exercises (1–3)",
       "bib": {
@@ -3193,8 +3200,8 @@
       "title": "§ 21. Definition",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/021-definition/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "The right triangle BGH involves the elements:",
-      "description_source": "fallback",
+      "description": "Formal definition of a geometric datum—a triad of triangle elements such as (b + c, h_b + h_c, A) in right triangle BGH where any two elements uniquely determine the third.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 21. Definition",
       "bib": {
@@ -3244,8 +3251,8 @@
       "title": "§ 21. Exercises (1–6)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/021-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Six triangle constructions applying the altitude-sum datum (b + c, h_b + h_c, A) of §§ 20–21 alongside angles, sides, and perimeter.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 21. Exercises (1–6)",
       "bib": {
@@ -3295,8 +3302,8 @@
       "title": "§ 22. Exercises (1–4)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/022-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Four triangle constructions applying the altitude-difference datum (b − c, h_c − h_b, A) of § 22 paired with angles, sides, and perimeter.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 22. Exercises (1–4)",
       "bib": {
@@ -3400,8 +3407,8 @@
       "title": "Supplementary Exercises (1–16)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/022-supplementary-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Through a given point to draw a circle tangent to two given parallel lines.",
-      "description_source": "fallback",
+      "description": "Sixteen challenging multi-step constructions synthesizing Chapter I’s analytic method, geometric loci, and indirect-element auxiliary triangles.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "Supplementary Exercises (1–16)",
       "bib": {
@@ -3438,6 +3445,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/d-indirect-elements/hero.svg",
       "image_alt": "Calibrated Fig. 21 diagram of auxiliary right triangle BGH for indirect elements",
+      "media_style": "vector",
       "bib": {
         "pages": "21, 22, 23, 24, 25, 26, 27, 28, 29"
       },
@@ -3469,10 +3477,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Foundational treatise on synthetic ruler-and-compass problem solving (§§ 1–22, Folios 0020–0052, pp. 1–33): notation and basic constructions, Pappus’s four-part analytic method, twelve fundamental geometric loci, auxiliary-triangle…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/hero.svg",
-      "image_alt": "Exact symbolic diagram of segment AB divided harmonically by C and D with Apollonian circle on diameter CD and orthogonal bisectors MC, MD",
+      "image_alt": "Calibrated Fig. 6 diagram illustrating the analytic construction of a square through four given points",
+      "media_style": "vector",
       "bib": {
         "pages": "1–33"
       },
@@ -3506,8 +3515,8 @@
       "title": "Constructions (1–27)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/review-exercises/01-constructions/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "In a given circle to draw a diameter such that it shall subtend a given angle at a given point.",
-      "description_source": "fallback",
+      "description": "Twenty-seven comprehensive Chapter I review constructions spanning circles, inscribed polygons, triangles, and quadrilaterals.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "Constructions (1–27)",
       "bib": {
@@ -3557,8 +3566,8 @@
       "title": "Propositions (28–58)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/review-exercises/02-propositions/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "The circle through the vertices A, B, C of a parallelogram ABCD meets DA, DC in the points A', C'. Prove that A'D : A'C' = A'C : A'B.",
-      "description_source": "fallback",
+      "description": "Thirty-one deductive Chapter I review theorems (Exercises 28–58), including Euclidean quadratic identities, equilateral-triangle circumcircle sums, and Blanchet’s theorem.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "Propositions (28–58)",
       "bib": {
@@ -3608,8 +3617,8 @@
       "title": "Loci (59–67)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/review-exercises/03-loci/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "A, B, C, D are fixed points on a circle (O). The lines joining C, D to a variable point P meet (O) again in Q, R. Find the locus of the second point of intersection S of the two circles PQB, PRA.",
-      "description_source": "fallback",
+      "description": "Nine advanced Chapter I review locus investigations (Exercises 59–67) tracking variable chords, moving circles, proportional transversals, and fixed-point envelopes.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "Loci (59–67)",
       "bib": {
@@ -3646,6 +3655,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/review-exercises/hero.svg",
       "image_alt": "Calibrated Fig. 16 diagram of secants from a circle intercepting proportional segments",
+      "media_style": "vector",
       "bib": {
         "pages": "29, 30, 31, 32, 33"
       },
@@ -3680,7 +3690,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch01-geometric-constructions/hero.svg",
-      "image_alt": "Exact symbolic diagram of segment AB divided harmonically by C and D with Apollonian circle on diameter CD and orthogonal bisectors MC, MD",
+      "image_alt": "Calibrated Fig. 6 diagram illustrating the analytic construction of a square through four given points",
       "labels": [
         "ch01-geometric-constructions-summary"
       ]
@@ -3697,6 +3707,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch02-similitude-and-homothecy/a-similitude/hero.svg",
       "image_alt": "Triangle ABC with prototype dashed square P0 Q0 R0 S0 scaled by ray BQ0 into inscribed square PQRS",
+      "media_style": "vector",
       "bib": {
         "pages": "34–38"
       },
@@ -3732,6 +3743,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch02-similitude-and-homothecy/b-homothecy/hero.svg",
       "image_alt": "Two unequal circles O, O' with parallel radii, external center of similitude S, internal center S', and dashed circle of similitude",
+      "media_style": "vector",
       "bib": {
         "pages": "38–52"
       },
@@ -3782,10 +3794,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch02-similitude-and-homothecy/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Transformational construction and proof via similitude and homothecy (§§ 23–53, Folios 0053–0071, pp. 34–52): homothetic figures, direct and inverse centers of similitude of two circles, the circle of similitude, and the pantograph.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch02-similitude-and-homothecy/hero.svg",
       "image_alt": "Two unequal circles O, O' with parallel radii, external center of similitude S, internal center S', and dashed circle of similitude",
+      "media_style": "vector",
       "bib": {
         "pages": "34–52"
       },
@@ -3890,8 +3903,8 @@
       "title": "§ 55. Remark I",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/055-remark-i/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "To avoid ambiguity the statement of the problem should indicate whether the segments of AB proportional to p and q shall be adjacent to A and B, respectively, as is the case of the figure, or to B and A. Otherwise there is another pair of…",
-      "description_source": "fallback",
+      "description": "Resolves endpoint-ordering symmetry in segment division (§ 54), showing that an unordered ratio p : q yields two symmetric pairs of internal and external division points on AB.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/055-remark-i/0072.g1.svg",
       "image_alt": "Fig. 39 — Internal and external division of segment AB in ratio p : q via parallel lines AF and GBH",
@@ -3944,8 +3957,8 @@
       "title": "§ 56. Remark II",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/056-remark-ii/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "If p > q, we have AC > CB and AD > DB, so that the midpoint M of AB lies outside the segment CD. The same relative position of the points M, C, D prevails, if p < q.",
-      "description_source": "fallback",
+      "description": "Positional analysis of segment midpoint M relative to internal and external division points C, D, showing how ratio p : q governs which endpoint lies nearer to C and D.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/056-remark-ii/0072.g1.svg",
       "image_alt": "Fig. 39 — Internal and external division of segment AB in ratio p : q via parallel lines AF and GBH",
@@ -4103,8 +4116,8 @@
       "title": "§ 59. Definitions",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/059-definitions/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Instead of saying that the points C, D (§ 57) divide the segment AB internally and externally in the same ratio, we shall sometimes say that the points C, D divide the segment AB harmonically, or that the points C, D separate the points…",
-      "description_source": "fallback",
+      "description": "Canonical definitions of harmonic division, harmonic conjugates, and harmonic segment pairs (A, B; C, D) dividing one another internally and externally in the same ratio.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/059-definitions/0072.g1.svg",
       "image_alt": "Fig. 39 — Internal and external division of segment AB in ratio p : q via parallel lines AF and GBH",
@@ -4367,8 +4380,8 @@
       "title": "§ 64. Remark I",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/064-remark-i/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "If M, O are the midpoints of the segments AB, CD, we have:",
-      "description_source": "fallback",
+      "description": "Derives the exact distance MO between midpoints M of AB and O of CD for harmonic conjugates generated by ratio p : q on segment AB = a.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/064-remark-i/0072.g1.svg",
       "image_alt": "Fig. 39 — Internal and external division of segment AB in ratio p : q via parallel lines AF and GBH",
@@ -4421,8 +4434,8 @@
       "title": "§ 65. Remark II",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/065-remark-ii/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "The point M lies outside the segment CD (§ 56).",
-      "description_source": "fallback",
+      "description": "Positional corollary confirming that the midpoint M of segment AB lies strictly outside the harmonic conjugate segment CD whenever p ≠ q.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/065-remark-ii/0072.g1.svg",
       "image_alt": "Fig. 39 — Internal and external division of segment AB in ratio p : q via parallel lines AF and GBH",
@@ -4525,8 +4538,8 @@
       "title": "§ 67. Exercises (1–3)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/067-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Place two segments, of given lengths, on the same line so that they shall be harmonic. Hint. Use § 66.",
-      "description_source": "fallback",
+      "description": "Three exercises applying harmonic division, midpoint-distance relations, and quadratic segment constructions (§§ 54–67) to collinear harmonic segments.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 67. Exercises (1–3)",
       "bib": {
@@ -4617,6 +4630,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/hero.svg",
       "image_alt": "Calibrated Fig. 39 diagram of harmonic division of segment AB via parallel lines",
+      "media_style": "vector",
       "bib": {
         "pages": "53, 54, 55, 56, 57"
       },
@@ -4875,8 +4889,8 @@
       "title": "§ 72. Exercises (1–15)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/b-the-circumcircle/072-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Fifteen triangle-construction exercises combining the circumcircle datum (a, A, R) with side sums, differences, ratios, products, and sums of squares.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 72. Exercises (1–15)",
       "bib": {
@@ -5247,8 +5261,8 @@
       "title": "§ 78. Exercises (1–6)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/b-the-circumcircle/078-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Six triangle-construction exercises applying the circumdiameter, altitude, internal angle bisector, and median theorems of §§ 73–78.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 78. Exercises (1–6)",
       "bib": {
@@ -5622,8 +5636,8 @@
       "title": "§ 84. Exercises (1–10)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/b-the-circumcircle/084-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Ten circumcircle exercises applying the bisector–arc-midpoint apparatus and Problem of Pappus (§§ 79–84), including equal internal-and-external bisector criteria.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 84. Exercises (1–10)",
       "bib": {
@@ -5832,8 +5846,8 @@
       "title": "§ 86. Exercises (1–4)",
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/b-the-circumcircle/086-exercises/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Construct a triangle, given:",
-      "description_source": "fallback",
+      "description": "Four concluding circumcircle exercises exploiting the side-product formula bc = 2Rh_a (§ 85) and area relation abc = 4RS (§ 86).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "§ 86. Exercises (1–4)",
       "bib": {
@@ -5870,6 +5884,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/b-the-circumcircle/hero.svg",
       "image_alt": "Calibrated Fig. 44 diagram of triangle ABC in its circumcircle with altitude, bisector, median, and circumdiameter",
+      "media_style": "vector",
       "bib": {
         "pages": "57, 58, 59, 60, 61, 62, 63, 64, 65"
       },
@@ -6010,6 +6025,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/c-medians/hero.svg",
       "image_alt": "Calibrated Fig. 47 diagram of triangle ABC with medians meeting at centroid G",
+      "media_style": "vector",
       "bib": {
         "pages": "65"
       },
@@ -6064,6 +6080,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/d-a-tritangent-circles-a-bisectors/hero.svg",
       "image_alt": "Triangle ABC with circumcircle, angle bisectors concurring at incenter I, incircle, and contact radii IX, IY, IZ",
+      "media_style": "vector",
       "bib": {
         "pages": "72–73"
       },
@@ -6099,6 +6116,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/d-b-tritangent-circles-b-tritangent-centers/hero.svg",
       "image_alt": "Triangle ABC with circumcircle, angle bisectors concurring at incenter I, incircle, and contact radii IX, IY, IZ",
+      "media_style": "vector",
       "bib": {
         "pages": "73–78"
       },
@@ -6134,6 +6152,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/d-c-tritangent-circles-c-tritangent-radii/hero.svg",
       "image_alt": "Triangle ABC with circumcircle, angle bisectors concurring at incenter I, incircle, and contact radii IX, IY, IZ",
+      "media_style": "vector",
       "bib": {
         "pages": "78–87"
       },
@@ -6169,6 +6188,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/d-d-tritangent-circles-d-points-of-contact/hero.svg",
       "image_alt": "Triangle ABC with circumcircle, angle bisectors concurring at incenter I, incircle, and contact radii IX, IY, IZ",
+      "media_style": "vector",
       "bib": {
         "pages": "87–94"
       },
@@ -6204,6 +6224,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/e-a-altitudes-a-the-orthocenter/hero.svg",
       "image_alt": "Triangle ABC with altitudes AD, BE, CF meeting at orthocenter H, reflection H' on circumcircle, and Euler line OGH",
+      "media_style": "vector",
       "bib": {
         "pages": "94–97"
       },
@@ -6239,6 +6260,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/e-b-altitudes-b-the-orthic-triangle/hero.svg",
       "image_alt": "Acute triangle ABC with altitudes AD, BE, CF meeting at H, highlighted orthic triangle DEF, and circumscribed nine-point circle",
+      "media_style": "vector",
       "bib": {
         "pages": "97–100"
       },
@@ -6274,6 +6296,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/e-c-altitudes-c-the-euler-line/hero.svg",
       "image_alt": "Triangle ABC with altitudes AD, BE, CF meeting at orthocenter H, reflection H' on circumcircle, and Euler line OGH",
+      "media_style": "vector",
       "bib": {
         "pages": "101–102"
       },
@@ -6309,6 +6332,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/f-the-nine-point-circle/hero.svg",
       "image_alt": "Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe",
+      "media_style": "vector",
       "bib": {
         "pages": "103–108"
       },
@@ -6344,6 +6368,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/g-the-orthocentric-quadrilateral/hero.svg",
       "image_alt": "Triangle ABC with altitudes AD, BE, CF meeting at orthocenter H, reflection H' on circumcircle, and Euler line OGH",
+      "media_style": "vector",
       "bib": {
         "pages": "109–115"
       },
@@ -6375,10 +6400,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Classical synthetic geometry of the triangle (§§ 54–239, Folios 0072–0142, pp. 53–123): harmonic preliminaries, circumcircle and the Problem of Pappus (§§ 54–86), medians and centroid (§§ 87–110), tritangent circles, orthocenter and…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/hero.svg",
       "image_alt": "Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe",
+      "media_style": "vector",
       "bib": {
         "pages": "53–123"
       },
@@ -6399,6 +6425,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/review-miscellaneous-exercises/hero.svg",
       "image_alt": "Triangle ABC with circumcircle, angle bisectors concurring at incenter I, incircle, and contact radii IX, IY, IZ",
+      "media_style": "vector",
       "bib": {
         "pages": "115–123"
       },
@@ -6450,6 +6477,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch04-the-quadrilateral/a-the-general-quadrilateral/hero.svg",
       "image_alt": "Cyclic quadrilateral ABCD inscribed in circle O with diagonals AC, BD and Varignon midpoint parallelogram EFGH",
+      "media_style": "vector",
       "bib": {
         "pages": "124–127"
       },
@@ -6485,6 +6513,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch04-the-quadrilateral/b-the-cyclic-quadrilateral/hero.svg",
       "image_alt": "Cyclic quadrilateral ABCD inscribed in circle O with diagonals AC, BD and Varignon midpoint parallelogram EFGH",
+      "media_style": "vector",
       "bib": {
         "pages": "127–135"
       },
@@ -6520,6 +6549,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch04-the-quadrilateral/c-other-quadrilaterals/hero.svg",
       "image_alt": "Cyclic quadrilateral ABCD inscribed in circle O with diagonals AC, BD and Varignon midpoint parallelogram EFGH",
+      "media_style": "vector",
       "bib": {
         "pages": "135–139"
       },
@@ -6570,10 +6600,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch04-the-quadrilateral/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Synthetic theory of four-sided figures newly added in the 1952 Second Edition (§§ 240–281, Folios 0143–0158, pp. 124–139): Varignon’s parallelogram, Euler’s diagonal-midpoint identity, cyclic quadrilaterals, Ptolemy’s and Brahmagupta’s…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch04-the-quadrilateral/hero.svg",
       "image_alt": "Cyclic quadrilateral ABCD inscribed in circle O with diagonals AC, BD and Varignon midpoint parallelogram EFGH",
+      "media_style": "vector",
       "bib": {
         "pages": "124–139"
       },
@@ -6625,10 +6656,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch05-the-simson-line/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Pedal projections from the circumcircle onto the sidelines of a triangle (§§ 282–305, Folios 0159–0169, pp. 140–150): the Wallace–Simson collinearity criterion, bisection of the orthocenter segment on the nine-point circle, and angular…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch05-the-simson-line/hero.svg",
       "image_alt": "Triangle ABC with circumcircle point P, orthogonal projections X, Y, Z collinear on the Wallace-Simson line, and midpoint M of PH",
+      "media_style": "vector",
       "bib": {
         "pages": "140–150"
       },
@@ -6649,6 +6681,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch05-the-simson-line/main-the-simson-line/hero.svg",
       "image_alt": "Triangle ABC with circumcircle point P, orthogonal projections X, Y, Z collinear on the Wallace-Simson line, and midpoint M of PH",
+      "media_style": "vector",
       "bib": {
         "pages": "140–150"
       },
@@ -6700,6 +6733,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch06-transversals/a-introductory/hero.svg",
       "image_alt": "Triangle ABC with concurrent cevians AX, BY, CZ at Gergonne point Ge and Menelaus transversal UZY",
+      "media_style": "vector",
       "bib": {
         "pages": "151–152"
       },
@@ -6735,6 +6769,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch06-transversals/b-stewart-s-theorem/hero.svg",
       "image_alt": "Triangle ABC with concurrent cevians AX, BY, CZ at Gergonne point Ge and Menelaus transversal UZY",
+      "media_style": "vector",
       "bib": {
         "pages": "152–153"
       },
@@ -6770,6 +6805,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch06-transversals/c-menelaus-theorem/hero.svg",
       "image_alt": "Triangle ABC with concurrent cevians AX, BY, CZ at Gergonne point Ge and Menelaus transversal UZY",
+      "media_style": "vector",
       "bib": {
         "pages": "153–158"
       },
@@ -6824,6 +6860,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch06-transversals/d-ceva-s-theorem/hero.svg",
       "image_alt": "Triangle ABC with concurrent cevians AX, BY, CZ at Gergonne point Ge and Menelaus transversal UZY",
+      "media_style": "vector",
       "bib": {
         "pages": "158–165"
       },
@@ -6855,10 +6892,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch06-transversals/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Directed segments and signed ratio criteria for collinearity and concurrency (§§ 306–344, Folios 0170–0184, pp. 151–165): Euler’s four-point identity, Stewart’s theorem, Menelaus’s transversal theorem, Ceva’s concurrency theorem, Gergonne…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch06-transversals/hero.svg",
       "image_alt": "Triangle ABC with concurrent cevians AX, BY, CZ at Gergonne point Ge and Menelaus transversal UZY",
+      "media_style": "vector",
       "bib": {
         "pages": "151–165"
       },
@@ -6910,10 +6948,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch07-harmonic-division/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Projective and metric theory of harmonic ranges and pencils (§§ 345–357, Folios 0185–0190, pp. 166–171): harmonic conjugates, perspectivity invariance of harmonic pencils, complete quadrangles and quadrilaterals, and the Gauss–Newton…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch07-harmonic-division/hero.svg",
       "image_alt": "Complete quadrangle KLMN whose sides meet line AB in harmonic conjugates A, C, B, D",
+      "media_style": "vector",
       "bib": {
         "pages": "166–171"
       },
@@ -6934,6 +6973,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch07-harmonic-division/main-harmonic-ranges-pencils-and-complete-quadrangles/hero.svg",
       "image_alt": "Complete quadrangle KLMN whose sides meet line AB in harmonic conjugates A, C, B, D",
+      "media_style": "vector",
       "bib": {
         "pages": "166–171"
       },
@@ -6985,6 +7025,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/a-inverse-points/hero.svg",
       "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "media_style": "vector",
       "bib": {
         "pages": "172–174"
       },
@@ -7020,6 +7061,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/b-orthogonal-circles/hero.svg",
       "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "media_style": "vector",
       "bib": {
         "pages": "174–177"
       },
@@ -7055,6 +7097,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/c-poles-and-polars/hero.svg",
       "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "media_style": "vector",
       "bib": {
         "pages": "177–184"
       },
@@ -7109,6 +7152,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/d-centers-of-similitude/hero.svg",
       "image_alt": "Two unequal circles O, O' with parallel radii, external center of similitude S, internal center S', and dashed circle of similitude",
+      "media_style": "vector",
       "bib": {
         "pages": "184–190"
       },
@@ -7143,7 +7187,8 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/e-power-of-a-point-with-respect-to-a-circle/hero.svg",
-      "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "image_alt": "Calibrated Fig. 40b diagram illustrating the tangent-secant power product with respect to a circle",
+      "media_style": "vector",
       "bib": {
         "pages": "190–194"
       },
@@ -7162,7 +7207,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/e-power-of-a-point-with-respect-to-a-circle/hero.svg",
-      "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "image_alt": "Calibrated Fig. 40b diagram illustrating the tangent-secant power product with respect to a circle",
       "labels": [
         "ch08-circles-e-power-of-a-point-with-respect-to-a-circle-summary"
       ]
@@ -7178,7 +7223,8 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/f-radical-axis-of-two-circles/hero.svg",
-      "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "image_alt": "Calibrated Fig. 12 diagram of the perpendicular locus generalizing to the radical axis of two circles",
+      "media_style": "vector",
       "bib": {
         "pages": "194–201"
       },
@@ -7197,7 +7243,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/f-radical-axis-of-two-circles/hero.svg",
-      "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "image_alt": "Calibrated Fig. 12 diagram of the perpendicular locus generalizing to the radical axis of two circles",
       "labels": [
         "ch08-circles-f-radical-axis-of-two-circles-summary"
       ]
@@ -7214,6 +7260,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/g-coaxal-circles/hero.svg",
       "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "media_style": "vector",
       "bib": {
         "pages": "201–217"
       },
@@ -7249,6 +7296,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/h-three-circles/hero.svg",
       "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "media_style": "vector",
       "bib": {
         "pages": "217–222"
       },
@@ -7284,6 +7332,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/i-the-problem-of-apollonius/hero.svg",
       "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "media_style": "vector",
       "bib": {
         "pages": "222–229"
       },
@@ -7315,10 +7364,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Comprehensive geometry of one, two, and three circles (§§ 358–517, Folios 0191–0248, pp. 172–229): inverse points, orthogonal circles, poles and polars, Monge’s similitude axes, power and radical axis, coaxal pencils, Casey’s theorem, and…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch08-circles/hero.svg",
       "image_alt": "Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'",
+      "media_style": "vector",
       "bib": {
         "pages": "172–229"
       },
@@ -7370,10 +7420,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch09-inversion/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Conformal transformation by reciprocal radii (§§ 518–546, Folios 0249–0262, pp. 230–243): images of lines and circles, Peaucellier’s straight-line linkage, and inversion proofs of Ptolemy’s theorem, Steiner’s porism, and Feuerbach’s…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch09-inversion/hero.svg",
       "image_alt": "Circle of inversion centered at O mapping inner circle AB onto outer circle BA' with collinear inverse pair P, P'",
+      "media_style": "vector",
       "bib": {
         "pages": "230–243"
       },
@@ -7394,6 +7445,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch09-inversion/main-theory-and-applications-of-circular-inversion/hero.svg",
       "image_alt": "Circle of inversion centered at O mapping inner circle AB onto outer circle BA' with collinear inverse pair P, P'",
+      "media_style": "vector",
       "bib": {
         "pages": "230–243"
       },
@@ -7445,6 +7497,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/a-poles-and-polars-with-respect-to-a-triangle/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "244–247"
       },
@@ -7480,6 +7533,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/b-a-lemoine-geometry-a-symmedians/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "247–252"
       },
@@ -7515,6 +7569,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/b-b-lemoine-geometry-b-the-lemoine-point/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "252–257"
       },
@@ -7550,6 +7605,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/b-c-lemoine-geometry-c-the-lemoine-circles/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "257–260"
       },
@@ -7585,6 +7641,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/c-the-apollonian-circles/hero.svg",
       "image_alt": "Exact symbolic diagram of segment AB divided harmonically by C and D with Apollonian circle on diameter CD and orthogonal bisectors MC, MD",
+      "media_style": "vector",
       "bib": {
         "pages": "260–267"
       },
@@ -7639,6 +7696,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/d-isogonal-lines/hero.svg",
       "image_alt": "Acute triangle ABC with altitudes AD, BE, CF meeting at H, highlighted orthic triangle DEF, and circumscribed nine-point circle",
+      "media_style": "vector",
       "bib": {
         "pages": "267–274"
       },
@@ -7674,6 +7732,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/e-a-brocard-geometry-a-brocard-points/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "274–279"
       },
@@ -7709,6 +7768,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/e-b-brocard-geometry-b-brocard-circle/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "279–284"
       },
@@ -7744,6 +7804,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/f-tucker-circles/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "284–287"
       },
@@ -7779,6 +7840,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/g-the-orthopole/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "287–291"
       },
@@ -7810,10 +7872,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Late-nineteenth-century triangle geometry (§§ 547–699, Folios 0263–0313, pp. 244–294): trilinear poles and polars, symmedians and the Lemoine point, Lemoine circles, Apollonian circles and isodynamic points, isogonal conjugates, Brocard…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "244–[294]"
       },
@@ -7850,6 +7913,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/ch10-recent-geometry-of-the-triangle/supplementary-exercises-blank-verso/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "291–[294]"
       },
@@ -8190,7 +8254,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/frontmatter/hero.svg",
-      "image_alt": "Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe",
+      "image_alt": "Calibrated Fig. 45 diagram showing triangle ABC, its circumcircle, and perpendicular internal and external angle bisectors",
       "bib": {
         "pages": "[cover]–[xx]"
       },
@@ -8206,10 +8270,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/frontmatter/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Nineteen archival frontmatter folios (0001–0019, pp. [cover]–[xx]) framing Nathan Altshiller-Court’s 1952 Second Edition: the Dover cover, title and copyright pages, dedication, 1952 Preface and Acknowledgments, analytical Table of…",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/frontmatter/hero.svg",
-      "image_alt": "Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe",
+      "image_alt": "Calibrated Fig. 45 diagram showing triangle ABC, its circumcircle, and perpendicular internal and external angle bisectors",
+      "media_style": "vector",
       "bib": {
         "pages": "[cover]–[xx]"
       },
@@ -8229,7 +8294,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/frontmatter/hero.svg",
-      "image_alt": "Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe",
+      "image_alt": "Calibrated Fig. 45 diagram showing triangle ABC, its circumcircle, and perpendicular internal and external angle bisectors",
       "labels": [
         "frontmatter-summary"
       ]
@@ -8319,6 +8384,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/historical-and-bibliographical-notes/bibkey-abbreviations-a-books-b-periodicals/hero.svg",
       "image_alt": "Exact symbolic diagram of segment AB divided harmonically by C and D with Apollonian circle on diameter CD and orthogonal bisectors MC, MD",
+      "media_style": "vector",
       "bib": {
         "pages": "295–296"
       },
@@ -8353,7 +8419,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/historical-and-bibliographical-notes/hero.svg",
-      "image_alt": "Triangle ABC with altitudes AD, BE, CF meeting at orthocenter H, reflection H' on circumcircle, and Euler line OGH",
+      "image_alt": "Calibrated Fig. 46 diagram of the classical Problem of Pappus linking ancient Greek analysis to modern synthetic geometry",
       "bib": {
         "pages": "295–309"
       },
@@ -8369,10 +8435,11 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/historical-and-bibliographical-notes/",
       "kicker": "GEOMETOR • altshiller-court",
       "description": "Altshiller-Court’s historiographical apparatus (Folios 0314–0328, pp. 295–309): abbreviations of foundational treatises and periodicals, article-by-article historical attributions spanning §§ 4–697, and the alphabetical List of Names.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/historical-and-bibliographical-notes/hero.svg",
-      "image_alt": "Triangle ABC with altitudes AD, BE, CF meeting at orthocenter H, reflection H' on circumcircle, and Euler line OGH",
+      "image_alt": "Calibrated Fig. 46 diagram of the classical Problem of Pappus linking ancient Greek analysis to modern synthetic geometry",
+      "media_style": "vector",
       "bib": {
         "pages": "295–309"
       },
@@ -8393,6 +8460,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/historical-and-bibliographical-notes/names-list-of-names/hero.svg",
       "image_alt": "Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK",
+      "media_style": "vector",
       "bib": {
         "pages": "307–309"
       },
@@ -8428,6 +8496,7 @@
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/historical-and-bibliographical-notes/notes-historical-and-bibliographical-notes/hero.svg",
       "image_alt": "Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe",
+      "media_style": "vector",
       "bib": {
         "pages": "296–306"
       },
@@ -8462,7 +8531,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image": "https://geometor.github.io/altshiller-court/college_geometry/historical-and-bibliographical-notes/hero.svg",
-      "image_alt": "Triangle ABC with altitudes AD, BE, CF meeting at orthocenter H, reflection H' on circumcircle, and Euler line OGH",
+      "image_alt": "Calibrated Fig. 46 diagram of the classical Problem of Pappus linking ancient Greek analysis to modern synthetic geometry",
       "labels": [
         "historical-and-bibliographical-notes-summary"
       ]
@@ -8475,12 +8544,13 @@
       "url": "https://geometor.github.io/altshiller-court/college_geometry/",
       "subtitle": "An Introduction to the Modern Geometry of the Triangle and the Circle",
       "kicker": "GEOMETOR • altshiller-court",
-      "hero_kicker": "1952 · Second Edition, Revised and Enlarged",
-      "description": "Published as a hierarchical Book Codex (Book → Chapters → Sections → Items) with one article, problem, locus, or exercise set per page, inline .euclid-graphic interactive diagrams, marginal .. folio:: milestones, and companion Commentary…",
-      "description_source": "fallback",
+      "hero_kicker": "Second Edition · 1952 (Dover 2007) · 10 Chapters · 699 Articles · 334 Folios",
+      "description": "Classic synthetic treatise on the modern geometry of the triangle and the circle—spanning ruler-and-compass constructions, homothecy, the Euler line, nine-point circle, Simson line, transversals, harmonic division, coaxal circles…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
-      "image": "https://geometor.github.io/altshiller-court/college_geometry/frontmatter/hero.svg",
-      "image_alt": "Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe",
+      "image": "https://geometor.github.io/altshiller-court/college_geometry/ch03-properties-of-the-triangle/hero.svg",
+      "image_alt": "College Geometry",
+      "media_style": "vector",
       "facets": {
         "author": "Nathan Altshiller-Court",
         "year": "1952",

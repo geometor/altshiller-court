@@ -7,6 +7,8 @@
 :folios: 0271, 0272, 0273, 0274, 0275, 0276
 :pages: 252–257
 :excerpt: Establishes the concurrency of the three symmedians at the Lemoine (symmedian) point  K = X(6) (§§ 572–587, Grebe  1847; Lemoine 1873 ), the crown jewel of late-nineteenth-century triangle geometry.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-b-b-lemoine-geometry-b-the-lemoine-point:
 

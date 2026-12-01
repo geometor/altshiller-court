@@ -23,6 +23,7 @@ Attributes
 
    geometor.altshiller_court.hero_figures.SYMBOLIC_HERO_BUILDERS
    geometor.altshiller_court.hero_figures.CHAPTER_HERO_KEYS
+   geometor.altshiller_court.hero_figures.CALIBRATED_CHAPTER_HEROES
    geometor.altshiller_court.hero_figures.CALIBRATED_SECTION_HEROES
 
 
@@ -95,6 +96,9 @@ Module Contents
 .. py:data:: CHAPTER_HERO_KEYS
    :type:  dict[str, str]
 
+.. py:data:: CALIBRATED_CHAPTER_HEROES
+   :type:  dict[str, tuple[str, str, str, str]]
+
 .. py:data:: CALIBRATED_SECTION_HEROES
    :type:  dict[tuple[str, str], tuple[str, str, str, str]]
 
@@ -117,6 +121,12 @@ Module Contents
    .. py:method:: write_symbolic_hero(key: str, dest_dir: pathlib.Path, filename: str = 'hero.svg') -> tuple[str, str, str]
 
       Write ``<dest_dir>/<filename>`` and return ``(filename, caption, alt)``.
+
+
+
+   .. py:method:: write_chapter_hero(chapter_slug: str, dest_dir: pathlib.Path, filename: str = 'hero.svg') -> tuple[str, str, str]
+
+      Emit calibrated folio SVG if configured for ``chapter_slug``, else exact symbolic hero.
 
 
 

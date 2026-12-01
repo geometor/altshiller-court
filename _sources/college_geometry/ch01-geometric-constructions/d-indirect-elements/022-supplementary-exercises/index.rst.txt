@@ -7,6 +7,7 @@
 :page: 28
 :folios: 0047, 0048
 :pages: 28, 29
+:excerpt: Sixteen challenging multi-step constructions synthesizing Chapter I's analytic method, geometric loci, and indirect-element auxiliary triangles.
 
 .. _ch01-supplementary-exercises:
 
