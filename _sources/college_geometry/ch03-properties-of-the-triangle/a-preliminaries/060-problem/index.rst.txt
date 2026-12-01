@@ -13,9 +13,6 @@
 § 60. Problem
 =============
 
-.. folio:: 0074
-   :page: 55
-
 .. enunciation::
 
    *Given three collinear points* :g:`A <0072.g1:A>`\ *,* :g:`B <0072.g1:B>`\ *,* :g:`C <0072.g1:C>`\ *, construct the* :term:`*harmonic conjugate* <harmonic-division>` :g:`D <0072.g1:D>` *of* :g:`C <0072.g1:C>` *with respect to the points* :g:`A <0072.g1:A>`\ *,* :g:`B <0072.g1:B>`\ *.*
@@ -33,4 +30,5 @@ See :ref:`Commentary on § 60. Problem <ch03-art-060-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -13,9 +13,6 @@
 § 18. Problem
 =============
 
-.. folio:: 0042
-   :page: 23
-
 .. enunciation::
 
    *Construct a* :g:`triangle <0043.g1:< A B C >>` *given the* :g:`base <0043.g1:/ B C />`\ *, the* :g:`opposite angle <0043.g1:< B A C )>`\ *, and the* :g:`difference of the other two sides <0043.g1:/ D C />` :math:`(a, A, b - c)`.
@@ -25,9 +22,6 @@ Let :g:`ABC <0043.g1:< A B C >>` (Fig. 19) be the required triangle. On :g:`AC <
 .. math::
 
    \angle ADB = \angle ABD = \tfrac{1}{2}(180^\circ - A) = 90^\circ - \tfrac{1}{2}\,A;
-
-.. folio:: 0043
-   :page: 24
 
 hence angle :g:`BDC <0043.g1:< B D C )>` :math:`= 90^\circ + \tfrac{1}{2}\,A`. Thus in the triangle :g:`BCD <0043.g1:< B C D >>` we know the base :g:`BC <0043.g1:/ B C />` :math:`= a`, the opposite angle :g:`BDC <0043.g1:< B D C )>` :math:`= 90^\circ + \tfrac{1}{2}\,A`, and the side :g:`CD <0043.g1:/ C D />` :math:`= b - c`; hence this triangle may be constructed. The vertices :g:`B <0043.g1:B>`, :g:`C <0043.g1:C>` belong to the required triangle :g:`ABC <0043.g1:< A B C >>`, whose third vertex :g:`A <0043.g1:A>` lies on :g:`CD <0043.g1:[ C D ]>` produced and on the :term:`mediator` of :g:`BD <0043.g1:/ B D />`.
 
@@ -58,4 +52,5 @@ See :ref:`Commentary on § 18. Problem <ch01-art-018-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

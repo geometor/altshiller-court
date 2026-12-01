@@ -13,9 +13,6 @@
 Locus 11
 ========
 
-.. folio:: 0034
-   :page: 15
-
 .. enunciation::
 
    *The locus of a point the ratio of whose distances from two fixed points is constant, is a circle, called the circle of* :person:`Apollonius <apollonius>`, *or the* :term:`Apollonian circle <apollonian-circle>`.
@@ -52,9 +49,6 @@ therefore:
 
    ME = MF.
 
-.. folio:: 0035
-   :page: 16
-
 Thus :g:`M <0034.g1:M>` is the :eq:`midpoint <0034.g1:/ M E / = 0034.g1:/ M F />` of the segment :g:`EF <0034.g1:/ E F />`. But :g:`EBF <0034.g1:< E B F )>` is a right angle, for its sides are parallel to the sides of the right angle :g:`CMD <0034.g1:< C M D )>`, and in the right triangle :g:`EBF <0034.g1:< E B F >>` the line :g:`MB <0034.g1:/ M B />` is :eq:`equal <0034.g1:/ M B / = 0034.g1:/ M E / = 0034.g1:/ M F />` to half the hypotenuse :g:`EF <0034.g1:/ E F />`; hence, replacing in the first proportion of (1) the segment :g:`ME <0034.g1:/ M E />` by the :eq:`equal <0034.g1:/ M E / = 0034.g1:/ M B />` segment :g:`MB <0034.g1:/ M B />`, we obtain:
 
 .. math::
@@ -74,4 +68,5 @@ See :ref:`Commentary on Locus 11 <ch01-locus-11-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

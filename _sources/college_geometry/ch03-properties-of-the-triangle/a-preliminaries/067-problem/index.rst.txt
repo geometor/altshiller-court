@@ -13,9 +13,6 @@
 § 67. Problem
 =============
 
-.. folio:: 0075
-   :page: 56
-
 .. enunciation::
 
    *Construct two segments given their product,* :math:`t^2`\ *, and their sum, or their difference,* :math:`a`\ *.*
@@ -59,4 +56,5 @@ See :ref:`Commentary on § 67. Problem <ch03-art-067-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

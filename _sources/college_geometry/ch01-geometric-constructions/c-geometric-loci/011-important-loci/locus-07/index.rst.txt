@@ -13,9 +13,6 @@
 Locus 7
 =======
 
-.. folio:: 0031
-   :page: 12
-
 .. enunciation::
 
    *The* :term:`locus of a point <subtended-angle-locus>`\ *, on one side of a given segment, at which this segment subtends a given angle is an arc of a circle passing through the ends of the segment.*
@@ -25,9 +22,6 @@ Locus 7
    :caption: FIG. 8
 
 Let :g:`M <0031.g1:M>` (Fig. 8) be a point of the locus so that the angle :g:`AMB <0031.g1:< A M B )>` is equal to the given angle. Pass a :g:`circle <0031.g1:( A M B )>` through the three points :g:`A <0031.g1:A>`, :g:`B <0031.g1:B>`, :g:`M <0031.g1:M>`. At any point :g:`M' <0031.g1:Mprime>` of the arc :g:`AMB <0031.g1:( A M B )>` the segment :g:`AB <0031.g1:/ A B />` subtends the same angle as at :g:`M <0031.g1:M>`; hence every point of the arc :g:`AMB <0031.g1:( A M B )>` belongs to the required locus. On the other hand, any point :g:`N <0031.g1:N>` not on the arc :g:`AMB <0031.g1:( A M B )>` will lie either inside or outside this arc. In the first case the angle :g:`ANB <0031.g1:< A N B )>` will be larger, and in the second case smaller, than the angle :g:`AMB <0031.g1:< A M B )>`. Hence :g:`N <0031.g1:N>` does not belong to the locus.
-
-.. folio:: 0032
-   :page: 13
 
 .. assertion::
 
@@ -44,4 +38,5 @@ See :ref:`Commentary on Locus 7 <ch01-locus-07-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

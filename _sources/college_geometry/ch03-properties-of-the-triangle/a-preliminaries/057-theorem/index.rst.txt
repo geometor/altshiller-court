@@ -13,9 +13,6 @@
 § 57. Theorem
 =============
 
-.. folio:: 0073
-   :page: 54
-
 .. enunciation::
 
    *If the points* :g:`C <0072.g1:C>`\ *,* :g:`D <0072.g1:D>` *divide the segment* :g:`AB <0072.g1:/ A B />` *internally and externally in the ratio* :math:`p : q`\ *, the points* :g:`B <0072.g1:B>`\ *,* :g:`A <0072.g1:A>` *divide the segment* :g:`DC <0072.g1:/ C D />` *internally and externally in the ratio* :math:`(p + q) : (p - q)`\ *.*
@@ -57,4 +54,5 @@ See :ref:`Commentary on § 57. Theorem <ch03-art-057-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -13,13 +13,7 @@
 § 10. Suggestions
 =================
 
-.. folio:: 0028
-   :page: 9
-
 The figure for the analysis may be drawn freehand and the given elements arranged as conveniently as possible to give a correct idea of the problem and to exhibit the existing interrelations between the elements involved.
-
-.. folio:: 0029
-   :page: 10
 
 The construction should be carried out with ruler and compasses. The given magnitudes, like segments and angles, should be set down before any construction is attempted, and used in the actual construction. If the problem involves points and lines given in position, these data should be marked in the figure before any constructional operations are begun.
 
@@ -34,4 +28,5 @@ See :ref:`Commentary on § 10. Suggestions <ch01-art-010-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

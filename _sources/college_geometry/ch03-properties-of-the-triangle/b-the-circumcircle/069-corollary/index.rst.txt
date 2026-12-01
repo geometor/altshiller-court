@@ -13,9 +13,6 @@
 § 69. Corollary
 ===============
 
-.. folio:: 0076
-   :page: 57
-
 .. enunciation::
 
    *We have the datum:*
@@ -31,4 +28,5 @@ See :ref:`Commentary on § 69. Corollary <ch03-art-069-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

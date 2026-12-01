@@ -13,9 +13,6 @@
 § 13. Problem
 =============
 
-.. folio:: 0037
-   :page: 18
-
 .. enunciation::
 
    *Through two given* :g:`points <0038.g1:A; 0038.g1:B>` *of a* :g:`circle <0038.g1:( O )>` *to draw two parallel* :g:`chords <0038.g1:/ A C /; 0038.g1:/ B D />` *whose sum shall have a given length.*
@@ -42,9 +39,6 @@ CONSTRUCTION. Draw the circle :g:`(O, OE) <0038.g1:( O E )>`. If :math:`2s` is t
 
    Now :math:`EF = s`, by construction; hence :math:`AC + BD` has the required length.
 
-.. folio:: 0038
-   :page: 19
-
 DISCUSSION. The circle :g:`(E, s) <0038.g1:( E F )>` will not cut the circle :g:`(O, OE) <0038.g1:( O E )>`, if :math:`s` is greater than :math:`2\,OE`. If :math:`s < 2\,OE`, we obtain two points of intersection :g:`F <0038.g1:F>` and :g:`F' <0038.g1:Fprime>`, and therefore :g:`two solutions <0038.g1:< A B D C >; 0038.g1:< A B D' C' >>`.
 
 The :g:`tangent <0038.g1:/ C D />` to the circle :g:`(O, OE) <0038.g1:( O E )>` at :g:`F <0038.g1:F>` determines the two points :g:`C <0038.g1:C>`, :g:`D <0038.g1:D>` on the circle :g:`(O) <0038.g1:( O )>`. These two points and the given points :g:`A <0038.g1:A>`, :g:`B <0038.g1:B>` determine four lines, namely two sides and the two diagonals of the :g:`isosceles trapezoid <0038.g1:< A B D C >>`. The figure will show which two of these four lines are those required.
@@ -68,4 +62,5 @@ See :ref:`Commentary on § 13. Problem <ch01-art-013-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

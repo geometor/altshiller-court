@@ -232,7 +232,7 @@ Module Contents
 
 .. py:function:: render_blocks_with_folios(blocks: list[FolioBlock]) -> str
 
-   Render ``FolioBlock`` list to RST, emitting ``.. folio::`` milestones at folio transitions.
+   Render ``FolioBlock`` list to seamless RST prose (source folios live in ``:folios:`` frontmatter).
 
 
 .. py:data:: CH01_SECTION_META

@@ -13,9 +13,6 @@
 § 68. Theorem
 =============
 
-.. folio:: 0076
-   :page: 57
-
 .. enunciation::
 
    *If a triangle inscribed in a given* :term:`*circle* <circumcircle>` *has a constant angle, then the opposite side is tangent to a fixed circle concentric with the given circle.*
@@ -29,4 +26,5 @@ See :ref:`Commentary on § 68. Theorem <ch03-art-068-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

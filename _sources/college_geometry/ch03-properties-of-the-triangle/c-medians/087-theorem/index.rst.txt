@@ -13,9 +13,6 @@
 § 87. Theorem
 =============
 
-.. folio:: 0084
-   :page: 65
-
 .. enunciation::
 
    *\(a) The line joining the midpoints of two sides of a triangle is parallel to the third side and is equal to one-half its length.*
@@ -29,4 +26,5 @@ See :ref:`Commentary on § 87. Theorem <ch03-art-087-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

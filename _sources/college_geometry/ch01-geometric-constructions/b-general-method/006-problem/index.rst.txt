@@ -13,15 +13,9 @@
 § 6. Problem
 ============
 
-.. folio:: 0023
-   :page: 4
-
 .. enunciation::
 
    *Through a given* :g:`point <0024.g1:M>`\ *, outside a given* :g:`circle <0024.g1:( O )>`\ *, to draw a* :g:`secant <0024.g1:[ M B A ]>` *so that the* :g:`chord <0024.g1:/ A B />` *intercepted on it by the circle shall subtend at the* :g:`center <0024.g1:O>` *an* :g:`angle <0024.g1:< A O B )>` :eq:`*equal* <0024.g1:< A O B ) = 0024.g1:< O M A )>` *to the* :g:`acute angle <0024.g1:< O M A )>` *between the required secant and the* :g:`diameter, produced <0024.g1:/ M O />`\ *, passing through the given point.*
-
-.. folio:: 0024
-   :page: 5
 
 ANALYSIS. Let the required secant :g:`MBA <0024.g1:[ M B A ]>` (Fig. 2) through the given point :g:`M <0024.g1:M>` cut the given circle, center :g:`O <0024.g1:O>`, in :g:`A <0024.g1:A>` and :g:`B <0024.g1:B>`. The two triangles :g:`AOB <0024.g1:< A O B >>`, :g:`AOM <0024.g1:< A O M >>` have the angle :g:`A <0024.g1:< O A B )>` in common and, by assumption, angle :g:`AOB <0024.g1:< A O B )>` :eq:`= <0024.g1:< A O B ) = 0024.g1:< O M A )>` angle :g:`M <0024.g1:< O M A )>`; hence the two triangles are equiangular. But the triangle :g:`AOB <0024.g1:< A O B >>` is :eq:`isosceles <0024.g1:/ O A / = 0024.g1:/ O B />`; hence the triangle :g:`AOM <0024.g1:< A O M >>` is also isosceles, and :eq:`MA = MO <0024.g1:/ M A / = 0024.g1:/ M O />`. Now the length :g:`MO <0024.g1:/ M O />` is known; hence the distance :g:`MA <0024.g1:/ M A />` of the point :g:`A <0024.g1:A>` from :g:`M <0024.g1:M>` is known, so that the point :g:`A <0024.g1:A>` may be constructed, and the secant :g:`MA <0024.g1:[ M A ]>` may be drawn.
 
@@ -51,9 +45,6 @@ hence:
 
    \angle OMA = \angle OAB + \angle OBA.
 
-.. folio:: 0025
-   :page: 6
-
 But in the triangle :g:`OBM <0024.g1:< O B M >>` we have:
 
 .. math::
@@ -71,4 +62,5 @@ See :ref:`Commentary on § 6. Problem <ch01-art-006-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

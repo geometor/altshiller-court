@@ -24,6 +24,7 @@ Functions
 
    geometor.altshiller_court.ingest.ensure_source_pdf
    geometor.altshiller_court.ingest.load_structure_map
+   geometor.altshiller_court.ingest.iter_folios
    geometor.altshiller_court.ingest.ingest_folios
 
 
@@ -45,6 +46,11 @@ Module Contents
 .. py:function:: load_structure_map(volume_dir: pathlib.Path) -> dict[str, Any]
 
    Load ``structure_map.json`` from ``resources/college_geometry/``.
+
+
+.. py:function:: iter_folios(structure: dict[str, Any]) -> list[dict[str, Any]]
+
+   Return ordered folio entry dicts from either canonical dict or legacy list schema.
 
 
 .. py:function:: ingest_folios(repo_root: pathlib.Path, dpi: int = 300, force: bool = False) -> dict[str, Any]

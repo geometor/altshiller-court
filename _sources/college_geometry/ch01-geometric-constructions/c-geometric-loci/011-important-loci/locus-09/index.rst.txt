@@ -13,9 +13,6 @@
 Locus 9
 =======
 
-.. folio:: 0033
-   :page: 14
-
 .. enunciation::
 
    *The locus of the midpoints of all the chords of given length drawn in a given circle is a circle concentric with the given circle.*
@@ -29,4 +26,5 @@ See :ref:`Commentary on Locus 9 <ch01-locus-09-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

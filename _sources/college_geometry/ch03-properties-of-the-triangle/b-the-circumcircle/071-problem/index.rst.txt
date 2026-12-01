@@ -13,9 +13,6 @@
 § 71. Problem
 =============
 
-.. folio:: 0077
-   :page: 58
-
 .. enunciation::
 
    *Construct a* :g:`*triangle* <0077.g1:< A B C >>` *given the circumradius, the sum of the lateral sides, and the difference of the base angles* :math:`(R,\; b + c,\; B - C)`\ *.*
@@ -45,4 +42,5 @@ See :ref:`Commentary on § 71. Problem <ch03-art-071-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

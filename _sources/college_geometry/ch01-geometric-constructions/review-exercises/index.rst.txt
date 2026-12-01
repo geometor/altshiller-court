@@ -23,3 +23,8 @@ Sixty-seven synthesis problems spanning Chapter I: Constructions (1–27), deduc
 .. collection::
    :type: item
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

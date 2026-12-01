@@ -13,9 +13,6 @@
 § 20. Problem
 =============
 
-.. folio:: 0044
-   :page: 25
-
 .. enunciation::
 
    *Construct a* :g:`triangle <0045.g1:< A B C >>` *given the* :g:`base <0045.g1:/ B C />`\ *, the* :g:`opposite angle <0045.g1:< B A C )>`\ *, and the* :g:`sum of the altitudes <0045.g1:/ B G />` *to the other two sides* :math:`(a, A, h_b + h_c)`.
@@ -29,9 +26,6 @@ Let :g:`ABC <0045.g1:< A B C >>` be the required triangle (Fig. 21). Produce the
 Thus in the right triangle :g:`BGH <0045.g1:< B G H >>` we know the leg :g:`BG <0045.g1:/ B G />` :math:`= h_b + h_c` and the acute angle :g:`BHG <0045.g1:< B H G )>` :math:`= A`; hence this triangle may be constructed and the length :g:`BH <0045.g1:/ B H />` determined.
 
 It is readily shown that :g:`BH <0045.g1:/ B H />` :math:`= b + c`. Draw the line :g:`AI <0045.g1:/ A I />` parallel to :g:`BG <0045.g1:/ B G />` meeting :g:`HG <0045.g1:[ H G ]>` in the point :g:`I <0045.g1:I>`. :g:`AIGE <0045.g1:< A I G E >>` is a rectangle and therefore :eq:`AI = EG <0045.g1:/ A I / = 0045.g1:/ E G />` :math:`= h_c`. Now in the right triangles :g:`ACF <0045.g1:< A C F >>`, :g:`AHI <0045.g1:< A H I >>`, we have:
-
-.. folio:: 0045
-   :page: 26
 
 .. picture:: 0045.g1.svg
    :alt: Fig. 21 — Right auxiliary triangle BGH with leg BG = h_b + h_c, hypotenuse BH = b + c, and angle bisector HC
@@ -68,4 +62,5 @@ See :ref:`Commentary on § 20. Problem <ch01-art-020-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

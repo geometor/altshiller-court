@@ -13,9 +13,6 @@
 Supplementary Exercises (1–16)
 ==============================
 
-.. folio:: 0047
-   :page: 28
-
 1. Through a given point to draw a circle tangent to two given parallel lines.
 2. Through a given point to draw a line passing through the inaccessible point of intersection of two given lines.
 3. Draw a line of given direction meeting the sides :math:`AB, AC` of a given triangle :math:`ABC` in the points :math:`B', C'` such that :math:`BB' = CC'`.
@@ -27,9 +24,6 @@ Supplementary Exercises (1–16)
 9. Through a point of intersection of two given circles to draw a line so that the two chords intercepted on it by the two circles shall (i) be equal; (ii) have a given ratio.
 10. Through a point of intersection of two circles to draw a line so that the sum of the two chords intercepted on this line by the two circles shall be equal to a given length.
 11. Through a point of intersection of two circles to draw a line so that the two chords determined on it by the two circles shall subtend equal angles at the respective centers.
-
-.. folio:: 0048
-   :page: 29
 
 12. Given an angle and a point marked on one side, find a second point on this side which shall be equidistant from the first point and from the other side of the angle.
 13. With a given radius to describe a circle having its center on one side of a given angle and intercepting a chord of given length on the other side of this angle.
@@ -44,4 +38,5 @@ See :ref:`Commentary on Supplementary Exercises (1–16) <ch01-supplementary-exe
 .. toctree::
    :hidden:
 
+   summary
    commentary

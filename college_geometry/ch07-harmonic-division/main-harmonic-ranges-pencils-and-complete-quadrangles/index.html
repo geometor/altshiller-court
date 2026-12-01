@@ -67,9 +67,6 @@
           <a href="../../../bibliography/index.html"  >Bibliography</a>
         </li>
         <li>
-          <a href="../../glossary.html"  >Glossary</a>
-        </li>
-        <li>
           <a href="../../../about/index.html"  >About</a>
         </li>
       </ul>
@@ -94,6 +91,12 @@
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
               <a class="book-outline-trigger" href="../../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
             </div>
           </div>
@@ -188,8 +191,132 @@
         <section class="level-2" id="constructive-symbolic-connections">
         <h2>Constructive &amp; Symbolic Connections<a class="headerlink" href="#constructive-symbolic-connections" title="Link to this heading">¶</a></h2>
         <p>Directly unites <code class="docutils literal notranslate"><span class="pre">geometor/pappus</span></code> (projective cross-ratio invariance) and <code class="docutils literal notranslate"><span class="pre">geometor/divine</span></code> (automated detection of harmonic and golden ranges), illustrated in the <code class="docutils literal notranslate"><span class="pre">harmonic_quadrangle</span></code> hero figure.</p>
+        </section>
+        <section class="level-2" id="transcribed-source-folios-1952-second-edition">
+        <h2>Transcribed Source Folios (1952 Second Edition)<a class="headerlink" href="#transcribed-source-folios-1952-second-edition" title="Link to this heading">¶</a></h2>
+        <p class="rubric">VII · HARMONIC DIVISION</p>
+        <p><strong>345. Definition.</strong> Suppose points <span class="math notranslate nohighlight">\(C, D\)</span> divide segment <span class="math notranslate nohighlight">\(AB\)</span> internally and externally in the same ratio (§ 54). Treating the segments along line <span class="math notranslate nohighlight">\(ABCD\)</span> as directed segments (§ 306) and expressing the division ratios of <span class="math notranslate nohighlight">\(AB\)</span> by <span class="math notranslate nohighlight">\(C, D\)</span> as</p>
+        <div class="math notranslate nohighlight">
+        \[AC : CB, \qquad AD : DB,\]</div>
+        <p>the first ratio is positive and the second is negative. Consequently, both in magnitude and in sign:</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\begin{aligned}
+        \text{(a)} \qquad &amp;(AC : CB) + (AD : DB) = 0, \\
+        \text{(b)} \qquad &amp;\frac{AC}{CB} = -\frac{AD}{DB}, \qquad \text{or} \qquad \frac{AC}{CB} : \frac{AD}{DB} = -1.
+        \end{aligned}\end{split}\]</div>
+        <p>Relation (b) is commonly abbreviated by the symbol <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>, and the four points are said to constitute a <em>harmonic range</em>.</p>
+        <p><strong>346. Theorem.</strong> <em>When the segments of a harmonic range</em> <span class="math notranslate nohighlight">\((ABCD) = -1\)</span> <em>are measured from the midpoint</em> <span class="math notranslate nohighlight">\(O\)</span> <em>of segment</em> <span class="math notranslate nohighlight">\(AB\)</span>, <em>we have, both in magnitude and in sign:</em></p>
+        <div class="math notranslate nohighlight">
+        \[\text{(c)} \qquad OC \cdot OD = OA^2.\]</div>
+        <p>From formula (b) by componendo and dividendo we obtain:</p>
+        <div class="math notranslate nohighlight">
+        \[\text{(d)} \qquad \frac{AC + CB}{AC - CB} = \frac{AD - DB}{AD + DB}.\]</div>
+        <p>Applying the directed-segment identities of §§ 306, 307, we have, both in magnitude and in sign:</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\text{(e)} \qquad
+        \begin{cases}
+        AC + CB = AB = AD + DB = 2\,AO, \\
+        AC - CB = (AO + OC) - (CO + OB) = 2\,OC, \\
+        AD - DB = (AO + OD) - (DO + OB) = 2\,OD.
+        \end{cases}\end{split}\]</div>
+        <p>Substituting relations (e) into (d) yields formula (c).</p>
+        <p><strong>347. Converse Theorem.</strong> <em>If</em> <span class="math notranslate nohighlight">\(O\)</span> <em>is the midpoint of segment</em> <span class="math notranslate nohighlight">\(AB\)</span>, <em>and</em> <span class="math notranslate nohighlight">\(C, D\)</span> <em>are two points on line</em> <span class="math notranslate nohighlight">\(AB\)</span> <em>satisfying</em> <span class="math notranslate nohighlight">\(OC \cdot OD = OA^2\)</span> <em>both in magnitude and in sign, then</em> <span class="math notranslate nohighlight">\((ABCD)\)</span> <em>forms a harmonic range.</em></p>
+        <p>Indeed, substituting relations (e) into the hypothesis recovers (d), from which (b) follows directly.</p>
+        <p><strong>348. Theorem.</strong> <em>When all segments of a harmonic range</em> <span class="math notranslate nohighlight">\((ABCD)\)</span> <em>are measured from one of its points, say</em> <span class="math notranslate nohighlight">\(B\)</span>, <em>we have, both in magnitude and in sign:</em></p>
+        <div class="math notranslate nohighlight">
+        \[\text{(f)} \qquad \frac{2}{BA} = \frac{1}{BC} + \frac{1}{BD}.\]</div>
+        <p>Rewriting formula (b) (§ 345) via <span class="math notranslate nohighlight">\(AC = AB + BC\)</span> and <span class="math notranslate nohighlight">\(AD = AB + BD\)</span> gives</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{AB + BC}{CB} = -\frac{AB + BD}{DB};\]</div>
+        <p>hence</p>
+        <div class="math notranslate nohighlight">
+        \[-1 + (BA : BC) = 1 - (BA : BD),\]</div>
+        <p>from which (f) follows immediately.</p>
+        <p><strong>349. Converse Theorem.</strong> If four collinear points <span class="math notranslate nohighlight">\(A, B, C, D\)</span> satisfy relation (f) for their directed segments <span class="math notranslate nohighlight">\(BA, BC, BD\)</span>, then the four points form a harmonic range.</p>
+        <p>This converse follows immediately by reversing the algebraic steps of § 348.</p>
+        <p><strong>350. Problem.</strong> <em>Construct a pair of points that harmonically separates each of two given pairs of collinear points.</em></p>
+        <p>Take the two given pairs <span class="math notranslate nohighlight">\(A, B\)</span> and <span class="math notranslate nohighlight">\(C, D\)</span> (Fig. 94) together with an arbitrary point <span class="math notranslate nohighlight">\(X\)</span> off the line <span class="math notranslate nohighlight">\(AB\)</span>, and draw the two circles <span class="math notranslate nohighlight">\(XAB\)</span> and <span class="math notranslate nohighlight">\(XCD\)</span>, which intersect again at a second point <span class="math notranslate nohighlight">\(Y\)</span>. Let <span class="math notranslate nohighlight">\(R\)</span> be the intersection of line <span class="math notranslate nohighlight">\(XY\)</span> with line <span class="math notranslate nohighlight">\(AB\)</span>, and let <span class="math notranslate nohighlight">\(RZ\)</span> be a tangent from <span class="math notranslate nohighlight">\(R\)</span> to circle <span class="math notranslate nohighlight">\(XAB\)</span>. The circle centered at <span class="math notranslate nohighlight">\(R\)</span> with radius <span class="math notranslate nohighlight">\(RZ\)</span> intersects line <span class="math notranslate nohighlight">\(AB\)</span> in the two required points <span class="math notranslate nohighlight">\(P, Q\)</span>.</p>
+        <p>Indeed, by power of a point:</p>
+        <div class="math notranslate nohighlight">
+        \[RP^2 = RZ^2 = RX \cdot RY = RA \cdot RB = RC \cdot RD;\]</div>
+        <p>since <span class="math notranslate nohighlight">\(R\)</span> is the midpoint of <span class="math notranslate nohighlight">\(PQ\)</span>, the pair <span class="math notranslate nohighlight">\(P, Q\)</span> harmonically separates both <span class="math notranslate nohighlight">\(A, B\)</span> and <span class="math notranslate nohighlight">\(C, D\)</span> (§ 346).</p>
+        <p class="rubric">Fig. 94</p>
+        <p><em>Discussion.</em> For the problem to admit a real solution, the point <span class="math notranslate nohighlight">\(R\)</span> must lie outside the circles <span class="math notranslate nohighlight">\(XAB\)</span> and <span class="math notranslate nohighlight">\(XCD\)</span>. This condition holds whenever the segments <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(CD\)</span> are completely disjoint, or one lies wholly inside the other, and fails when the two segments overlap (separate each other). The line <span class="math notranslate nohighlight">\(XY\)</span> is parallel to <span class="math notranslate nohighlight">\(AB\)</span> if and only if <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(CD\)</span> share the same midpoint.</p>
+        <p>Whenever a solution exists, it is unique.</p>
+        <p class="rubric">EXERCISES</p>
+        <ol class="arabic">
+        <li><p>Let four collinear points <span class="math notranslate nohighlight">\(O, A, C, D\)</span> satisfy <span class="math notranslate nohighlight">\(OA^2 = OC \cdot OD\)</span> both in magnitude and in sign. Prove that the symmetric image of <span class="math notranslate nohighlight">\(A\)</span> across <span class="math notranslate nohighlight">\(O\)</span> is the harmonic conjugate of <span class="math notranslate nohighlight">\(A\)</span> with respect to <span class="math notranslate nohighlight">\(C, D\)</span>.</p></li>
+        <li><p>In parallelogram <span class="math notranslate nohighlight">\(MDOM'\)</span>, vertex <span class="math notranslate nohighlight">\(O\)</span> is connected to the midpoint <span class="math notranslate nohighlight">\(C\)</span> of <span class="math notranslate nohighlight">\(MM'\)</span>, and the internal and external bisectors of <span class="math notranslate nohighlight">\(\angle COD\)</span> meet line <span class="math notranslate nohighlight">\(MD\)</span> at <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>. Prove that <span class="math notranslate nohighlight">\(MD^2 = MA \cdot MB\)</span>.</p></li>
+        <li><p>If <span class="math notranslate nohighlight">\(C, D\)</span> divide segment <span class="math notranslate nohighlight">\(AB\)</span> harmonically and <span class="math notranslate nohighlight">\(O\)</span> is the midpoint of <span class="math notranslate nohighlight">\(AB\)</span>, prove that:</p>
+        <div class="math notranslate nohighlight">
+        \[OC^2 + OD^2 = CD^2 + 2\,OA^2.\]</div>
+        </li>
+        <li><p>Given <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>, let <span class="math notranslate nohighlight">\(A'\)</span> and <span class="math notranslate nohighlight">\(B'\)</span> be the harmonic conjugates of <span class="math notranslate nohighlight">\(D\)</span> with respect to the pairs <span class="math notranslate nohighlight">\(A, C\)</span> and <span class="math notranslate nohighlight">\(B, C\)</span>, respectively. Prove that <span class="math notranslate nohighlight">\((A'B'CD) = -1\)</span>. <em>Hint.</em> Apply formula (f) (§ 348).</p></li>
+        <li><p>If <span class="math notranslate nohighlight">\((ABCD) = -1\)</span> and <span class="math notranslate nohighlight">\(M\)</span> is the midpoint of <span class="math notranslate nohighlight">\(AB\)</span>, prove that:</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{CA \cdot CB} + \frac{1}{DA \cdot DB} = \frac{1}{MA \cdot MB}.\]</div>
+        </li>
+        <li><p>If <span class="math notranslate nohighlight">\((ACBD) = -1\)</span>, prove that:</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{BC} = \frac{1}{AB} + \frac{1}{AD} + \frac{1}{CD}.\]</div>
+        </li>
+        <li><p>If <span class="math notranslate nohighlight">\((ABCD) = -1\)</span> and <span class="math notranslate nohighlight">\(O\)</span> is the midpoint of segment <span class="math notranslate nohighlight">\(AB\)</span>, prove that <span class="math notranslate nohighlight">\(DA \cdot DB = DC \cdot DO\)</span>.</p></li>
+        <li><p>Let four points <span class="math notranslate nohighlight">\(A, B, C, D\)</span> lie in order along a straight line. Prove that the locus of a point at which segments <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(CD\)</span> subtend equal angles is the circle whose diameter has as its endpoints the common harmonic conjugate pair separating both <span class="math notranslate nohighlight">\(A, D\)</span> and <span class="math notranslate nohighlight">\(B, C\)</span>.</p></li>
+        </ol>
+        <p><strong>351. Theorem.</strong> <em>Given a harmonic range</em> <span class="math notranslate nohighlight">\((ABCD) = -1\)</span> <em>and a point</em> <span class="math notranslate nohighlight">\(O\)</span> <em>off the line</em> <span class="math notranslate nohighlight">\(AB\)</span>, <em>if the line through</em> <span class="math notranslate nohighlight">\(B\)</span> <em>parallel to</em> <span class="math notranslate nohighlight">\(OA\)</span> <em>meets rays</em> <span class="math notranslate nohighlight">\(OC, OD\)</span> <em>at</em> <span class="math notranslate nohighlight">\(P, Q\)</span>, <em>then</em> <span class="math notranslate nohighlight">\(PB = BQ\)</span>.</p>
+        <p>From the two pairs of similar triangles <span class="math notranslate nohighlight">\(OAC \sim PCB\)</span> and <span class="math notranslate nohighlight">\(OAD \sim BQD\)</span> (Fig. 95) we obtain:</p>
+        <div class="math notranslate nohighlight">
+        \[\text{(p)} \qquad AO : PB = AC : CB, \qquad AO : BQ = AD : BD.\]</div>
+        <p>Because <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>, the two right-hand ratios are equal in magnitude, whence <span class="math notranslate nohighlight">\(PB = BQ\)</span>.</p>
+        <p><strong>352. Converse Theorem.</strong> <em>Given four collinear points</em> <span class="math notranslate nohighlight">\(A, B, C, D\)</span> <em>and a point</em> <span class="math notranslate nohighlight">\(O\)</span> <em>outside their line, if the parallel through</em> <span class="math notranslate nohighlight">\(B\)</span> <em>to</em> <span class="math notranslate nohighlight">\(OA\)</span> <em>meets</em> <span class="math notranslate nohighlight">\(OC, OD\)</span> <em>at</em> <span class="math notranslate nohighlight">\(P, Q\)</span> <em>with</em> <span class="math notranslate nohighlight">\(PB = BQ\)</span>, <em>then</em> <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>.</p>
+        <p>From the same similar triangles we again have relations (p). Because <span class="math notranslate nohighlight">\(PB = BQ\)</span>, the left-hand sides of (p) are equal, so their right-hand sides are equal as well (with opposite signs of division), establishing <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>.</p>
+        <p class="rubric">Fig. 95</p>
+        <p><strong>353. Theorem.</strong> <em>Given</em> <span class="math notranslate nohighlight">\((ABCD) = -1\)</span> <em>and a point</em> <span class="math notranslate nohighlight">\(O\)</span> <em>off the line</em> <span class="math notranslate nohighlight">\(AB\)</span>, <em>any transversal intersects the four rays</em> <span class="math notranslate nohighlight">\(OA, OB, OC, OD\)</span> <em>in four harmonic points.</em></p>
+        <p>Let <span class="math notranslate nohighlight">\(A'B'C'D'\)</span> be any transversal (Fig. 95), and draw parallels to <span class="math notranslate nohighlight">\(OA\)</span> through <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(B'\)</span> intersecting <span class="math notranslate nohighlight">\(OC, OD\)</span> at <span class="math notranslate nohighlight">\(P, Q\)</span> and <span class="math notranslate nohighlight">\(P', Q'\)</span>, respectively. By similar triangles:</p>
+        <div class="math notranslate nohighlight">
+        \[PB : P'B' = OB : OB' = BQ : B'Q'.\]</div>
+        <p>Since <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>, § 351 yields <span class="math notranslate nohighlight">\(PB = BQ\)</span>, whence <span class="math notranslate nohighlight">\(P'B' = B'Q'\)</span>, and therefore <span class="math notranslate nohighlight">\((A'B'C'D') = -1\)</span> by § 352.</p>
+        <p><strong>354. Definitions.</strong> Four concurrent lines <span class="math notranslate nohighlight">\(OA, OB, OC, OD\)</span> intersected by one transversal—and hence by every transversal (§ 353)—in four harmonic points are said to constitute a <em>harmonic pencil</em>. Each line is a <em>ray</em> of the pencil, and <span class="math notranslate nohighlight">\(O\)</span> is its <em>center</em> (or <em>vertex</em>). The pairs <span class="math notranslate nohighlight">\(OA, OB\)</span> and <span class="math notranslate nohighlight">\(OC, OD\)</span> are <em>pairs of conjugate rays</em>, and <span class="math notranslate nohighlight">\(OC, OD\)</span> are <em>harmonically conjugate</em> with respect to (or <em>harmonically separated</em> by) <span class="math notranslate nohighlight">\(OA, OB\)</span>. Such a pencil is denoted by <span class="math notranslate nohighlight">\(O(ABCD) = -1\)</span> or <span class="math notranslate nohighlight">\(O(AB, CD)\)</span>.</p>
+        <p><strong>355. Theorem.</strong> <em>If two conjugate rays of a harmonic pencil are perpendicular (rectangular), then they bisect the interior and exterior angles formed by the remaining two rays of the pencil.</em></p>
+        <p>Given <span class="math notranslate nohighlight">\(O(ABCD) = -1\)</span> (Fig. 96), draw a line parallel to <span class="math notranslate nohighlight">\(OA\)</span> intersecting rays <span class="math notranslate nohighlight">\(OB, OC, OD\)</span> at <span class="math notranslate nohighlight">\(F, G, H\)</span>, respectively. By § 351 we have <span class="math notranslate nohighlight">\(GF = FH\)</span>. When <span class="math notranslate nohighlight">\(OA \perp OB\)</span>, it follows that <span class="math notranslate nohighlight">\(OF \perp GH\)</span>, so triangle <span class="math notranslate nohighlight">\(OGH\)</span> is isosceles with altitude-median <span class="math notranslate nohighlight">\(OF\)</span>, proving that <span class="math notranslate nohighlight">\(OB\)</span> and <span class="math notranslate nohighlight">\(OA\)</span> bisect the angles between <span class="math notranslate nohighlight">\(OC\)</span> and <span class="math notranslate nohighlight">\(OD\)</span>.</p>
+        <p class="rubric">Fig. 96</p>
+        <p><strong>356. Theorem.</strong> <em>If</em> <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>, <span class="math notranslate nohighlight">\((A'B'C'D') = -1\)</span>, <em>and the three lines</em> <span class="math notranslate nohighlight">\(AA', BB', CC'\)</span> <em>concur at a point</em> <span class="math notranslate nohighlight">\(O\)</span>, <em>then line</em> <span class="math notranslate nohighlight">\(DD'\)</span> <em>also passes through</em> <span class="math notranslate nohighlight">\(O\)</span>.</p>
+        <p>Because <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>, the intersection of line <span class="math notranslate nohighlight">\(OD\)</span> with line <span class="math notranslate nohighlight">\(A'B'\)</span> must be the harmonic conjugate of <span class="math notranslate nohighlight">\(C'\)</span> with respect to <span class="math notranslate nohighlight">\(A', B'\)</span> (§ 353), and therefore coincides with <span class="math notranslate nohighlight">\(D'\)</span>; hence <span class="math notranslate nohighlight">\(DD'\)</span> passes through <span class="math notranslate nohighlight">\(O\)</span>.</p>
+        <p><strong>357. Corollary.</strong> <em>If</em> <span class="math notranslate nohighlight">\((ABCD) = -1\)</span> <em>and</em> <span class="math notranslate nohighlight">\((AB'C'D') = -1\)</span> <em>lie on two distinct lines</em> <span class="math notranslate nohighlight">\(AB\)</span> <em>and</em> <span class="math notranslate nohighlight">\(AB'\)</span> <em>sharing vertex</em> <span class="math notranslate nohighlight">\(A\)</span>, <em>then the three lines</em> <span class="math notranslate nohighlight">\(BB', CC', DD'\)</span> <em>are concurrent.</em></p>
+        <p class="rubric">EXERCISES</p>
+        <ol class="arabic simple">
+        <li><p>Construct the harmonic conjugate of ray <span class="math notranslate nohighlight">\(OC\)</span> with respect to rays <span class="math notranslate nohighlight">\(OA, OB\)</span>.</p></li>
+        <li><p>In triangle <span class="math notranslate nohighlight">\(ABC\)</span>, prove that <span class="math notranslate nohighlight">\(A(OHII_b) = -1\)</span>.</p></li>
+        <li><p>Prove that on a given straight line there exists, in general, a unique point such that the angle formed by the lines joining it to two given points is bisected by the given line.</p></li>
+        <li><p>Given a harmonic range <span class="math notranslate nohighlight">\((ABCD) = -1\)</span>, perpendiculars erected to line <span class="math notranslate nohighlight">\(CD\)</span> at <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> intersect a transversal through <span class="math notranslate nohighlight">\(A\)</span> at <span class="math notranslate nohighlight">\(P\)</span> and <span class="math notranslate nohighlight">\(Q\)</span>, respectively. Prove that <span class="math notranslate nohighlight">\(AB\)</span> bisects <span class="math notranslate nohighlight">\(\angle PBQ\)</span>.</p></li>
+        <li><p>Prove that: (a) lines through a given point parallel to the four rays of a harmonic pencil form a harmonic pencil; (b) lines through a given point perpendicular to the four rays of a harmonic pencil form a harmonic pencil; (c) the reflections of the four rays of a harmonic pencil across a given axis form a harmonic pencil. <em>Hint.</em> Establish by superposition.</p></li>
+        <li><p>Prove that the lines connecting any point on a circle to the endpoints of a chord divide harmonically the diameter perpendicular to that chord.</p></li>
+        <li><p>In parallelogram <span class="math notranslate nohighlight">\(ABCD\)</span>, line <span class="math notranslate nohighlight">\(AE\)</span> is drawn parallel to diagonal <span class="math notranslate nohighlight">\(BD\)</span>. Prove that <span class="math notranslate nohighlight">\(A(ECBD) = -1\)</span>.</p></li>
+        <li><p>Let <span class="math notranslate nohighlight">\(A', B', C'\)</span> be the midpoints of sides <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span>. Prove that ray <span class="math notranslate nohighlight">\(A'A\)</span> is the harmonic conjugate of ray <span class="math notranslate nohighlight">\(A'C\)</span> with respect to rays <span class="math notranslate nohighlight">\(A'B'\)</span> and <span class="math notranslate nohighlight">\(A'C'\)</span>.</p></li>
+        <li><p>Let <span class="math notranslate nohighlight">\(AD\)</span> and <span class="math notranslate nohighlight">\(AA'\)</span> be the altitude and median from vertex <span class="math notranslate nohighlight">\(A\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span>. Parallels through <span class="math notranslate nohighlight">\(A'\)</span> to sides <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(AC\)</span> meet line <span class="math notranslate nohighlight">\(AD\)</span> at <span class="math notranslate nohighlight">\(P\)</span> and <span class="math notranslate nohighlight">\(Q\)</span>, respectively. Prove that <span class="math notranslate nohighlight">\((ADPQ) = -1\)</span>.</p></li>
+        <li><p>Using standard triangle notation for <span class="math notranslate nohighlight">\(ABC\)</span>, let line <span class="math notranslate nohighlight">\(DF\)</span> intersect altitude <span class="math notranslate nohighlight">\(BE\)</span> at <span class="math notranslate nohighlight">\(K\)</span>, and let line <span class="math notranslate nohighlight">\(EF\)</span> intersect side <span class="math notranslate nohighlight">\(BC\)</span> at <span class="math notranslate nohighlight">\(M\)</span>. Prove that <span class="math notranslate nohighlight">\((BHKE) = -1\)</span> and <span class="math notranslate nohighlight">\((BCDM) = -1\)</span>.</p></li>
+        <li><p>Through a given point, construct a transversal whose intersections with three given straight lines (whether concurrent or not) form a harmonic range together with the given point.</p></li>
+        <li><p>The tangent to a circle at a point <span class="math notranslate nohighlight">\(C\)</span> intersects an extended diameter <span class="math notranslate nohighlight">\(AB\)</span> at <span class="math notranslate nohighlight">\(T\)</span>. Prove that the second tangent from <span class="math notranslate nohighlight">\(T\)</span> to the circle is divided harmonically by lines <span class="math notranslate nohighlight">\(CA, CB, CT\)</span> and its own point of tangency.</p></li>
+        <li><p>The circle on median <span class="math notranslate nohighlight">\(AA'\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span> as diameter meets the circumcircle again at <span class="math notranslate nohighlight">\(L\)</span>. Prove that <span class="math notranslate nohighlight">\(A(LDBC) = -1\)</span>, where <span class="math notranslate nohighlight">\(AD\)</span> is the altitude from <span class="math notranslate nohighlight">\(A\)</span>.</p></li>
+        </ol>
+        <p class="rubric">SUPPLEMENTARY EXERCISES</p>
+        <ol class="arabic">
+        <li><p>Given three collinear points <span class="math notranslate nohighlight">\(A, B, C\)</span>, points <span class="math notranslate nohighlight">\(A', B', C'\)</span> are determined by the harmonic conditions <span class="math notranslate nohighlight">\((AA'BC) = -1\)</span>, <span class="math notranslate nohighlight">\((BB'CA) = -1\)</span>, and <span class="math notranslate nohighlight">\((CC'AB) = -1\)</span>. Prove that <span class="math notranslate nohighlight">\((A'AB'C') = -1\)</span>, <span class="math notranslate nohighlight">\((B'BC'A') = -1\)</span>, and <span class="math notranslate nohighlight">\((C'CA'B') = -1\)</span>.</p></li>
+        <li><p>Given two fixed lines <span class="math notranslate nohighlight">\(OX, OY\)</span> and a fixed point <span class="math notranslate nohighlight">\(A\)</span> on <span class="math notranslate nohighlight">\(OX\)</span>, a variable secant through <span class="math notranslate nohighlight">\(A\)</span> meets <span class="math notranslate nohighlight">\(OY\)</span> at <span class="math notranslate nohighlight">\(B\)</span>, and the circle <span class="math notranslate nohighlight">\((B, BO)\)</span> intersects line <span class="math notranslate nohighlight">\(AB\)</span> at <span class="math notranslate nohighlight">\(C, D\)</span>. Prove that the locus of the point <span class="math notranslate nohighlight">\(M\)</span> defined by <span class="math notranslate nohighlight">\((AMCD) = -1\)</span> is a circle.</p></li>
+        <li><p>Let two variable points <span class="math notranslate nohighlight">\(P, Q\)</span> move along sideline <span class="math notranslate nohighlight">\(BC\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span> subject to <span class="math notranslate nohighlight">\((BCPQ) = -1\)</span>. Prove that the locus of the circumcenter of triangle <span class="math notranslate nohighlight">\(APQ\)</span> is a straight line.</p></li>
+        <li><p>Sides <span class="math notranslate nohighlight">\(AB, AC\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span> intercept segments <span class="math notranslate nohighlight">\(DE\)</span> and <span class="math notranslate nohighlight">\(FG\)</span> on the lines drawn parallel to <span class="math notranslate nohighlight">\(BC\)</span> through the incenter <span class="math notranslate nohighlight">\(I\)</span> and excenter <span class="math notranslate nohighlight">\(I_a\)</span>, respectively. Prove that:</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{2}{BC} = \frac{1}{DE} + \frac{1}{FG}.\]</div>
+        </li>
+        <li><p>A secant drawn through vertex <span class="math notranslate nohighlight">\(A\)</span> of parallelogram <span class="math notranslate nohighlight">\(ABCD\)</span> intersects diagonal <span class="math notranslate nohighlight">\(BD\)</span> at <span class="math notranslate nohighlight">\(E\)</span> and sidelines <span class="math notranslate nohighlight">\(BC, CD\)</span> at <span class="math notranslate nohighlight">\(F, G\)</span>, respectively. Prove that:</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{AE} = \frac{1}{AF} + \frac{1}{AG}.\]</div>
+        </li>
+        </ol>
         <hr class="docutils" />
         <p>See <a class="reference internal" href="../commentary.html#ch07-harmonic-division-commentary"><span class="std std-ref">Commentary on Chapter VII: Harmonic Division</span></a> and <a class="reference internal" href="../../scan-inventory.html#scan-inventory"><span class="std std-ref">334-Folio Archival Scan Inventory</span></a>.</p>
+        <div class="toctree-wrapper compound">
+        </div>
         </section>
         </section>
 
@@ -211,8 +338,13 @@
             <a class="book-nav-btn" href="../../ch08-circles/index.html" title="Chapter VIII: Circles"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
-            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/07_harmonic_division/0185.png" target="_blank" rel="noopener" title="View Folio 0185–0190 PNG" data-folio="0185–0190">0185–0190</a>
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/07_harmonic_division/0185.png" target="_blank" rel="noopener" title="View Folio 0185 PNG" data-folio="0185">0185</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/07_harmonic_division/0186.png" target="_blank" rel="noopener" title="View Folio 0186 PNG" data-folio="0186">0186</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/07_harmonic_division/0187.png" target="_blank" rel="noopener" title="View Folio 0187 PNG" data-folio="0187">0187</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/07_harmonic_division/0188.png" target="_blank" rel="noopener" title="View Folio 0188 PNG" data-folio="0188">0188</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/07_harmonic_division/0189.png" target="_blank" rel="noopener" title="View Folio 0189 PNG" data-folio="0189">0189</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/07_harmonic_division/0190.png" target="_blank" rel="noopener" title="View Folio 0190 PNG" data-folio="0190">0190</a>
           </nav>
         </div>
       </footer>
@@ -258,6 +390,12 @@
         </form>
       </div>
     </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../log/26.334-auditable-folio-pipeline/index.html">Complete 334-Folio Auditable Pipeline & All Chapters Assembled (v0.4.0)</a></li>
+      </ul>
+    </aside>
     <aside class="aside-types">
       <h3>Types</h3>
       <ul>
@@ -266,10 +404,12 @@
         <li><a href="../../../types/commentary.html">commentary</a></li>
         <li><a href="../../../types/item.html">item</a></li>
         <li><a href="../../../types/locus.html">locus</a></li>
+        <li><a href="../../../types/log.html">log</a></li>
         <li><a href="../../../types/person.html">person</a></li>
         <li><a href="../../../types/reference.html">reference</a></li>
         <li><a href="../../../types/section.html">section</a></li>
         <li><a href="../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -291,7 +431,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=1e28cc32"></script>
+  <script src="../../../_static/documentation_options.js?v=6c02275b"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

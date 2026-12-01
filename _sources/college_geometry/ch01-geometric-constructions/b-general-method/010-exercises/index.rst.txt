@@ -13,9 +13,6 @@
 § 10. Exercises (1–14)
 ======================
 
-.. folio:: 0029
-   :page: 10
-
 1. Through a given point to draw a line making equal angles with the sides of a given angle.
 2. Through a given point to draw a line so that two given parallel lines shall intercept on it a segment of given length.
 3. Through one of the two points of intersection of two equal circles to draw two equal chords, one in each circle, forming a given angle.
@@ -30,9 +27,6 @@
 12. To a given circle, located between two parallel lines, to draw a tangent so that the segment intercepted on it by the given parallels shall have a given length.
 13. Construct a right triangle given the hypotenuse and the distance from the middle point of the hypotenuse to one leg.
 
-.. folio:: 0030
-   :page: 11
-
 14. Construct a triangle given an altitude and the circumradii (i.e., the radii of the circumscribed circles) of the two triangles into which this altitude divides the required triangle.
 
 ----
@@ -42,4 +36,5 @@ See :ref:`Commentary on § 10. Exercises (1–14) <ch01-art-010-exercises-commen
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -13,9 +13,6 @@
 § 17. Problem
 =============
 
-.. folio:: 0041
-   :page: 22
-
 .. enunciation::
 
    *Construct a* :g:`triangle <0041.g1:< A B C >>` *given the* :g:`base <0041.g1:/ B C />`\ *, the* :g:`opposite angle <0041.g1:< B A C )>`\ *, and the* :g:`sum of the other two sides <0041.g1:/ B D />` :math:`(a, A, b + c)`.
@@ -25,9 +22,6 @@
    :caption: FIG. 18
 
 Let :g:`ABC <0041.g1:< A B C >>` (Fig. 18) be the required triangle. Produce :g:`BA <0041.g1:[ B A ]>` and lay off :eq:`AD = AC <0041.g1:/ A D / = 0041.g1:/ A C />`. In the isosceles triangle :g:`ACD <0041.g1:< A C D >>` we have angle :eq:`D = ACD <0041.g1:< A D C ) = 0041.g1:< A C D )>` :math:`= \tfrac{1}{2}`\ :g:`BAC <0041.g1:< B A C )>`. Thus in the triangle :g:`BCD <0041.g1:< B C D >>` we know the base :g:`BC <0041.g1:/ B C />` :math:`= a`, the side :g:`BD <0041.g1:/ B D />` :math:`= b + c`, and the angle :g:`D <0041.g1:< A D C )>` :math:`= \tfrac{1}{2}\,A`; hence this triangle may be constructed. The vertices :g:`B <0041.g1:B>`, :g:`C <0041.g1:C>` belong also to the required triangle, and the third vertex :g:`A <0041.g1:A>` is the intersection of :g:`BD <0041.g1:/ B D />` with the :term:`mediator` of the segment :g:`CD <0041.g1:/ C D />`.
-
-.. folio:: 0042
-   :page: 23
 
 .. assertion:: [Discussion]
 
@@ -64,4 +58,5 @@ See :ref:`Commentary on § 17. Problem <ch01-art-017-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

@@ -13,9 +13,6 @@
 § 78. Exercises (1–6)
 =====================
 
-.. folio:: 0080
-   :page: 61
-
 Construct a triangle, given:
 
 1. :math:`R,\; h_a,\; B - C`.
@@ -32,4 +29,5 @@ See :ref:`Commentary on § 78. Exercises (1–6) <ch03-art-078-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

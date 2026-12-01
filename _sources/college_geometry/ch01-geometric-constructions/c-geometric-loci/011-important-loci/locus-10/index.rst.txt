@@ -13,9 +13,6 @@
 Locus 10
 ========
 
-.. folio:: 0033
-   :page: 14
-
 .. enunciation::
 
    *The locus of a point the sum of the squares of whose distances from two given points is equal to a given constant is a circle having for center the midpoint of the given segment.*
@@ -54,9 +51,6 @@ Now :math:`AM^2 + BM^2` is, by assumption, equal to a given constant, say :math:
 
 The radius :g:`OM <0033.g1:/ O M />` may be constructed from the formula (1) as follows. :g:`OM <0033.g1:/ O M />` is one leg of a right triangle which has for its other leg half the length of the given segment :g:`AB <0033.g1:/ A B />`, and for hypotenuse the side of a square whose diagonal is equal to :math:`s`.
 
-.. folio:: 0034
-   :page: 15
-
 ----
 
 See :ref:`Commentary on Locus 10 <ch01-locus-10-commentary>`.
@@ -64,4 +58,5 @@ See :ref:`Commentary on Locus 10 <ch01-locus-10-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

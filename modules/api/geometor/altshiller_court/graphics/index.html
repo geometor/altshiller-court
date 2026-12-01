@@ -67,9 +67,6 @@
           <a href="../../../../../bibliography/index.html"  >Bibliography</a>
         </li>
         <li>
-          <a href="../../../../../college_geometry/glossary.html"  >Glossary</a>
-        </li>
-        <li>
           <a href="../../../../../about/index.html"  >About</a>
         </li>
       </ul>
@@ -143,19 +140,19 @@
         <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.altshiller_court.graphics.normalize_diagram_crop">
-        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.graphics.</span></span><span class="sig-name descname"><span class="pre">normalize_diagram_crop</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">crop</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">PIL.Image.Image</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">white_point</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3.13/builtins/functions.html#int" title="(in Python v3.13)"><span class="pre">int</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">238</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">PIL.Image.Image</span></span></span><a class="headerlink" href="#geometor.altshiller_court.graphics.normalize_diagram_crop" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.graphics.</span></span><span class="sig-name descname"><span class="pre">normalize_diagram_crop</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">crop</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">PIL.Image.Image</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">white_point</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">238</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">PIL.Image.Image</span></span></span><a class="headerlink" href="#geometor.altshiller_court.graphics.normalize_diagram_crop" title="Link to this definition">¶</a></dt>
         <dd><p>Normalize paper background &gt;= <code class="docutils literal notranslate"><span class="pre">white_point</span></code> to pure white while preserving ink.</p>
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.altshiller_court.graphics.extract_graphics_for_json">
-        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.graphics.</span></span><span class="sig-name descname"><span class="pre">extract_graphics_for_json</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">json_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3.13/library/pathlib.html#pathlib.Path" title="(in Python v3.13)"><span class="pre">pathlib.Path</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3.13/builtins/stdtypes.html#list" title="(in Python v3.13)"><span class="pre">list</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3.13/library/pathlib.html#pathlib.Path" title="(in Python v3.13)"><span class="pre">pathlib.Path</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.graphics.extract_graphics_for_json" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.graphics.</span></span><span class="sig-name descname"><span class="pre">extract_graphics_for_json</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">json_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">pathlib.Path</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.graphics.extract_graphics_for_json" title="Link to this definition">¶</a></dt>
         <dd><p>Extract all calibrated graphics defined in <code class="docutils literal notranslate"><span class="pre">json_path</span></code> from <code class="docutils literal notranslate"><span class="pre">&lt;folio&gt;.png</span></code>.</p>
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.altshiller_court.graphics.extract_all_graphics">
-        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.graphics.</span></span><span class="sig-name descname"><span class="pre">extract_all_graphics</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">volume_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3.13/library/pathlib.html#pathlib.Path" title="(in Python v3.13)"><span class="pre">pathlib.Path</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3.13/builtins/stdtypes.html#dict" title="(in Python v3.13)"><span class="pre">dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3.13/builtins/stdtypes.html#str" title="(in Python v3.13)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.graphics.extract_all_graphics" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.graphics.</span></span><span class="sig-name descname"><span class="pre">extract_all_graphics</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">volume_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.graphics.extract_all_graphics" title="Link to this definition">¶</a></dt>
         <dd><p>Extract graphics across all <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.json</span></code> files in <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/</span></code>.</p>
         </dd></dl>
 
@@ -198,6 +195,12 @@
         </form>
       </div>
     </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../log/26.334-auditable-folio-pipeline/index.html">Complete 334-Folio Auditable Pipeline & All Chapters Assembled (v0.4.0)</a></li>
+      </ul>
+    </aside>
     <aside class="aside-types">
       <h3>Types</h3>
       <ul>
@@ -206,10 +209,12 @@
         <li><a href="../../../../../types/commentary.html">commentary</a></li>
         <li><a href="../../../../../types/item.html">item</a></li>
         <li><a href="../../../../../types/locus.html">locus</a></li>
+        <li><a href="../../../../../types/log.html">log</a></li>
         <li><a href="../../../../../types/person.html">person</a></li>
         <li><a href="../../../../../types/reference.html">reference</a></li>
         <li><a href="../../../../../types/section.html">section</a></li>
         <li><a href="../../../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../../../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -231,7 +236,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=1e28cc32"></script>
+  <script src="../../../../../_static/documentation_options.js?v=6c02275b"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

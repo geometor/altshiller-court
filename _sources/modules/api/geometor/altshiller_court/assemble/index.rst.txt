@@ -1,0 +1,83 @@
+geometor.altshiller_court.assemble
+==================================
+
+.. py:module:: geometor.altshiller_court.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic folio-to-codex assembler for Nathan Altshiller-Court's *College Geometry* (1952).
+
+   Verifies and compiles the 334-folio archival layer under ``resources/college_geometry/``
+   into the Digital Scriptorium Book Codex under ``docsrc/college_geometry/``:
+
+   - Audits ``resources/college_geometry/structure_map.json`` against all 334 scans
+     (326 transcribed content folios + 8 blank versos and Dover front/back covers).
+   - Prunes superseded routine diagram PNGs and ``.inverted.png`` duplicates from
+     ``docsrc/college_geometry/`` where calibrated ``.euclid-graphic`` SVGs are present,
+     preserving 100% of archival crops untouched in ``resources/college_geometry/``.
+   - Assembles visually transcribed folio text into all Chapter II–XII section pages
+     while preserving the decomposed item-per-page architecture of Frontmatter, Chapter I,
+     and Chapter III Sections A–C.
+   - Migrates all inline ``.. folio::`` directives and en-dash folio ranges into explicit
+     comma-separated 4-digit ``:folios:`` frontmatter for footer-only ``nav.book-footer-folios``
+     source links, keeping reading prose unbroken.
+   - Injects auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
+     ``commentary.rst`` companion track and synchronizes ``folio_reviews.json``.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.altshiller_court.assemble.EDITION_SLUG
+   geometor.altshiller_court.assemble.GH_ORG
+   geometor.altshiller_court.assemble.GH_REPO
+   geometor.altshiller_court.assemble.GH_BRANCH
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.altshiller_court.assemble.assemble_edition
+   geometor.altshiller_court.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'college_geometry'
+
+
+.. py:data:: GH_ORG
+   :value: 'geometor'
+
+
+.. py:data:: GH_REPO
+   :value: 'altshiller-court'
+
+
+.. py:data:: GH_BRANCH
+   :value: 'main'
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+
+   Assemble and verify the GEOMETOR Altshiller-Court Book Codex deterministically.
+
+   :param repo_root: Repository root directory (defaults to package ancestor).
+   :param check: If ``True``, report drift without writing any files.
+   :param notes_only: If ``True``, update/verify only provenance tables in commentary tracks.
+
+   :returns: Structured summary dictionary consumed by ``publish assemble``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entry point for ``python -m geometor.altshiller_court.assemble``.
+
+

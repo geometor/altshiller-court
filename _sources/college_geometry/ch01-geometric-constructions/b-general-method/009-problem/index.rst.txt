@@ -13,9 +13,6 @@
 § 9. Problem
 ============
 
-.. folio:: 0027
-   :page: 8
-
 .. enunciation::
 
    *Construct a square so that each side, or the side produced, shall pass through a given point.*
@@ -42,9 +39,6 @@ The equality of these two segments suggests the following
 
 CONSTRUCTION. From the given point :g:`D <0027.g1:D>` drop a perpendicular :g:`DF <0027.g1:/ D F />` upon the given line :g:`AC <0027.g1:/ A C />` and lay off :eq:`DF = AC <0027.g1:/ D F / = 0027.g1:/ A C />`. Join :g:`F <0027.g1:F>` to the fourth given point :g:`B <0027.g1:B>`, and through :g:`D <0027.g1:D>` draw a :g:`parallel <0027.g1:[ P S ]>` to :g:`BF <0027.g1:/ B F />`. These two parallel lines and the perpendiculars to them through :g:`A <0027.g1:A>` and :g:`C <0027.g1:C>` form the required square :g:`PQRS <0027.g1:< P Q R S >>`.
 
-.. folio:: 0028
-   :page: 9
-
 .. picture:: 0028.g1.svg
    :alt: Fig. 7 — Six-solution configuration of squares passing through four given points A, B, C, D
    :caption: FIG. 7
@@ -70,4 +64,5 @@ See :ref:`Commentary on § 9. Problem <ch01-art-009-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

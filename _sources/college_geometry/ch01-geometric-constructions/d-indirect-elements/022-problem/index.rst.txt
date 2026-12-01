@@ -13,9 +13,6 @@
 § 22. Problem
 =============
 
-.. folio:: 0046
-   :page: 27
-
 .. enunciation::
 
    *Construct a* :g:`triangle <0046.g1:< A B C >>` *given the* :g:`base <0046.g1:/ B C />`\ *, the* :g:`opposite angle <0046.g1:< B A C )>`\ *, and the* :g:`difference of the altitudes <0046.g1:/ C G />` *to the other two sides* :math:`(a, A, h_c - h_b)`.
@@ -40,9 +37,6 @@ However, the required :g:`triangle <0046.g1:< A B C >>` may be obtained directly
 
    \angle AHG = 180^\circ - \angle GHC = 180^\circ - A;
 
-.. folio:: 0047
-   :page: 28
-
 hence :g:`BH <0046.g1:[ B H ]>` is the bisector of the angle :g:`AHG <0046.g1:< A H G )>` and thus furnishes a :term:`locus <geometric-locus>` for the vertex :g:`B <0046.g1:B>` of :g:`ABC <0046.g1:< A B C >>`, the other locus being the circle :math:`(C, a)`. The vertex :g:`A <0046.g1:A>` is now obtained as the trace on :g:`CH <0046.g1:[ C H ]>`, produced, of the :term:`mediator` of :g:`BH <0046.g1:/ B H />`.
 
 If the given angle :g:`A <0046.g1:< B A C )>` is obtuse, the triangle :g:`CGH <0046.g1:< C G H >>` will include not :g:`A <0046.g1:< B A C )>`, but its supplement, and the problem may be solved in the same way.
@@ -62,4 +56,5 @@ See :ref:`Commentary on § 22. Problem <ch01-art-022-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

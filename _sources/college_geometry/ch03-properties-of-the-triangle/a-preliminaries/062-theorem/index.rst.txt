@@ -13,9 +13,6 @@
 § 62. Theorem
 =============
 
-.. folio:: 0074
-   :page: 55
-
 .. enunciation::
 
    *If the points* :g:`C <0072.g1:C>`\ *,* :g:`D <0072.g1:D>` *divide the segment* :g:`AB <0072.g1:/ A B />` *harmonically in the ratio* :math:`p : q`\ *, the midpoint* :g:`O <0072.g1:O>` *of the segment* :g:`CD <0072.g1:/ C D />` *divides the segment* :g:`AB <0072.g1:/ A B />` *externally in the ratio* :math:`p^2 : q^2`\ *.*
@@ -45,4 +42,5 @@ See :ref:`Commentary on § 62. Theorem <ch03-art-062-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

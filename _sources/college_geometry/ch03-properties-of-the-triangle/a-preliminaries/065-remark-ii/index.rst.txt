@@ -13,9 +13,6 @@
 § 65. Remark II
 ===============
 
-.. folio:: 0074
-   :page: 55
-
 .. picture:: 0072.g1.svg
    :alt: Fig. 39 — Internal and external division of segment AB in ratio p : q via parallel lines AF and GBH
    :caption: FIG. 39
@@ -29,4 +26,5 @@ See :ref:`Commentary on § 65. Remark II <ch03-art-065-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

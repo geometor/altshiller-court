@@ -13,9 +13,6 @@
 Locus 3
 =======
 
-.. folio:: 0031
-   :page: 12
-
 .. enunciation::
 
    *The locus of a point at a given distance from a given line consists of two lines parallel to the given line.*
@@ -27,4 +24,5 @@ See :ref:`Commentary on Locus 3 <ch01-locus-03-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

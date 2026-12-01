@@ -4,7 +4,7 @@
 :title: Chapter X: Recent Geometry of the Triangle
 :folio: 0263
 :page: 244
-:folios: 0263–0313
+:folios: 0263
 :pages: 244–[294]
 
 .. _ch10-recent-geometry-of-the-triangle:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter X: Recent Geometry of the Triangle <ch10-recent-
 .. toctree::
    :hidden:
 
+   summary
    commentary

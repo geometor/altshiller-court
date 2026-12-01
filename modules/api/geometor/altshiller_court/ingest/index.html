@@ -67,9 +67,6 @@
           <a href="../../../../../bibliography/index.html"  >Bibliography</a>
         </li>
         <li>
-          <a href="../../../../../college_geometry/glossary.html"  >Glossary</a>
-        </li>
-        <li>
           <a href="../../../../../about/index.html"  >About</a>
         </li>
       </ul>
@@ -123,7 +120,10 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.altshiller_court.ingest.load_structure_map" title="geometor.altshiller_court.ingest.load_structure_map"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_structure_map</span></code></a>(volume_dir) → dict[str, Any]</p></td>
         <td><p>Load <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/</span></code>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.altshiller_court.ingest.ingest_folios" title="geometor.altshiller_court.ingest.ingest_folios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ingest_folios</span></code></a>(repo_root[, dpi, force]) → dict[str, Any]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.altshiller_court.ingest.iter_folios" title="geometor.altshiller_court.ingest.iter_folios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">iter_folios</span></code></a>(structure) → list[dict[str, Any]]</p></td>
+        <td><p>Return ordered folio entry dicts from either canonical dict or legacy list schema.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.altshiller_court.ingest.ingest_folios" title="geometor.altshiller_court.ingest.ingest_folios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ingest_folios</span></code></a>(repo_root[, dpi, force]) → dict[str, Any]</p></td>
         <td><p>Render all 334 PDF pages at <code class="docutils literal notranslate"><span class="pre">dpi</span></code> and route into chapter directories.</p></td>
         </tr>
         </tbody>
@@ -138,7 +138,7 @@
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.altshiller_court.ingest.ensure_source_pdf">
-        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.ingest.</span></span><span class="sig-name descname"><span class="pre">ensure_source_pdf</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3.13/library/pathlib.html#pathlib.Path" title="(in Python v3.13)"><span class="pre">pathlib.Path</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3.13/library/pathlib.html#pathlib.Path" title="(in Python v3.13)"><span class="pre">pathlib.Path</span></a></span></span><a class="headerlink" href="#geometor.altshiller_court.ingest.ensure_source_pdf" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.ingest.</span></span><span class="sig-name descname"><span class="pre">ensure_source_pdf</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#geometor.altshiller_court.ingest.ensure_source_pdf" title="Link to this definition">¶</a></dt>
         <dd><p>Ensure <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/pdfs/college_geometry.pdf</span></code> exists.</p>
         <p>Copies from the root Dover PDF if not yet present in <code class="docutils literal notranslate"><span class="pre">pdfs/</span></code>, leaving the
         root file intact.</p>
@@ -146,13 +146,19 @@
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.altshiller_court.ingest.load_structure_map">
-        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.ingest.</span></span><span class="sig-name descname"><span class="pre">load_structure_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">volume_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3.13/library/pathlib.html#pathlib.Path" title="(in Python v3.13)"><span class="pre">pathlib.Path</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3.13/builtins/stdtypes.html#dict" title="(in Python v3.13)"><span class="pre">dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3.13/builtins/stdtypes.html#str" title="(in Python v3.13)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.ingest.load_structure_map" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.ingest.</span></span><span class="sig-name descname"><span class="pre">load_structure_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">volume_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.ingest.load_structure_map" title="Link to this definition">¶</a></dt>
         <dd><p>Load <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/</span></code>.</p>
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.altshiller_court.ingest.iter_folios">
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.ingest.</span></span><span class="sig-name descname"><span class="pre">iter_folios</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">structure</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.ingest.iter_folios" title="Link to this definition">¶</a></dt>
+        <dd><p>Return ordered folio entry dicts from either canonical dict or legacy list schema.</p>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="geometor.altshiller_court.ingest.ingest_folios">
-        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.ingest.</span></span><span class="sig-name descname"><span class="pre">ingest_folios</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3.13/library/pathlib.html#pathlib.Path" title="(in Python v3.13)"><span class="pre">pathlib.Path</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">dpi</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3.13/builtins/functions.html#int" title="(in Python v3.13)"><span class="pre">int</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">300</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">force</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3.13/builtins/functions.html#bool" title="(in Python v3.13)"><span class="pre">bool</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference external" href="https://docs.python.org/3.13/builtins/stdtypes.html#dict" title="(in Python v3.13)"><span class="pre">dict</span></a><span class="p"><span class="pre">[</span></span><a class="reference external" href="https://docs.python.org/3.13/builtins/stdtypes.html#str" title="(in Python v3.13)"><span class="pre">str</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.ingest.ingest_folios" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.ingest.</span></span><span class="sig-name descname"><span class="pre">ingest_folios</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dpi</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">300</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">force</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.ingest.ingest_folios" title="Link to this definition">¶</a></dt>
         <dd><p>Render all 334 PDF pages at <code class="docutils literal notranslate"><span class="pre">dpi</span></code> and route into chapter directories.</p>
         <p>Cover folios (<code class="docutils literal notranslate"><span class="pre">0001</span></code> and <code class="docutils literal notranslate"><span class="pre">0334</span></code>) preserve full RGB color; interior text
         and diagram folios (<code class="docutils literal notranslate"><span class="pre">0002</span></code>–<code class="docutils literal notranslate"><span class="pre">0333</span></code>) are saved as crisp 8-bit grayscale PNGs
@@ -198,6 +204,12 @@
         </form>
       </div>
     </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../log/26.334-auditable-folio-pipeline/index.html">Complete 334-Folio Auditable Pipeline & All Chapters Assembled (v0.4.0)</a></li>
+      </ul>
+    </aside>
     <aside class="aside-types">
       <h3>Types</h3>
       <ul>
@@ -206,10 +218,12 @@
         <li><a href="../../../../../types/commentary.html">commentary</a></li>
         <li><a href="../../../../../types/item.html">item</a></li>
         <li><a href="../../../../../types/locus.html">locus</a></li>
+        <li><a href="../../../../../types/log.html">log</a></li>
         <li><a href="../../../../../types/person.html">person</a></li>
         <li><a href="../../../../../types/reference.html">reference</a></li>
         <li><a href="../../../../../types/section.html">section</a></li>
         <li><a href="../../../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../../../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -231,7 +245,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=1e28cc32"></script>
+  <script src="../../../../../_static/documentation_options.js?v=6c02275b"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

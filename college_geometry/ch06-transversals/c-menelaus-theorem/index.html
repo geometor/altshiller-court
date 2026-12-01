@@ -67,9 +67,6 @@
           <a href="../../../bibliography/index.html"  >Bibliography</a>
         </li>
         <li>
-          <a href="../../glossary.html"  >Glossary</a>
-        </li>
-        <li>
           <a href="../../../about/index.html"  >About</a>
         </li>
       </ul>
@@ -94,6 +91,12 @@
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
               <a class="book-outline-trigger" href="../../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
             </div>
           </div>
@@ -186,8 +189,139 @@
         <section class="level-2" id="constructive-symbolic-connections">
         <h2>Constructive &amp; Symbolic Connections<a class="headerlink" href="#constructive-symbolic-connections" title="Link to this heading">¶</a></h2>
         <p>Directly powers projective collinearity verification in <code class="docutils literal notranslate"><span class="pre">geometor/pappus</span></code> (Pappus’s and Pascal’s hexagon theorems).</p>
+        </section>
+        <section class="level-2" id="transcribed-source-folios-1952-second-edition">
+        <h2>Transcribed Source Folios (1952 Second Edition)<a class="headerlink" href="#transcribed-source-folios-1952-second-edition" title="Link to this heading">¶</a></h2>
+        <p>or, multiplying these two relations by <span class="math notranslate nohighlight">\(BC, CA\)</span>, respectively, and adding:</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\begin{aligned}
+        PA^2 \cdot BC + PB^2 \cdot CA &amp;= PC^2(BC + CA) + CA^2 \cdot BC + BC^2 \cdot CA \\
+                                      &amp;= PC^2(BC + CA) + BC \cdot CA(CA + BC) \\
+                                      &amp;= (PC^2 + BC \cdot CA)(BC + CA) \\
+                                      &amp;= (PC^2 + BC \cdot CA)(-AB),
+        \end{aligned}\end{split}\]</div>
+        <p>which is the required formula (1).</p>
+        <ol class="loweralpha simple" start="2">
+        <li><p>If <span class="math notranslate nohighlight">\(P\)</span> lies on the line <span class="math notranslate nohighlight">\(ABC\)</span>, we have, applying the formula (1) to any point <span class="math notranslate nohighlight">\(Q\)</span> of the perpendicular to <span class="math notranslate nohighlight">\(ABC\)</span> at the point <span class="math notranslate nohighlight">\(P\)</span>:</p></li>
+        </ol>
+        <div class="math notranslate nohighlight">
+        \[(2) \qquad QA^2 \cdot BC + QB^2 \cdot CA + QC^2 \cdot AB + BC \cdot CA \cdot AB = 0.\]</div>
+        <p>Now <span class="math notranslate nohighlight">\(QA^2 = QP^2 + PA^2\)</span>, <span class="math notranslate nohighlight">\(QB^2 = QP^2 + PB^2\)</span>, <span class="math notranslate nohighlight">\(QC^2 = QP^2 + PC^2\)</span>. Substituting into (2) and remembering that <span class="math notranslate nohighlight">\(AB + BC + CA = 0\)</span> we obtain the formula (1).</p>
+        <p class="rubric">EXERCISES</p>
+        <ol class="arabic">
+        <li><p>Apply Stewart’s formula to derive expressions for the lengths of the medians, the internal angle bisectors, etc., of a triangle.</p></li>
+        <li><p>Prove that in a right triangle, the sum of the squares of the distances from the right-angle vertex to the two trisection points of the hypotenuse equals <span class="math notranslate nohighlight">\(\frac{5}{9}\)</span> of the square of the hypotenuse.</p></li>
+        <li><p>Let <span class="math notranslate nohighlight">\(H, G, O, I\)</span> denote respectively the orthocenter, centroid, circumcenter, and incenter of a triangle with circumradius <span class="math notranslate nohighlight">\(R\)</span> and inradius <span class="math notranslate nohighlight">\(r\)</span>. Prove that:</p>
+        <div class="math notranslate nohighlight">
+        \[HI^2 + 2\,OI^2 = 3(IG^2 + 2\,OG^2), \qquad 3\!\left(IG^2 + \frac{1}{2}\,HG^2\right) - IH^2 = 2R(R - 2r).\]</div>
+        </li>
+        <li><p>Let a line through vertex <span class="math notranslate nohighlight">\(A\)</span> of an equilateral triangle <span class="math notranslate nohighlight">\(ABC\)</span> intersect side <span class="math notranslate nohighlight">\(BC\)</span> at <span class="math notranslate nohighlight">\(F\)</span> and the circumcircle at <span class="math notranslate nohighlight">\(M\)</span>. Prove that:</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{1}{MF} = \frac{1}{MB} + \frac{1}{MC}.\]</div>
+        </li>
+        </ol>
+        <p class="rubric">C. MENELAUS’ THEOREM</p>
+        <p><strong>309. Observation.</strong> A transversal cuts either two interior sides of a triangle and the extension of the third side (Fig. 87 <em>a</em>), or the extensions of all three sides (Fig. 87 <em>b</em>).</p>
+        <p>The point of intersection (trace) of the transversal on a sideline, paired with the two vertices lying on that sideline, determines two segments. The resulting six segments on the three sidelines of the triangle partition into two sets of three nonconsecutive segments—meaning no two segments within the same set share a common endpoint.</p>
+        <p class="rubric">Fig. 87a</p>
+        <p class="rubric">Fig. 87b</p>
+        <p><strong>310. Menelaus’ Theorem.</strong> <em>The six segments determined by a transversal on the sides of a triangle are such that the product of three nonconsecutive segments is equal to the product of the remaining three.</em></p>
+        <p>Let <span class="math notranslate nohighlight">\(L, M, N\)</span> be the traces of the transversal <span class="math notranslate nohighlight">\(LMN\)</span> on the sides <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> of the triangle <span class="math notranslate nohighlight">\(ABC\)</span> (Fig. 87 <em>a</em> and <em>b</em>), and let the parallel through <span class="math notranslate nohighlight">\(C\)</span> to the opposite side <span class="math notranslate nohighlight">\(AB\)</span> meet <span class="math notranslate nohighlight">\(LMN\)</span> in <span class="math notranslate nohighlight">\(D\)</span>. From the two pairs of similar triangles <span class="math notranslate nohighlight">\(NBL\)</span> and <span class="math notranslate nohighlight">\(DCL\)</span>, <span class="math notranslate nohighlight">\(MAN\)</span> and <span class="math notranslate nohighlight">\(MDC\)</span> we have:</p>
+        <div class="math notranslate nohighlight">
+        \[BL \cdot DC = LC \cdot NB, \qquad CM \cdot AN = MA \cdot DC;\]</div>
+        <p>hence, multiplying and simplifying:</p>
+        <div class="math notranslate nohighlight">
+        \[BL \cdot CM \cdot AN = LC \cdot NB \cdot MA,\]</div>
+        <p>which proves the proposition.</p>
+        <p><strong>311. Remark I.</strong> It is often preferable to express Menelaus’ relation in ratio form:</p>
+        <div class="math notranslate nohighlight">
+        \[\text{(m)} \qquad \frac{AN}{NB} \cdot \frac{BL}{LC} \cdot \frac{CM}{MA} = 1.\]</div>
+        <p>One writes formula (m) effortlessly by traversing the perimeter of triangle <span class="math notranslate nohighlight">\(ABC\)</span> in a consistent rotational sense: on each side, take first the segment from the vertex to the transversal’s point of section, and second the segment from that point of section to the next vertex on that side, continuing cyclically until returning to the starting vertex.</p>
+        <p><strong>312. Remark II.</strong> When the segments in (m) are treated as directed segments read in this cyclic order, by § 309 either one ratio is negative and two are positive (two internal cuts, one external cut), or all three ratios are negative (three external cuts). In either case, the product holds both in magnitude and in sign:</p>
+        <div class="math notranslate nohighlight">
+        \[\text{(m')} \qquad \frac{AN}{NB} \cdot \frac{BL}{LC} \cdot \frac{CM}{MA} = -1.\]</div>
+        <p><strong>313. Converse Theorem.</strong> <em>If three points</em> <span class="math notranslate nohighlight">\(L, M, N\)</span> <em>chosen respectively on the sidelines</em> <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> <em>of a triangle</em> <span class="math notranslate nohighlight">\(ABC\)</span> <em>divide those sides into six directed segments such that the products of the two sets of three nonconsecutive segments are equal in magnitude and opposite in sign, then</em> <span class="math notranslate nohighlight">\(L, M, N\)</span> <em>are collinear.</em></p>
+        <p>Assume <span class="math notranslate nohighlight">\(L, M, N\)</span> on the sides <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span> satisfy formula (m’). If <span class="math notranslate nohighlight">\(L, M, N\)</span> were not collinear, let <span class="math notranslate nohighlight">\(K\)</span> be the point where the line <span class="math notranslate nohighlight">\(MN\)</span> meets side <span class="math notranslate nohighlight">\(BC\)</span>. By the direct Menelaus theorem (§ 312),</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{AN}{NB} \cdot \frac{BK}{KC} \cdot \frac{CM}{MA} = -1.\]</div>
+        <p>Comparing this identity with (m’) gives, both in magnitude and in sign:</p>
+        <div class="math notranslate nohighlight">
+        \[BL : LC = BK : KC.\]</div>
+        <p>Thus <span class="math notranslate nohighlight">\(K\)</span> and <span class="math notranslate nohighlight">\(L\)</span> divide the directed segment <span class="math notranslate nohighlight">\(BC\)</span> in the same signed ratio, so <span class="math notranslate nohighlight">\(K\)</span> coincides with <span class="math notranslate nohighlight">\(L\)</span>, proving collinearity.</p>
+        <p><strong>314. Theorem.</strong> <em>(a) The external angle bisectors of a triangle intersect the opposite sidelines in three collinear points.</em></p>
+        <p><em>(b) Two internal angle bisectors and the external angle bisector of the third angle intersect the opposite sidelines in three collinear points.</em></p>
+        <ol class="loweralpha simple">
+        <li><p>Let <span class="math notranslate nohighlight">\(U', V', W'\)</span> denote the traces of the external bisectors of angles <span class="math notranslate nohighlight">\(A, B, C\)</span> on the opposite sidelines <span class="math notranslate nohighlight">\(BC, CA, AB\)</span>. By the angle-bisector theorem,</p></li>
+        </ol>
+        <div class="math notranslate nohighlight">
+        \[BU' : U'C = c : b, \qquad CV' : V'A = a : c, \qquad AW' : W'B = b : a.\]</div>
+        <p>The product of these three unsigned ratios is <span class="math notranslate nohighlight">\(1\)</span> (and since all three divisions are external, the signed product is <span class="math notranslate nohighlight">\(-1\)</span>), establishing collinearity by § 313.</p>
+        <p>The proof of (b) proceeds analogously.</p>
+        <p><strong>315. Remark.</strong> The six angle bisectors (internal and external) of a triangle cut the opposite sidelines in six points lying by threes on four straight lines.</p>
+        <p><strong>316. Corollary.</strong> <em>The sidelines of the orthic triangle intersect the corresponding sidelines of the reference triangle in three collinear points</em> (§ 193).</p>
+        <p><strong>317. Definition.</strong> The line containing these three intersection points (§ 316) is called the <em>orthic axis</em> of the triangle.</p>
+        <p><strong>318. Theorem.</strong> <em>The lines tangent to the circumcircle of a triangle at its three vertices intersect the opposite sidelines in three collinear points.</em></p>
+        <p class="rubric">Fig. 88</p>
+        <p>Let <span class="math notranslate nohighlight">\(L, M, N\)</span> (Fig. 88) denote the traces on sidelines <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> of the tangents to the circumcircle of <span class="math notranslate nohighlight">\(ABC\)</span> drawn at vertices <span class="math notranslate nohighlight">\(A, B, C\)</span>. Since both <span class="math notranslate nohighlight">\(\angle LAB\)</span> and <span class="math notranslate nohighlight">\(\angle C\)</span> are measured by half of arc <span class="math notranslate nohighlight">\(AB\)</span>, triangles <span class="math notranslate nohighlight">\(ALB\)</span> and <span class="math notranslate nohighlight">\(ALC\)</span> are similar, yielding:</p>
+        <div class="math notranslate nohighlight">
+        \[AL : LC = AB : AC, \qquad \text{or} \qquad AL^2 : LC^2 = AB^2 : AC^2.\]</div>
+        <p>By the tangent-secant relation <span class="math notranslate nohighlight">\(AL^2 = LB \cdot LC\)</span>, this reduces to:</p>
+        <div class="math notranslate nohighlight">
+        \[BL : LC = c^2 : b^2.\]</div>
+        <p>Analogously,</p>
+        <div class="math notranslate nohighlight">
+        \[CM : MA = a^2 : c^2, \qquad AN : NB = b^2 : a^2;\]</div>
+        <p>therefore <span class="math notranslate nohighlight">\(L, M, N\)</span> are collinear (§ 313).</p>
+        <p><strong>319. Remark.</strong> This proof incidentally establishes that the tangent to the circumcircle at any vertex of a triangle divides the opposite side externally in the ratio of the squares of the two adjacent sides.</p>
+        <p><strong>320. Definition.</strong> The triangle bounded by the three tangents to the circumcircle of a given triangle at its vertices is called the <em>tangential triangle</em> of the given triangle.</p>
+        <p><strong>321. Theorem.</strong> <em>The isotomic points of three collinear points on the sidelines of a triangle are themselves collinear.</em></p>
+        <p>If <span class="math notranslate nohighlight">\(L, M, N\)</span> are three collinear points on sides <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span>, then by § 310:</p>
+        <div class="math notranslate nohighlight">
+        \[\frac{BL}{LC} \cdot \frac{CM}{MA} \cdot \frac{AN}{NB} = -1.\]</div>
+        <p>Let <span class="math notranslate nohighlight">\(L', M', N'\)</span> be the isotomic points of <span class="math notranslate nohighlight">\(L, M, N\)</span>; then</p>
+        <div class="math notranslate nohighlight">
+        \[CL' : L'B = BL : LC, \qquad BN' : N'A = AN : NB, \qquad AM' : M'C = CM : MA,\]</div>
+        <p>whence the collinearity of <span class="math notranslate nohighlight">\(L', M', N'\)</span> follows immediately by § 313.</p>
+        <p><strong>322. Definition.</strong> Two transversals related in this manner, such as <span class="math notranslate nohighlight">\(LMN\)</span> and <span class="math notranslate nohighlight">\(L'M'N'\)</span>, are called <em>reciprocal transversals</em>.</p>
+        <p><strong>323. Problem.</strong> <em>Construct two lines of given directions that are reciprocal transversals with respect to a given triangle.</em></p>
+        <p>Let <span class="math notranslate nohighlight">\(ABC\)</span> (Fig. 89) be the given triangle, and let the line through <span class="math notranslate nohighlight">\(A\)</span> with given direction <span class="math notranslate nohighlight">\(d\)</span> intersect the lines through <span class="math notranslate nohighlight">\(B\)</span> and <span class="math notranslate nohighlight">\(C\)</span> having given direction <span class="math notranslate nohighlight">\(d'\)</span> at the points <span class="math notranslate nohighlight">\(P\)</span> and <span class="math notranslate nohighlight">\(Q\)</span>.</p>
+        <p class="rubric">Fig. 89</p>
+        <p>If <span class="math notranslate nohighlight">\(B', C'\)</span> denote the midpoints of <span class="math notranslate nohighlight">\(AC, AB\)</span>, respectively, then the intersection <span class="math notranslate nohighlight">\(L = (PC', QB')\)</span> lies on both required transversals. Indeed, because <span class="math notranslate nohighlight">\(L\)</span> is collinear with <span class="math notranslate nohighlight">\(Q\)</span> and <span class="math notranslate nohighlight">\(B'\)</span>, the lines through <span class="math notranslate nohighlight">\(L\)</span> parallel to <span class="math notranslate nohighlight">\(QA\)</span> and <span class="math notranslate nohighlight">\(QC\)</span> intercept two isotomic points on side <span class="math notranslate nohighlight">\(AC\)</span>; an analogous argument applies to side <span class="math notranslate nohighlight">\(AB\)</span>.</p>
+        <p class="rubric">Fig. 90</p>
+        <p><strong>324. Theorem.</strong> <em>If the pairs of points</em> <span class="math notranslate nohighlight">\(D, D'\)</span>; <span class="math notranslate nohighlight">\(E, E'\)</span>; <span class="math notranslate nohighlight">\(F, F'\)</span> <em>are isotomic on the sides</em> <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> <em>of triangle</em> <span class="math notranslate nohighlight">\(ABC\)</span>, <em>then the two triangles</em> <span class="math notranslate nohighlight">\(DEF\)</span> <em>and</em> <span class="math notranslate nohighlight">\(D'E'F'\)</span> <em>are equivalent (equal in area).</em></p>
+        <p>Let the lines <span class="math notranslate nohighlight">\(EF\)</span> and <span class="math notranslate nohighlight">\(E'F'\)</span> (Fig. 90) intersect sideline <span class="math notranslate nohighlight">\(BC\)</span> at <span class="math notranslate nohighlight">\(G\)</span> and <span class="math notranslate nohighlight">\(G'\)</span>. The perpendicular distances from <span class="math notranslate nohighlight">\(C\)</span> and <span class="math notranslate nohighlight">\(D\)</span> to the base line <span class="math notranslate nohighlight">\(EF\)</span> are proportional to <span class="math notranslate nohighlight">\(GC\)</span> and <span class="math notranslate nohighlight">\(GD\)</span>; consequently,</p>
+        <div class="math notranslate nohighlight">
+        \[\text{area } CEF : \text{area } DEF = GC : GD,\]</div>
+        <p>and, similarly:</p>
+        <div class="math notranslate nohighlight">
+        \[\text{area } BE'F' : \text{area } D'E'F' = G'B : G'D'.\]</div>
+        <p>From the reciprocal transversals <span class="math notranslate nohighlight">\(EF, E'F'\)</span> we have:</p>
+        <div class="math notranslate nohighlight">
+        \[GC = G'B, \qquad GD = G'D';\]</div>
+        <p>hence:</p>
+        <div class="math notranslate nohighlight">
+        \[\text{area } CEF : \text{area } DEF = \text{area } BE'F' : \text{area } D'E'F'.\]</div>
+        <p>Now:</p>
+        <div class="math notranslate nohighlight">
+        \[\text{area } CEF = FEC = FAE' = E'AF = E'F'B;\]</div>
+        <p>hence the areas <span class="math notranslate nohighlight">\(DEF, D'E'F'\)</span> are equal.</p>
+        <p class="rubric">EXERCISES</p>
+        <ol class="arabic simple">
+        <li><p>The median <span class="math notranslate nohighlight">\(AA'\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span> intersects side <span class="math notranslate nohighlight">\(B'C'\)</span> of the medial triangle <span class="math notranslate nohighlight">\(A'B'C'\)</span> at <span class="math notranslate nohighlight">\(P\)</span>, and line <span class="math notranslate nohighlight">\(CP\)</span> intersects <span class="math notranslate nohighlight">\(AB\)</span> at <span class="math notranslate nohighlight">\(Q\)</span>. Prove that <span class="math notranslate nohighlight">\(AB = 3\,AQ\)</span>.</p></li>
+        <li><p>Prove that if a line through the centroid <span class="math notranslate nohighlight">\(G\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span> intersects <span class="math notranslate nohighlight">\(AB\)</span> at <span class="math notranslate nohighlight">\(M\)</span> and <span class="math notranslate nohighlight">\(AC\)</span> at <span class="math notranslate nohighlight">\(N\)</span>, then both in magnitude and in sign: <span class="math notranslate nohighlight">\(AN \cdot MB + AM \cdot NC = AM \cdot AN\)</span>.</p></li>
+        <li><p>Prove that two perpendicular (orthogonal) Simson lines of a triangle are reciprocal transversals.</p></li>
+        <li><p>Prove that the triangle whose vertices are the points of contact of the sides of a given triangle with the three corresponding excircles has the same area as (is equivalent to) the triangle formed by the points of contact of the sides with the inscribed circle.</p></li>
+        <li><p>The sidelines <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span> are cut by two transversals <span class="math notranslate nohighlight">\(PQR\)</span> and <span class="math notranslate nohighlight">\(P'Q'R'\)</span> in the respective pairs of points <span class="math notranslate nohighlight">\(P, P'\)</span>; <span class="math notranslate nohighlight">\(Q, Q'\)</span>; <span class="math notranslate nohighlight">\(R, R'\)</span>. Prove that the three points <span class="math notranslate nohighlight">\(X = (BC, QR')\)</span>, <span class="math notranslate nohighlight">\(Y = (CA, RP')\)</span>, and <span class="math notranslate nohighlight">\(Z = (AB, PQ')\)</span> are collinear.</p></li>
+        <li><p>Prove that the orthogonal projections of a point on the circumcircle of a cyclic quadrilateral onto its four sidelines divide those sides into eight segments such that the product of four nonconsecutive segments equals the product of the remaining four. <em>Hint.</em> Treat the Simson lines as transversals.</p></li>
+        <li><p>A circle whose center is equidistant from vertices <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span> intersects sides <span class="math notranslate nohighlight">\(BC\)</span> and <span class="math notranslate nohighlight">\(AC\)</span> in pairs of points <span class="math notranslate nohighlight">\(P, P'\)</span> and <span class="math notranslate nohighlight">\(Q, Q'\)</span>, respectively. Prove that the lines <span class="math notranslate nohighlight">\(PQ\)</span> and <span class="math notranslate nohighlight">\(P'Q'\)</span> meet side <span class="math notranslate nohighlight">\(AB\)</span> in two isotomic points.</p></li>
+        <li><p>Equal segments <span class="math notranslate nohighlight">\(AE\)</span> and <span class="math notranslate nohighlight">\(AF\)</span> are laid off along sides <span class="math notranslate nohighlight">\(AB\)</span> and <span class="math notranslate nohighlight">\(AC\)</span> of triangle <span class="math notranslate nohighlight">\(ABC\)</span>. Prove that the median issued from <span class="math notranslate nohighlight">\(A\)</span> divides segment <span class="math notranslate nohighlight">\(EF\)</span> in the ratio of the sides <span class="math notranslate nohighlight">\(AC\)</span> and <span class="math notranslate nohighlight">\(AB\)</span>.</p></li>
+        </ol>
+        <p class="rubric">D. CEVA’S THEOREM</p>
+        <p><strong>325. Observation.</strong> If a point <span class="math notranslate nohighlight">\(S\)</span> lies inside triangle <span class="math notranslate nohighlight">\(ABC\)</span>, the traces <span class="math notranslate nohighlight">\(L, M, N\)</span> of lines <span class="math notranslate nohighlight">\(AS, BS, CS\)</span> on sides <span class="math notranslate nohighlight">\(BC, CA, AB\)</span> divide all three sides internally (Fig. 91 <em>a</em>); if <span class="math notranslate nohighlight">\(S\)</span> lies outside <span class="math notranslate nohighlight">\(ABC\)</span>, one of the points <span class="math notranslate nohighlight">\(L, M, N\)</span> divides its corre-</p>
         <hr class="docutils" />
         <p>See <a class="reference internal" href="../commentary.html#ch06-transversals-commentary"><span class="std std-ref">Commentary on Chapter VI: Transversals</span></a> and <a class="reference internal" href="../../scan-inventory.html#scan-inventory"><span class="std std-ref">334-Folio Archival Scan Inventory</span></a>.</p>
+        <div class="toctree-wrapper compound">
+        </div>
         </section>
         </section>
 
@@ -209,8 +343,13 @@
             <a class="book-nav-btn" href="../d-ceva-s-theorem/index.html" title="Section D — Ceva’s Theorem (incl. Gergonne § 331, Nagel § 333, Desargues § 343)"><span class="nav-label">Next</span> &rarr;</a>
           </div>
           <nav class="book-footer-folios" aria-label="Source Folios">
-            <span class="book-footer-folios-label">Folio</span>
-            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/06_transversals/0172.png" target="_blank" rel="noopener" title="View Folio 0172–0177 PNG" data-folio="0172–0177">0172–0177</a>
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/06_transversals/0172.png" target="_blank" rel="noopener" title="View Folio 0172 PNG" data-folio="0172">0172</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/06_transversals/0173.png" target="_blank" rel="noopener" title="View Folio 0173 PNG" data-folio="0173">0173</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/06_transversals/0174.png" target="_blank" rel="noopener" title="View Folio 0174 PNG" data-folio="0174">0174</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/06_transversals/0175.png" target="_blank" rel="noopener" title="View Folio 0175 PNG" data-folio="0175">0175</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/06_transversals/0176.png" target="_blank" rel="noopener" title="View Folio 0176 PNG" data-folio="0176">0176</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/06_transversals/0177.png" target="_blank" rel="noopener" title="View Folio 0177 PNG" data-folio="0177">0177</a>
           </nav>
         </div>
       </footer>
@@ -256,6 +395,12 @@
         </form>
       </div>
     </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../log/26.334-auditable-folio-pipeline/index.html">Complete 334-Folio Auditable Pipeline & All Chapters Assembled (v0.4.0)</a></li>
+      </ul>
+    </aside>
     <aside class="aside-types">
       <h3>Types</h3>
       <ul>
@@ -264,10 +409,12 @@
         <li><a href="../../../types/commentary.html">commentary</a></li>
         <li><a href="../../../types/item.html">item</a></li>
         <li><a href="../../../types/locus.html">locus</a></li>
+        <li><a href="../../../types/log.html">log</a></li>
         <li><a href="../../../types/person.html">person</a></li>
         <li><a href="../../../types/reference.html">reference</a></li>
         <li><a href="../../../types/section.html">section</a></li>
         <li><a href="../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -289,7 +436,7 @@
 
   <script src="../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../_static/documentation_options.js?v=1e28cc32"></script>
+  <script src="../../../_static/documentation_options.js?v=6c02275b"></script>
   <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>

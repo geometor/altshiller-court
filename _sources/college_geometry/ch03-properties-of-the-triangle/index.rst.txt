@@ -4,7 +4,7 @@
 :title: Chapter III: Properties of the Triangle
 :folio: 0072
 :page: 53
-:folios: 0072–0142
+:folios: 0072
 :pages: 53–123
 
 .. _ch03-properties-of-the-triangle:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Chapter III: Properties of the Triangle <ch03-properties
 .. toctree::
    :hidden:
 
+   summary
    commentary

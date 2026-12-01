@@ -23,3 +23,8 @@ Notation conventions for polygons, circles, triangle cevians, and circum-/inradi
 .. collection::
    :type: item
    :sort: order
+
+.. toctree::
+   :hidden:
+
+   summary

@@ -13,9 +13,6 @@
 § 77. Problem
 =============
 
-.. folio:: 0080
-   :page: 61
-
 .. enunciation::
 
    *Construct a triangle given the base, the altitude to the base, and the bisector of the vertical angle* :math:`(a,\; h_a,\; t_a)`\ *.*
@@ -37,4 +34,5 @@ See :ref:`Commentary on § 77. Problem <ch03-art-077-commentary>`.
 .. toctree::
    :hidden:
 
+   summary
    commentary

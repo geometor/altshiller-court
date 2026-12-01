@@ -1,5 +1,5 @@
 :navigation: header
-:order: 10
+:order: 5
 :nav_title: People
 :layout: book
 :title: People

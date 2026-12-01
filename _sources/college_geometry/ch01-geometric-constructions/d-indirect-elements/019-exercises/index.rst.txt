@@ -13,9 +13,6 @@
 § 19. Exercises (1–3)
 =====================
 
-.. folio:: 0044
-   :page: 25
-
 Construct a triangle, given:
 
 1. :math:`b - c, h_c, B - C`.
@@ -29,4 +26,5 @@ See :ref:`Commentary on § 19. Exercises (1–3) <ch01-art-019-exercises-comment
 .. toctree::
    :hidden:
 
+   summary
    commentary

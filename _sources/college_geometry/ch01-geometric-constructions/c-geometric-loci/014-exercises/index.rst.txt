@@ -13,9 +13,6 @@
 § 14. Exercises (1–23)
 ======================
 
-.. folio:: 0039
-   :page: 20
-
 Construct a triangle, given:
 
 1. :math:`a, b, A`.
@@ -41,9 +38,6 @@ Construct a quadrilateral :math:`ABCD`, given:
 15. Construct a quadrilateral given three sides and the radius of the circumscribed circle. Give a discussion.
 16. Given three points, to find a fourth point, in the same plane, such that its distances to the given points may have given ratios.
 
-.. folio:: 0040
-   :page: 21
-
 17. With a given radius to draw a circle so that it shall touch a given circle and have its center on a given line.
 18. With a given radius to draw a circle so that it shall pass through a given point and the tangents drawn to this circle from another given point shall be of given length.
 19. In a given circle to inscribe a right triangle so that each leg shall pass through a given point.
@@ -59,4 +53,5 @@ See :ref:`Commentary on § 14. Exercises (1–23) <ch01-art-014-exercises-commen
 .. toctree::
    :hidden:
 
+   summary
    commentary

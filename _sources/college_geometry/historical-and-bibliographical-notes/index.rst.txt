@@ -4,7 +4,7 @@
 :title: Historical and Bibliographical Notes
 :folio: 0314
 :page: 295
-:folios: 0314–0328
+:folios: 0314
 :pages: 295–309
 
 .. _historical-and-bibliographical-notes:
@@ -32,4 +32,5 @@ See :ref:`Commentary on Historical and Bibliographical Notes <historical-and-bib
 .. toctree::
    :hidden:
 
+   summary
    commentary
