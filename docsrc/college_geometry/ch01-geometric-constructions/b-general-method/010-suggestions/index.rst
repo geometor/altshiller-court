@@ -7,6 +7,7 @@
 :page: 9
 :folios: 0028, 0029
 :pages: 9, 10
+:excerpt: Practical drafting and reasoning guidelines for executing the four-part analytic method cleanly, separating freehand analysis sketches from rigorous constructions and discussions.
 
 .. _ch01-art-010:
 

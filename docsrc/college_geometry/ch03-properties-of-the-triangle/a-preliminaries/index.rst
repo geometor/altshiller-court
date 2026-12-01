@@ -8,6 +8,8 @@
 :folios: 0072, 0073, 0074, 0075, 0076
 :pages: 53, 54, 55, 56, 57
 :excerpt: Internal and external division of a segment in a given ratio (§§ 54–56, Fig. 39), mutual symmetry and metric identities of harmonic conjugates (§§ 57–66), graphical quadratic segment construction (§ 67, Figs. 40a–40b), and 3 harmonic exercises.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-a-preliminaries:
 

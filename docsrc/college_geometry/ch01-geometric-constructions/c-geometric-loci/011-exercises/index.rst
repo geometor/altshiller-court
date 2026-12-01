@@ -7,6 +7,7 @@
 :page: 17
 :folios: 0036
 :pages: 17
+:excerpt: Four locus-determination exercises tracing cross-join intersections, variable secants, and midpoint paths derived from the twelve fundamental loci of § 11.
 
 .. _ch01-art-011-exercises:
 

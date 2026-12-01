@@ -7,6 +7,7 @@
 :page: 3
 :folios: 0022
 :pages: 3
+:excerpt: Pappus's four-stage discovery procedure for ruler-and-compass problems—Analysis, Construction, Proof, and Discussion (diorismos)—tracing assumed configurations back to known data.
 
 .. _ch01-art-004:
 

@@ -94,7 +94,7 @@ capable arc (locus of constant subtended angle)
 * **Symbolic / Center Identity**: ``Arc AMB subtending given ∠α on chord AB``
 * **Edition Loci**: :ref:`f. 0031 (p. 12) <ch01-locus-07>`
 
-Set of points on a given side of segment AB at which AB subtends a given angle α (Euclid III.21, III.33); when α = 90°, the two symmetric arcs unite into the circle on diameter AB (Thales' locus, Euclid III.31).
+Set of points on a given side of segment AB at which AB subtends a given angle α (:ref:`Euclid III.21 <euclid:iii.21>`, :ref:`III.33 <euclid:iii.33>`); when α = 90°, the two symmetric arcs unite into the circle on diameter AB (Thales' locus, :ref:`Euclid III.31 <euclid:iii.31>`).
 
 .. _term-centers-of-similitude:
 
@@ -149,7 +149,7 @@ Circumcenter
 * **Symbolic / Center Identity**: ``O = X(3) — Center of the circumscribed circle``
 * **Edition Loci**: :ref:`f. 0076 (p. 57) <ch03-art-067-exercises>`
 
-The unique point O = X(3) equidistant from the three vertices of a triangle ABC, constructed as the concurrency point of the three perpendicular bisectors (mediators) of sides BC, CA, AB (Euclid IV.5; §§ 68–73). Lies on the Euler line O–G–N–H with HG = 2 GO (§ 202) and is the isogonal conjugate of the orthocenter H = X(4).
+The unique point O = X(3) equidistant from the three vertices of a triangle ABC, constructed as the concurrency point of the three perpendicular bisectors (mediators) of sides BC, CA, AB (:ref:`Euclid IV.5 <euclid:iv.5>`; §§ 68–73). Lies on the Euler line O–G–N–H with HG = 2 GO (§ 202) and is the isogonal conjugate of the orthocenter H = X(4).
 
 .. _term-circumcircle:
 
@@ -270,7 +270,7 @@ fourth proportional and mean proportional
 * **Symbolic / Center Identity**: ``a : b = c : x and a : x = x : b``
 * **Edition Loci**: :ref:`f. 0020 (p. 1) <ch01-art-001>` · :ref:`f. 0021 (p. 2) <ch01-art-002>`
 
-Classical Euclidean ruler-and-compass proportion constructions (Elements VI.12 and VI.13): given three segments a, b, c, the fourth proportional satisfies x = bc/a via parallel intercepts; given two segments p, q, the mean (geometric) proportional satisfies x² = pq via the altitude to the hypotenuse of a semicircle.
+Classical Euclidean ruler-and-compass proportion constructions (:ref:`Elements VI.12 <euclid:vi.12>` and :ref:`VI.13 <euclid:vi.13>`): given three segments a, b, c, the fourth proportional satisfies x = bc/a via parallel intercepts; given two segments p, q, the mean (geometric) proportional satisfies x² = pq via the altitude to the hypotenuse of a semicircle.
 
 .. _term-geometric-locus:
 
@@ -413,7 +413,7 @@ mediator (perpendicular bisector)
 * **Symbolic / Center Identity**: ``Perpendicular bisector of a segment``
 * **Edition Loci**: :ref:`f. 0031 (p. 12) <ch01-locus-07>` · :ref:`f. 0037 (p. 18) <ch01-art-012>` · :ref:`f. 0040 (p. 21) <ch01-art-014-exercises>`
 
-The line perpendicular to a given segment AB at its midpoint—the locus of all points equidistant from A and B (§ 11, Locus 3; Euclid I.10, I.11). The three mediators of a triangle concur at the circumcenter O = X(3).
+The line perpendicular to a given segment AB at its midpoint—the locus of all points equidistant from A and B (§ 11, Locus 4; :ref:`Euclid I.10 <euclid:i.10>`, :ref:`I.11 <euclid:i.11>`). The three mediators of a triangle concur at the circumcenter O = X(3).
 
 .. _term-similitude:
 

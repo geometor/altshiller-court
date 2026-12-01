@@ -7,6 +7,7 @@
 :page: 20
 :folios: 0039, 0040
 :pages: 20, 21
+:excerpt: Twenty-three locus-intersection constructions spanning triangles, circles, proportional distances, tangency conditions, and chord-midpoint constraints.
 
 .. _ch01-art-014-exercises:
 

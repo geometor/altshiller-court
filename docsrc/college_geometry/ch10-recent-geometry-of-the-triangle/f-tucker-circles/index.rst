@@ -7,6 +7,8 @@
 :folios: 0303, 0304, 0305, 0306
 :pages: 284–287
 :excerpt: Generalizes the circumcircle, first and second Lemoine circles, and three-point pedal circles into the one-parameter family of Tucker circles  (§§ 684–689, Robert Tucker  1883), highlighted by the Taylor  circle (§ 689).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-f-tucker-circles:
 

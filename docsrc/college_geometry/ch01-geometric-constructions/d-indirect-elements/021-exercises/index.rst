@@ -7,6 +7,7 @@
 :page: 27
 :folios: 0046
 :pages: 27
+:excerpt: Six triangle constructions applying the altitude-sum datum (b + c, h_b + h_c, A) of §§ 20–21 alongside angles, sides, and perimeter.
 
 .. _ch01-art-021-exercises:
 

@@ -7,6 +7,8 @@
 :folios: 0213, 0214, 0215, 0216, 0217, 0218, 0219, 0220
 :pages: 194–201
 :excerpt: Constructs and characterizes the radical axis  of two non-concentric circles (§§ 421–439, Gaultier 1813, Steiner ): the straight-line locus of points having equal powers  with respect to both circles.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch08-circles-f-radical-axis-of-two-circles:
 
@@ -16,8 +18,8 @@ Section F — Radical Axis of Two Circles
 .. rubric:: Chapter VIII: Circles • Articles §§ 421–439 (Folios 0213–0220, pp. 194–201)
 
 .. picture:: hero.svg
-   :alt: Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'
-   :caption: Inverse Points P, P', Polar Line T₁T₂, and Orthogonal Circle (P, PT₁)
+   :alt: Calibrated Fig. 12 diagram of the perpendicular locus generalizing to the radical axis of two circles
+   :caption: Fig. 12 — Perpendicular locus of constant difference of squares AM² − BM² = d² (§ 11, Locus 12)
 
 Constructs and characterizes the :term:`radical axis <radical-axis>` of two non-concentric circles (**§§ 421–439**, Gaultier 1813, :person:`Steiner <steiner>`): the straight-line locus of points having equal :term:`powers <power-of-a-point>` with respect to both circles.
 

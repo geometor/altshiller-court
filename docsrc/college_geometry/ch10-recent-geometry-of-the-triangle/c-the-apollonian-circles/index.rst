@@ -7,6 +7,8 @@
 :folios: 0279, 0280, 0281, 0282, 0283, 0284, 0285, 0286
 :pages: 260–267
 :excerpt: Studies the coaxal triad of Apollonian circles  of a triangle (§§ 597–624), their two common isodynamic points  W, W' = X(15), X(16), and their orthogonality to the circumcircle.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-c-the-apollonian-circles:
 

@@ -6,6 +6,9 @@
 :page: 53
 :folios: 0072
 :pages: 53–123
+:excerpt: Classical synthetic geometry of the triangle (§§ 54–239, Folios 0072–0142, pp. 53–123): harmonic preliminaries, circumcircle and the Problem of Pappus (§§ 54–86), medians and centroid (§§ 87–110), tritangent circles, orthocenter and orthic triangle, Euler line, nine-point circle, Feuerbach's theorem, and the orthocentric group.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle:
 .. _ch03-properties-of-the-triangle-en:

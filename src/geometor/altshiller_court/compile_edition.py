@@ -29,7 +29,7 @@ from .codex_items import (
     parse_folio_rst,
     render_blocks_with_folios,
 )
-from .hero_figures import CHAPTER_HERO_KEYS, HeroFigureRegistry
+from .hero_figures import HeroFigureRegistry
 from .ingest import iter_folios
 from .section_synopses import (
     CH03_MEDIANS_CONTINUATION,
@@ -42,6 +42,15 @@ from .svg_compiler import compile_all_svgs
 def apparatus_slug(key: str) -> str:
     """Deterministic anchor slug matching ``photon_platform.publish.roles.geometry._apparatus_slug``."""
     return re.sub(r"[^a-z0-9]+", "-", (key or "").lower()).strip("-")
+
+
+def _plain_excerpt(rst_text: str) -> str:
+    """Strip inline RST roles and markup into clean plain text for ``:excerpt:`` frontmatter."""
+    txt = re.sub(r":[a-z]+:`([^`<]+)(?:\s*<[^>]+>)?`", r"\1", rst_text)
+    txt = re.sub(r"``([^`]+)``", r"\1", txt)
+    txt = re.sub(r"\*\*([^*]+)\*\*", r"\1", txt)
+    txt = re.sub(r"\*([^*]+)\*", r"\1", txt)
+    return re.sub(r"\s+", " ", txt).strip()
 
 
 CHAPTER_OVERVIEWS: dict[str, str] = {
@@ -304,6 +313,9 @@ def _write_codex_item(
         lines.append(f":pages: {pages_csv}")
     if item.excerpt:
         lines.append(f":excerpt: {item.excerpt}")
+    if item.card_image:
+        lines.append(f":card_image: {item.card_image}")
+        lines.append(":media_style: vector")
 
     lines.extend([
         "",
@@ -502,6 +514,8 @@ def _write_transcribed_sections(
             f":folios: {folios_csv}",
             f":pages: {pages_csv}",
             f":excerpt: {sec.overview}",
+            f":card_image: {hero_file}",
+            ":media_style: vector",
             "",
             f".. _{sec.anchor}:",
             "",
@@ -607,6 +621,8 @@ def _write_synopsis_section(
         f":folios: {f_span_raw}",
         f":pages: {p_span_raw}",
         f":excerpt: {plain_excerpt}",
+        f":card_image: {hero_file}",
+        ":media_style: vector",
         "",
         f".. _{sec_anchor}:",
         "",
@@ -660,8 +676,7 @@ def build_chapter_unit(
     folio_span = f"{chapter['folio_start']}–{chapter['folio_end']}"
     page_span = f"{chapter['page_start']}–{chapter['page_end']}"
 
-    hero_key = CHAPTER_HERO_KEYS.get(slug, "euler_feuerbach")
-    chap_hero_file, chap_hero_caption, chap_hero_alt = hero_registry.write_symbolic_hero(hero_key, unit_dir)
+    chap_hero_file, chap_hero_caption, chap_hero_alt = hero_registry.write_chapter_hero(slug, unit_dir)
 
     transcribed_entries: list[tuple[str, str, dict[str, str], str]] = []
     notes_by_folio: dict[str, str] = {}
@@ -688,6 +703,9 @@ def build_chapter_unit(
         f":page: {chapter['page_start']}",
         f":folios: {folio_span}",
         f":pages: {page_span}",
+        f":excerpt: {_plain_excerpt(overview_para)}",
+        f":card_image: {chap_hero_file}",
+        ":media_style: vector",
         "",
         f".. _{slug}:",
         f".. _{slug}-en:",
@@ -834,8 +852,8 @@ def build_chapter_unit(
             "",
             "* **Symbolic DAG Representation**: Altshiller-Court's :ref:`§ 1 <ch01-art-001>` notation—circles :math:`(A, r)` and line intersections :math:`M = (PQ, RS)`—maps one-to-one onto ``geometor.model`` primitives, where every constructed point retains its exact SymPy algebraic coordinates in a quadratic extension tower of :math:`\\mathbb{Q}`.",
             "* **The Twelve Fundamental Loci (:ref:`§ 11 <ch01-art-011>`, Folios ``0030``–``0036``)**:",
-            "  - *Linear Loci*: Parallel pair (:ref:`Locus 3 <ch01-locus-03>`), :term:`mediator <mediator>` (:ref:`Locus 4 <ch01-locus-04>`, :cite:`Euclid I.10–11 <euclid:elements>`), angle bisectors (:ref:`Locus 5 <ch01-locus-05>`), and constant difference of squares :math:`AM^2 - BM^2 = d^2` (:ref:`Locus 12 <ch01-locus-12>` — point-circle precursor of the :term:`radical axis <radical-axis>` in Chapter VIII, § 422).",
-            "  - *Circular Loci*: Circle :math:`(A, r)` (:ref:`Locus 1 <ch01-locus-01>`), concentric tangent-length & subtended-angle circles (:ref:`Loci 2 <ch01-locus-02>`, :ref:`6 <ch01-locus-06>`, :ref:`9 <ch01-locus-09>`), :term:`capable arc <subtended-angle-locus>` & Thales' circle (:ref:`Locus 7 <ch01-locus-07>`, :cite:`Euclid III.21, III.31 <euclid:elements>`), chord-midpoint circle on :math:`OP` (:ref:`Locus 8 <ch01-locus-08>`), Apollonius' median circle :math:`OM^2 = \\tfrac{1}{2}s^2 - a^2` (:ref:`Locus 10 <ch01-locus-10>`), and the :term:`Apollonian circle <apollonian-circle>` :math:`AM : MB = p : q` (:ref:`Locus 11 <ch01-locus-11>`, :person:`Apollonius <apollonius>`).",
+            "  - *Linear Loci*: Parallel pair (:ref:`Locus 3 <ch01-locus-03>`), :term:`mediator <mediator>` (:ref:`Locus 4 <ch01-locus-04>`, :ref:`Euclid I.10 <euclid:i.10>`–:ref:`I.11 <euclid:i.11>`), angle bisectors (:ref:`Locus 5 <ch01-locus-05>`), and constant difference of squares :math:`AM^2 - BM^2 = d^2` (:ref:`Locus 12 <ch01-locus-12>` — point-circle precursor of the :term:`radical axis <radical-axis>` in Chapter VIII, § 422).",
+            "  - *Circular Loci*: Circle :math:`(A, r)` (:ref:`Locus 1 <ch01-locus-01>`), concentric tangent-length & subtended-angle circles (:ref:`Loci 2 <ch01-locus-02>`, :ref:`6 <ch01-locus-06>`, :ref:`9 <ch01-locus-09>`), :term:`capable arc <subtended-angle-locus>` & Thales' circle (:ref:`Locus 7 <ch01-locus-07>`, :ref:`Euclid III.21 <euclid:iii.21>`, :ref:`III.31 <euclid:iii.31>`), chord-midpoint circle on :math:`OP` (:ref:`Locus 8 <ch01-locus-08>`), Apollonius' median circle :math:`OM^2 = \\tfrac{1}{2}s^2 - a^2` (:ref:`Locus 10 <ch01-locus-10>`), and the :term:`Apollonian circle <apollonian-circle>` :math:`AM : MB = p : q` (:ref:`Locus 11 <ch01-locus-11>`, :person:`Apollonius <apollonius>`).",
             "* **Indirect Elements & Auxiliary Triangles (:ref:`Section D <ch01-d-indirect-elements>`, §§ 15–22)**: Unfolding perimeter :math:`2p` into :math:`\\triangle AEF` (:ref:`§ 15 <ch01-art-015>`), side sums :math:`b + c` into :math:`\\triangle BCD` (:ref:`§ 17 <ch01-art-017>`), side differences :math:`b - c` into :math:`\\triangle BCD` and :math:`\\triangle BCE` (:ref:`§ 18 <ch01-art-018>`, :ref:`§ 19 <ch01-art-019>`), and altitude sums/differences :math:`h_b \\pm h_c` into right triangles :math:`\\triangle BGH` and :math:`\\triangle CGH` (:ref:`§ 20 <ch01-art-020>`, :ref:`§ 22 <ch01-art-022>`), formalizing two-element :term:`data <datum>` (:ref:`§ 21 <ch01-art-021>`).",
             "",
             "Section & Item Commentary Index",
@@ -1198,6 +1216,14 @@ def build_book_index(
         f":publisher: {work['original_publisher']} (1952) • {work['reprint_publisher']} (2007)",
         ":location: New York / Mineola",
         f":year: {work['original_year']}",
+        f":kicker: Second Edition · {work['original_year']} (Dover {work['reprint_year']}) · 10 Chapters · {work['total_articles']} Articles · {work['pdf_pages']} Folios",
+        (
+            ":excerpt: Classic synthetic treatise on the modern geometry of the triangle and the circle—"
+            "spanning ruler-and-compass constructions, homothecy, the Euler line, nine-point circle, "
+            "Simson line, transversals, harmonic division, coaxal circles, inversion, and Brocard–Lemoine geometry."
+        ),
+        ":card_image: college_geometry/ch03-properties-of-the-triangle/hero.svg",
+        ":media_style: vector",
         "",
         ".. _altshiller-court-index:",
         ".. _college-geometry-index:",

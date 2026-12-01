@@ -7,6 +7,8 @@
 :folios: 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142
 :pages: 115–123
 :excerpt: Concludes Chapter III across Folios 0134–0142 (pp. 115–123) with a comprehensive corpus of synthesis constructions, deductive propositions, and locus problems uniting circumcircle, centroid, tritangent, orthocentric, Euler-line, and nine-point geometry.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-review-miscellaneous-exercises:
 

@@ -7,6 +7,8 @@
 :folios: 0249, 0250, 0251, 0252, 0253, 0254, 0255, 0256, 0257, 0258, 0259, 0260, 0261, 0262
 :pages: 230–243
 :excerpt: Develops conformal transformation by reciprocal radii—circular inversion  mathcal{I}(O, k) (§§ 518–546, Folios 0249–0262, pp. 230–243)—converting intractable circle-tangency configurations into elementary rectilinear geometry.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch09-inversion-main-theory-and-applications-of-circular-inversion:
 

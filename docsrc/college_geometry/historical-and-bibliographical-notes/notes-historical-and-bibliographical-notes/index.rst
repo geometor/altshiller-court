@@ -7,6 +7,8 @@
 :folios: 0315, 0316, 0317, 0318, 0319, 0320, 0321, 0322, 0323, 0324, 0325
 :pages: 296–306
 :excerpt: Presents Altshiller-Court's article-by-article historical and bibliographic commentary spanning §§ 4–697 across Folios 0315–0325 (pp. 296–306), documenting priority, independent rediscoveries, and journal problem origins.
+:card_image: hero.svg
+:media_style: vector
 
 .. _historical-and-bibliographical-notes-notes-historical-and-bibliographical-notes:
 
@@ -105,7 +107,7 @@ Transcribed Source Folios (1952 Second Edition)
 - **§§ 118–120, 121–124**: *Cn.*, p. 46, th. 21; N. A.-C., *Monthly*, XXV (1918), pp. 241–242.
 - **§ 127**: G. H. Hopkins, *ET.*, XVI (1872), p. 59, Q. 3500; C. Bourlet, *Bull.*, II (1896–1897), p. 187, Q. 196.
 - **§ 130**: *JME.* (1880), p. 542, Q. 229.
-- **§§ 131–174**: Inscribed circle treated in Euclid's *Elements*; interest in escribed circles began in the early 19th century (e.g., *LHr.*, p. 198, rem. I, mentions all three escribed circles); term "tritangent circles" adopted in the second quarter of the 20th century.
+- **§§ 131–174**: Inscribed circle treated in :ref:`Euclid's Elements <euclid:heath-edition>`; interest in escribed circles began in the early 19th century (e.g., *LHr.*, p. 198, rem. I, mentions all three escribed circles); term "tritangent circles" adopted in the second quarter of the 20th century.
 - **§ 132**: Formula given by Heron of Alexandria (1st century), *Mechanica*.
 - **§ 134**: Mahieu (1807); *LHr.*, p. 224.
 - **§§ 135–137**: Anonymous, *GAM.*, XIX (1828–1829), p. 211; W(illiam) W(allace), *Cambridge Math. J.*, I (1839), pp. 21–22; O. Terquem (printed "Terguem"), *NA.*, II (1843), p. 554.
@@ -120,7 +122,7 @@ Transcribed Source Folios (1952 Second Edition)
 - **§ 166**: Cf. *Cn.*, p. 47, prop. 22 (proof).
 - **§ 168**: Anonymous, *Bull.*, X (1904–1905), p. 220, Q. 1594.
 - **§ 169**: Cochez, *ET.*, I (1902), p. 36, Q. 14772.
-- **§ 175**: Omitted from Euclid's *Elements*; present indirectly in Archimedes (287–212 B.C.) and explicitly in Proclus (410–485), commentator on Euclid.
+- **§ 175**: Omitted from :ref:`Euclid's Elements <euclid:heath-edition>`; present indirectly in Archimedes (287–212 B.C.) and explicitly in Proclus (410–485), commentator on Euclid.
 - **§ 176**: Term "orthocenter" introduced by W. H. Besant, *Conic Sections Treated Geometrically* (1869).
 - **§ 177**: *Crt.*, p. 187, art. 153.
 - **§§ 178–180**: Carnot, *De la correlation des figures géométriques* (Paris, 1801), pp. 101 ff.

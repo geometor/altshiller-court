@@ -7,6 +7,8 @@
 :folios: 0191, 0192, 0193
 :pages: 172–174
 :excerpt: Defines inverse points  P, P' with respect to a reference circle (O, R) (§§ 358–362) via collinearity on a ray from O and OP cdot OP' = R^2.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch08-circles-a-inverse-points:
 

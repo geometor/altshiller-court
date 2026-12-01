@@ -7,6 +7,8 @@
 :folios: 0293, 0294, 0295, 0296, 0297, 0298
 :pages: 274–279
 :excerpt: Introduces the asymmetric rotational jewel of triangle geometry (§§ 649–665): the direct and retrograde Brocard points  Omega, Omega' and the Brocard angle omega (Crelle  1816, Jacobi  1828, Brocard 1881 ).
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch10-recent-geometry-of-the-triangle-e-a-brocard-geometry-a-brocard-points:
 

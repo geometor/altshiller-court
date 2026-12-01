@@ -7,6 +7,8 @@
 :folios: 0116, 0117, 0118, 0119
 :pages: 97–100
 :excerpt: Investigates the orthic (pedal) triangle  triangle DEF formed by the feet of the three altitudes (§§ 183–200), uncovering its antiparallel sides, optical reflection law, and Fagnano's  minimum-perimeter theorem.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-e-b-altitudes-b-the-orthic-triangle:
 

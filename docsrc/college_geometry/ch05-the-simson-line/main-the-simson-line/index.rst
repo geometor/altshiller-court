@@ -7,6 +7,8 @@
 :folios: 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168, 0169
 :pages: 140–150
 :excerpt: Develops the complete synthetic theory of the Wallace–Simson line  (§§ 282–305, Folios 0159–0169, pp. 140–150), discovered by William Wallace  in 1799 and traditionally named after Robert Simson .
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch05-the-simson-line-main-the-simson-line:
 

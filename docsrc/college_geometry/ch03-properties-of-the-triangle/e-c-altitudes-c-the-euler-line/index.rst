@@ -7,6 +7,8 @@
 :folios: 0120, 0121
 :pages: 101–102
 :excerpt: Establishes Leonhard Euler's  1765 discovery (§§ 201–205, Euler 1765 ) that the circumcenter  O, centroid  G, and orthocenter  H of any non-equilateral triangle are collinear on the Euler line .
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-e-c-altitudes-c-the-euler-line:
 

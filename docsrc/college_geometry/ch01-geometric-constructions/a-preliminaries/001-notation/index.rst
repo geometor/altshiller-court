@@ -7,6 +7,7 @@
 :page: 1
 :folios: 0020
 :pages: 1
+:excerpt: Standard symbolic notation for polygon vertices, side lengths, perimeter 2p, altitudes, medians, angle bisectors, circum-/inradii, circles (A, r), and line intersections M = (PQ, RS).
 
 .. _ch01-art-001:
 

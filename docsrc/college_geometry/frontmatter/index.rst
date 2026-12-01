@@ -6,6 +6,9 @@
 :page: [cover]
 :folios: 0002
 :pages: [cover]–[xx]
+:excerpt: Nineteen archival frontmatter folios (0001–0019, pp. [cover]–[xx]) framing Nathan Altshiller-Court's 1952 Second Edition: the Dover cover, title and copyright pages, dedication, 1952 Preface and Acknowledgments, analytical Table of Contents, To the Instructor, and To the Student.
+:card_image: hero.svg
+:media_style: vector
 
 .. _frontmatter:
 .. _frontmatter-en:
@@ -16,8 +19,8 @@ Frontmatter
 .. rubric:: Title, Preface, Contents, To the Instructor, To the Student
 
 .. picture:: hero.svg
-   :alt: Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe
-   :caption: Euler Line O–G–N–H, Nine-Point Circle (N), Incircle (I), and Feuerbach Point X(11)
+   :alt: Calibrated Fig. 45 diagram showing triangle ABC, its circumcircle, and perpendicular internal and external angle bisectors
+   :caption: Fig. 45 — Internal and external angle bisectors in the circumcircle (§§ 79–82)
 
 Nineteen archival frontmatter folios (``0001``–``0019``, pp. ``[cover]``–``[xx]``) framing Nathan Altshiller-Court's 1952 Second Edition: the Dover cover, title and copyright pages, dedication, 1952 Preface and Acknowledgments, analytical Table of Contents, *To the Instructor*, and *To the Student*.
 

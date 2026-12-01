@@ -7,6 +7,7 @@
 :page: 59
 :folios: 0078
 :pages: 59
+:excerpt: Fifteen triangle-construction exercises combining the circumcircle datum (a, A, R) with side sums, differences, ratios, products, and sums of squares.
 
 .. _ch03-art-072-exercises:
 

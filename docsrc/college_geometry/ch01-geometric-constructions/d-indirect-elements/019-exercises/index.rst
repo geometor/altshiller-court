@@ -7,6 +7,7 @@
 :page: 25
 :folios: 0044
 :pages: 25
+:excerpt: Three triangle constructions exploiting the companion side-difference auxiliary triangle BCE (§ 19) with side difference b − c, altitude h_c, and angles.
 
 .. _ch01-art-019-exercises:
 

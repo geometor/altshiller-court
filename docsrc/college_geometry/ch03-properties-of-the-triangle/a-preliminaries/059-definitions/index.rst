@@ -7,6 +7,7 @@
 :page: 54
 :folios: 0073
 :pages: 54
+:excerpt: Canonical definitions of harmonic division, harmonic conjugates, and harmonic segment pairs (A, B; C, D) dividing one another internally and externally in the same ratio.
 
 .. _ch03-art-059:
 

@@ -7,6 +7,7 @@
 :page: 57
 :folios: 0076
 :pages: 57
+:excerpt: Three exercises applying harmonic division, midpoint-distance relations, and quadratic segment constructions (§§ 54–67) to collinear harmonic segments.
 
 .. _ch03-art-067-exercises:
 

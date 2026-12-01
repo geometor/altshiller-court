@@ -7,6 +7,8 @@
 :folios: 0143, 0144, 0145, 0146
 :pages: 124–127
 :excerpt: Opens the 1952 Second Edition's new Chapter IV (§§ 240–250) by developing affine and metric properties valid for any planar quadrilateral ABCD—convex, re-entrant, or crossed.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch04-the-quadrilateral-a-the-general-quadrilateral:
 

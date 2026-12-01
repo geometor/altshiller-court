@@ -7,6 +7,7 @@
 :page: 55
 :folios: 0074
 :pages: 55
+:excerpt: Positional corollary confirming that the midpoint M of segment AB lies strictly outside the harmonic conjugate segment CD whenever p ≠ q.
 
 .. _ch03-art-065:
 

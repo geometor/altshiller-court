@@ -7,6 +7,8 @@
 :folios: 0092, 0093, 0094, 0095, 0096, 0097
 :pages: 73–78
 :excerpt: Establishes the concurrency of the internal and external angle bisectors at the incenter  I = X(1) and the three excenters I_a, I_b, I_c (§§ 117–130), revealing their orthocentric duality with triangle ABC.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-d-b-tritangent-circles-b-tritangent-centers:
 

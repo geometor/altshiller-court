@@ -34,7 +34,7 @@ Structural & Diplomatic Observations
 Mathematical & Constructive Commentary
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Note two signature conventions of Altshiller-Court (§ 1): (1) :math:`2p` denotes the perimeter so that :math:`p` is the semiperimeter (where many British texts write :math:`2s` and :math:`s`); (2) :math:`(A, r)` and :math:`M = (PQ, RS)` correspond directly to ``model.construct_circle_by_center_and_point`` and line-line intersection nodes in ``geometor.model``. The three § 2 items on this page invoke :cite:`Euclid VI.9, VI.10, and VI.12 <euclid:elements>`.
+Note two signature conventions of Altshiller-Court (§ 1): (1) :math:`2p` denotes the perimeter so that :math:`p` is the semiperimeter (where many British texts write :math:`2s` and :math:`s`); (2) :math:`(A, r)` and :math:`M = (PQ, RS)` correspond directly to ``model.construct_circle_by_center_and_point`` and line-line intersection nodes in ``geometor.model``. The three § 2 items on this page invoke :ref:`Euclid VI.9 <euclid:vi.9>`, :ref:`VI.10 <euclid:vi.10>`, and :ref:`VI.12 <euclid:vi.12>`.
 
 Scan Quality & Verification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~

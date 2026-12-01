@@ -1147,13 +1147,41 @@ CHAPTER_HERO_KEYS: dict[str, str] = {
     "back-index": "tritangent_incircle",
 }
 
-# Calibrated folio SVGs preferred for specific transcribed sections: (chapter_dir, svg_filename, caption, alt)
+# Calibrated folio SVGs preferred for specific chapter containers: (chapter_dir, svg_filename, caption, alt)
+CALIBRATED_CHAPTER_HEROES: dict[str, tuple[str, str, str, str]] = {
+    "frontmatter": (
+        "03_properties_of_the_triangle",
+        "0081.g1.svg",
+        "Fig. 45 — Internal and external angle bisectors in the circumcircle (§§ 79–82)",
+        "Calibrated Fig. 45 diagram showing triangle ABC, its circumcircle, and perpendicular internal and external angle bisectors",
+    ),
+    "ch01-geometric-constructions": (
+        "01_geometric_constructions",
+        "0027.g1.svg",
+        "Fig. 6 — Square PQRS whose sides pass through four given points (§ 9)",
+        "Calibrated Fig. 6 diagram illustrating the analytic construction of a square through four given points",
+    ),
+    "historical-and-bibliographical-notes": (
+        "03_properties_of_the_triangle",
+        "0082.g1.svg",
+        "Fig. 46 — The Problem of Pappus: secant insertion through the arc midpoint (§§ 83–84)",
+        "Calibrated Fig. 46 diagram of the classical Problem of Pappus linking ancient Greek analysis to modern synthetic geometry",
+    ),
+}
+
+# Calibrated folio SVGs preferred for specific sections: (chapter_dir, svg_filename, caption, alt)
 CALIBRATED_SECTION_HEROES: dict[tuple[str, str], tuple[str, str, str, str]] = {
+    ("ch01-geometric-constructions", "a-preliminaries"): (
+        "01_geometric_constructions",
+        "0025.g1.svg",
+        "Fig. 3 — Proportional segment intercepts on triangle sides AB and AC (§ 7)",
+        "Calibrated Fig. 3 diagram illustrating foundational straightedge-and-compass proportional constructions",
+    ),
     ("ch01-geometric-constructions", "b-general-method"): (
         "01_geometric_constructions",
         "0028.g1.svg",
-        "Fig. 6 — Square ABCD circumscribed/inscribed through four given points (§ 9)",
-        "Calibrated Fig. 6 diagram illustrating Pappus's four-part analytic construction method",
+        "Fig. 7 — General configuration of six squares whose sides pass through four given points (§ 9)",
+        "Calibrated Fig. 7 diagram illustrating Pappus's four-part analytic construction method and full discussion",
     ),
     ("ch01-geometric-constructions", "c-geometric-loci"): (
         "01_geometric_constructions",
@@ -1190,6 +1218,18 @@ CALIBRATED_SECTION_HEROES: dict[tuple[str, str], tuple[str, str, str, str]] = {
         "0084.g1.svg",
         "Fig. 47 — Concurrency and 2 : 1 trisection of medians at centroid G (§ 88)",
         "Calibrated Fig. 47 diagram of triangle ABC with medians meeting at centroid G",
+    ),
+    ("ch08-circles", "e-power-of-a-point-with-respect-to-a-circle"): (
+        "03_properties_of_the_triangle",
+        "0075.g2.svg",
+        "Fig. 40b — Tangent-secant quadratic product t² = pq (§ 67; Power of a Point)",
+        "Calibrated Fig. 40b diagram illustrating the tangent-secant power product with respect to a circle",
+    ),
+    ("ch08-circles", "f-radical-axis-of-two-circles"): (
+        "01_geometric_constructions",
+        "0035.g1.svg",
+        "Fig. 12 — Perpendicular locus of constant difference of squares AM² − BM² = d² (§ 11, Locus 12)",
+        "Calibrated Fig. 12 diagram of the perpendicular locus generalizing to the radical axis of two circles",
     ),
 }
 
@@ -1268,6 +1308,23 @@ class HeroFigureRegistry:
         else:
             dest_path.write_text(self._rendered_bytes[key], encoding="utf-8")
         return filename, spec.caption, spec.alt
+
+    def write_chapter_hero(
+        self,
+        chapter_slug: str,
+        dest_dir: Path,
+        filename: str = "hero.svg",
+    ) -> tuple[str, str, str]:
+        """Emit calibrated folio SVG if configured for ``chapter_slug``, else exact symbolic hero."""
+        cal = CALIBRATED_CHAPTER_HEROES.get(chapter_slug)
+        if cal is not None:
+            cdir, svg_name, caption, alt = cal
+            src_svg = self.volume_dir / cdir / svg_name
+            if src_svg.is_file():
+                shutil.copy2(src_svg, dest_dir / filename)
+                return filename, caption, alt
+        key = CHAPTER_HERO_KEYS.get(chapter_slug, "euler_feuerbach")
+        return self.write_symbolic_hero(key, dest_dir, filename=filename)
 
     def write_section_hero(
         self,

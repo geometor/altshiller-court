@@ -7,6 +7,7 @@
 :page: 53
 :folios: 0072, 0073
 :pages: 53, 54
+:excerpt: Resolves endpoint-ordering symmetry in segment division (§ 54), showing that an unordered ratio p : q yields two symmetric pairs of internal and external division points on AB.
 
 .. _ch03-art-055:
 

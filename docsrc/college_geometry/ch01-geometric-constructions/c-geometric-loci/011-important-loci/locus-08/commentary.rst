@@ -39,7 +39,7 @@ Calibrated Diagrams on Folio
 Mathematical & Constructive Commentary
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Notice Altshiller-Court's rigor on every locus proof: he establishes both *inclusiveness* (every point on the path satisfies the condition) and *exclusiveness* (no point off the path satisfies it, or conversely every point on the path belongs to the locus). Locus 7 rests on :cite:`Euclid III.21, III.31, III.32, and III.33 <euclid:elements>`.
+Notice Altshiller-Court's rigor on every locus proof: he establishes both *inclusiveness* (every point on the path satisfies the condition) and *exclusiveness* (no point off the path satisfies it, or conversely every point on the path belongs to the locus). Locus 7 rests on :ref:`Euclid III.21 <euclid:iii.21>`, :ref:`III.31 <euclid:iii.31>`, :ref:`III.32 <euclid:iii.32>`, and :ref:`III.33 <euclid:iii.33>`.
 
 Scan Quality & Verification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -7,6 +7,7 @@
 :page: 1
 :folios: 0020, 0021
 :pages: 1, 2
+:excerpt: Nine foundational Euclidean ruler-and-compass constructions presupposed throughout the treatise, from segment division and fourth/mean proportionals to quadrature and circle tangents.
 
 .. _ch01-art-002:
 

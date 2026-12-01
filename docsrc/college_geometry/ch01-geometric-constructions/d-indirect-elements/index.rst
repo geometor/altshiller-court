@@ -8,6 +8,8 @@
 :folios: 0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048
 :pages: 21, 22, 23, 24, 25, 26, 27, 28, 29
 :excerpt: Auxiliary-triangle constructions introducing indirect metric and angular data—perimeter 2p, side sums and differences b ± c, altitude sums and differences h_b ± h_c, and two-element data (§§ 15–22, Figs. 17–22)—with 46 graded and supplementary exercises.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch01-d-indirect-elements:
 

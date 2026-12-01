@@ -7,6 +7,7 @@
 :page: 22
 :folios: 0041
 :pages: 22
+:excerpt: Two triangle constructions applying the perimeter-unfolded auxiliary triangle AEF (§§ 15–16) to perimeter 2p paired with angles and altitudes.
 
 .. _ch01-art-016-exercises:
 

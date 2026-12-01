@@ -7,6 +7,8 @@
 :folios: 0128, 0129, 0130, 0131, 0132, 0133, 0134
 :pages: 109–115
 :excerpt: Reveals the symmetric structure of the orthocentric quadrilateral  (or orthocentric group) {A, B, C, H} (§§ 220–239), in which each point is the orthocenter of the triangle formed by the other three.
+:card_image: hero.svg
+:media_style: vector
 
 .. _ch03-properties-of-the-triangle-g-the-orthocentric-quadrilateral:
 

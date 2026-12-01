@@ -7,6 +7,7 @@
 :page: 26
 :folios: 0045
 :pages: 26
+:excerpt: Formal definition of a geometric datum—a triad of triangle elements such as (b + c, h_b + h_c, A) in right triangle BGH where any two elements uniquely determine the third.
 
 .. _ch01-art-021:
 
