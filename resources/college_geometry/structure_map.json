@@ -5991,5 +5991,723 @@
       "articles": [],
       "kind": "archive_boilerplate"
     }
-  }
+  },
+  "collections": [
+    {
+      "path": "back-index",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "12",
+        "title": "Index",
+        "folio": "0329",
+        "page": "310",
+        "folios": "0329",
+        "pages": "310–[back cover]",
+        "excerpt": "Alphabetical analytical subject index keyed to §§ 1–699, terminal blank leaf, and the 2007 Dover back cover (Folios 0329–0334, pp. 310–[back cover]).",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "back-index",
+        "back-index-en"
+      ],
+      "title": "Index",
+      "rubric": "Alphabetical Subject Index, Terminal Blank, and Dover Back Cover",
+      "intro": ".. picture:: hero.svg\n   :alt: Triangle ABC with circumcircle, angle bisectors concurring at incenter I, incircle, and contact radii IX, IY, IZ\n   :caption: Incircle (I, r), Angle Bisectors, Contact Points X, Y, Z, and Chapple–Euler Relation\n\nAlphabetical analytical subject index keyed to §§ 1–699, terminal blank leaf, and the 2007 Dover back cover (Folios ``0329``–``0334``, pp. ``310``–``[back cover]``).",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Index <back-index-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch01-geometric-constructions/a-preliminaries",
+      "meta": {
+        "layout": "book",
+        "type": "section",
+        "order": "1",
+        "canonical_id": "Ch.I.A",
+        "title": "Section A — Preliminaries",
+        "folio": "0020",
+        "page": "1",
+        "folios": "0020, 0021",
+        "pages": "1, 2",
+        "excerpt": "Notation conventions for polygons, circles, triangle cevians, and circum-/inradii (§ 1), ten foundational Euclidean ruler-and-compass constructions (§ 2) with 24 elementary construction exercises, and verbal restatement discipline (§ 3).",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch01-a-preliminaries"
+      ],
+      "title": "Section A — Preliminaries",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 3 diagram illustrating foundational straightedge-and-compass proportional constructions\n   :caption: Fig. 3 — Proportional segment intercepts on triangle sides AB and AC (§ 7)\n\nNotation conventions for polygons, circles, triangle cevians, and circum-/inradii (§ 1), ten foundational Euclidean ruler-and-compass constructions (§ 2) with 24 elementary construction exercises, and verbal restatement discipline (§ 3).",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "ch01-geometric-constructions/b-general-method",
+      "meta": {
+        "layout": "book",
+        "type": "section",
+        "order": "2",
+        "canonical_id": "Ch.I.B",
+        "title": "Section B — General Method of Solution of Construction Problems",
+        "folio": "0022",
+        "page": "3",
+        "folios": "0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030",
+        "pages": "3, 4, 5, 6, 7, 8, 9, 10, 11",
+        "excerpt": "Pappus's four-stage analytic method—Analysis, Construction, Proof, and Discussion (§ 4)—illustrated through five worked construction problems (§§ 5–9, Figs. 1–7), practical drafting and discussion guidelines (§ 10), and 14 exercises.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch01-b-general-method"
+      ],
+      "title": "Section B — General Method of Solution of Construction Problems",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 7 diagram illustrating Pappus's four-part analytic construction method and full discussion\n   :caption: Fig. 7 — General configuration of six squares whose sides pass through four given points (§ 9)\n\nPappus's four-stage analytic method—Analysis, Construction, Proof, and Discussion (§ 4)—illustrated through five worked construction problems (§§ 5–9, Figs. 1–7), practical drafting and discussion guidelines (§ 10), and 14 exercises.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "ch01-geometric-constructions/c-geometric-loci/011-important-loci",
+      "meta": {
+        "layout": "book",
+        "type": "item",
+        "order": "1",
+        "canonical_id": "Ch.I.11",
+        "title": "§ 11. Important Loci",
+        "folio": "0030",
+        "page": "11",
+        "folios": "0030, 0031, 0032, 0033, 0034, 0035, 0036",
+        "pages": "11, 12, 13, 14, 15, 16, 17",
+        "excerpt": "The method of intersecting geometric loci and catalog of twelve fundamental linear and circular loci—including mediators, angle bisectors, capable arcs, and the Apollonian circle.",
+        "card_image": "locus-07/0031.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch01-art-011"
+      ],
+      "title": "§ 11. Important Loci",
+      "intro": "In a great many cases the solution of a geometric problem depends upon the finding of a point which satisfies certain conditions. For instance, in order to draw a circle passing through three given points, it is necessary to find a point, the center of the circle, equidistant from the three given points.\n\nThe problem of drawing a tangent from a given point to a given circle is solved when we find the point of contact, i.e., the point on the circle at which a right angle is subtended by the segment limited by the given point and the center of the given circle.\n\nIf one of the conditions which the required point must satisfy be set aside, the problem may have many solutions. However, the point will not become arbitrary, but will move along a certain path, the :term:`geometric locus <geometric-locus>` of the point. Now by taking into consideration the discarded condition and setting aside another, we make the required point describe another geometric locus. A point common to the two loci is the point sought.\n\nThe problem of drawing a circle passing through three given points may again serve as an illustration. In order to find a point equidistant from three given points, :math:`A, B, C`, we disregard one of the given points, say :math:`C`, and try to find a point equidistant from :math:`A` and :math:`B`. Thus stated, the problem has many solutions, the required point being any point of the perpendicular bisector of the segment :math:`AB`. Now considering the point :math:`C` and leaving out the point :math:`A`, the required point describes the perpendicular bisector of the segment :math:`BC`. The required point lies at the intersection of the two perpendicular bisectors.\n\nThe nature of the loci obtained depends upon the condition omitted. In elementary geometry these conditions must be such that the loci shall consist of straight lines and circles. The neatness and simplicity of a solution depend very largely upon the judicious choice of the geometric loci.\n\nKnowledge about a considerable number of geometric loci may often enable one to discover immediately where the required point is to be located.\n\nThe following are the most important and the most frequently useful geometric loci:",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "locus",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on § 11. Important Loci <ch01-art-011-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch01-geometric-constructions/c-geometric-loci",
+      "meta": {
+        "layout": "book",
+        "type": "section",
+        "order": "3",
+        "canonical_id": "Ch.I.C",
+        "title": "Section C — Geometric Loci",
+        "folio": "0030",
+        "page": "11",
+        "folios": "0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040",
+        "pages": "11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21",
+        "excerpt": "The method of intersecting geometric loci (§ 11), twelve fundamental linear and circular loci including the capable arc and Apollonian circle (Loci 1–12, Figs. 8–12), worked locus constructions (§§ 12–14, Figs. 13–16), and 27 locus and construction exercises.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch01-c-geometric-loci"
+      ],
+      "title": "Section C — Geometric Loci",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 11 diagram of the Apollonian circle on harmonic diameter CD\n   :caption: Fig. 11 — The Apollonian Circle locus of constant distance ratio (§ 11, Locus 11)\n\nThe method of intersecting geometric loci (§ 11), twelve fundamental linear and circular loci including the capable arc and Apollonian circle (Loci 1–12, Figs. 8–12), worked locus constructions (§§ 12–14, Figs. 13–16), and 27 locus and construction exercises.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "ch01-geometric-constructions/d-indirect-elements",
+      "meta": {
+        "layout": "book",
+        "type": "section",
+        "order": "4",
+        "canonical_id": "Ch.I.D",
+        "title": "Section D — Indirect Elements",
+        "folio": "0040",
+        "page": "21",
+        "folios": "0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048",
+        "pages": "21, 22, 23, 24, 25, 26, 27, 28, 29",
+        "excerpt": "Auxiliary-triangle constructions introducing indirect metric and angular data—perimeter 2p, side sums and differences b ± c, altitude sums and differences h_b ± h_c, and two-element data (§§ 15–22, Figs. 17–22)—with 46 graded and supplementary exercises.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch01-d-indirect-elements"
+      ],
+      "title": "Section D — Indirect Elements",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 21 diagram of auxiliary right triangle BGH for indirect elements\n   :caption: Fig. 21 — Right auxiliary triangle BGH unfolding altitude sum and side sum (§§ 20–21)\n\nAmong the conditions which a figure to be constructed may be required to satisfy, elements may be given which do not occur directly in the figure in question. For instance, it may be required that the sum of two sides of a triangle shall have a given length, or that the difference of the base angles shall have a given magnitude, etc. In order to arrive at a method of solution of such a problem, it is necessary to introduce this “:term:`indirect element <indirect-elements>`” in the analysis of the problem.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "ch01-geometric-constructions",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "1",
+        "title": "Chapter I: Geometric Constructions",
+        "folio": "0020",
+        "page": "1",
+        "folios": "0020",
+        "pages": "1–33",
+        "excerpt": "Foundational treatise on synthetic ruler-and-compass problem solving (§§ 1–22, Folios 0020–0052, pp. 1–33): notation and basic constructions, Pappus's four-part analytic method, twelve fundamental geometric loci, auxiliary-triangle indirect elements, 22 interactive .euclid-graphic figures, and 167 graded and review exercises.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch01-geometric-constructions",
+        "ch01-geometric-constructions-en"
+      ],
+      "title": "Chapter I: Geometric Constructions",
+      "rubric": "Preliminaries, Analytic Method (Analysis, Construction, Proof, Discussion), Geometric Loci, and Indirect Elements",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 6 diagram illustrating the analytic construction of a square through four given points\n   :caption: Fig. 6 — Square PQRS whose sides pass through four given points (§ 9)\n\nFoundational treatise on synthetic ruler-and-compass problem solving (**§§ 1–22**, Folios ``0020``–``0052``, pp. ``1``–``33``): notation and basic constructions, Pappus's four-part analytic method, twelve fundamental geometric loci, auxiliary-triangle indirect elements, 22 interactive ``.euclid-graphic`` figures, and 167 graded and review exercises.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter I: Geometric Constructions <ch01-geometric-constructions-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch01-geometric-constructions/review-exercises",
+      "meta": {
+        "layout": "book",
+        "type": "section",
+        "order": "5",
+        "canonical_id": "Ch.I.Review",
+        "title": "Review Exercises",
+        "folio": "0048",
+        "page": "29",
+        "folios": "0048, 0049, 0050, 0051, 0052",
+        "pages": "29, 30, 31, 32, 33",
+        "excerpt": "Sixty-seven synthesis problems spanning Chapter I: Constructions (1–27), deductive Propositions (28–58), and Geometric Loci (59–67) across Folios 0048–0052 (pp. 29–33).",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch01-review-exercises"
+      ],
+      "title": "Review Exercises",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 16 diagram of secants from a circle intercepting proportional segments\n   :caption: Fig. 16 — Circular locus and secant ratio construction (§ 14)\n\nSixty-seven synthesis problems spanning Chapter I: Constructions (1–27), deductive Propositions (28–58), and Geometric Loci (59–67) across Folios 0048–0052 (pp. 29–33).",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "ch02-similitude-and-homothecy",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "2",
+        "title": "Chapter II: Similitude and Homothecy",
+        "folio": "0053",
+        "page": "34",
+        "folios": "0053",
+        "pages": "34–52",
+        "excerpt": "Transformational construction and proof via similitude and homothecy (§§ 23–53, Folios 0053–0071, pp. 34–52): homothetic figures, direct and inverse centers of similitude of two circles, the circle of similitude, and the pantograph.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch02-similitude-and-homothecy",
+        "ch02-similitude-and-homothecy-en"
+      ],
+      "title": "Chapter II: Similitude and Homothecy",
+      "rubric": "Method of Similitude, Homothetic Figures, Direct and Inverse Centers of Similitude, Circle of Similitude, Pantograph",
+      "intro": ".. picture:: hero.svg\n   :alt: Two unequal circles O, O' with parallel radii, external center of similitude S, internal center S', and dashed circle of similitude\n   :caption: Direct and Inverse Centers of Similitude S, S' and Circle of Similitude\n\nTransformational construction and proof via similitude and homothecy (**§§ 23–53**, Folios ``0053``–``0071``, pp. ``34``–``52``): homothetic figures, direct and inverse centers of similitude of two circles, the circle of similitude, and the pantograph.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter II: Similitude and Homothecy <ch02-similitude-and-homothecy-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch03-properties-of-the-triangle/a-preliminaries",
+      "meta": {
+        "layout": "book",
+        "type": "section",
+        "order": "1",
+        "canonical_id": "Ch.III.A",
+        "title": "Section A — Preliminaries (Harmonic Division of a Segment & Apollonian Circle)",
+        "folio": "0072",
+        "page": "53",
+        "folios": "0072, 0073, 0074, 0075, 0076",
+        "pages": "53, 54, 55, 56, 57",
+        "excerpt": "Internal and external division of a segment in a given ratio (§§ 54–56, Fig. 39), mutual symmetry and metric identities of harmonic conjugates (§§ 57–66), graphical quadratic segment construction (§ 67, Figs. 40a–40b), and 3 harmonic exercises.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch03-a-preliminaries"
+      ],
+      "title": "Section A — Preliminaries (Harmonic Division of a Segment & Apollonian Circle)",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 39 diagram of harmonic division of segment AB via parallel lines\n   :caption: Fig. 39 — Internal and external harmonic division of segment AB (§§ 54–66)\n\nInternal and external division of a segment in a given ratio (§§ 54–56, Fig. 39), mutual symmetry and metric identities of harmonic conjugates (§§ 57–66), graphical quadratic segment construction (§ 67, Figs. 40a–40b), and 3 harmonic exercises.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "ch03-properties-of-the-triangle/b-the-circumcircle",
+      "meta": {
+        "layout": "book",
+        "type": "section",
+        "order": "2",
+        "canonical_id": "Ch.III.B",
+        "title": "Section B — The Circumcircle (incl. Problem of Pappus § 84)",
+        "folio": "0076",
+        "page": "57",
+        "folios": "0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084",
+        "pages": "57, 58, 59, 60, 61, 62, 63, 64, 65",
+        "excerpt": "Circumcircle envelope and datum (a, A, R) (§§ 68–72, Figs. 41–43), circumdiameter–altitude–bisector–median relations (§§ 73–78, Fig. 44), antipodal chord and pedal symmetry theorems (§§ 79–82, Fig. 45), the classical Problem of Pappus (§§ 83–84, Fig. 46), product of sides bc = 2Rh_a and abc = 4RS (§§ 85–86), and 35 circumcircle construction exercises.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch03-b-the-circumcircle"
+      ],
+      "title": "Section B — The Circumcircle (incl. Problem of Pappus § 84)",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 44 diagram of triangle ABC in its circumcircle with altitude, bisector, median, and circumdiameter\n   :caption: Fig. 44 — Circumdiameter AK, altitude AD, bisector AU, and median AA' (§§ 73–78, 85)\n\nCircumcircle envelope and datum (a, A, R) (§§ 68–72, Figs. 41–43), circumdiameter–altitude–bisector–median relations (§§ 73–78, Fig. 44), antipodal chord and pedal symmetry theorems (§§ 79–82, Fig. 45), the classical Problem of Pappus (§§ 83–84, Fig. 46), product of sides bc = 2Rh_a and abc = 4RS (§§ 85–86), and 35 circumcircle construction exercises.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "ch03-properties-of-the-triangle/c-medians",
+      "meta": {
+        "layout": "book",
+        "type": "section",
+        "order": "3",
+        "canonical_id": "Ch.III.C",
+        "title": "Section C — Medians (Centroid, Complementary & Anticomplementary Triangles)",
+        "folio": "0084",
+        "page": "65",
+        "folios": "0084",
+        "pages": "65",
+        "excerpt": "Midline theorem (§ 87) and concurrency and 2 : 1 trisection of the three medians at the centroid G = X(2) (§ 88, Fig. 47), inaugurating the synthetic theory of the complementary (medial) and anticomplementary triangles (§§ 87–110).",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch03-c-medians"
+      ],
+      "title": "Section C — Medians (Centroid, Complementary & Anticomplementary Triangles)",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 47 diagram of triangle ABC with medians meeting at centroid G\n   :caption: Fig. 47 — Concurrency and 2 : 1 trisection of medians at centroid G (§ 88)\n\nMidline theorem (§ 87) and concurrency and 2 : 1 trisection of the three medians at the centroid G = X(2) (§ 88, Fig. 47), inaugurating the synthetic theory of the complementary (medial) and anticomplementary triangles (§§ 87–110).",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSubsequent Articles Roadmap (§§ 89–110)\n---------------------------------------\n\nFollowing the midline theorem (:ref:`§ 87 <ch03-art-087>`) and concurrency of the three medians at the :term:`centroid <centroid>` :math:`G = X(2)` (:ref:`§ 88 <ch03-art-088>`), Section C continues across Folios ``0085``–``0090`` (pp. ``66``–``71``, **§§ 89–110**) to develop the homothetic pair of the :term:`complementary <complementary-triangle>` and :term:`anticomplementary <anticomplementary-triangle>` triangles and the metric laws of medians.\n\n* **§§ 89–95 — Complementary & Anticomplementary Triangles**: The midpoint triangle :math:`A'B'C'` (:term:`complementary triangle <complementary-triangle>`) and parallel-through-vertices triangle (:term:`anticomplementary triangle <anticomplementary-triangle>`) correspond to :math:`\\triangle ABC` under :term:`homothecies <homothecy>` :math:`\\mathcal{H}(G, -\\tfrac{1}{2})` and :math:`\\mathcal{H}(G, -2)`.\n* **§§ 96–102 — Triangle of Medians & Area Ratio**: Segments parallel and equal to the three medians :math:`m_a, m_b, m_c` form a triangle whose area is :math:`\\tfrac{3}{4}` the area of :math:`\\triangle ABC`, yielding immediate ruler-and-compass constructions from :math:`(m_a, m_b, m_c)`.\n* **§§ 103–110 — Apollonius' Median Theorem & Leibniz Sum**: Establishes :person:`Apollonius' <apollonius>` identity :math:`b^2 + c^2 = 2m_a^2 + \\tfrac{1}{2}a^2`, the sum of squares :math:`m_a^2 + m_b^2 + m_c^2 = \\tfrac{3}{4}(a^2 + b^2 + c^2)`, and :math:`PA^2 + PB^2 + PC^2 = GA^2 + GB^2 + GC^2 + 3PG^2`.\n\nIn ``geometor/etc`` and ``geometor/model``, the centroid :math:`G = X(2) = \\tfrac{1}{3}(A + B + C)` has exact rational coordinates over :math:`\\mathbb{Q}(A, B, C)` and anchors the :math:`-2 : 1` homothecy driving the :term:`Euler line <euler-line>` and :term:`nine-point circle <nine-point-circle>`.\n\n.. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "ch03-properties-of-the-triangle",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "3",
+        "title": "Chapter III: Properties of the Triangle",
+        "folio": "0072",
+        "page": "53",
+        "folios": "0072",
+        "pages": "53–123",
+        "excerpt": "Classical synthetic geometry of the triangle (§§ 54–239, Folios 0072–0142, pp. 53–123): harmonic preliminaries, circumcircle and the Problem of Pappus (§§ 54–86), medians and centroid (§§ 87–110), tritangent circles, orthocenter and orthic triangle, Euler line, nine-point circle, Feuerbach's theorem, and the orthocentric group.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch03-properties-of-the-triangle",
+        "ch03-properties-of-the-triangle-en"
+      ],
+      "title": "Chapter III: Properties of the Triangle",
+      "rubric": "Circumcircle, Medians, Tritangent Circles, Altitudes, Euler Line, Nine-Point Circle, Feuerbach's Theorem, Orthocentric Quadrilateral",
+      "intro": ".. picture:: hero.svg\n   :alt: Exact symbolic diagram of triangle ABC with circumcircle, Euler line OGNH, nine-point circle, incircle, and Feuerbach tangency point Fe\n   :caption: Euler Line O–G–N–H, Nine-Point Circle (N), Incircle (I), and Feuerbach Point X(11)\n\nClassical synthetic geometry of the triangle (**§§ 54–239**, Folios ``0072``–``0142``, pp. ``53``–``123``): harmonic preliminaries, circumcircle and the Problem of Pappus (**§§ 54–86**), medians and centroid (**§§ 87–110**), tritangent circles, orthocenter and orthic triangle, Euler line, nine-point circle, Feuerbach's theorem, and the orthocentric group.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter III: Properties of the Triangle <ch03-properties-of-the-triangle-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch04-the-quadrilateral",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "4",
+        "title": "Chapter IV: The Quadrilateral",
+        "folio": "0143",
+        "page": "124",
+        "folios": "0143",
+        "pages": "124–139",
+        "excerpt": "Synthetic theory of four-sided figures newly added in the 1952 Second Edition (§§ 240–281, Folios 0143–0158, pp. 124–139): Varignon's parallelogram, Euler's diagonal-midpoint identity, cyclic quadrilaterals, Ptolemy's and Brahmagupta's theorems, the anticenter, and circumscriptible and bicentric quadrilaterals.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch04-the-quadrilateral",
+        "ch04-the-quadrilateral-en"
+      ],
+      "title": "Chapter IV: The Quadrilateral",
+      "rubric": "Varignon Parallelogram, Bimedians, Ptolemy's Theorem, Anticenter, Brahmagupta, Circumscriptible & Bicentric Quadrilaterals",
+      "intro": ".. picture:: hero.svg\n   :alt: Cyclic quadrilateral ABCD inscribed in circle O with diagonals AC, BD and Varignon midpoint parallelogram EFGH\n   :caption: Cyclic Quadrilateral ABCD, Ptolemy Diagonals AC, BD, and Varignon Parallelogram EFGH\n\nSynthetic theory of four-sided figures newly added in the 1952 Second Edition (**§§ 240–281**, Folios ``0143``–``0158``, pp. ``124``–``139``): Varignon's parallelogram, Euler's diagonal-midpoint identity, cyclic quadrilaterals, Ptolemy's and Brahmagupta's theorems, the anticenter, and circumscriptible and bicentric quadrilaterals.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter IV: The Quadrilateral <ch04-the-quadrilateral-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch05-the-simson-line",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "5",
+        "title": "Chapter V: The Simson Line",
+        "folio": "0159",
+        "page": "140",
+        "folios": "0159",
+        "pages": "140–150",
+        "excerpt": "Pedal projections from the circumcircle onto the sidelines of a triangle (§§ 282–305, Folios 0159–0169, pp. 140–150): the Wallace–Simson collinearity criterion, bisection of the orthocenter segment on the nine-point circle, and angular intersection laws.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch05-the-simson-line",
+        "ch05-the-simson-line-en"
+      ],
+      "title": "Chapter V: The Simson Line",
+      "rubric": "Wallace-Simson Collinearity, Angle Properties, Orthocenter Bisection on the Nine-Point Circle",
+      "intro": ".. picture:: hero.svg\n   :alt: Triangle ABC with circumcircle point P, orthogonal projections X, Y, Z collinear on the Wallace-Simson line, and midpoint M of PH\n   :caption: Wallace–Simson Line X–Y–Z of Circumcircle Point P Bisecting PH at M\n\nPedal projections from the circumcircle onto the sidelines of a triangle (**§§ 282–305**, Folios ``0159``–``0169``, pp. ``140``–``150``): the Wallace–Simson collinearity criterion, bisection of the orthocenter segment on the nine-point circle, and angular intersection laws.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter V: The Simson Line <ch05-the-simson-line-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch06-transversals",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "6",
+        "title": "Chapter VI: Transversals",
+        "folio": "0170",
+        "page": "151",
+        "folios": "0170",
+        "pages": "151–165",
+        "excerpt": "Directed segments and signed ratio criteria for collinearity and concurrency (§§ 306–344, Folios 0170–0184, pp. 151–165): Euler's four-point identity, Stewart's theorem, Menelaus's transversal theorem, Ceva's concurrency theorem, Gergonne and Nagel points, and Desargues's two-triangle theorem.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch06-transversals",
+        "ch06-transversals-en"
+      ],
+      "title": "Chapter VI: Transversals",
+      "rubric": "Directed Segments, Stewart's Theorem, Menelaus' Theorem, Ceva's Theorem, Gergonne & Nagel Points, Isotomic Conjugates, Desargues' Theorem",
+      "intro": ".. picture:: hero.svg\n   :alt: Triangle ABC with concurrent cevians AX, BY, CZ at Gergonne point Ge and Menelaus transversal UZY\n   :caption: Ceva Concurrency at Gergonne Point X(7) and Harmonic Menelaus Transversal\n\nDirected segments and signed ratio criteria for collinearity and concurrency (**§§ 306–344**, Folios ``0170``–``0184``, pp. ``151``–``165``): Euler's four-point identity, Stewart's theorem, Menelaus's transversal theorem, Ceva's concurrency theorem, Gergonne and Nagel points, and Desargues's two-triangle theorem.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch07-harmonic-division",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "7",
+        "title": "Chapter VII: Harmonic Division",
+        "folio": "0185",
+        "page": "166",
+        "folios": "0185",
+        "pages": "166–171",
+        "excerpt": "Projective and metric theory of harmonic ranges and pencils (§§ 345–357, Folios 0185–0190, pp. 166–171): harmonic conjugates, perspectivity invariance of harmonic pencils, complete quadrangles and quadrilaterals, and the Gauss–Newton midpoint line.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch07-harmonic-division",
+        "ch07-harmonic-division-en"
+      ],
+      "title": "Chapter VII: Harmonic Division",
+      "rubric": "Harmonic Conjugates, Metric Relations, Harmonic Pencils, Complete Quadrangle and Complete Quadrilateral",
+      "intro": ".. picture:: hero.svg\n   :alt: Complete quadrangle KLMN whose sides meet line AB in harmonic conjugates A, C, B, D\n   :caption: Complete Quadrangle KLMN Generating Harmonic Range (A, B; C, D) = −1 by Straightedge Alone\n\nProjective and metric theory of harmonic ranges and pencils (**§§ 345–357**, Folios ``0185``–``0190``, pp. ``166``–``171``): harmonic conjugates, perspectivity invariance of harmonic pencils, complete quadrangles and quadrilaterals, and the Gauss–Newton midpoint line.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter VII: Harmonic Division <ch07-harmonic-division-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch08-circles",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "8",
+        "title": "Chapter VIII: Circles",
+        "folio": "0191",
+        "page": "172",
+        "folios": "0191",
+        "pages": "172–229",
+        "excerpt": "Comprehensive geometry of one, two, and three circles (§§ 358–517, Folios 0191–0248, pp. 172–229): inverse points, orthogonal circles, poles and polars, Monge's similitude axes, power and radical axis, coaxal pencils, Casey's theorem, and Gergonne's solution to the Problem of Apollonius.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch08-circles",
+        "ch08-circles-en"
+      ],
+      "title": "Chapter VIII: Circles",
+      "rubric": "Inverse Points, Orthogonal Circles, Poles and Polars, Centers of Similitude, Power of a Point, Radical Axis, Coaxal Circles, Casey's Theorem, Problem of Apollonius",
+      "intro": ".. picture:: hero.svg\n   :alt: Reference circle O and orthogonal circle P intersecting perpendicularly at T1, T2 with polar chord T1 T2 through inverse point P'\n   :caption: Inverse Points P, P', Polar Line T₁T₂, and Orthogonal Circle (P, PT₁)\n\nComprehensive geometry of one, two, and three circles (**§§ 358–517**, Folios ``0191``–``0248``, pp. ``172``–``229``): inverse points, orthogonal circles, poles and polars, Monge's similitude axes, power and radical axis, coaxal pencils, Casey's theorem, and Gergonne's solution to the Problem of Apollonius.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch09-inversion",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "9",
+        "title": "Chapter IX: Inversion",
+        "folio": "0249",
+        "page": "230",
+        "folios": "0249",
+        "pages": "230–243",
+        "excerpt": "Conformal transformation by reciprocal radii (§§ 518–546, Folios 0249–0262, pp. 230–243): images of lines and circles, Peaucellier's straight-line linkage, and inversion proofs of Ptolemy's theorem, Steiner's porism, and Feuerbach's theorem.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch09-inversion",
+        "ch09-inversion-en"
+      ],
+      "title": "Chapter IX: Inversion",
+      "rubric": "Circular Inversion, Conformal Angle Preservation, Peaucellier's Cell, Ptolemy's Extension, Feuerbach's Theorem by Inversion",
+      "intro": ".. picture:: hero.svg\n   :alt: Circle of inversion centered at O mapping inner circle AB onto outer circle BA' with collinear inverse pair P, P'\n   :caption: Circular Inversion (O, k): Inverse Circles C₁ ↔ C₂ with Homologous Ray O–P–P'\n\nConformal transformation by reciprocal radii (**§§ 518–546**, Folios ``0249``–``0262``, pp. ``230``–``243``): images of lines and circles, Peaucellier's straight-line linkage, and inversion proofs of Ptolemy's theorem, Steiner's porism, and Feuerbach's theorem.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter IX: Inversion <ch09-inversion-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "ch10-recent-geometry-of-the-triangle",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "10",
+        "title": "Chapter X: Recent Geometry of the Triangle",
+        "folio": "0263",
+        "page": "244",
+        "folios": "0263",
+        "pages": "244–[294]",
+        "excerpt": "Late-nineteenth-century triangle geometry (§§ 547–699, Folios 0263–0313, pp. 244–294): trilinear poles and polars, symmedians and the Lemoine point, Lemoine circles, Apollonian circles and isodynamic points, isogonal conjugates, Brocard points and circle, Tucker circles, and Neuberg's orthopole.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "ch10-recent-geometry-of-the-triangle",
+        "ch10-recent-geometry-of-the-triangle-en"
+      ],
+      "title": "Chapter X: Recent Geometry of the Triangle",
+      "rubric": "Trilinear Polars, Symmedians & Lemoine Geometry, Apollonian Circles & Isodynamic Points, Isogonal Conjugates, Brocard Geometry, Tucker & Taylor Circles, Orthopole",
+      "intro": ".. picture:: hero.svg\n   :alt: Triangle ABC with symmedians meeting at Lemoine point K, parallels through K cutting the sides in six concyclic points on the First Lemoine Circle, and Brocard circle on diameter OK\n   :caption: Symmedians, Lemoine Point K = X(6), First Lemoine Six-Point Circle, and Brocard Circle\n\nLate-nineteenth-century triangle geometry (**§§ 547–699**, Folios ``0263``–``0313``, pp. ``244``–``294``): trilinear poles and polars, symmedians and the Lemoine point, Lemoine circles, Apollonian circles and isodynamic points, isogonal conjugates, Brocard points and circle, Tucker circles, and Neuberg's orthopole.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Chapter X: Recent Geometry of the Triangle <ch10-recent-geometry-of-the-triangle-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "frontmatter",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "0",
+        "title": "Frontmatter",
+        "folio": "0002",
+        "page": "[cover]",
+        "folios": "0002",
+        "pages": "[cover]–[xx]",
+        "excerpt": "Nineteen archival frontmatter folios (0001–0019, pp. [cover]–[xx]) framing Nathan Altshiller-Court's 1952 Second Edition: the Dover cover, title and copyright pages, dedication, 1952 Preface and Acknowledgments, analytical Table of Contents, To the Instructor, and To the Student.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "frontmatter",
+        "frontmatter-en"
+      ],
+      "title": "Frontmatter",
+      "rubric": "Title, Preface, Contents, To the Instructor, To the Student",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 45 diagram showing triangle ABC, its circumcircle, and perpendicular internal and external angle bisectors\n   :caption: Fig. 45 — Internal and external angle bisectors in the circumcircle (§§ 79–82)\n\nNineteen archival frontmatter folios (``0001``–``0019``, pp. ``[cover]``–``[xx]``) framing Nathan Altshiller-Court's 1952 Second Edition: the Dover cover, title and copyright pages, dedication, 1952 Preface and Acknowledgments, analytical Table of Contents, *To the Instructor*, and *To the Student*.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "item",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Frontmatter <frontmatter-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "historical-and-bibliographical-notes",
+      "meta": {
+        "layout": "book",
+        "type": "chapter",
+        "order": "11",
+        "title": "Historical and Bibliographical Notes",
+        "folio": "0314",
+        "page": "295",
+        "folios": "0314",
+        "pages": "295–309",
+        "excerpt": "Altshiller-Court's historiographical apparatus (Folios 0314–0328, pp. 295–309): abbreviations of foundational treatises and periodicals, article-by-article historical attributions spanning §§ 4–697, and the alphabetical List of Names.",
+        "card_image": "hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "historical-and-bibliographical-notes",
+        "historical-and-bibliographical-notes-en"
+      ],
+      "title": "Historical and Bibliographical Notes",
+      "rubric": "Books & Periodicals Key, Article-by-Article Historical Attributions (§§ 4–697), and Alphabetical List of Names",
+      "intro": ".. picture:: hero.svg\n   :alt: Calibrated Fig. 46 diagram of the classical Problem of Pappus linking ancient Greek analysis to modern synthetic geometry\n   :caption: Fig. 46 — The Problem of Pappus: secant insertion through the arc midpoint (§§ 83–84)\n\nAltshiller-Court's historiographical apparatus (Folios ``0314``–``0328``, pp. ``295``–``309``): abbreviations of foundational treatises and periodicals, article-by-article historical attributions spanning §§ 4–697, and the alphabetical List of Names.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "section",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----\n\nSee :ref:`Commentary on Historical and Bibliographical Notes <historical-and-bibliographical-notes-commentary>`.\n\n.. toctree::\n   :hidden:\n\n   summary\n   commentary"
+      ]
+    },
+    {
+      "path": "",
+      "meta": {
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "College Geometry",
+        "layout": "book",
+        "type": "book",
+        "title": "College Geometry",
+        "book_title": "College Geometry",
+        "book_subtitle": "An Introduction to the Modern Geometry of the Triangle and the Circle",
+        "author": "Nathan Altshiller-Court",
+        "series": "Second Edition, Revised and Enlarged",
+        "publisher": "Barnes & Noble, Inc., New York (1952) • Dover Publications, Inc., Mineola, New York (2007)",
+        "location": "New York / Mineola",
+        "year": "1952",
+        "kicker": "Second Edition · 1952 (Dover 2007) · 10 Chapters · 699 Articles · 334 Folios",
+        "excerpt": "Classic synthetic treatise on the modern geometry of the triangle and the circle—spanning ruler-and-compass constructions, homothecy, the Euler line, nine-point circle, Simson line, transversals, harmonic division, coaxal circles, inversion, and Brocard–Lemoine geometry.",
+        "card_image": "college_geometry/ch03-properties-of-the-triangle/hero.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "altshiller-court-index",
+        "college-geometry-index"
+      ],
+      "title": "College Geometry",
+      "rubric": "An Introduction to the Modern Geometry of the Triangle and the Circle (1952 / Dover 2007)",
+      "title_page_lines": [
+        "| :person:`Nathan Altshiller-Court <altshiller-court>` (1881–1968)",
+        "| *Professor of Mathematics, University of Oklahoma*",
+        "| *Second Edition, Revised and Enlarged* — Barnes & Noble, Inc., New York, 1952",
+        "| *Unabridged Dover Republication* — Dover Publications, Inc., Mineola, N.Y., 2007 (ISBN ``978-0-486-45805-2``)"
+      ],
+      "intro": "----\n\nTable of Contents\n-----------------\n\nPublished as a hierarchical **Book Codex** (``Book → Chapters → Sections → Items``) with one article, problem, locus, or exercise set per page, inline ``.euclid-graphic`` interactive diagrams, marginal ``.. folio::`` milestones, and companion **Commentary** tracks.",
+      "separator_before_collection": false,
+      "collection": {
+        "type": "chapter",
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "Scholarly Apparatus\n-------------------\n\n* :ref:`Systematic Bibliography & Periodical Key (31 Entries) <bibliography>`\n* :ref:`Biographical Register of Geometers & Scholars (67 Persons) <persons>`\n* :ref:`Technical Glossary of Synthetic Geometry (58 Terms) <glossary>`\n* :ref:`334-Folio Archival Scan & Transcription Inventory (391 Verified) <scan-inventory>`\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   summary\n   people/index\n   glossary\n   scan-inventory"
+      ]
+    }
+  ]
 }
