@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/altshiller-court/modules/api/geometor/altshiller_court/assemble/" />
-  <meta name="description" content="Deterministic folio-to-codex assembler for Nathan Altshiller-Court’s College Geometry (1952)." />
+  <meta name="description" content="Deterministic 100% source-first folio-to-codex assembler for Nathan Altshiller-Court’s College Geometry (1952)." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="geometor.altshiller_court.assemble — Nathan Altshiller-Court • GEOMETOR" />
-  <meta property="og:description" content="Deterministic folio-to-codex assembler for Nathan Altshiller-Court’s College Geometry (1952)." />
+  <meta property="og:description" content="Deterministic 100% source-first folio-to-codex assembler for Nathan Altshiller-Court’s College Geometry (1952)." />
   <meta property="og:url" content="https://geometor.github.io/altshiller-court/modules/api/geometor/altshiller_court/assemble/" />
   <meta property="og:image" content="https://geometor.github.io/altshiller-court/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Nathan Altshiller-Court — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="geometor.altshiller_court.assemble — Nathan Altshiller-Court • GEOMETOR" />
-  <meta name="twitter:description" content="Deterministic folio-to-codex assembler for Nathan Altshiller-Court’s College Geometry (1952)." />
+  <meta name="twitter:description" content="Deterministic 100% source-first folio-to-codex assembler for Nathan Altshiller-Court’s College Geometry (1952)." />
   <meta name="twitter:image" content="https://geometor.github.io/altshiller-court/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Nathan Altshiller-Court — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
@@ -99,23 +99,33 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="module-geometor.altshiller_court.assemble">
         <span id="geometor-altshiller-court-assemble"></span><h1>geometor.altshiller_court.assemble<a class="headerlink" href="#module-geometor.altshiller_court.assemble" title="Link to this heading">¶</a></h1>
-        <p>Deterministic folio-to-codex assembler for Nathan Altshiller-Court’s <em>College Geometry</em> (1952).</p>
-        <p>Verifies and compiles the 334-folio archival layer under <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/</span></code>
-        into the Digital Scriptorium Book Codex under <code class="docutils literal notranslate"><span class="pre">docsrc/college_geometry/</span></code>:</p>
+        <p>Deterministic 100% source-first folio-to-codex assembler for Nathan Altshiller-Court’s <em>College Geometry</em> (1952).</p>
+        <p>Compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/college_geometry/</span></code> strictly from canonical primary sources
+        under <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/</span></code> (never reading generated pages back from <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code>):</p>
         <ul class="simple">
-        <li><p>Audits <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/structure_map.json</span></code> against all 334 scans
-        (326 transcribed content folios + 8 blank versos and Dover front/back covers).</p></li>
-        <li><p>Prunes superseded routine diagram PNGs and <code class="docutils literal notranslate"><span class="pre">.inverted.png</span></code> duplicates from
-        <code class="docutils literal notranslate"><span class="pre">docsrc/college_geometry/</span></code> where calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs are present,
-        preserving 100% of archival crops untouched in <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/</span></code>.</p></li>
-        <li><p>Assembles visually transcribed folio text into all Chapter II–XII section pages
-        while preserving the decomposed item-per-page architecture of Frontmatter, Chapter I,
-        and Chapter III Sections A–C.</p></li>
-        <li><p>Migrates all inline <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> directives and en-dash folio ranges into explicit
-        comma-separated 4-digit <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter for footer-only <code class="docutils literal notranslate"><span class="pre">nav.book-footer-folios</span></code>
-        source links, keeping reading prose unbroken.</p></li>
-        <li><p>Injects auditable GitHub PR <code class="docutils literal notranslate"><span class="pre">Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span> <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance</span></code> tables into every
-        <code class="docutils literal notranslate"><span class="pre">commentary.rst</span></code> companion track and synchronizes <code class="docutils literal notranslate"><span class="pre">folio_reviews.json</span></code>.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>: Audits all 334 archival scans (326 visually transcribed
+        content folios + 8 blank versos and Dover front/back covers), compiles all 23
+        <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> pages via <code class="docutils literal notranslate"><span class="pre">assemble_collection_containers</span></code>,
+        and maps all 68 chapter/section <code class="docutils literal notranslate"><span class="pre">hero.svg</span></code> diagrams.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">folios/</span></code>: Canonical flat archival folio directory holding all 334 scans
+        (<code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.png</span></code>), 331 diplomatic <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code> transcriptions + <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.notes.rst</span></code>
+        decision logs, 29 <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.json</span></code> manifests, 32 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> vector
+        SVGs (<code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.g&lt;k&gt;.svg</span></code>), and archival bitmap crops. Compiles live transcribed folio
+        blocks into all Chapter II–XII leaf sections, syncs all 49 co-located calibrated SVGs,
+        and powers GitHub PR <code class="docutils literal notranslate"><span class="pre">Folio</span> <span class="pre">Audit</span> <span class="pre">Trail</span> <span class="pre">&amp;</span> <span class="pre">Scholarly</span> <span class="pre">Provenance</span></code> tables pointing to
+        <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/folios/&lt;NNNN&gt;.*</span></code>.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">en/</span></code>: 140 non-collection primary English unit sources (93 decomposed item-per-page
+        Frontmatter / Chapter I / Chapter III A–C leaves + 47 Chapter II–XII leaf-section
+        editorial frames into which live <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code> transcriptions are injected).</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">summaries/</span></code>: All 163 container and leaf <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> tracks (book root, 22
+        sub-containers, and 140 leaf units).</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes/</span></code>: All 107 clean prose commentary sources (13 chapter + 94 item commentaries,
+        stripped of generated provenance tables) into which auditable GitHub PR provenance
+        tables are freshly compiled during assembly.</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">apparatus/</span></code>: All 70 book-embedded scholarly apparatus pages (<code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">scan-inventory.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">people/index.rst</span></code>, and 67 biographical <code class="docutils literal notranslate"><span class="pre">people/*.rst</span></code>).</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">heroes/</span></code>: 14 exact symbolic <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> hero SVGs (paired with 13 calibrated
+        folio SVGs in <code class="docutils literal notranslate"><span class="pre">folios/</span></code> to populate all 68 chapter and section <code class="docutils literal notranslate"><span class="pre">hero.svg</span></code> assets).</p></li>
         </ul>
         <section class="level-2" id="attributes">
         <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
@@ -140,7 +150,7 @@
         <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.altshiller_court.assemble.assemble_edition" title="geometor.altshiller_court.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, check, notes_only]) → dict[str, Any]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.altshiller_court.assemble.assemble_edition" title="geometor.altshiller_court.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, check, notes_only, ...]) → dict[str, Any]</p></td>
         <td><p>Assemble and verify the GEOMETOR Altshiller-Court Book Codex deterministically.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.altshiller_court.assemble.main" title="geometor.altshiller_court.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
@@ -173,14 +183,20 @@
 
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.altshiller_court.assemble.assemble_edition">
-        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">notes_only</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.altshiller_court.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">notes_only</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.altshiller_court.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
         <dd><p>Assemble and verify the GEOMETOR Altshiller-Court Book Codex deterministically.</p>
+        <p>Compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/college_geometry/</span></code> strictly from canonical source layers
+        under <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/</span></code> (<code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>, <code class="docutils literal notranslate"><span class="pre">folios/</span></code>, <code class="docutils literal notranslate"><span class="pre">en/</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">summaries/</span></code>, <code class="docutils literal notranslate"><span class="pre">notes/</span></code>, <code class="docutils literal notranslate"><span class="pre">apparatus/</span></code>, and <code class="docutils literal notranslate"><span class="pre">heroes/</span></code>), never reading generated
+        files back from <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> as inputs.</p>
         <dl class="field-list simple">
         <dt class="field-odd">Parameters<span class="colon">:</span></dt>
         <dd class="field-odd"><ul class="simple">
         <li><p><strong>repo_root</strong> – Repository root directory (defaults to package ancestor).</p></li>
         <li><p><strong>check</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, report drift without writing any files.</p></li>
-        <li><p><strong>notes_only</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, update/verify only provenance tables in commentary tracks.</p></li>
+        <li><p><strong>notes_only</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, update/verify only commentary tracks and provenance tables.</p></li>
+        <li><p><strong>output_dir</strong> – Optional override for the compiled book output directory
+        (defaults to <code class="docutils literal notranslate"><span class="pre">&lt;repo_root&gt;/docsrc/college_geometry</span></code>).</p></li>
         </ul>
         </dd>
         <dt class="field-even">Returns<span class="colon">:</span></dt>
@@ -275,13 +291,14 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=ff822928"></script>
+  <script src="../../../../../_static/documentation_options.js?v=5bfaad31"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>
 

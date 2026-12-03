@@ -46,62 +46,62 @@ Every paragraph and figure in this section is compiled directly from visually ve
    * - ``0314``
      - 295
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0314.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0314.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0314.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0314.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0314.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0314.notes.rst>`_
    * - ``0315``
      - 296
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0315.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0315.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0315.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0315.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0315.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0315.notes.rst>`_
    * - ``0316``
      - 297
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0316.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0316.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0316.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0316.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0316.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0316.notes.rst>`_
    * - ``0317``
      - 298
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0317.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0317.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0317.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0317.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0317.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0317.notes.rst>`_
    * - ``0318``
      - 299
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0318.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0318.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0318.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0318.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0318.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0318.notes.rst>`_
    * - ``0319``
      - 300
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0319.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0319.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0319.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0319.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0319.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0319.notes.rst>`_
    * - ``0320``
      - 301
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0320.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0320.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0320.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0320.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0320.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0320.notes.rst>`_
    * - ``0321``
      - 302
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0321.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0321.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0321.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0321.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0321.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0321.notes.rst>`_
    * - ``0322``
      - 303
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0322.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0322.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0322.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0322.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0322.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0322.notes.rst>`_
    * - ``0323``
      - 304
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0323.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0323.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0323.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0323.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0323.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0323.notes.rst>`_
    * - ``0324``
      - 305
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0324.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0324.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0324.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0324.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0324.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0324.notes.rst>`_
    * - ``0325``
      - 306
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0325.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0325.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0325.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0325.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0325.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0325.notes.rst>`_
    * - ``0326``
      - 307
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0326.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0326.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0326.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0326.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0326.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0326.notes.rst>`_
    * - ``0327``
      - 308
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0327.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0327.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0327.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0327.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0327.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0327.notes.rst>`_
    * - ``0328``
      - 309
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/11_historical_and_bibliographical_notes/0328.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0328.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/11_historical_and_bibliographical_notes/0328.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0328.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0328.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0328.notes.rst>`_
 
 * **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/historical-and-bibliographical-notes <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/historical-and-bibliographical-notes>`_.

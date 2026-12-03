@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -118,7 +118,7 @@
         <h2>End-to-End Pipeline<a class="headerlink" href="#end-to-end-pipeline" title="Link to this heading">¶</a></h2>
         <section class="level-3" id="standardized-300-dpi-rasterization-ingest-py">
         <h3>1. Standardized 300-DPI Rasterization (<code class="docutils literal notranslate"><span class="pre">ingest.py</span></code>)<a class="headerlink" href="#standardized-300-dpi-rasterization-ingest-py" title="Link to this heading">¶</a></h3>
-        <p><code class="docutils literal notranslate"><span class="pre">geometor.altshiller_court.ingest</span></code> rasterizes all 334 PDF pages at 300 DPI via <code class="docutils literal notranslate"><span class="pre">pdftoppm</span> <span class="pre">-png</span> <span class="pre">-r</span> <span class="pre">300</span></code> and routes each <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.png</span></code> scan into its structural chapter directory (<code class="docutils literal notranslate"><span class="pre">00_frontmatter</span></code> through <code class="docutils literal notranslate"><span class="pre">12_index</span></code>) governed by <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/structure_map.json</span></code>. Body and backmatter folios obey the unbroken pagination invariant:</p>
+        <p><code class="docutils literal notranslate"><span class="pre">geometor.altshiller_court.ingest</span></code> rasterizes all 334 PDF pages at 300 DPI via <code class="docutils literal notranslate"><span class="pre">pdftoppm</span> <span class="pre">-png</span> <span class="pre">-r</span> <span class="pre">300</span></code> into canonical flat <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/folios/&lt;NNNN&gt;.png</span></code>, governed by <code class="docutils literal notranslate"><span class="pre">resources/college_geometry/structure_map.json</span></code> and <code class="docutils literal notranslate"><span class="pre">folio_map.json</span></code>. Body and backmatter folios obey the unbroken pagination invariant:</p>
         <div class="math notranslate nohighlight">
         \[\text{PDF Folio} = \text{Printed Page} + 19 \qquad (\text{folios } 0020\text{–}0332 \leftrightarrow \text{pp. } 1\text{–}313).\]</div>
         </section>
@@ -231,13 +231,14 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=ff822928"></script>
+  <script src="../_static/documentation_options.js?v=5bfaad31"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

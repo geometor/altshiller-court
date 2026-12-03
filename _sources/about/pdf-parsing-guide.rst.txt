@@ -31,7 +31,7 @@ End-to-End Pipeline
 1. Standardized 300-DPI Rasterization (``ingest.py``)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-``geometor.altshiller_court.ingest`` rasterizes all 334 PDF pages at 300 DPI via ``pdftoppm -png -r 300`` and routes each ``<NNNN>.png`` scan into its structural chapter directory (``00_frontmatter`` through ``12_index``) governed by ``resources/college_geometry/structure_map.json``. Body and backmatter folios obey the unbroken pagination invariant:
+``geometor.altshiller_court.ingest`` rasterizes all 334 PDF pages at 300 DPI via ``pdftoppm -png -r 300`` into canonical flat ``resources/college_geometry/folios/<NNNN>.png``, governed by ``resources/college_geometry/structure_map.json`` and ``folio_map.json``. Body and backmatter folios obey the unbroken pagination invariant:
 
 .. math::
 

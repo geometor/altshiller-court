@@ -5,24 +5,34 @@ geometor.altshiller_court.assemble
 
 .. autoapi-nested-parse::
 
-   Deterministic folio-to-codex assembler for Nathan Altshiller-Court's *College Geometry* (1952).
+   Deterministic 100% source-first folio-to-codex assembler for Nathan Altshiller-Court's *College Geometry* (1952).
 
-   Verifies and compiles the 334-folio archival layer under ``resources/college_geometry/``
-   into the Digital Scriptorium Book Codex under ``docsrc/college_geometry/``:
+   Compiles 100% of ``docsrc/college_geometry/`` strictly from canonical primary sources
+   under ``resources/college_geometry/`` (never reading generated pages back from ``docsrc/``):
 
-   - Audits ``resources/college_geometry/structure_map.json`` against all 334 scans
-     (326 transcribed content folios + 8 blank versos and Dover front/back covers).
-   - Prunes superseded routine diagram PNGs and ``.inverted.png`` duplicates from
-     ``docsrc/college_geometry/`` where calibrated ``.euclid-graphic`` SVGs are present,
-     preserving 100% of archival crops untouched in ``resources/college_geometry/``.
-   - Assembles visually transcribed folio text into all Chapter II–XII section pages
-     while preserving the decomposed item-per-page architecture of Frontmatter, Chapter I,
-     and Chapter III Sections A–C.
-   - Migrates all inline ``.. folio::`` directives and en-dash folio ranges into explicit
-     comma-separated 4-digit ``:folios:`` frontmatter for footer-only ``nav.book-footer-folios``
-     source links, keeping reading prose unbroken.
-   - Injects auditable GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables into every
-     ``commentary.rst`` companion track and synchronizes ``folio_reviews.json``.
+   - ``structure_map.json``: Audits all 334 archival scans (326 visually transcribed
+     content folios + 8 blank versos and Dover front/back covers), compiles all 23
+     ``.. collection::`` container ``index.rst`` pages via ``assemble_collection_containers``,
+     and maps all 68 chapter/section ``hero.svg`` diagrams.
+   - ``folios/``: Canonical flat archival folio directory holding all 334 scans
+     (``<NNNN>.png``), 331 diplomatic ``<NNNN>.rst`` transcriptions + ``<NNNN>.notes.rst``
+     decision logs, 29 ``<NNNN>.json`` manifests, 32 calibrated ``.euclid-graphic`` vector
+     SVGs (``<NNNN>.g<k>.svg``), and archival bitmap crops. Compiles live transcribed folio
+     blocks into all Chapter II–XII leaf sections, syncs all 49 co-located calibrated SVGs,
+     and powers GitHub PR ``Folio Audit Trail & Scholarly Provenance`` tables pointing to
+     ``resources/college_geometry/folios/<NNNN>.*``.
+   - ``en/``: 140 non-collection primary English unit sources (93 decomposed item-per-page
+     Frontmatter / Chapter I / Chapter III A–C leaves + 47 Chapter II–XII leaf-section
+     editorial frames into which live ``folios/<NNNN>.rst`` transcriptions are injected).
+   - ``summaries/``: All 163 container and leaf ``summary.rst`` tracks (book root, 22
+     sub-containers, and 140 leaf units).
+   - ``notes/``: All 107 clean prose commentary sources (13 chapter + 94 item commentaries,
+     stripped of generated provenance tables) into which auditable GitHub PR provenance
+     tables are freshly compiled during assembly.
+   - ``apparatus/``: All 70 book-embedded scholarly apparatus pages (``glossary.rst``,
+     ``scan-inventory.rst``, ``people/index.rst``, and 67 biographical ``people/*.rst``).
+   - ``heroes/``: 14 exact symbolic ``.euclid-graphic`` hero SVGs (paired with 13 calibrated
+     folio SVGs in ``folios/`` to populate all 68 chapter and section ``hero.svg`` assets).
 
 
 
@@ -65,13 +75,20 @@ Module Contents
    :value: 'main'
 
 
-.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False) -> dict[str, Any]
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, check: bool = False, notes_only: bool = False, output_dir: pathlib.Path | str | None = None) -> dict[str, Any]
 
    Assemble and verify the GEOMETOR Altshiller-Court Book Codex deterministically.
 
+   Compiles 100% of ``docsrc/college_geometry/`` strictly from canonical source layers
+   under ``resources/college_geometry/`` (``structure_map.json``, ``folios/``, ``en/``,
+   ``summaries/``, ``notes/``, ``apparatus/``, and ``heroes/``), never reading generated
+   files back from ``docsrc/`` as inputs.
+
    :param repo_root: Repository root directory (defaults to package ancestor).
    :param check: If ``True``, report drift without writing any files.
-   :param notes_only: If ``True``, update/verify only provenance tables in commentary tracks.
+   :param notes_only: If ``True``, update/verify only commentary tracks and provenance tables.
+   :param output_dir: Optional override for the compiled book output directory
+                      (defaults to ``<repo_root>/docsrc/college_geometry``).
 
    :returns: Structured summary dictionary consumed by ``publish assemble``.
 

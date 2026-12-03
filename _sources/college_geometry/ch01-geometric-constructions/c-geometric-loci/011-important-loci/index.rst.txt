@@ -1,15 +1,15 @@
 :layout: book
 :type: item
 :order: 1
-:canonical_id: Ch.I.11
 :title: § 11. Important Loci
+:folios: 0030, 0031, 0032, 0033, 0034, 0035, 0036
 :folio: 0030
 :page: 11
-:folios: 0030, 0031, 0032, 0033, 0034, 0035, 0036
-:pages: 11, 12, 13, 14, 15, 16, 17
 :excerpt: The method of intersecting geometric loci and catalog of twelve fundamental linear and circular loci—including mediators, angle bisectors, capable arcs, and the Apollonian circle.
 :card_image: locus-07/0031.g1.svg
 :media_style: vector
+:canonical_id: Ch.I.11
+:pages: 11, 12, 13, 14, 15, 16, 17
 
 .. _ch01-art-011:
 

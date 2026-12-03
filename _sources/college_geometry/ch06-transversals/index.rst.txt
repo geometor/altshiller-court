@@ -2,13 +2,13 @@
 :type: chapter
 :order: 6
 :title: Chapter VI: Transversals
+:folios: 0170
 :folio: 0170
 :page: 151
-:folios: 0170
-:pages: 151–165
 :excerpt: Directed segments and signed ratio criteria for collinearity and concurrency (§§ 306–344, Folios 0170–0184, pp. 151–165): Euler's four-point identity, Stewart's theorem, Menelaus's transversal theorem, Ceva's concurrency theorem, Gergonne and Nagel points, and Desargues's two-triangle theorem.
 :card_image: hero.svg
 :media_style: vector
+:pages: 151–165
 
 .. _ch06-transversals:
 .. _ch06-transversals-en:

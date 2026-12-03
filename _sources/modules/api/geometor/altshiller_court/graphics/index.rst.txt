@@ -55,6 +55,6 @@ Module Contents
 
 .. py:function:: extract_all_graphics(volume_dir: pathlib.Path) -> dict[str, Any]
 
-   Extract graphics across all ``<NNNN>.json`` files in ``resources/college_geometry/``.
+   Extract graphics across all ``<NNNN>.json`` files in ``resources/college_geometry/folios/``.
 
 

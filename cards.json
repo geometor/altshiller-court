@@ -9865,7 +9865,7 @@
       "title": "geometor.altshiller_court.assemble",
       "url": "https://geometor.github.io/altshiller-court/modules/api/geometor/altshiller_court/assemble/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "Deterministic folio-to-codex assembler for Nathan Altshiller-Court’s College Geometry (1952).",
+      "description": "Deterministic 100% source-first folio-to-codex assembler for Nathan Altshiller-Court’s College Geometry (1952).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "geometor.altshiller_court.assemble"
