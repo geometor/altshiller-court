@@ -37,16 +37,25 @@ Digital Scriptorium and 2-Track **Book Codex** edition of **Nathan Altshiller-Co
 
 ## Key Modules (`src/geometor/altshiller_court/`)
 
+- `assemble.py`: Deterministic 100% source-first assembler (`publish assemble`) reading strictly from
+  `resources/college_geometry/` (`folios/`, `en/`, `summaries/`, `notes/`, `apparatus/`, `heroes/`,
+  `structure_map.json`, `folio_map.json`) to compile all 620 files of `docsrc/college_geometry/`
+  (23 `.. collection::` containers, 140 primary units with live Chapter II–XII folio assembly,
+  163 summaries, 107 commentaries with GitHub PR provenance tables pointing to
+  `resources/college_geometry/folios/<NNNN>.*`, 70 book apparatus pages, 68 `hero.svg` diagrams,
+  and 49 co-located calibrated SVGs).
 - `ingest.py`: Extracts all 334 pages from `resources/college_geometry/pdfs/college_geometry.pdf` at
-  300 DPI via `pdftoppm` and routes `<NNNN>.png` into `00_frontmatter`..`12_index` per `structure_map.json`.
-- `graphics.py`: Crops calibrated diagram regions from `<NNNN>.json` (`[x, y, w, h]`), normalizes paper
-  background, and writes `<NNNN>.g<k>.png` + dark-mode `<NNNN>.g<k>.inverted.png`.
-- `svg_compiler.py`: Compiles declarative `"geometry"` models in `<NNNN>.json` into interactive
-  `euclid-graphic` SVGs (`<NNNN>.g<k>.svg`), verifies sub-pixel ink overlap (`>= 95%`) against
+  300 DPI via `pdftoppm` into canonical flat `resources/college_geometry/folios/<NNNN>.png` per
+  `structure_map.json`.
+- `graphics.py`: Crops calibrated diagram regions from `folios/<NNNN>.json` (`[x, y, w, h]`), normalizes paper
+  background, and writes `folios/<NNNN>.g<k>.png` + dark-mode `folios/<NNNN>.g<k>.inverted.png`.
+- `svg_compiler.py`: Compiles declarative `"geometry"` models in `folios/<NNNN>.json` into interactive
+  `euclid-graphic` SVGs (`folios/<NNNN>.g<k>.svg`), verifies sub-pixel ink overlap (`>= 95%`) against
   `<NNNN>.g<k>.png`, and indexes Geometor reference keysets (`build_svg_ref_keyset`).
 - `codex_items.py`: De-paginates consecutive folios (reflowing mid-sentence splits across page turns and
-  floated figures), decomposes Frontmatter and Chapter I into sections, leaf items, and `§ 11` loci, and
-  co-locates referenced `.svg`/`.png` diagrams per leaf item.
-- `compile_edition.py`: Compiles SVGs and generates the hierarchical Euclid-style Book Codex (`docsrc/college_geometry/`)
-  plus `bibliography.rst`, `persons.rst`, `glossary.rst`, and `scan-inventory.rst` with leaf-item back-links.
+  floated figures), decomposes Frontmatter, Chapter I, and Chapter III Sections A–C into sections, leaf
+  items, and `§ 11` loci, and co-locates referenced `.svg` diagrams per leaf item.
+- `compile_edition.py`: Compiles SVGs and builds the hierarchical Euclid-style Book Codex (`docsrc/college_geometry/`)
+  plus `people/`, `glossary.rst`, and `scan-inventory.rst` from flat `resources/college_geometry/folios/`,
+  then delegates to `assemble.assemble_edition` for deterministic canonical parity.
 - `__main__.py`: Unified CLI (`ingest`, `graphics`, `svg`, `verify-svg`, `compile`, `status`).

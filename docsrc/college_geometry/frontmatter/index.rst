@@ -2,13 +2,13 @@
 :type: chapter
 :order: 0
 :title: Frontmatter
+:folios: 0002
 :folio: 0002
 :page: [cover]
-:folios: 0002
-:pages: [cover]–[xx]
 :excerpt: Nineteen archival frontmatter folios (0001–0019, pp. [cover]–[xx]) framing Nathan Altshiller-Court's 1952 Second Edition: the Dover cover, title and copyright pages, dedication, 1952 Preface and Acknowledgments, analytical Table of Contents, To the Instructor, and To the Student.
 :card_image: hero.svg
 :media_style: vector
+:pages: [cover]–[xx]
 
 .. _frontmatter:
 .. _frontmatter-en:

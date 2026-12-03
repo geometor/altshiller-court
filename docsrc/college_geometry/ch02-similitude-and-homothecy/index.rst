@@ -2,13 +2,13 @@
 :type: chapter
 :order: 2
 :title: Chapter II: Similitude and Homothecy
+:folios: 0053
 :folio: 0053
 :page: 34
-:folios: 0053
-:pages: 34–52
 :excerpt: Transformational construction and proof via similitude and homothecy (§§ 23–53, Folios 0053–0071, pp. 34–52): homothetic figures, direct and inverse centers of similitude of two circles, the circle of similitude, and the pantograph.
 :card_image: hero.svg
 :media_style: vector
+:pages: 34–52
 
 .. _ch02-similitude-and-homothecy:
 .. _ch02-similitude-and-homothecy-en:

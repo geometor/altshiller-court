@@ -20,7 +20,7 @@ from geometor.altshiller_court.svg_compiler import (
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 RESOURCES_DIR = REPO_ROOT / "resources" / "college_geometry"
-CH01_RES_DIR = RESOURCES_DIR / "01_geometric_constructions"
+FOLIOS_RES_DIR = RESOURCES_DIR / "folios"
 DOCSRC_CG_DIR = REPO_ROOT / "docsrc" / "college_geometry"
 DOCSRC_CH01_DIR = DOCSRC_CG_DIR / "ch01-geometric-constructions"
 DOCS_CG_DIR = REPO_ROOT / "docs" / "college_geometry"
@@ -59,7 +59,7 @@ def test_svg_xml_schema_co_location_and_overlap_verification() -> None:
     """Verify all 32 Ch. I + Ch. III SVGs have no py_file keys, co-locate with their owning item, and hit >= 95% overlap."""
     compile_edition(REPO_ROOT)
 
-    for json_path in sorted(RESOURCES_DIR.glob("*/*.json")):
+    for json_path in sorted(FOLIOS_RES_DIR.glob("[0-9][0-9][0-9][0-9].json")):
         data = json.loads(json_path.read_text(encoding="utf-8"))
         for g in data.get("graphics", []):
             assert "py_file" not in g, f"Forbidden py_file key in {json_path.name}"
@@ -70,7 +70,7 @@ def test_svg_xml_schema_co_location_and_overlap_verification() -> None:
     assert len(docsrc_svgs) >= 100
 
     for svg_name, rel_item_dir in EXPECTED_SVG_LOCATIONS.items():
-        res_svg = CH01_RES_DIR / svg_name
+        res_svg = FOLIOS_RES_DIR / svg_name
         doc_svg = DOCSRC_CH01_DIR / rel_item_dir / svg_name
         assert res_svg.is_file(), f"Missing resource SVG: {res_svg}"
         assert doc_svg.is_file(), f"Expected co-located docsrc SVG at {doc_svg}"
@@ -91,7 +91,7 @@ def test_self_contained_g_and_eq_role_resolution() -> None:
     compile_edition(REPO_ROOT)
 
     all_keys: set[str] = set()
-    for svg_path in sorted(RESOURCES_DIR.glob("*/*.svg")):
+    for svg_path in sorted(FOLIOS_RES_DIR.glob("*.g*.svg")):
         all_keys.update(build_svg_ref_keyset(svg_path))
     assert len(all_keys) >= 350
 
@@ -99,7 +99,7 @@ def test_self_contained_g_and_eq_role_resolution() -> None:
     eq_count = 0
 
     # 1. Check all resource folios against global SVG keyset
-    for rst_path in sorted(RESOURCES_DIR.glob("*/*.rst")):
+    for rst_path in sorted(FOLIOS_RES_DIR.glob("*.rst")):
         text = rst_path.read_text(encoding="utf-8")
         default_gid = f"{rst_path.stem.split('.')[0]}.g1"
         for m in G_ROLE_RE.finditer(text):

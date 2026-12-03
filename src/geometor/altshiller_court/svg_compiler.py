@@ -702,8 +702,10 @@ def compile_graphic_svg(
 
 def compile_all_svgs(volume_dir: Path) -> dict[str, Any]:
     """Compile SVGs for all ``<NNNN>.json`` graphics with ``geometry`` schemas."""
+    folios_dir = volume_dir / "folios"
+    search_root = folios_dir if folios_dir.is_dir() else volume_dir
     json_files = sorted(
-        p for p in volume_dir.glob("*/*.json") if p.stem.isdigit() and len(p.stem) == 4
+        p for p in search_root.rglob("[0-9][0-9][0-9][0-9].json") if p.stem.isdigit() and len(p.stem) == 4
     )
     compiled: list[dict[str, Any]] = []
     for jp in json_files:
@@ -950,8 +952,10 @@ def verify_svg_against_scan(
 
 def verify_all_svgs(volume_dir: Path, overlay_dir: Path | None = None) -> dict[str, Any]:
     """Run quantitative ink-overlap verification across all vectorized SVGs."""
+    folios_dir = volume_dir / "folios"
+    search_root = folios_dir if folios_dir.is_dir() else volume_dir
     json_files = sorted(
-        p for p in volume_dir.glob("*/*.json") if p.stem.isdigit() and len(p.stem) == 4
+        p for p in search_root.rglob("[0-9][0-9][0-9][0-9].json") if p.stem.isdigit() and len(p.stem) == 4
     )
     results: list[dict[str, Any]] = []
     for jp in json_files:

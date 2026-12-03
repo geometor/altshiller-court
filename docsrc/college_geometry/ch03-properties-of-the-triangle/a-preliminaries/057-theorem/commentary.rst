@@ -63,6 +63,6 @@ Every paragraph and figure in this section is compiled directly from visually ve
    * - ``0073``
      - 54
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/03_properties_of_the_triangle/0073.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/03_properties_of_the_triangle/0073.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/03_properties_of_the_triangle/0073.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0073.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0073.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0073.notes.rst>`_
 
 * **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/ch03-properties-of-the-triangle/a-preliminaries/057-theorem <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/ch03-properties-of-the-triangle/a-preliminaries/057-theorem>`_.

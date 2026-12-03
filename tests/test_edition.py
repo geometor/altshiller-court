@@ -39,9 +39,12 @@ def test_structure_map_integrity() -> None:
 
     chapters = smap["chapters"]
     assert len(chapters) == 13
-    assert chapters[0]["dir"] == "00_frontmatter"
+    assert smap["scan_dir"] == "folios"
+    assert chapters[0]["dir"] == "folios"
+    assert chapters[0]["slug"] == "frontmatter"
     assert chapters[1]["sections"][-1]["title"] == "Review Exercises (1–67)"
-    assert chapters[-1]["dir"] == "12_index"
+    assert chapters[-1]["dir"] == "folios"
+    assert chapters[-1]["slug"] == "back-index"
 
     # Unbroken pagination law: PDF Folio = Printed Page + 19 for body & backmatter
     by_folio = {entry["folio"]: entry for entry in folios}
@@ -94,7 +97,7 @@ def test_apparatus_registries_and_role_resolution() -> None:
         key = match.group(1).strip() if match else raw.strip()
         return apparatus_slug(key)
 
-    all_rst = sorted(RESOURCES_DIR.glob("*/*.rst")) + sorted(DOCSRC_DIR.rglob("*.rst"))
+    all_rst = sorted(RESOURCES_DIR.rglob("*.rst")) + sorted(DOCSRC_DIR.rglob("*.rst"))
     for rst_path in all_rst:
         content = rst_path.read_text(encoding="utf-8")
         for m in PERSON_RE.finditer(content):

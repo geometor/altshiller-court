@@ -2,6 +2,13 @@
 Changelog
 =========
 
+0.4.3 (2026-12-03)
+------------------
+
+- **Canonical Flat ``folios/`` & 100% Source-First Assembly**: Flattened all 13 nested chapter folio directories (``00_frontmatter``–``12_index``) into canonical ``resources/college_geometry/folios/`` (1,121 folio assets, 334 scans, 0 collisions), added canonical ``resources/college_geometry/folio_map.json`` pointing every scan to ``resources/college_geometry/folios/<NNNN>.png``, and updated ``structure_map.json`` and ``folio_reviews.json`` to flat ``folios/`` paths.
+- **Complete Editorial Source Migration**: Migrated all non-folio editorial layers from ``docsrc/college_geometry/`` into canonical source folders under ``resources/college_geometry/``: ``en/`` (140 primary units/frames stripped of generated folio blocks), ``summaries/`` (163 container & leaf summaries), ``notes/`` (107 clean commentary tracks stripped of generated provenance tables), ``apparatus/`` (70 book-embedded apparatus records), and ``heroes/`` (14 exact symbolic hero SVGs).
+- **Cold-Rebuild Source-First Assembler**: Upgraded ``geometor.altshiller_court.assemble`` (``publish assemble``) to compile all 620 files of ``docsrc/college_geometry/`` strictly from ``resources/college_geometry/`` (including all 23 ``.. collection::`` containers, 68 ``hero.svg`` assets, 49 co-located calibrated SVGs, 46 assembled Chapter II–XII leaf sections, and 106 GitHub PR provenance tables pointing to ``resources/college_geometry/folios/<NNNN>.*``), passing ``--check`` with ``0`` diffs and verified by a byte-for-byte cold-rebuild pytest.
+
 0.4.2 (2026-12-01)
 ------------------
 

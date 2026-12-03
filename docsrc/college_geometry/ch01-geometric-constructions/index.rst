@@ -2,13 +2,13 @@
 :type: chapter
 :order: 1
 :title: Chapter I: Geometric Constructions
+:folios: 0020
 :folio: 0020
 :page: 1
-:folios: 0020
-:pages: 1–33
 :excerpt: Foundational treatise on synthetic ruler-and-compass problem solving (§§ 1–22, Folios 0020–0052, pp. 1–33): notation and basic constructions, Pappus's four-part analytic method, twelve fundamental geometric loci, auxiliary-triangle indirect elements, 22 interactive .euclid-graphic figures, and 167 graded and review exercises.
 :card_image: hero.svg
 :media_style: vector
+:pages: 1–33
 
 .. _ch01-geometric-constructions:
 .. _ch01-geometric-constructions-en:
