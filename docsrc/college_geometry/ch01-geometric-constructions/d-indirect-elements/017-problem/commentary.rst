@@ -91,10 +91,10 @@ Every paragraph and figure in this section is compiled directly from visually ve
    * - ``0041``
      - 22
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/01_geometric_constructions/0041.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0041.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0041.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0041.json>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0041.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0041.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0041.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0041.json>`_
    * - ``0042``
      - 23
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/01_geometric_constructions/0042.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0042.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0042.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0042.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0042.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0042.notes.rst>`_
 
 * **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/ch01-geometric-constructions/d-indirect-elements/017-problem <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/ch01-geometric-constructions/d-indirect-elements/017-problem>`_.

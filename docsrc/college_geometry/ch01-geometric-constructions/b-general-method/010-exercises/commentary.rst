@@ -86,10 +86,10 @@ Every paragraph and figure in this section is compiled directly from visually ve
    * - ``0029``
      - 10
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/01_geometric_constructions/0029.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0029.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0029.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0029.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0029.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0029.notes.rst>`_
    * - ``0030``
      - 11
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/01_geometric_constructions/0030.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0030.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/01_geometric_constructions/0030.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0030.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0030.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0030.notes.rst>`_
 
 * **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/ch01-geometric-constructions/b-general-method/010-exercises <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/ch01-geometric-constructions/b-general-method/010-exercises>`_.

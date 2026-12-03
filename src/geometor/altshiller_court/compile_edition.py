@@ -1,6 +1,6 @@
 """Book Codex compiler and scholarly apparatus builder for *College Geometry* (1952).
 
-Compiles verified diplomatic folio transcriptions (``resources/college_geometry/<dir>/<NNNN>.rst``
+Compiles verified diplomatic folio transcriptions (``resources/college_geometry/folios/<NNNN>.rst``
 and ``<NNNN>.notes.rst``), diagram crops (``<NNNN>.g<k>.png``), interactive SVGs
 (``<NNNN>.g<k>.svg``), ``structure_map.json``, and apparatus registries
 (``persons.json``, ``citations.json``, ``glossary.json``, ``folio_reviews.json``)
@@ -666,7 +666,7 @@ def build_chapter_unit(
 ) -> dict[str, Any]:
     """Build ``<slug>/index.rst``, ``<slug>/commentary.rst``, and nested section/item collections."""
     slug = chapter["slug"]
-    chap_dir = volume_dir / chapter["dir"]
+    chap_dir = volume_dir / "folios"
     unit_dir = book_doc_dir / slug
     unit_dir.mkdir(parents=True, exist_ok=True)
 
@@ -946,7 +946,9 @@ def build_apparatus_pages(
         json.loads(reviews_path.read_text(encoding="utf-8")) if reviews_path.is_file() else {}
     )
 
-    chapter_dir_to_slug = {ch["dir"]: ch["slug"] for ch in structure["chapters"]}
+    chapter_dir_to_slug = {
+        ch.get("chapter_id", ch["dir"]): ch["slug"] for ch in structure["chapters"]
+    }
 
     # 1. bibliography.rst (skip when unified root docsrc/bibliography/ collection exists)
     has_root_bib = (book_doc_dir.parent / "bibliography" / "index.rst").is_file()
@@ -1137,18 +1139,19 @@ def build_apparatus_pages(
         "     - Diagrams",
         "     - Status",
     ]
+    folios_dir = volume_dir / "folios"
     for f_entry in folios:
         fid = f_entry["folio"]
-        cdir = f_entry["chapter_dir"]
-        rst_exists = (volume_dir / cdir / f"{fid}.rst").is_file()
-        json_path = volume_dir / cdir / f"{fid}.json"
+        locus_slug = f_entry.get("chapter_slug") or f_entry.get("chapter_id") or "folios"
+        rst_exists = (folios_dir / f"{fid}.rst").is_file()
+        json_path = folios_dir / f"{fid}.json"
         diag_count = 0
         svg_count = 0
         if json_path.is_file():
             g_list = json.loads(json_path.read_text(encoding="utf-8")).get("graphics", [])
             diag_count = len(g_list)
             svg_count = sum(
-                1 for g in g_list if g.get("svg_file") and (volume_dir / cdir / g["svg_file"]).is_file()
+                1 for g in g_list if g.get("svg_file") and (folios_dir / g["svg_file"]).is_file()
             )
         rev = reviews.get(f"college_geometry:{fid}", {}).get("status")
         if rev == "verified":
@@ -1177,7 +1180,7 @@ def build_apparatus_pages(
         inv_lines.extend([
             f"   * - {locus_disp}",
             f"     - ``{f_entry['printed_page']}``",
-            f"     - ``{cdir}``",
+            f"     - ``{locus_slug}``",
             f"     - {sec_disp}",
             f"     - {diag_disp}",
             f"     - {status_disp}",
@@ -1311,12 +1314,6 @@ def compile_edition(repo_root: Path) -> dict[str, Any]:
     book_doc_dir = repo_root / "docsrc" / "college_geometry"
     book_doc_dir.mkdir(parents=True, exist_ok=True)
 
-    # Preserve all authored summary.rst companion tracks across regeneration
-    saved_summaries: dict[str, str] = {
-        p.relative_to(book_doc_dir).as_posix(): p.read_text(encoding="utf-8")
-        for p in sorted(book_doc_dir.rglob("summary.rst"))
-    }
-
     # Remove stale subdirectories or legacy monolithic files before regenerating
     for existing in list(book_doc_dir.iterdir()):
         if existing.is_dir():
@@ -1329,28 +1326,32 @@ def compile_edition(repo_root: Path) -> dict[str, Any]:
     structure: dict[str, Any] = json.loads(
         (volume_dir / "structure_map.json").read_text(encoding="utf-8")
     )
-    folios_by_dir: dict[str, list[dict[str, Any]]] = {}
+    folios_by_slug: dict[str, list[dict[str, Any]]] = {}
     for f_entry in iter_folios(structure):
-        folios_by_dir.setdefault(f_entry["chapter_dir"], []).append(f_entry)
+        c_slug = str(f_entry.get("chapter_slug") or "")
+        folios_by_slug.setdefault(c_slug, []).append(f_entry)
 
     hero_registry = HeroFigureRegistry(volume_dir)
     folio_to_anchor: dict[str, str] = {}
     unit_summaries: list[dict[str, Any]] = []
     for ch in structure["chapters"]:
-        c_folios = folios_by_dir.get(ch["dir"], [])
+        c_folios = folios_by_slug.get(ch["slug"], [])
         summary = build_chapter_unit(
             ch, c_folios, volume_dir, book_doc_dir, folio_to_anchor, hero_registry
         )
         unit_summaries.append(summary)
 
-    # Restore authored summary.rst files before building book root index
-    for rel_sum, content in saved_summaries.items():
-        dst_sum = book_doc_dir / rel_sum
-        if dst_sum.parent.is_dir():
-            dst_sum.write_text(content, encoding="utf-8")
-            sibling_idx = dst_sum.parent / "index.rst"
-            if sibling_idx.is_file() and dst_sum.parent != book_doc_dir:
-                _inject_summary_into_toctree(sibling_idx)
+    # Restore authored summary.rst files from resources/college_geometry/summaries/
+    summaries_dir = volume_dir / "summaries"
+    if summaries_dir.is_dir():
+        for src_sum in sorted(summaries_dir.rglob("*.rst")):
+            rel_stem = src_sum.relative_to(summaries_dir).with_suffix("").as_posix()
+            dst_sum = book_doc_dir / ("summary.rst" if rel_stem == "index" else f"{rel_stem}/summary.rst")
+            if dst_sum.parent.is_dir():
+                dst_sum.write_text(src_sum.read_text(encoding="utf-8"), encoding="utf-8")
+                sibling_idx = dst_sum.parent / "index.rst"
+                if sibling_idx.is_file() and dst_sum.parent != book_doc_dir:
+                    _inject_summary_into_toctree(sibling_idx)
 
     apparatus_counts = build_apparatus_pages(volume_dir, book_doc_dir, structure, folio_to_anchor)
     build_book_index(structure, apparatus_counts, book_doc_dir)
@@ -1376,6 +1377,7 @@ def compile_edition(repo_root: Path) -> dict[str, Any]:
 def get_edition_status(repo_root: Path) -> dict[str, Any]:
     """Return a diagnostic summary of ingested scans, transcriptions, graphics, SVGs, and reviews."""
     volume_dir = repo_root / "resources" / "college_geometry"
+    folios_dir = volume_dir / "folios"
     structure = json.loads((volume_dir / "structure_map.json").read_text(encoding="utf-8"))
     reviews_path = volume_dir / "folio_reviews.json"
     reviews = json.loads(reviews_path.read_text(encoding="utf-8")) if reviews_path.is_file() else {}
@@ -1388,21 +1390,20 @@ def get_edition_status(repo_root: Path) -> dict[str, Any]:
     svg_count = 0
 
     for f_entry in iter_folios(structure):
-        cdir = volume_dir / f_entry["chapter_dir"]
         fid = f_entry["folio"]
-        if (cdir / f"{fid}.png").is_file():
+        if (folios_dir / f"{fid}.png").is_file():
             png_count += 1
-        if (cdir / f"{fid}.rst").is_file():
+        if (folios_dir / f"{fid}.rst").is_file():
             rst_count += 1
-        if (cdir / f"{fid}.notes.rst").is_file():
+        if (folios_dir / f"{fid}.notes.rst").is_file():
             notes_count += 1
-        jp = cdir / f"{fid}.json"
+        jp = folios_dir / f"{fid}.json"
         if jp.is_file():
             json_count += 1
             for g in json.loads(jp.read_text(encoding="utf-8")).get("graphics", []):
-                if (cdir / g["file"]).is_file():
+                if (folios_dir / g["file"]).is_file():
                     crop_count += 1
-                if g.get("svg_file") and (cdir / g["svg_file"]).is_file():
+                if g.get("svg_file") and (folios_dir / g["svg_file"]).is_file():
                     svg_count += 1
 
     return {

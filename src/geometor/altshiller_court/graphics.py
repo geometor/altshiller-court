@@ -81,9 +81,11 @@ def extract_graphics_for_json(json_path: Path) -> list[Path]:
 
 
 def extract_all_graphics(volume_dir: Path) -> dict[str, Any]:
-    """Extract graphics across all ``<NNNN>.json`` files in ``resources/college_geometry/``."""
+    """Extract graphics across all ``<NNNN>.json`` files in ``resources/college_geometry/folios/``."""
+    folios_dir = volume_dir / "folios"
+    search_root = folios_dir if folios_dir.is_dir() else volume_dir
     json_files = sorted(
-        p for p in volume_dir.glob("*/*.json")
+        p for p in search_root.rglob("[0-9][0-9][0-9][0-9].json")
         if p.stem.isdigit() and len(p.stem) == 4
     )
     total_crops = 0

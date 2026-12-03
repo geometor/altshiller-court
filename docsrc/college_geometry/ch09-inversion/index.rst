@@ -2,13 +2,13 @@
 :type: chapter
 :order: 9
 :title: Chapter IX: Inversion
+:folios: 0249
 :folio: 0249
 :page: 230
-:folios: 0249
-:pages: 230–243
 :excerpt: Conformal transformation by reciprocal radii (§§ 518–546, Folios 0249–0262, pp. 230–243): images of lines and circles, Peaucellier's straight-line linkage, and inversion proofs of Ptolemy's theorem, Steiner's porism, and Feuerbach's theorem.
 :card_image: hero.svg
 :media_style: vector
+:pages: 230–243
 
 .. _ch09-inversion:
 .. _ch09-inversion-en:

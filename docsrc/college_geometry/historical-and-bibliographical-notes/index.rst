@@ -2,13 +2,13 @@
 :type: chapter
 :order: 11
 :title: Historical and Bibliographical Notes
+:folios: 0314
 :folio: 0314
 :page: 295
-:folios: 0314
-:pages: 295–309
 :excerpt: Altshiller-Court's historiographical apparatus (Folios 0314–0328, pp. 295–309): abbreviations of foundational treatises and periodicals, article-by-article historical attributions spanning §§ 4–697, and the alphabetical List of Names.
 :card_image: hero.svg
 :media_style: vector
+:pages: 295–309
 
 .. _historical-and-bibliographical-notes:
 .. _historical-and-bibliographical-notes-en:

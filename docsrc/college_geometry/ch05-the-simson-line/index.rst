@@ -2,13 +2,13 @@
 :type: chapter
 :order: 5
 :title: Chapter V: The Simson Line
+:folios: 0159
 :folio: 0159
 :page: 140
-:folios: 0159
-:pages: 140–150
 :excerpt: Pedal projections from the circumcircle onto the sidelines of a triangle (§§ 282–305, Folios 0159–0169, pp. 140–150): the Wallace–Simson collinearity criterion, bisection of the orthocenter segment on the nine-point circle, and angular intersection laws.
 :card_image: hero.svg
 :media_style: vector
+:pages: 140–150
 
 .. _ch05-the-simson-line:
 .. _ch05-the-simson-line-en:

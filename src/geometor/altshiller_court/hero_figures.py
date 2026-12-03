@@ -1147,86 +1147,86 @@ CHAPTER_HERO_KEYS: dict[str, str] = {
     "back-index": "tritangent_incircle",
 }
 
-# Calibrated folio SVGs preferred for specific chapter containers: (chapter_dir, svg_filename, caption, alt)
+# Calibrated folio SVGs preferred for specific chapter containers: (folio_dir, svg_filename, caption, alt)
 CALIBRATED_CHAPTER_HEROES: dict[str, tuple[str, str, str, str]] = {
     "frontmatter": (
-        "03_properties_of_the_triangle",
+        "folios",
         "0081.g1.svg",
         "Fig. 45 — Internal and external angle bisectors in the circumcircle (§§ 79–82)",
         "Calibrated Fig. 45 diagram showing triangle ABC, its circumcircle, and perpendicular internal and external angle bisectors",
     ),
     "ch01-geometric-constructions": (
-        "01_geometric_constructions",
+        "folios",
         "0027.g1.svg",
         "Fig. 6 — Square PQRS whose sides pass through four given points (§ 9)",
         "Calibrated Fig. 6 diagram illustrating the analytic construction of a square through four given points",
     ),
     "historical-and-bibliographical-notes": (
-        "03_properties_of_the_triangle",
+        "folios",
         "0082.g1.svg",
         "Fig. 46 — The Problem of Pappus: secant insertion through the arc midpoint (§§ 83–84)",
         "Calibrated Fig. 46 diagram of the classical Problem of Pappus linking ancient Greek analysis to modern synthetic geometry",
     ),
 }
 
-# Calibrated folio SVGs preferred for specific sections: (chapter_dir, svg_filename, caption, alt)
+# Calibrated folio SVGs preferred for specific sections: (folio_dir, svg_filename, caption, alt)
 CALIBRATED_SECTION_HEROES: dict[tuple[str, str], tuple[str, str, str, str]] = {
     ("ch01-geometric-constructions", "a-preliminaries"): (
-        "01_geometric_constructions",
+        "folios",
         "0025.g1.svg",
         "Fig. 3 — Proportional segment intercepts on triangle sides AB and AC (§ 7)",
         "Calibrated Fig. 3 diagram illustrating foundational straightedge-and-compass proportional constructions",
     ),
     ("ch01-geometric-constructions", "b-general-method"): (
-        "01_geometric_constructions",
+        "folios",
         "0028.g1.svg",
         "Fig. 7 — General configuration of six squares whose sides pass through four given points (§ 9)",
         "Calibrated Fig. 7 diagram illustrating Pappus's four-part analytic construction method and full discussion",
     ),
     ("ch01-geometric-constructions", "c-geometric-loci"): (
-        "01_geometric_constructions",
+        "folios",
         "0034.g1.svg",
         "Fig. 11 — The Apollonian Circle locus of constant distance ratio (§ 11, Locus 11)",
         "Calibrated Fig. 11 diagram of the Apollonian circle on harmonic diameter CD",
     ),
     ("ch01-geometric-constructions", "d-indirect-elements"): (
-        "01_geometric_constructions",
+        "folios",
         "0045.g1.svg",
         "Fig. 21 — Right auxiliary triangle BGH unfolding altitude sum and side sum (§§ 20–21)",
         "Calibrated Fig. 21 diagram of auxiliary right triangle BGH for indirect elements",
     ),
     ("ch01-geometric-constructions", "review-exercises"): (
-        "01_geometric_constructions",
+        "folios",
         "0039.g1.svg",
         "Fig. 16 — Circular locus and secant ratio construction (§ 14)",
         "Calibrated Fig. 16 diagram of secants from a circle intercepting proportional segments",
     ),
     ("ch03-properties-of-the-triangle", "a-preliminaries"): (
-        "03_properties_of_the_triangle",
+        "folios",
         "0072.g1.svg",
         "Fig. 39 — Internal and external harmonic division of segment AB (§§ 54–66)",
         "Calibrated Fig. 39 diagram of harmonic division of segment AB via parallel lines",
     ),
     ("ch03-properties-of-the-triangle", "b-the-circumcircle"): (
-        "03_properties_of_the_triangle",
+        "folios",
         "0079.g1.svg",
         "Fig. 44 — Circumdiameter AK, altitude AD, bisector AU, and median AA' (§§ 73–78, 85)",
         "Calibrated Fig. 44 diagram of triangle ABC in its circumcircle with altitude, bisector, median, and circumdiameter",
     ),
     ("ch03-properties-of-the-triangle", "c-medians"): (
-        "03_properties_of_the_triangle",
+        "folios",
         "0084.g1.svg",
         "Fig. 47 — Concurrency and 2 : 1 trisection of medians at centroid G (§ 88)",
         "Calibrated Fig. 47 diagram of triangle ABC with medians meeting at centroid G",
     ),
     ("ch08-circles", "e-power-of-a-point-with-respect-to-a-circle"): (
-        "03_properties_of_the_triangle",
+        "folios",
         "0075.g2.svg",
         "Fig. 40b — Tangent-secant quadratic product t² = pq (§ 67; Power of a Point)",
         "Calibrated Fig. 40b diagram illustrating the tangent-secant power product with respect to a circle",
     ),
     ("ch08-circles", "f-radical-axis-of-two-circles"): (
-        "01_geometric_constructions",
+        "folios",
         "0035.g1.svg",
         "Fig. 12 — Perpendicular locus of constant difference of squares AM² − BM² = d² (§ 11, Locus 12)",
         "Calibrated Fig. 12 diagram of the perpendicular locus generalizing to the radical axis of two circles",

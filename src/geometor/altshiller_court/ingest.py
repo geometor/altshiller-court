@@ -59,7 +59,7 @@ def ingest_folios(
     dpi: int = 300,
     force: bool = False,
 ) -> dict[str, Any]:
-    """Render all 334 PDF pages at ``dpi`` and route into chapter directories.
+    """Render all 334 PDF pages at ``dpi`` into flat ``resources/college_geometry/folios/``.
 
     Cover folios (``0001`` and ``0334``) preserve full RGB color; interior text
     and diagram folios (``0002``–``0333``) are saved as crisp 8-bit grayscale PNGs
@@ -67,13 +67,14 @@ def ingest_folios(
     """
     pdf_path = ensure_source_pdf(repo_root)
     volume_dir = repo_root / "resources" / "college_geometry"
+    folios_dir = volume_dir / "folios"
     structure = load_structure_map(volume_dir)
     folios = iter_folios(structure)
 
     if not force:
         missing = [
             f for f in folios
-            if not (volume_dir / f["chapter_dir"] / f"{f['folio']}.png").is_file()
+            if not (folios_dir / f"{f['folio']}.png").is_file()
         ]
         if not missing:
             return {
@@ -83,8 +84,7 @@ def ingest_folios(
                 "pdf_path": str(pdf_path),
             }
 
-    for ch in structure["chapters"]:
-        (volume_dir / ch["dir"]).mkdir(parents=True, exist_ok=True)
+    folios_dir.mkdir(parents=True, exist_ok=True)
 
     extracted = 0
     with tempfile.TemporaryDirectory(dir=str(volume_dir)) as tmp_dir:
@@ -102,8 +102,7 @@ def ingest_folios(
         for entry in folios:
             folio_id = entry["folio"]
             pdf_page = int(entry["pdf_page"])
-            chapter_dir = entry["chapter_dir"]
-            dest_png = volume_dir / chapter_dir / f"{folio_id}.png"
+            dest_png = folios_dir / f"{folio_id}.png"
 
             if dest_png.is_file() and not force:
                 continue
