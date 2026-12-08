@@ -26,7 +26,7 @@ Altshiller-Court's four-page analytical *Subject Index* across Folios ``0329``â€
 Principal Theorems, Constructions & Identities
 ----------------------------------------------
 
-* **Digital Apparatus Concordance**: Paired interactively with the :ref:`Technical Glossary <glossary>` (``:term:``), :ref:`Index of Persons <persons>` (``:person:``), :ref:`Systematic Bibliography <bibliography>` (``:cite:``), and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+* **Digital Apparatus Concordance**: Paired interactively with the :ref:`Technical Glossary <glossary>` (``:term:``), :ref:`Index of Persons <persons>` (``:person:``), :ref:`Systematic Bibliography <bibliography>` (``:cite:``),.
 
 Constructive & Symbolic Connections
 -----------------------------------
@@ -352,7 +352,7 @@ W
 
 ----
 
-See :ref:`Commentary on Index <back-index-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Index <back-index-commentary>`.
 
 .. toctree::
    :hidden:

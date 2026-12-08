@@ -106,7 +106,7 @@ Now :math:`PE^2 + EC^2 = PC^2` and :math:`CB = -BC`; hence, substituting, we obt
 
 ----
 
-See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>`.
 
 .. toctree::
    :hidden:

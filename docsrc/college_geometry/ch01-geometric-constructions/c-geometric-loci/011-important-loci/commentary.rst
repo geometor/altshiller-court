@@ -75,46 +75,6 @@ Scan Quality & Verification
 - **Archival Scan**: ``01_geometric_constructions/0031.png`` (300 DPI, ``1421 × 2225`` px)
 - **Verification Status**: ``ok`` (visually verified against raster scan)
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0030``
-     - 11
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0030.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0030.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0030.notes.rst>`_
-   * - ``0031``
-     - 12
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0031.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0031.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0031.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0031.json>`_
-   * - ``0032``
-     - 13
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0032.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0032.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0032.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0032.json>`_
-   * - ``0033``
-     - 14
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0033.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0033.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0033.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0033.json>`_
-   * - ``0034``
-     - 15
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0034.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0034.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0034.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0034.json>`_
-   * - ``0035``
-     - 16
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0035.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0035.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0035.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0035.json>`_
-   * - ``0036``
-     - 17
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0036.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0036.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0036.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/ch01-geometric-constructions/c-geometric-loci/011-important-loci <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/ch01-geometric-constructions/c-geometric-loci/011-important-loci>`_.
+   **Archival Provenance:** Folios ``0030``–``0036`` (pp. 11–17) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/altshiller-court/tree/main/resources/college_geometry/folios>`_ · `Edit this unit <https://github.com/geometor/altshiller-court/tree/main/docsrc/college_geometry/ch01-geometric-constructions/c-geometric-loci/011-important-loci>`_.

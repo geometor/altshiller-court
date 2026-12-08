@@ -144,7 +144,7 @@ Because :math:`\angle PQM = 90^\circ`, the circle :math:`PMQ` has :math:`PM` as 
 
 ----
 
-See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>`.
 
 .. toctree::
    :hidden:

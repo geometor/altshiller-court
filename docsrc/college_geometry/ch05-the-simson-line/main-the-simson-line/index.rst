@@ -300,7 +300,7 @@ Let :math:`M` be the Miquel point of the four lines :math:`p, q, r, s` (§ 300).
 
 ----
 
-See :ref:`Commentary on Chapter V: The Simson Line <ch05-the-simson-line-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter V: The Simson Line <ch05-the-simson-line-commentary>`.
 
 .. toctree::
    :hidden:

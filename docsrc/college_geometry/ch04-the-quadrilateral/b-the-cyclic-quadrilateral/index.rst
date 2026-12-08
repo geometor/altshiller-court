@@ -333,7 +333,7 @@ it then follows from (2) that:
 
 ----
 
-See :ref:`Commentary on Chapter IV: The Quadrilateral <ch04-the-quadrilateral-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter IV: The Quadrilateral <ch04-the-quadrilateral-commentary>`.
 
 .. toctree::
    :hidden:

@@ -205,7 +205,7 @@ This expression determines the diameter of the circle of § 277 and shows that t
 
 ----
 
-See :ref:`Commentary on Chapter IV: The Quadrilateral <ch04-the-quadrilateral-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter IV: The Quadrilateral <ch04-the-quadrilateral-commentary>`.
 
 .. toctree::
    :hidden:

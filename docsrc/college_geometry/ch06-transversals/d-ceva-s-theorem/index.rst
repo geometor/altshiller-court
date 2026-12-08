@@ -311,7 +311,7 @@ The point :math:`S` is the *center*, and the line :math:`PQR` is the *axis, of h
 
 ----
 
-See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>`.
 
 .. toctree::
    :hidden:

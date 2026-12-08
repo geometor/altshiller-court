@@ -42,7 +42,7 @@ Key Features
 
       **334-Folio Archival Provenance**
 
-      Marginal folio and page milestones trace every article directly to high-resolution scans of the 1952 edition, documented in the :doc:`Scan Inventory <college_geometry/scan-inventory>`.
+      Marginal folio and page milestones trace every article directly to high-resolution scans of the 1952 edition.
 
 Reference & Project
 -------------------
@@ -55,7 +55,7 @@ Reference & Project
 
       * :doc:`People <college_geometry/people/index>` — Biographical register of 67 geometers and scholars cited across the treatise
       * :doc:`Bibliography </bibliography/index>` — Systematic bibliography and periodical key (31 entries)
-      * :doc:`Technical Glossary <college_geometry/glossary>` & :doc:`Scan Inventory <college_geometry/scan-inventory>` — Synthetic geometry terms and folio audit
+      * :doc:`Technical Glossary <college_geometry/glossary>` — Synthetic geometry definitions and cross-references
 
    .. container:: home-col
 

@@ -129,7 +129,7 @@ The point of intersection (trace) of the transversal on a sideline, paired with 
 
 ----
 
-See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>`.
 
 .. toctree::
    :hidden:

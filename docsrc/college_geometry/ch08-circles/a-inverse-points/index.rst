@@ -109,7 +109,7 @@ Conversely, if :math:`DEF` and :math:`D'E'F'` are similar, then the left-hand si
 
 ----
 
-See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>`.
 
 .. toctree::
    :hidden:

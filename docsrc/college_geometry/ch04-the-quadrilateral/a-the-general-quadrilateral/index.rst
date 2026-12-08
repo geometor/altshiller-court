@@ -177,7 +177,7 @@ As an exercise, state and prove the analogous theorem for the external angle bis
 
 ----
 
-See :ref:`Commentary on Chapter IV: The Quadrilateral <ch04-the-quadrilateral-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter IV: The Quadrilateral <ch04-the-quadrilateral-commentary>`.
 
 .. toctree::
    :hidden:

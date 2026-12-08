@@ -234,7 +234,7 @@ be the midpoint of :math:`BC`; prove that line :math:`A'X'` and its two analogue
 
 ----
 
-See :ref:`Commentary on Chapter III: Properties of the Triangle <ch03-properties-of-the-triangle-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter III: Properties of the Triangle <ch03-properties-of-the-triangle-commentary>`.
 
 .. toctree::
    :hidden:

@@ -346,7 +346,7 @@ Transcribed Source Folios (1952 Second Edition)
 
 ----
 
-See :ref:`Commentary on Historical and Bibliographical Notes <historical-and-bibliographical-notes-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Historical and Bibliographical Notes <historical-and-bibliographical-notes-commentary>`.
 
 .. toctree::
    :hidden:
