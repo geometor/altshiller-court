@@ -9788,21 +9788,6 @@
         "person-wallace"
       ]
     },
-    "college_geometry/scan-inventory": {
-      "id": "college_geometry/scan-inventory",
-      "docname": "college_geometry/scan-inventory",
-      "type": "section",
-      "title": "Archival Scan & Folio Inventory",
-      "url": "https://geometor.github.io/altshiller-court/college_geometry/scan-inventory.html",
-      "kicker": "GEOMETOR • altshiller-court",
-      "description": "Section / Articles",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
-      "image_alt": "Archival Scan & Folio Inventory",
-      "labels": [
-        "scan-inventory"
-      ]
-    },
     "college_geometry/summary": {
       "id": "college_geometry/summary",
       "docname": "college_geometry/summary",
@@ -10014,7 +9999,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/altshiller-court/sources/",
       "kicker": "GEOMETOR • altshiller-court",
-      "description": "College Geometry is transcribed directly from Public Domain archival scans indexed in resources/college_geometry/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description": "College Geometry is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/altshiller-court/_static/medallion.svg",
       "image_alt": "Sources",
@@ -10648,7 +10633,6 @@
     "person-varignon": "college_geometry/people/varignon",
     "person-viete": "college_geometry/people/viete",
     "person-wallace": "college_geometry/people/wallace",
-    "scan-inventory": "college_geometry/scan-inventory",
     "college-geometry-summary": "college_geometry/summary",
     "source-altshiller-court-1952-dover": "sources/altshiller-court-1952-dover",
     "sources": "sources/index",

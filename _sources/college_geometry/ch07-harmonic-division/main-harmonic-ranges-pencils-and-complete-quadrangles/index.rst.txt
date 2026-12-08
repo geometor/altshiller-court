@@ -231,7 +231,7 @@ Because :math:`(ABCD) = -1`, the intersection of line :math:`OD` with line :math
 
 ----
 
-See :ref:`Commentary on Chapter VII: Harmonic Division <ch07-harmonic-division-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VII: Harmonic Division <ch07-harmonic-division-commentary>`.
 
 .. toctree::
    :hidden:

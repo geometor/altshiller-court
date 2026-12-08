@@ -31,11 +31,9 @@ Principal Theorems, Constructions & Identities
 Constructive & Symbolic Connections
 -----------------------------------
 
-Recorded in :ref:`334-Folio Archival Scan & Transcription Inventory <scan-inventory>`.
-
 ----
 
-See :ref:`Commentary on Index <back-index-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Index <back-index-commentary>`.
 
 .. toctree::
    :hidden:

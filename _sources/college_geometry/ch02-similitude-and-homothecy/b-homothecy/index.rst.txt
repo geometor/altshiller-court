@@ -363,7 +363,7 @@ The same observation applies to the preceding theorem (§ 51). Likewise, the rem
 
 ----
 
-See :ref:`Commentary on Chapter II: Similitude and Homothecy <ch02-similitude-and-homothecy-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter II: Similitude and Homothecy <ch02-similitude-and-homothecy-commentary>`.
 
 .. toctree::
    :hidden:

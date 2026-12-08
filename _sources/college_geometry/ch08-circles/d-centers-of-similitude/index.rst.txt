@@ -255,7 +255,7 @@ Since the right-hand product :math:`LA \cdot LB` is independent of the choice of
 
 ----
 
-See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>`.
 
 .. toctree::
    :hidden:

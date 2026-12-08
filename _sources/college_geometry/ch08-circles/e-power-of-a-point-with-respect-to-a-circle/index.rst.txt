@@ -202,7 +202,7 @@ whence the locus is a line perpendicular to :math:`AB` (locus 12, § 11).
 
 ----
 
-See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>`.
 
 .. toctree::
    :hidden:

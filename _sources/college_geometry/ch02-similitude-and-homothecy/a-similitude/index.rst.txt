@@ -213,7 +213,7 @@ hence :math:`S'` coincides with :math:`S`.
 
 ----
 
-See :ref:`Commentary on Chapter II: Similitude and Homothecy <ch02-similitude-and-homothecy-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter II: Similitude and Homothecy <ch02-similitude-and-homothecy-commentary>`.
 
 .. toctree::
    :hidden:

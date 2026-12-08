@@ -126,34 +126,6 @@ Scan Quality & Verification
 - **Archival Scan**: ``00_frontmatter/0013.png`` (300 DPI, ``1421 × 2225`` px)
 - **Verification Status**: ``ok`` (visually verified against raster scan)
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0010``
-     - xi
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0010.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0010.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0010.notes.rst>`_
-   * - ``0011``
-     - xii
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0011.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0011.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0011.notes.rst>`_
-   * - ``0012``
-     - xiii
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0012.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0012.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0012.notes.rst>`_
-   * - ``0013``
-     - xiv
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/altshiller-court/main/resources/college_geometry/folios/0013.png>`_ · `Transcription (.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0013.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/altshiller-court/blob/main/resources/college_geometry/folios/0013.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `college_geometry/frontmatter/04-contents <https://github.com/geometor/altshiller-court/blob/main/docsrc/college_geometry/frontmatter/04-contents>`_.
+   **Archival Provenance:** Folios ``0010``–``0013`` (pp. xi–xiv) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/altshiller-court/tree/main/resources/college_geometry/folios>`_ · `Edit this unit <https://github.com/geometor/altshiller-court/tree/main/docsrc/college_geometry/frontmatter/04-contents>`_.

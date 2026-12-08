@@ -348,7 +348,7 @@ Prove that :math:`H` is a tritangent center of triangle :math:`A'B'C'`.
 
 ----
 
-See :ref:`Commentary on Chapter IX: Inversion <ch09-inversion-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter IX: Inversion <ch09-inversion-commentary>`.
 
 .. toctree::
    :hidden:

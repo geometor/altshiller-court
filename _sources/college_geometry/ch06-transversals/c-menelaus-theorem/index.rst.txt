@@ -259,7 +259,7 @@ hence the areas :math:`DEF, D'E'F'` are equal.
 
 ----
 
-See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VI: Transversals <ch06-transversals-commentary>`.
 
 .. toctree::
    :hidden:

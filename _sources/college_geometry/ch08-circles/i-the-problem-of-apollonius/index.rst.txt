@@ -184,7 +184,7 @@ circle :math:`(A, m)`; hence :math:`(M, MB)` may be constructed (§ 511), which 
 
 ----
 
-See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter VIII: Circles <ch08-circles-commentary>`.
 
 .. toctree::
    :hidden:

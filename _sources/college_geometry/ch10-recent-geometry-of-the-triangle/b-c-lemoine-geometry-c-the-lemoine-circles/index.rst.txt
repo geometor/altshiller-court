@@ -151,7 +151,7 @@ Since :math:`AB : AC = BU : CU`, vertex :math:`A` belongs to this locus. The sam
 
 ----
 
-See :ref:`Commentary on Chapter X: Recent Geometry of the Triangle <ch10-recent-geometry-of-the-triangle-commentary>` and :ref:`334-Folio Archival Scan Inventory <scan-inventory>`.
+See :ref:`Commentary on Chapter X: Recent Geometry of the Triangle <ch10-recent-geometry-of-the-triangle-commentary>`.
 
 .. toctree::
    :hidden:
